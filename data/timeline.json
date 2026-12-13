@@ -478,7 +478,9 @@
       "title_zh": "專輯《HIStory》發行",
       "category": "release", "era": "history",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory",
-      "image" : "images/historycover.webp"
+      "image": "images/historycover.webp",
+      "summary": "簡介文字，會顯示在英文名稱與圖片下面。可以用 \n 換行。",
+      "youtube": "https://www.youtube.com/watch?v=YgNTR3vhYck"
     },
     {
       "date": "1995-09-07",
