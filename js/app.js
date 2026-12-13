@@ -8,6 +8,8 @@ let query = "";
 let ticking = false;
 let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
+let curYear = null;           // 目前捲到的年份（右側年度照片用）
+let ypSrc = "";
 
 const $ = (id) => document.getElementById(id);
 function el(tag, cls, text) {
@@ -45,7 +47,7 @@ function matches(ev) {
   for (const t of activeTags) if (!tags.includes(t)) return false;
   if (!query) return true;
   const cat = DATA.categories[ev.category];
-  const text = [ev.title_zh, ev.title, ev.category, cat && cat.name_zh, ev.source, dateLabel(ev.date), ev.date,
+  const text = [ev.title_zh, ev.title, ev.summary, ev.category, cat && cat.name_zh, ev.source, dateLabel(ev.date), ev.date,
     ...tags.map((t) => tagInfo(t).name_zh)].join(" ").toLowerCase();
   return text.includes(query);
 }
@@ -75,6 +77,75 @@ function applyTheme(theme) {
   try { localStorage.setItem("mj-theme", theme); } catch (e) {}
 }
 
+/* ---------- 圖片、放大檢視、YouTube ---------- */
+// 圖片展示：模糊背景 + 完整顯示，點一下放大
+function buildShot(src, alt, extra) {
+  const fig = el("div", "shot " + (extra || ""));
+  fig.style.setProperty("--bg-img", `url(${JSON.stringify(src)})`);
+  const img = el("img");
+  img.src = src; img.alt = alt; img.loading = "lazy"; img.decoding = "async";
+  img.onerror = () => fig.remove(); // 圖片讀不到就隱藏，不顯示破圖
+  fig.append(img);
+  fig.tabIndex = 0;
+  fig.setAttribute("role", "button");
+  fig.setAttribute("aria-label", "放大圖片：" + alt);
+  fig.addEventListener("click", (e) => { e.stopPropagation(); openLightbox(src, alt); });
+  fig.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(src, alt); }
+  });
+  return fig;
+}
+function openLightbox(src, alt) {
+  const lb = $("lightbox");
+  const img = lb.querySelector("img");
+  img.src = src; img.alt = alt || "";
+  lb.hidden = false;
+  document.body.classList.add("noscroll");
+}
+function closeLightbox() {
+  $("lightbox").hidden = true;
+  document.body.classList.remove("noscroll");
+}
+
+// 接受完整網址（watch?v= / youtu.be / embed / shorts）或 11 碼影片 ID
+function parseYouTube(v) {
+  if (!v) return null;
+  v = String(v).trim();
+  const ok = (s) => /^[\w-]{11}$/.test(s || "");
+  if (ok(v)) return { id: v, start: 0 };
+  try {
+    const u = new URL(v);
+    let id = null;
+    if (u.hostname.includes("youtu.be")) id = u.pathname.slice(1);
+    else if (/^\/(embed|shorts|live)\//.test(u.pathname)) id = u.pathname.split("/")[2];
+    else id = u.searchParams.get("v");
+    const start = parseInt(u.searchParams.get("t") || u.searchParams.get("start") || "0", 10) || 0;
+    return ok(id) ? { id, start } : null;
+  } catch (e) { return null; }
+}
+// 先顯示縮圖，點了才載入影片（網頁比較快）；開始播放後會固定展開，避免收起來還在出聲音
+function buildVideo(vid, li, label) {
+  const box = el("div", "yt");
+  const btn = el("button", "yt-play");
+  btn.type = "button";
+  btn.setAttribute("aria-label", "播放影片：" + label);
+  btn.style.setProperty("--bg-img", `url("https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg")`);
+  btn.append(el("span", "yt-icon"));
+  btn.onclick = (e) => {
+    e.stopPropagation();
+    li.classList.add("open");
+    li.querySelector(".title-btn").setAttribute("aria-expanded", "true");
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${vid.id}?autoplay=1&rel=0` + (vid.start ? `&start=${vid.start}` : "");
+    f.title = label;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    box.replaceChildren(f);
+  };
+  box.append(btn);
+  return box;
+}
+
 /* ---------- 時間軸 ---------- */
 // 時期標記：時間軸上一個金色空心圓 + 名稱（不是大區塊）
 function buildEra(era) {
@@ -87,10 +158,13 @@ function buildEra(era) {
   return li;
 }
 
-// 年份標記：只有年份改變時，才在時間軸上標一次
+// 年份標記：只有年份改變時，才在時間軸上標一次（有年度代表照片的話，窄螢幕會在旁邊放縮圖）
 function buildYear(y) {
   const li = el("li", "year-mark reveal");
+  li.dataset.year = String(y);
   li.append(el("div", "ym", String(y)));
+  const src = (DATA.year_images || {})[y];
+  if (src) li.append(buildShot(src, `${y} 年代表照片`, "ym-shot"));
   return li;
 }
 
@@ -105,6 +179,7 @@ function buildEvent(ev) {
   const cat = DATA.categories[ev.category] || { name_zh: ev.category, color: "#999" };
   const li = el("li", "ev reveal");
   setColor(li, cat);
+  const label = ev.title_zh || ev.title;
 
   // 左側只顯示月日（年份已標在時間軸上）；所有日期字體大小一致
   const p = dateParts(ev.date);
@@ -114,23 +189,19 @@ function buildEvent(ev) {
 
   // 主標題：中文為主；標籤（如「台灣」）顯示在標題旁
   const h3 = el("h3");
-  const btn = el("button", "title-btn", ev.title_zh || ev.title);
+  const btn = el("button", "title-btn", label);
   btn.type = "button";
   btn.setAttribute("aria-expanded", "false");
   h3.append(btn);
   for (const k of ev.tags || []) h3.append(pill(k, "pill"));
 
-  // 展開區：英文名稱、圖片、分類與來源
+  // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 分類／標籤／來源
   const wrap = el("div", "wrap");
   if (ev.title_zh && ev.title) wrap.append(el("p", "en", ev.title));
-  if (ev.image) {
-    const img = el("img");
-    img.src = ev.image;
-    img.alt = ev.title_zh || ev.title;
-    img.loading = "lazy";
-    img.onerror = () => img.remove(); // 圖片讀不到就隱藏，不顯示破圖
-    wrap.append(img);
-  }
+  if (ev.image) wrap.append(buildShot(ev.image, label));
+  if (ev.summary) wrap.append(el("p", "summary", ev.summary));
+  const vid = parseYouTube(ev.youtube);
+  if (vid) wrap.append(buildVideo(vid, li, label));
   const meta = el("div", "meta");
   const tag = el("span", "tag", cat.name_zh);
   setColor(tag, cat);
@@ -147,9 +218,11 @@ function buildEvent(ev) {
   const more = el("div", "more");
   more.append(wrap);
 
-  // 滑鼠移上去＝預覽（CSS 處理）；點一下＝固定展開，再點一下收起
+  // 滑鼠移上去＝預覽（只認真正的滑鼠，手機不會有「卡住的 hover」）；點標題列＝固定展開／收起
+  li.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") li.classList.add("peek"); });
+  li.addEventListener("pointerleave", () => li.classList.remove("peek"));
   li.addEventListener("click", (e) => {
-    if (e.target.closest("a")) return;
+    if (e.target.closest(".more") || e.target.closest("a")) return; // 點展開內容本身不收起
     btn.setAttribute("aria-expanded", li.classList.toggle("open"));
   });
 
@@ -165,6 +238,7 @@ function render() {
   const ul = el("ul", "events"); // 所有時期共用同一條時間軸
   let shown = 0;
   let prevYear = null;
+  curYear = null;
   for (const era of DATA.eras) {
     const list = DATA.events
       .filter((e) => e.era === era.id && matches(e))
@@ -185,7 +259,7 @@ function render() {
   $("count").textContent = `顯示 ${shown} / ${DATA.events.length} 筆事件`;
   $("clear").hidden = !n;
   if (filterBtn) filterBtn.textContent = n ? `搜尋／篩選 · ${n}` : "搜尋／篩選";
-  updateCurrentEra();
+  updateCurrent();
   startReveal();
 }
 
@@ -208,19 +282,45 @@ function startReveal() {
   items.forEach((i) => io.observe(i));
 }
 
-// 捲動時，導覽自動標示目前所在的時期
-function updateCurrentEra() {
-  let cur = null;
+// 右側年度代表照片：換成目前捲到的那一年
+function showYear(y) {
+  if (y === curYear) return;
+  curYear = y;
+  const yp = $("yp");
+  if (yp.hidden) return;
+  const src = (DATA.year_images || {})[y];
+  if (!src) { yp.classList.add("empty"); return; }
+  ypSrc = src;
+  const shot = yp.querySelector(".shot");
+  shot.style.setProperty("--bg-img", `url(${JSON.stringify(src)})`);
+  const img = shot.querySelector("img");
+  img.alt = `${y} 年代表照片`;
+  img.src = src;
+  yp.querySelector(".yp-y").textContent = y;
+  yp.classList.remove("empty");
+}
+
+// 捲動時：導覽標示目前時期，右側換成目前年份的照片
+function updateCurrent() {
+  let curEra = null;
   for (const m of document.querySelectorAll(".era-mark")) {
-    if (m.getBoundingClientRect().top < window.innerHeight * 0.4) cur = m.id;
+    if (m.getBoundingClientRect().top < window.innerHeight * 0.4) curEra = m.id;
     else break;
   }
-  for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === cur);
+  for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
+
+  const marks = document.querySelectorAll(".year-mark");
+  let y = marks.length ? marks[0].dataset.year : null;
+  for (const m of marks) {
+    if (m.getBoundingClientRect().top < window.innerHeight * 0.4) y = m.dataset.year;
+    else break;
+  }
+  if (y !== null) showYear(y);
 }
 window.addEventListener("scroll", () => {
   if (ticking) return;
   ticking = true;
-  requestAnimationFrame(() => { ticking = false; updateCurrentEra(); });
+  requestAnimationFrame(() => { ticking = false; updateCurrent(); });
 }, { passive: true });
 
 /* ---------- 左側選單 ---------- */
@@ -253,7 +353,9 @@ function togglePanel(open) {
   }
   document.body.classList.toggle("panel-open", on);
 }
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") togglePanel(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { closeLightbox(); togglePanel(false); }
+});
 
 function setBarHeight() {
   document.documentElement.style.setProperty("--bar-h", $("eraNav").offsetHeight + "px");
@@ -308,10 +410,22 @@ function buildControls() {
   window.addEventListener("resize", setBarHeight);
 }
 
+// 右側年度照片：有填 year_images 才啟用
+function setupYearPhotos() {
+  if (!Object.keys(DATA.year_images || {}).length) return;
+  const yp = $("yp");
+  yp.hidden = false;
+  document.querySelector(".layout").classList.add("has-yp");
+  const shot = yp.querySelector(".shot");
+  shot.querySelector("img").onerror = () => yp.classList.add("empty");
+  shot.addEventListener("click", () => ypSrc && openLightbox(ypSrc, curYear + " 年代表照片"));
+}
+
 async function init() {
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   $("themeToggle").onclick = () =>
     applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  $("lightbox").addEventListener("click", closeLightbox);
   try {
     const res = await fetch("data/timeline.json");
     if (!res.ok) throw new Error("HTTP " + res.status);
@@ -324,6 +438,7 @@ async function init() {
     return;
   }
   applySite();
+  setupYearPhotos();
   buildControls();
   render();
   setBarHeight();

@@ -1,12 +1,12 @@
 {
   "site": {
     "updated": "2026-12-13",
-    "update_note": "新增深色模式、可收合的選單區塊",
+    "update_note": "新增年度代表照片、簡介與 YouTube 欄位；移除單曲事件",
     "banner_image": "images/banner.jpg",
     "banner_position": "center"
   },
   "categories": {
-    "release": { "name_zh": "專輯／單曲發行", "color": "#b8901f" },
+    "release": { "name_zh": "專輯發行", "color": "#b8901f" },
     "tour": { "name_zh": "巡迴演唱會", "color": "#d9622b" },
     "performance": { "name_zh": "特殊表演", "color": "#c2185b" },
     "tv": { "name_zh": "電視演出", "color": "#2f7fc1" },
@@ -19,6 +19,7 @@
   "tags": {
     "taiwan": { "name_zh": "台灣", "color": "#b3261e", "color_dark": "#ef6a5e" }
   },
+  "year_images": {},
   "eras": [
     { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975" },
     { "id": "jacksons", "name": "The Jacksons Era", "name_zh": "The Jacksons 時期", "years": "1976–1978" },
@@ -52,13 +53,6 @@
       "title_zh": "Jackson 5 在底特律參加 Motown 試唱",
       "category": "history", "era": "jackson5",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
-    },
-    {
-      "date": "1969-10-07",
-      "title": "\"I Want You Back\" released",
-      "title_zh": "單曲〈I Want You Back〉發行",
-      "category": "release", "era": "jackson5",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/I_Want_You_Back_(Jackson_5_song)"
     },
     {
       "date": "1969-12-08",
@@ -173,25 +167,11 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Destiny_(The_Jacksons_album)"
     },
     {
-      "date": "1979-07",
-      "title": "\"Don't Stop 'Til You Get Enough\" released",
-      "title_zh": "單曲〈Don't Stop 'Til You Get Enough〉發行",
-      "category": "release", "era": "offthewall",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Don%27t_Stop_%27Til_You_Get_Enough"
-    },
-    {
       "date": "1979-08-10",
       "title": "Off the Wall released",
       "title_zh": "專輯《Off the Wall》發行",
       "category": "release", "era": "offthewall",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Off_the_Wall"
-    },
-    {
-      "date": "1979-11",
-      "title": "\"Rock with You\" released",
-      "title_zh": "單曲〈Rock with You〉發行",
-      "category": "release", "era": "offthewall",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Rock_with_You_(Michael_Jackson_song)"
     },
     {
       "date": "1980-02-27",
@@ -222,13 +202,6 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
     {
-      "date": "1982-10",
-      "title": "\"The Girl Is Mine\" (with Paul McCartney) released",
-      "title_zh": "單曲〈The Girl Is Mine〉（與保羅麥卡尼合唱）發行",
-      "category": "release", "era": "thriller",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/The_Girl_Is_Mine"
-    },
-    {
       "date": "1982-11-15",
       "title": "E.T. the Extra-Terrestrial storybook album released",
       "title_zh": "《E.T. 外星人》有聲故事專輯發行（擔任旁白與演唱）",
@@ -241,20 +214,6 @@
       "title_zh": "專輯《Thriller》發行",
       "category": "release", "era": "thriller",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
-    },
-    {
-      "date": "1983-01",
-      "title": "\"Billie Jean\" released",
-      "title_zh": "單曲〈Billie Jean〉發行",
-      "category": "release", "era": "thriller",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Billie_Jean"
-    },
-    {
-      "date": "1983-02",
-      "title": "\"Beat It\" released",
-      "title_zh": "單曲〈Beat It〉發行",
-      "category": "release", "era": "thriller",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Beat_It"
     },
     {
       "date": "1983-03-25",
@@ -330,13 +289,6 @@
       "date": "1985-01-28",
       "title": "\"We Are the World\" recording session",
       "title_zh": "〈We Are the World〉錄音",
-      "category": "charity", "era": "thriller",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/We_Are_the_World"
-    },
-    {
-      "date": "1985-03",
-      "title": "\"We Are the World\" single released",
-      "title_zh": "慈善單曲〈We Are the World〉發行",
       "category": "charity", "era": "thriller",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/We_Are_the_World"
     },
@@ -514,13 +466,6 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
-      "date": "1995-05",
-      "title": "\"Scream\" (with Janet Jackson) released",
-      "title_zh": "單曲〈Scream〉（與珍娜傑克森合唱）發行",
-      "category": "release", "era": "history",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Scream_(Michael_Jackson_and_Janet_Jackson_song)"
-    },
-    {
       "date": "1995-06",
       "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 接受黛安·索耶專訪",
@@ -532,8 +477,7 @@
       "title": "HIStory: Past, Present and Future, Book I released",
       "title_zh": "專輯《HIStory》發行",
       "category": "release", "era": "history",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory",
-      "image": "images/historycover.webp"
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
     {
       "date": "1995-09-07",
@@ -541,13 +485,6 @@
       "title_zh": "MTV 音樂錄影帶大獎表演",
       "category": "performance", "era": "history",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/1995_MTV_Video_Music_Awards"
-    },
-    {
-      "date": "1995-11",
-      "title": "\"Earth Song\" released",
-      "title_zh": "單曲〈Earth Song〉發行",
-      "category": "release", "era": "history",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Earth_Song"
     },
     {
       "date": "1996-02-19",

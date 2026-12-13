@@ -71,3 +71,29 @@
 
 ## 左側選單
 「時期」「分類」「標籤」的標題都可以點一下垂直收合／展開，網站會記住你的選擇。
+
+## 事件的選填欄位（全部都可以不填）
+{
+  "date": "1993-09-04",
+  "title": "English title",
+  "title_zh": "中文名稱",
+  "category": "tour", "era": "dangerous",
+  "tags": ["taiwan"],
+  "summary": "簡介文字，會顯示在英文名稱與圖片下面。可以用 \n 換行。",
+  "youtube": "https://www.youtube.com/watch?v=影片ID",
+  "image": "images/檔名.webp",
+  "source": "來源名稱", "source_url": "https://..."
+}
+- summary：簡介。
+- youtube：貼 YouTube 網址或 11 碼影片 ID 都可以。先顯示縮圖，點了才載入影片。
+- image：點圖片可以放大。
+
+## 每年的代表照片
+1. 照片放進 images/years/ 資料夾，例如 1983.jpg。
+2. 在 timeline.json 的 "year_images" 填上：
+   "year_images": { "1983": "images/years/1983.jpg", "1984": "images/years/1984.jpg" },
+3. 寬螢幕：右邊會顯示目前捲到那一年的照片。窄螢幕與手機：照片縮小放在年份旁邊。
+沒有填的年份，右邊的照片會淡出。全部都沒填，這個功能就不會出現。
+
+## 頁首的 Threads 與 Instagram 連結
+在 index.html 搜尋 threads.com，把網址換成你的就可以。
