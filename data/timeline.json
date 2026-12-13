@@ -1,0 +1,712 @@
+{
+  "site": {
+    "updated": "2026-12-13",
+    "update_note": "新增大量重要日期、捲動動畫",
+    "banner_image": "",
+    "banner_position": "center"
+  },
+  "categories": {
+    "release": { "name_zh": "專輯／單曲發行", "color": "#b8901f" },
+    "tour": { "name_zh": "巡迴演唱會", "color": "#d9622b" },
+    "performance": { "name_zh": "特殊表演", "color": "#c2185b" },
+    "tv": { "name_zh": "電視演出", "color": "#2f7fc1" },
+    "award": { "name_zh": "頒獎與獲獎", "color": "#1b1b1b" },
+    "charity": { "name_zh": "慈善公益", "color": "#2e8b57" },
+    "video_film": { "name_zh": "MV／電影", "color": "#7e57c2" },
+    "appearance": { "name_zh": "公開活動", "color": "#1b9aaa" },
+    "history": { "name_zh": "歷史事件", "color": "#8a8a8a" }
+  },
+  "eras": [
+    { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975" },
+    { "id": "jacksons", "name": "The Jacksons Era", "name_zh": "The Jacksons 時期", "years": "1976–1978" },
+    { "id": "offthewall", "name": "Off the Wall Era", "name_zh": "Off the Wall 時期", "years": "1979–1981" },
+    { "id": "thriller", "name": "Thriller Era", "name_zh": "Thriller 時期", "years": "1982–1986" },
+    { "id": "bad", "name": "Bad Era", "name_zh": "Bad 時期", "years": "1987–1990" },
+    { "id": "dangerous", "name": "Dangerous Era", "name_zh": "Dangerous 時期", "years": "1991–1994" },
+    { "id": "history", "name": "HIStory Era", "name_zh": "HIStory 時期", "years": "1995–2000" },
+    { "id": "invincible", "name": "Invincible Era", "name_zh": "Invincible 時期", "years": "2001–2003" },
+    { "id": "later", "name": "Later Years", "name_zh": "晚年", "years": "2004–2009" },
+    { "id": "posthumous", "name": "Posthumous", "name_zh": "逝世後", "years": "2009–" }
+  ],
+  "events": [
+    {
+      "date": "1958-08-29",
+      "title": "Michael Jackson born in Gary, Indiana",
+      "title_zh": "麥可傑克森出生於美國印第安納州蓋瑞市",
+      "category": "history", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1964",
+      "title": "The Jackson 5 formed",
+      "title_zh": "Jackson 5 成軍",
+      "category": "history", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
+    },
+    {
+      "date": "1968-07",
+      "title": "Jackson 5 audition for Motown in Detroit",
+      "title_zh": "Jackson 5 在底特律參加 Motown 試唱",
+      "category": "history", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
+    },
+    {
+      "date": "1969-10-07",
+      "title": "\"I Want You Back\" released",
+      "title_zh": "單曲〈I Want You Back〉發行",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/I_Want_You_Back_(Jackson_5_song)"
+    },
+    {
+      "date": "1969-12-08",
+      "title": "Diana Ross Presents The Jackson 5 released",
+      "title_zh": "專輯《Diana Ross Presents The Jackson 5》發行",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Diana_Ross_Presents_the_Jackson_5"
+    },
+    {
+      "date": "1969-12-14",
+      "title": "The Jackson 5 on The Ed Sullivan Show",
+      "title_zh": "Jackson 5 登上《艾德蘇利文秀》",
+      "category": "tv", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
+    },
+    {
+      "date": "1970-01-31",
+      "title": "\"I Want You Back\" reaches No. 1 on the Billboard Hot 100",
+      "title_zh": "〈I Want You Back〉登上告示牌百大單曲榜冠軍",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/I_Want_You_Back_(Jackson_5_song)"
+    },
+    {
+      "date": "1970-05",
+      "title": "ABC released",
+      "title_zh": "專輯《ABC》發行",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/ABC_(Jackson_5_album)"
+    },
+    {
+      "date": "1971-09",
+      "title": "The Jackson 5ive animated series premieres",
+      "title_zh": "動畫影集《The Jackson 5ive》首播",
+      "category": "tv", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
+    },
+    {
+      "date": "1972-01-24",
+      "title": "Got to Be There released (solo debut album)",
+      "title_zh": "首張個人專輯《Got to Be There》發行",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Got_to_Be_There_(album)"
+    },
+    {
+      "date": "1972-08-04",
+      "title": "Ben released",
+      "title_zh": "專輯《Ben》發行",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Ben_(album)"
+    },
+    {
+      "date": "1973-03",
+      "title": "Performs \"Ben\" at the Academy Awards",
+      "title_zh": "在奧斯卡頒獎典禮演唱〈Ben〉",
+      "category": "performance", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Ben_(song)"
+    },
+    {
+      "date": "1973-04-13",
+      "title": "Music & Me released",
+      "title_zh": "專輯《Music & Me》發行",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Music_%26_Me"
+    },
+    {
+      "date": "1975-01",
+      "title": "Forever, Michael released (last Motown solo album)",
+      "title_zh": "專輯《Forever, Michael》發行（Motown 最後一張個人專輯）",
+      "category": "release", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Forever,_Michael"
+    },
+    {
+      "date": "1975-06",
+      "title": "The Jackson brothers leave Motown for Epic Records",
+      "title_zh": "Jackson 兄弟離開 Motown，加入 Epic Records",
+      "category": "history", "era": "jackson5",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
+    },
+    {
+      "date": "1976-06",
+      "title": "The Jacksons variety series premieres on CBS",
+      "title_zh": "綜藝節目《The Jacksons》在 CBS 首播",
+      "category": "tv", "era": "jacksons",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/The_Jacksons"
+    },
+    {
+      "date": "1976-11",
+      "title": "The Jacksons (album) released on Epic Records",
+      "title_zh": "專輯《The Jacksons》發行",
+      "category": "release", "era": "jacksons",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/The_Jacksons_(album)"
+    },
+    {
+      "date": "1977-10",
+      "title": "Goin' Places released",
+      "title_zh": "專輯《Goin' Places》發行",
+      "category": "release", "era": "jacksons",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Goin%27_Places"
+    },
+    {
+      "date": "1978-10-24",
+      "title": "The Wiz premieres",
+      "title_zh": "電影《The Wiz》上映（飾演稻草人）",
+      "category": "video_film", "era": "jacksons",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/The_Wiz_(film)"
+    },
+    {
+      "date": "1978-12",
+      "title": "Destiny released",
+      "title_zh": "專輯《Destiny》發行",
+      "category": "release", "era": "jacksons",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Destiny_(The_Jacksons_album)"
+    },
+    {
+      "date": "1979-07",
+      "title": "\"Don't Stop 'Til You Get Enough\" released",
+      "title_zh": "單曲〈Don't Stop 'Til You Get Enough〉發行",
+      "category": "release", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Don%27t_Stop_%27Til_You_Get_Enough"
+    },
+    {
+      "date": "1979-08-10",
+      "title": "Off the Wall released",
+      "title_zh": "專輯《Off the Wall》發行",
+      "category": "release", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Off_the_Wall"
+    },
+    {
+      "date": "1979-11",
+      "title": "\"Rock with You\" released",
+      "title_zh": "單曲〈Rock with You〉發行",
+      "category": "release", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Rock_with_You_(Michael_Jackson_song)"
+    },
+    {
+      "date": "1980-02-27",
+      "title": "Wins first Grammy Award (\"Don't Stop 'Til You Get Enough\")",
+      "title_zh": "首度獲得葛萊美獎（最佳 R&B 男歌手演唱）",
+      "category": "award", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/22nd_Annual_Grammy_Awards"
+    },
+    {
+      "date": "1980-10",
+      "title": "Triumph (The Jacksons) released",
+      "title_zh": "The Jacksons 專輯《Triumph》發行",
+      "category": "release", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Triumph_(The_Jacksons_album)"
+    },
+    {
+      "date": "1981-07",
+      "title": "Triumph Tour begins",
+      "title_zh": "Triumph Tour 開跑",
+      "category": "tour", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
+    },
+    {
+      "date": "1981-09",
+      "title": "Triumph Tour ends",
+      "title_zh": "Triumph Tour 結束",
+      "category": "tour", "era": "offthewall",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
+    },
+    {
+      "date": "1982-10",
+      "title": "\"The Girl Is Mine\" (with Paul McCartney) released",
+      "title_zh": "單曲〈The Girl Is Mine〉（與保羅麥卡尼合唱）發行",
+      "category": "release", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/The_Girl_Is_Mine"
+    },
+    {
+      "date": "1982-11-15",
+      "title": "E.T. the Extra-Terrestrial storybook album released",
+      "title_zh": "《E.T. 外星人》有聲故事專輯發行（擔任旁白與演唱）",
+      "category": "release", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
+    },
+    {
+      "date": "1982-11-30",
+      "title": "Thriller released",
+      "title_zh": "專輯《Thriller》發行",
+      "category": "release", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
+    },
+    {
+      "date": "1983-01",
+      "title": "\"Billie Jean\" released",
+      "title_zh": "單曲〈Billie Jean〉發行",
+      "category": "release", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Billie_Jean"
+    },
+    {
+      "date": "1983-02",
+      "title": "\"Beat It\" released",
+      "title_zh": "單曲〈Beat It〉發行",
+      "category": "release", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Beat_It"
+    },
+    {
+      "date": "1983-03-25",
+      "title": "Motown 25: Yesterday, Today, Forever (Billie Jean performance, taping)",
+      "title_zh": "《Motown 25》錄製：演出〈Billie Jean〉",
+      "category": "performance", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
+    },
+    {
+      "date": "1983-05-16",
+      "title": "Motown 25 special airs on NBC",
+      "title_zh": "《Motown 25》特別節目在 NBC 播出",
+      "category": "tv", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
+    },
+    {
+      "date": "1983-12-02",
+      "title": "\"Thriller\" short film premieres",
+      "title_zh": "〈Thriller〉短片首播",
+      "category": "video_film", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Thriller_(music_video)"
+    },
+    {
+      "date": "1984-01-27",
+      "title": "Pepsi commercial filming accident",
+      "title_zh": "拍攝百事可樂廣告時髮絲著火意外",
+      "category": "history", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1984-02-28",
+      "title": "26th Grammy Awards: wins a record eight awards",
+      "title_zh": "第 26 屆葛萊美獎：單屆獲得 8 座獎項",
+      "category": "award", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/26th_Annual_Grammy_Awards"
+    },
+    {
+      "date": "1984-05-14",
+      "title": "Honored at the White House for anti-drunk-driving support",
+      "title_zh": "在白宮獲雷根總統表揚（支持反酒駕公益）",
+      "category": "charity", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1984-07",
+      "title": "Victory (The Jacksons) released",
+      "title_zh": "The Jacksons 專輯《Victory》發行",
+      "category": "release", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Victory_(The_Jacksons_album)"
+    },
+    {
+      "date": "1984-07-06",
+      "title": "Victory Tour opening show, Kansas City",
+      "title_zh": "Victory Tour 開幕場（堪薩斯城）",
+      "category": "tour", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
+    },
+    {
+      "date": "1984-12-09",
+      "title": "Victory Tour final show, Dodger Stadium",
+      "title_zh": "Victory Tour 最終場（洛杉磯道奇球場）",
+      "category": "tour", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
+    },
+    {
+      "date": "1985-01-28",
+      "title": "\"We Are the World\" recording session",
+      "title_zh": "〈We Are the World〉錄音",
+      "category": "charity", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/We_Are_the_World"
+    },
+    {
+      "date": "1985-03",
+      "title": "\"We Are the World\" single released",
+      "title_zh": "慈善單曲〈We Are the World〉發行",
+      "category": "charity", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/We_Are_the_World"
+    },
+    {
+      "date": "1985",
+      "title": "Acquires the ATV Music Publishing catalog",
+      "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
+      "category": "history", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1986-09",
+      "title": "Captain EO premieres at Disneyland",
+      "title_zh": "3D 短片《Captain EO》在迪士尼樂園首映",
+      "category": "video_film", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Captain_EO"
+    },
+    {
+      "date": "1987-08-31",
+      "title": "Bad released",
+      "title_zh": "專輯《Bad》發行",
+      "category": "release", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Bad_(Michael_Jackson_album)"
+    },
+    {
+      "date": "1987-09-12",
+      "title": "Bad World Tour opening show, Tokyo",
+      "title_zh": "Bad World Tour 開幕場（東京）",
+      "category": "tour", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
+    },
+    {
+      "date": "1988",
+      "title": "Moonwalker released",
+      "title_zh": "電影《Moonwalker》發行",
+      "category": "video_film", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Moonwalker"
+    },
+    {
+      "date": "1988",
+      "title": "Autobiography Moonwalk published",
+      "title_zh": "自傳《Moonwalk》出版",
+      "category": "history", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1988",
+      "title": "Neverland Ranch purchased",
+      "title_zh": "購入 Neverland 莊園",
+      "category": "history", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Neverland_Ranch"
+    },
+    {
+      "date": "1988-07-16",
+      "title": "Wembley Stadium show attended by Prince Charles and Princess Diana",
+      "title_zh": "Bad World Tour 溫布利球場場次（查爾斯王子與黛安娜王妃到場）",
+      "category": "tour", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
+    },
+    {
+      "date": "1989-01-27",
+      "title": "Bad World Tour final show, Los Angeles",
+      "title_zh": "Bad World Tour 最終場（洛杉磯）",
+      "category": "tour", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
+    },
+    {
+      "date": "1990-01",
+      "title": "American Music Awards \"Artist of the Decade\"",
+      "title_zh": "美國音樂獎「十年最佳藝人」",
+      "category": "award", "era": "bad",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/American_Music_Awards"
+    },
+    {
+      "date": "1991-03",
+      "title": "Signs record contract with Sony Music",
+      "title_zh": "與 Sony Music 簽下唱片合約",
+      "category": "history", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1991-11-14",
+      "title": "\"Black or White\" music video world premiere",
+      "title_zh": "〈Black or White〉MV 全球首播",
+      "category": "video_film", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Black_or_White"
+    },
+    {
+      "date": "1991-11-26",
+      "title": "Dangerous released",
+      "title_zh": "專輯《Dangerous》發行",
+      "category": "release", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_(Michael_Jackson_album)"
+    },
+    {
+      "date": "1992",
+      "title": "Heal the World Foundation established",
+      "title_zh": "成立 Heal the World 基金會",
+      "category": "charity", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Heal_the_World_Foundation"
+    },
+    {
+      "date": "1992-06-27",
+      "title": "Dangerous World Tour begins in Munich",
+      "title_zh": "Dangerous World Tour 於慕尼黑開跑",
+      "category": "tour", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "date": "1993-01-31",
+      "title": "Super Bowl XXVII halftime show",
+      "title_zh": "第 27 屆超級盃中場表演",
+      "category": "performance", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII"
+    },
+    {
+      "date": "1993-02",
+      "title": "Receives the Grammy Legend Award",
+      "title_zh": "獲頒葛萊美傳奇獎",
+      "category": "award", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/35th_Annual_Grammy_Awards"
+    },
+    {
+      "date": "1993-02-10",
+      "title": "Oprah Winfrey interview broadcast from Neverland",
+      "title_zh": "在 Neverland 接受歐普拉專訪（電視播出）",
+      "category": "tv", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1993-11",
+      "title": "Dangerous World Tour ends early; remaining dates cancelled",
+      "title_zh": "Dangerous World Tour 提前結束，剩餘場次取消",
+      "category": "tour", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "date": "1994-05-26",
+      "title": "Marries Lisa Marie Presley",
+      "title_zh": "與 Lisa Marie Presley 結婚",
+      "category": "history", "era": "dangerous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1995-05",
+      "title": "\"Scream\" (with Janet Jackson) released",
+      "title_zh": "單曲〈Scream〉（與珍娜傑克森合唱）發行",
+      "category": "release", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Scream_(Michael_Jackson_and_Janet_Jackson_song)"
+    },
+    {
+      "date": "1995-06",
+      "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
+      "title_zh": "與 Lisa Marie Presley 接受黛安·索耶專訪",
+      "category": "tv", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1995-06-20",
+      "title": "HIStory: Past, Present and Future, Book I released",
+      "title_zh": "專輯《HIStory》發行",
+      "category": "release", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory"
+    },
+    {
+      "date": "1995-09-07",
+      "title": "MTV Video Music Awards performance",
+      "title_zh": "MTV 音樂錄影帶大獎表演",
+      "category": "performance", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/1995_MTV_Video_Music_Awards"
+    },
+    {
+      "date": "1995-11",
+      "title": "\"Earth Song\" released",
+      "title_zh": "單曲〈Earth Song〉發行",
+      "category": "release", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Earth_Song"
+    },
+    {
+      "date": "1996-02-19",
+      "title": "Brit Awards: performs \"Earth Song\" (Artist of a Generation)",
+      "title_zh": "全英音樂獎：演唱〈Earth Song〉，獲頒「世代藝人」獎",
+      "category": "performance", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/1996_Brit_Awards"
+    },
+    {
+      "date": "1996-09",
+      "title": "HIStory World Tour begins in Prague",
+      "title_zh": "HIStory World Tour 於布拉格開跑",
+      "category": "tour", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1997-01",
+      "title": "Jackson 5 inducted into the Rock and Roll Hall of Fame",
+      "title_zh": "Jackson 5 入選搖滾名人堂",
+      "category": "award", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
+    },
+    {
+      "date": "1997-05",
+      "title": "Blood on the Dance Floor: HIStory in the Mix released",
+      "title_zh": "專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
+      "category": "release", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
+    },
+    {
+      "date": "1997-10",
+      "title": "HIStory World Tour ends in Honolulu",
+      "title_zh": "HIStory World Tour 於檀香山落幕",
+      "category": "tour", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1999-06",
+      "title": "Michael Jackson & Friends benefit concerts (Seoul and Munich)",
+      "title_zh": "「Michael Jackson & Friends」慈善演唱會（首爾、慕尼黑）",
+      "category": "charity", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2001-03",
+      "title": "Inducted into the Rock and Roll Hall of Fame as a solo artist",
+      "title_zh": "以個人身分入選搖滾名人堂",
+      "category": "award", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
+    },
+    {
+      "date": "2001-09-07",
+      "title": "30th Anniversary Celebration, Madison Square Garden (first show)",
+      "title_zh": "出道 30 週年紀念演唱會（麥迪遜廣場花園，第一場）",
+      "category": "performance", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2001-09-10",
+      "title": "30th Anniversary Celebration, Madison Square Garden (second show)",
+      "title_zh": "出道 30 週年紀念演唱會（麥迪遜廣場花園，第二場）",
+      "category": "performance", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2001-10-21",
+      "title": "United We Stand: What More Can I Give benefit concert, Washington D.C.",
+      "title_zh": "「United We Stand: What More Can I Give」義演（華盛頓特區）",
+      "category": "charity", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2001-10-30",
+      "title": "Invincible released",
+      "title_zh": "專輯《Invincible》發行",
+      "category": "release", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)"
+    },
+    {
+      "date": "2003-02-03",
+      "title": "Documentary Living with Michael Jackson airs in the UK",
+      "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
+      "category": "tv", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
+    },
+    {
+      "date": "2003-11",
+      "title": "Number Ones released",
+      "title_zh": "精選輯《Number Ones》發行",
+      "category": "release", "era": "invincible",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
+    },
+    {
+      "date": "2005-06-13",
+      "title": "Verdict in the 2005 trial: not guilty on all counts",
+      "title_zh": "2005 年審判宣判：所有罪名不成立",
+      "category": "history", "era": "later",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2006-11-15",
+      "title": "World Music Awards Diamond Award, London",
+      "title_zh": "世界音樂獎「鑽石獎」（倫敦）",
+      "category": "award", "era": "later",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
+    },
+    {
+      "date": "2008-02",
+      "title": "Thriller 25 released",
+      "title_zh": "《Thriller 25》發行",
+      "category": "release", "era": "later",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Thriller_25"
+    },
+    {
+      "date": "2009-03-05",
+      "title": "Announces the This Is It concerts at The O2, London",
+      "title_zh": "在倫敦 O2 宣布《This Is It》演唱會系列",
+      "category": "appearance", "era": "later",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2009-06-25",
+      "title": "Death of Michael Jackson",
+      "title_zh": "麥可傑克森逝世",
+      "category": "history", "era": "later",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
+    },
+    {
+      "date": "2009-07-07",
+      "title": "Michael Jackson memorial service, Staples Center",
+      "title_zh": "麥可傑克森追悼儀式（洛杉磯 Staples Center）",
+      "category": "history", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
+    },
+    {
+      "date": "2009-10-26",
+      "title": "Michael Jackson's This Is It soundtrack released",
+      "title_zh": "《This Is It》電影原聲帶發行",
+      "category": "release", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
+    },
+    {
+      "date": "2009-10-28",
+      "title": "Michael Jackson's This Is It film released",
+      "title_zh": "電影《This Is It》上映",
+      "category": "video_film", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson%27s_This_Is_It"
+    },
+    {
+      "date": "2010-12-14",
+      "title": "Michael released",
+      "title_zh": "專輯《Michael》發行",
+      "category": "release", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_(Michael_Jackson_album)"
+    },
+    {
+      "date": "2011-10-08",
+      "title": "Michael Forever tribute concert, Cardiff",
+      "title_zh": "「Michael Forever」紀念演唱會（卡地夫）",
+      "category": "performance", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Forever:_The_Tribute_Concert"
+    },
+    {
+      "date": "2011-11-07",
+      "title": "Conrad Murray found guilty of involuntary manslaughter",
+      "title_zh": "Conrad Murray 醫師過失致死罪名成立",
+      "category": "history", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
+    },
+    {
+      "date": "2012-09",
+      "title": "Bad 25 released",
+      "title_zh": "《Bad 25》發行",
+      "category": "release", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Bad_25"
+    },
+    {
+      "date": "2013-06",
+      "title": "Cirque du Soleil's Michael Jackson ONE opens in Las Vegas",
+      "title_zh": "太陽劇團《Michael Jackson ONE》在拉斯維加斯首演",
+      "category": "performance", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_One"
+    },
+    {
+      "date": "2014-05",
+      "title": "Xscape released",
+      "title_zh": "專輯《Xscape》發行",
+      "category": "release", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Xscape_(album)"
+    },
+    {
+      "date": "2022-02-01",
+      "title": "MJ the Musical opens on Broadway",
+      "title_zh": "音樂劇《MJ》在百老匯開演",
+      "category": "performance", "era": "posthumous",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/MJ_the_Musical"
+    },
+    {
+      "date": "2026-04-24",
+      "title": "Biopic Michael released in theaters",
+      "title_zh": "傳記電影《Michael》上映",
+      "category": "video_film", "era": "posthumous",
+      "source": "Hollywood Life", "source_url": "https://hollywoodlife.com/feature/michael-jackson-biopic-movie-release-date-trailer-cast-updates-5484102/"
+    }
+  ]
+}

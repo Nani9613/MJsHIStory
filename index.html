@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麥可傑克森的HIStory｜粉絲整理的繁體中文生涯時間軸 | Michael Jackson Timeline</title>
+<meta name="description" content="麥可傑克森（Michael Jackson Timeline）粉絲整理的繁體中文生涯時間軸：專輯、巡迴、表演與重要事件索引。製作：哪尼 Christina @mjj.58_chrstina">
+<meta name="author" content="哪尼 Christina (@mjj.58_chrstina)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="mast" id="mast">
+  <h1>麥可傑克森的<span class="hi">HIStory</span></h1>
+  <p class="sub">粉絲整理的繁體中文生涯時間軸</p>
+  <p class="mast-en">Michael Jackson Timeline — a fan-made Traditional Chinese edition</p>
+  <p class="credit">製作　<b>哪尼 Christina</b>　@mjj.58_chrstina</p>
+</header>
+
+<div class="layout">
+  <aside class="side">
+    <div class="group">
+      <p class="lbl">搜尋　SEARCH</p>
+      <input id="search" type="search" placeholder="事件、年份、分類…" aria-label="關鍵字搜尋">
+      <p class="count"><span id="count"></span> <button id="clear" type="button" hidden>清除篩選</button></p>
+    </div>
+    <div class="group">
+      <p class="lbl">時期　ERAS</p>
+      <nav class="eras" id="eraNav" aria-label="時期快速跳轉"></nav>
+    </div>
+    <div class="group">
+      <p class="lbl">分類　CATEGORY</p>
+      <div class="chips" id="catChips"></div>
+    </div>
+  </aside>
+  <main>
+    <p class="hint">滑鼠移到事件上（手機請點一下），可查看英文名稱、圖片與資料來源。</p>
+    <div id="timeline"></div>
+  </main>
+</div>
+
+<footer>
+  <p>製作：哪尼 Christina　@mjj.58_chrstina</p>
+  <p>非官方粉絲網站，與麥可傑克森本人、家族及相關公司無關。資料僅供索引與查證之用。</p>
+  <p id="updated" class="updated"></p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

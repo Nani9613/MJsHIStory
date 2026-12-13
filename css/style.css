@@ -1,0 +1,132 @@
+:root{
+  --bg:#fff;--paper:#f6f3ea;--ink:#141414;--line:#e4dfd0;
+  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--sans)}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
+
+/* 頁首（精簡版；照片由 timeline.json 的 site.banner_image 設定） */
+.mast{background:#0e0e0e center/cover no-repeat;color:#fff;text-align:center;padding:30px 20px 24px;border-bottom:3px solid var(--gold-b)}
+.mast h1{margin:0;font-weight:700;line-height:1.3;letter-spacing:.08em;font-size:clamp(1.7rem,5.5vw,2.6rem)}
+.hi{font-family:var(--disp);letter-spacing:.04em}
+.sub{margin:6px 0 0;font-size:.95rem;letter-spacing:.18em;color:var(--gold-b)}
+.mast-en{margin:4px 0 0;font:italic 500 .85rem var(--disp);color:#cfcab8}
+.credit{margin:12px 0 0;font-size:.8rem;color:#bdb8a6;letter-spacing:.06em}
+.credit b{color:#fff;font-weight:500}
+.mast h1,.sub,.mast-en,.credit{animation:rise .8s ease both}
+.sub{animation-delay:.12s}.mast-en{animation-delay:.22s}.credit{animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* 版面：左側導覽 + 右側時間軸 */
+.layout{max-width:1080px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
+.side{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow-y:auto;padding:28px 0}
+.group+.group{margin-top:26px}
+.lbl{margin:0 0 8px;font-size:.72rem;letter-spacing:.25em;color:var(--mute);font-weight:500}
+#search{width:100%;background:var(--paper);border:1px solid var(--line);color:var(--ink);padding:8px 12px;font:inherit;font-size:.95rem;border-radius:3px}
+.count{margin:8px 0 0;font-size:.8rem;color:var(--mute)}
+#clear{background:none;border:0;padding:0;margin-left:6px;font:inherit;color:var(--gold);text-decoration:underline;cursor:pointer}
+.eras{display:flex;flex-direction:column}
+.eras a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--line);color:var(--ink);text-decoration:none;font-size:.92rem;line-height:1.4}
+.eras a small{display:block;color:var(--mute);font:500 .78rem var(--disp)}
+.eras a:hover,.eras a.cur{border-left-color:var(--gold-b);color:var(--gold)}
+.eras a.off{opacity:.35}
+.chips{display:flex;flex-direction:column;gap:2px}
+.chip{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;padding:5px 8px;font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;border-radius:3px}
+.chip::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.chip:hover{background:var(--paper)}
+.chip.on{background:var(--paper);font-weight:700;box-shadow:inset 3px 0 0 var(--c)}
+
+main{min-width:0;padding-top:28px}
+.hint{margin:0 0 8px;font-size:.82rem;color:var(--mute)}
+
+/* 時間軸：一條連續的線，時期只是線上的淡淡標記 */
+.events{list-style:none;margin:0;padding:6px 0 0;position:relative}
+.events::before{content:"";position:absolute;top:0;bottom:0;left:120px;width:1px;background:var(--line)}
+
+.era-mark{position:relative;display:grid;grid-template-columns:104px 1fr;column-gap:32px;padding:34px 0 4px}
+.era-mark:first-child{padding-top:10px}
+.era-mark::before{content:"";position:absolute;left:114px;top:calc(34px + .45rem);width:13px;height:13px;border:2px solid var(--gold-b);background:var(--bg);border-radius:50%}
+.era-mark:first-child::before{top:calc(10px + .45rem)}
+.era-yrs{text-align:right;font:500 .8rem var(--disp);color:var(--gold);letter-spacing:.04em;padding-top:.15rem}
+.era-name{font-size:.95rem;font-weight:700;color:var(--gold)}
+.era-name i{margin-left:.6em;font:italic 500 .9rem var(--disp);color:var(--mute)}
+
+.ev{position:relative;display:grid;grid-template-columns:104px 1fr;column-gap:32px;padding:14px 0;cursor:pointer}
+.ev::before{content:"";position:absolute;left:116px;top:calc(14px + .72rem);width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px var(--bg)}
+.date{text-align:right;line-height:1.2}
+.date .y{display:block;font:700 1.5rem/1.15 var(--disp)}
+.date .md{display:block;margin-top:2px;font-size:.8rem;color:var(--mute)}
+.date.same .md{margin-top:0;padding-top:.12rem;font-size:1rem;color:var(--ink)}
+.body{min-width:0}
+.ev h3{margin:0;font-size:1.12rem;font-weight:500;line-height:1.5;padding-top:.1rem}
+.title-btn{all:unset;cursor:pointer}
+.title-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
+.title-btn::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
+.ev.open .title-btn::after{content:"－"}
+
+/* 捲動進場動畫：事件滑入畫面時淡入上移，圓點彈出 */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal::before{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1) .15s}
+.reveal.in::before{transform:scale(1)}
+
+/* 展開區：電腦滑鼠移上去、手機點一下 */
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}
+.more>.wrap{overflow:hidden;visibility:hidden;min-height:0}
+.ev.open .more{grid-template-rows:1fr}
+.ev.open .more>.wrap{visibility:visible}
+@media(hover:hover){
+  .ev:hover .more{grid-template-rows:1fr}
+  .ev:hover .more>.wrap{visibility:visible}
+  .ev:hover .title-btn{color:var(--gold)}
+  .ev:hover .title-btn::after{content:"－"}
+}
+.en{margin:6px 0 0;color:var(--mute);font:italic 500 1rem var(--disp)}
+.more img{display:block;width:100%;max-width:520px;max-height:320px;object-fit:contain;margin-top:10px;border:1px solid var(--line);border-radius:3px;background:var(--paper)}
+.meta{margin:8px 0 2px;font-size:.8rem;color:var(--mute)}
+.tag{color:var(--c);border:1px solid var(--c);padding:0 8px;margin-right:8px;border-radius:99px}
+
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+.err{border:1px solid #c0583f;padding:16px;color:#a03a22}
+footer{text-align:center;color:var(--mute);font-size:.8rem;padding:32px 16px 52px;border-top:1px solid var(--line)}
+footer p{margin:2px 0}
+.updated{margin-top:12px!important;color:var(--gold)}
+
+/* 平板與手機 */
+@media(max-width:899px){
+  html{scroll-padding-top:64px}
+  .layout{display:block;padding:0 14px 60px}
+  .side{display:contents}
+  .group{display:contents}
+  .group+.group{margin-top:0}
+  .lbl{display:none}
+  #search{margin-top:16px}
+  .count{margin:8px 0 10px}
+  .eras{position:sticky;top:0;z-index:20;flex-direction:row;gap:6px;overflow-x:auto;white-space:nowrap;background:rgba(255,255,255,.96);margin:0 -14px;padding:8px 14px;border-bottom:1px solid var(--line)}
+  .eras a{border:1px solid var(--line);padding:3px 12px;border-radius:99px;font-size:.85rem}
+  .eras a small{display:none}
+  .eras a:hover,.eras a.cur{border-color:var(--gold-b)}
+  .chips{flex-direction:row;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+  .chip{width:auto;border:1px solid var(--line);padding:3px 10px;font-size:.82rem}
+  .chip.on{box-shadow:none;border-color:var(--c)}
+  main{padding-top:16px}
+}
+@media(max-width:639px){
+  .events::before{left:4px}
+  .ev{display:block;padding:12px 0 12px 24px}
+  .ev::before{left:0;top:1.1rem}
+  .date{text-align:left;display:flex;gap:8px;align-items:baseline}
+  .date .y{font-size:1.15rem}
+  .date .md{margin:0}
+  .era-mark{display:flex;flex-direction:column-reverse;padding:26px 0 2px 24px}
+  .era-mark:first-child{padding-top:8px}
+  .era-mark::before{left:-2px;top:calc(26px + .35rem)}
+  .era-mark:first-child::before{top:calc(8px + .35rem)}
+  .era-yrs{text-align:left;padding-top:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more{transition:none}.mast h1,.sub,.mast-en,.credit{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
