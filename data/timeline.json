@@ -1,7 +1,7 @@
 {
   "site": {
     "updated": "2026-12-13",
-    "update_note": "新增大量重要日期、捲動動畫",
+    "update_note": "新增深色模式、可收合的選單區塊",
     "banner_image": "images/banner.jpg",
     "banner_position": "center"
   },
@@ -10,11 +10,14 @@
     "tour": { "name_zh": "巡迴演唱會", "color": "#d9622b" },
     "performance": { "name_zh": "特殊表演", "color": "#c2185b" },
     "tv": { "name_zh": "電視演出", "color": "#2f7fc1" },
-    "award": { "name_zh": "頒獎與獲獎", "color": "#1b1b1b" },
+    "award": { "name_zh": "頒獎與獲獎", "color": "#1b1b1b", "color_dark": "#e8e2cc" },
     "charity": { "name_zh": "慈善公益", "color": "#2e8b57" },
     "video_film": { "name_zh": "MV／電影", "color": "#7e57c2" },
     "appearance": { "name_zh": "公開活動", "color": "#1b9aaa" },
     "history": { "name_zh": "歷史事件", "color": "#8a8a8a" }
+  },
+  "tags": {
+    "taiwan": { "name_zh": "台灣", "color": "#b3261e", "color_dark": "#ef6a5e" }
   },
   "eras": [
     { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975" },
@@ -317,6 +320,13 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
     },
     {
+      "date": "1985",
+      "title": "Acquires the ATV Music Publishing catalog",
+      "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
+      "category": "history", "era": "thriller",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
       "date": "1985-01-28",
       "title": "\"We Are the World\" recording session",
       "title_zh": "〈We Are the World〉錄音",
@@ -329,13 +339,6 @@
       "title_zh": "慈善單曲〈We Are the World〉發行",
       "category": "charity", "era": "thriller",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/We_Are_the_World"
-    },
-    {
-      "date": "1985",
-      "title": "Acquires the ATV Music Publishing catalog",
-      "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
-      "category": "history", "era": "thriller",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
       "date": "1986-09",
@@ -457,9 +460,49 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
-      "date": "1993-11",
-      "title": "Dangerous World Tour ends early; remaining dates cancelled",
-      "title_zh": "Dangerous World Tour 提前結束，剩餘場次取消",
+      "date": "1993-09-03",
+      "title": "Arrives in Taiwan for the first time with Elizabeth Taylor; stays at the Regent Taipei",
+      "title_zh": "首度抵達台灣（與伊麗莎白泰勒同行），下榻台北晶華酒店",
+      "category": "appearance", "era": "dangerous",
+      "tags": ["taiwan"],
+      "source": "Taipei Times", "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
+    },
+    {
+      "date": "1993-09-04",
+      "title": "Dangerous World Tour: first Taipei show, Taipei Municipal Stadium",
+      "title_zh": "Dangerous World Tour 台北第一場（台北市立體育場）",
+      "category": "tour", "era": "dangerous",
+      "tags": ["taiwan"],
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "date": "1993-09-05",
+      "title": "Shops at Toys \"R\" Us in Taipei; bodyguards scuffle with reporters",
+      "title_zh": "在台北逛玩具反斗城，保鑣與記者發生衝突（台北警方當晚撤除特別護送）",
+      "category": "appearance", "era": "dangerous",
+      "tags": ["taiwan"],
+      "source": "Taipei Times", "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
+    },
+    {
+      "date": "1993-09-06",
+      "title": "Dangerous World Tour: second Taipei show, Taipei Municipal Stadium",
+      "title_zh": "Dangerous World Tour 台北第二場（台北市立體育場）",
+      "category": "tour", "era": "dangerous",
+      "tags": ["taiwan"],
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "date": "1993-09-07",
+      "title": "Leaves Taiwan for Japan",
+      "title_zh": "離開台灣前往日本",
+      "category": "appearance", "era": "dangerous",
+      "tags": ["taiwan"],
+      "source": "Taipei Times", "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
+    },
+    {
+      "date": "1993-11-11",
+      "title": "Dangerous World Tour final show, Mexico City (tour ends early)",
+      "title_zh": "Dangerous World Tour 最終場（墨西哥城），巡迴提前結束",
       "category": "tour", "era": "dangerous",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
@@ -513,10 +556,49 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/1996_Brit_Awards"
     },
     {
-      "date": "1996-09",
+      "date": "1996-05-29",
+      "title": "HIStory World Tour announced",
+      "title_zh": "HIStory World Tour 宣布展開",
+      "category": "tour", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1996-09-07",
       "title": "HIStory World Tour begins in Prague",
       "title_zh": "HIStory World Tour 於布拉格開跑",
       "category": "tour", "era": "history",
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1996-10",
+      "title": "Stays at the Grand Hi-Lai Hotel in Kaohsiung (per media reports)",
+      "title_zh": "下榻高雄漢來大飯店（據媒體報導連住 3 晚）",
+      "category": "appearance", "era": "history",
+      "tags": ["taiwan"],
+      "source": "NOWnews", "source_url": "https://www.nownews.com/news/6836033"
+    },
+    {
+      "date": "1996-10-18",
+      "title": "HIStory World Tour: first Taipei show, Zhongshan Soccer Stadium",
+      "title_zh": "HIStory World Tour 台北第一場（中山足球場）",
+      "category": "tour", "era": "history",
+      "tags": ["taiwan"],
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1996-10-20",
+      "title": "HIStory World Tour: Kaohsiung show, Chungcheng Stadium",
+      "title_zh": "HIStory World Tour 高雄場（中正運動場）",
+      "category": "tour", "era": "history",
+      "tags": ["taiwan"],
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Chungcheng_Stadium"
+    },
+    {
+      "date": "1996-10-22",
+      "title": "HIStory World Tour: second Taipei show, Zhongshan Soccer Stadium",
+      "title_zh": "HIStory World Tour 台北第二場（中山足球場）",
+      "category": "tour", "era": "history",
+      "tags": ["taiwan"],
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
@@ -534,7 +616,7 @@
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
     },
     {
-      "date": "1997-10",
+      "date": "1997-10-15",
       "title": "HIStory World Tour ends in Honolulu",
       "title_zh": "HIStory World Tour 於檀香山落幕",
       "category": "tour", "era": "history",
@@ -700,6 +782,14 @@
       "title_zh": "音樂劇《MJ》在百老匯開演",
       "category": "performance", "era": "posthumous",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/MJ_the_Musical"
+    },
+    {
+      "date": "2026-04",
+      "title": "Biopic Michael released in Taiwan (as 麥可傑克森)",
+      "title_zh": "傳記電影《麥可傑克森》在台灣上映",
+      "category": "video_film", "era": "posthumous",
+      "tags": ["taiwan"],
+      "source": "自由時報", "source_url": "https://ent.ltn.com.tw/news/breakingnews/5400613"
     },
     {
       "date": "2026-04-24",
