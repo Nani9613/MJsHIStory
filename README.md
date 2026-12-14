@@ -44,7 +44,7 @@
 
 ## 網站設定（頁首照片、最後更新日期）
 在 data/timeline.json 最上方的 "site" 區塊：
-- "banner_image"：頁首背景照片。先把照片放進 images/ 資料夾，再填 "images/banner.jpg"。留空就是純黑底。
+- "banner_image"：頁首背景照片。先把照片放進 images/ 資料夾，再填 "images/banner.webp"。留空就是純黑底。
 - "banner_position"：照片對齊位置，例如 "center"、"center top"、"center 30%"。
 - "updated"：最後更新日期（顯示在網頁最底部），格式 "2026-12-13"。每次更新事件後，記得自己改這一行。
 - "update_note"：這次更新了什麼（選填，不要就整行刪掉）。
@@ -62,7 +62,7 @@
 網站會自動在「年份改變」時，於時間軸上標出年份；事件左側只顯示月日。只填年份的事件會顯示「日期未詳」。
 
 ## 頁首照片（banner）
-把你的照片命名為 banner.jpg，放進 images/ 資料夾即可（timeline.json 裡已經設定為 "images/banner.jpg"）。
+把你的照片命名為 banner.webp，放進 images/ 資料夾即可（timeline.json 裡已經設定為 "images/banner.webp"）。
 如果還沒放照片，頁首會顯示純黑底，不會壞掉。
 
 ## 深色模式
@@ -89,11 +89,11 @@
 - image：點圖片可以放大。
 
 ## 每年的代表照片
-1. 照片放進 images/years/ 資料夾，例如 1983.jpg。
+1. 照片放進 images/years/ 資料夾，例如 1983.png。
 2. 在 timeline.json 的 "year_images" 填上：
-   "year_images": { "1983": "images/years/1983.jpg", "1984": "images/years/1984.jpg" },
-3. 寬螢幕：左邊（選單與時間軸之間）會顯示目前捲到那一年的照片。窄螢幕與手機：照片縮小放在年份旁邊。
-沒有填的年份，左邊的照片會淡出。全部都沒填，這個功能就不會出現。
+   "year_images": { "1983": "images/years/1983.png", "1984": "images/years/1984.png" },
+3. 寬螢幕：照片會出現在該年時間線的右邊，跟著那一年一起捲動，進場動畫和時間軸一樣，點一下可以放大。窄螢幕與手機：照片放在年份旁邊。
+沒有填的年份就不會有照片。全部都沒填，這個功能就不會出現。
 
 ## 頁首的 Threads 與 Instagram 連結
 在 index.html 搜尋 threads.com，把網址換成你的就可以。

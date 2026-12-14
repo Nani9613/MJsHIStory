@@ -8,8 +8,6 @@ let query = "";
 let ticking = false;
 let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
-let curYear = null;           // 目前捲到的年份（右側年度照片用）
-let ypSrc = "";
 const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
@@ -246,6 +244,23 @@ function buildYear(y) {
   return li;
 }
 
+// 一年一組：年份標記 + 該年的事件；有代表照片的話，寬螢幕會放在這一組的右邊
+// cont = true 表示這一年是從上一個時期延續過來的，不再重複標年份
+function buildYearGroup(y, cont) {
+  const g = el("li", "year-group");
+  const rows = el("ul", "yg-rows");
+  if (!cont) rows.append(buildYear(y));
+  g.append(rows);
+  const src = cont ? null : (DATA.year_images || {})[y];
+  if (src) {
+    g.classList.add("has-photo");
+    const f = el("figure", "yg-photo reveal");
+    f.append(buildShot(src, `${y} 年代表照片`, "yg-shot"), el("figcaption", "yg-cap", `${y} 年代表照片`));
+    g.append(f);
+  }
+  return g;
+}
+
 function pill(key, cls) {
   const t = tagInfo(key);
   const s = el("span", cls, t.name_zh);
@@ -317,7 +332,6 @@ function render() {
   const ul = el("ul", "events"); // 所有時期共用同一條時間軸
   let shown = 0;
   let prevYear = null;
-  curYear = null;
   for (const era of DATA.eras) {
     const list = DATA.events
       .filter((e) => e.era === era.id && matches(e))
@@ -329,10 +343,16 @@ function render() {
     group.dataset.era = era.id;
     if (collapsedEras.has(era.id)) group.classList.add("collapsed");
     const items = el("ul", "era-items");
+    let yg = null, ygRows = null; // 每個時期重新開始
     for (const ev of list) {
       const y = dateParts(ev.date).y;
-      if (y !== prevYear) { items.append(buildYear(y)); prevYear = y; }
-      items.append(buildEvent(ev));
+      if (!yg || y !== prevYear) {
+        yg = buildYearGroup(y, y === prevYear);
+        ygRows = yg.querySelector(".yg-rows");
+        items.append(yg);
+      }
+      prevYear = y;
+      ygRows.append(buildEvent(ev));
     }
     group.append(items);
     ul.append(buildEra(era, list.length), group);
@@ -366,31 +386,6 @@ function startReveal() {
   items.forEach((i) => io.observe(i));
 }
 
-// 右側年度代表照片：換成目前捲到的那一年
-let ypTimer = null;
-function showYear(y) {
-  if (y === curYear) return;
-  curYear = y;
-  const yp = $("yp");
-  if (yp.hidden) return;
-  const src = (DATA.year_images || {})[y];
-  const body = yp.querySelector(".yp-body");
-  body.classList.add("swap"); // 先淡出，換好圖片與年份再淡入
-  clearTimeout(ypTimer);
-  ypTimer = setTimeout(() => {
-    if (src) {
-      ypSrc = src;
-      const img = yp.querySelector(".shot img");
-      img.alt = `${y} 年代表照片`;
-      img.src = src;
-      yp.querySelector(".yp-y").textContent = y;
-      yp.classList.remove("empty");
-    } else {
-      yp.classList.add("empty");
-    }
-    body.classList.remove("swap");
-  }, 220);
-}
 
 // 捲動時：導覽標示目前時期，右側換成目前年份的照片
 function updateCurrent() {
@@ -400,14 +395,6 @@ function updateCurrent() {
     else break;
   }
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
-
-  const marks = document.querySelectorAll(".era-group:not(.collapsed) .year-mark");
-  let y = marks.length ? marks[0].dataset.year : null;
-  for (const m of marks) {
-    if (m.getBoundingClientRect().top < window.innerHeight * 0.4) y = m.dataset.year;
-    else break;
-  }
-  if (y !== null) showYear(y);
 }
 window.addEventListener("scroll", () => {
   if (ticking) return;
@@ -506,15 +493,8 @@ function buildControls() {
   window.addEventListener("resize", setBarHeight);
 }
 
-// 右側年度照片：有填 year_images 才啟用
 function setupYearPhotos() {
-  if (!Object.keys(DATA.year_images || {}).length) return;
-  const yp = $("yp");
-  yp.hidden = false;
-  document.querySelector(".layout").classList.add("has-yp");
-  const shot = yp.querySelector(".shot");
-  shot.querySelector("img").onerror = () => yp.classList.add("empty");
-  shot.addEventListener("click", () => ypSrc && openLightbox(ypSrc, curYear + " 年代表照片"));
+  if (Object.keys(DATA.year_images || {}).length) document.querySelector(".layout").classList.add("has-yp");
 }
 
 async function init() {

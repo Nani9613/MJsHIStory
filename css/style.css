@@ -4,7 +4,7 @@
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   --disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --num:"Oswald","Bebas Neue","Arial Narrow",sans-serif;   /* 年份用的字體 */
-  --dcol:104px;--gap:32px;                                /* 日期欄寬、欄距 */
+  --dcol:104px;--gap:32px;--ypw:260px;                                /* 日期欄寬、欄距 */
   --axis:calc(var(--dcol) + var(--gap) / 2);              /* 軸線位置 */
 }
 /* 深色模式（網站右下角按鈕切換） */
@@ -34,15 +34,16 @@ a{color:var(--gold)}
 .ch{display:inline-block;background:linear-gradient(110deg,#fff 42%,#ffe9a6 50%,#fff 58%) 90% 0/260% 100% no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:chIn .8s cubic-bezier(.2,.9,.25,1) calc(.25s + var(--i) * 70ms) both,glint 7s ease-in-out calc(2.2s + var(--i) * 90ms) infinite}
 @supports not ((-webkit-background-clip:text) or (background-clip:text)){.ch{background:none;-webkit-text-fill-color:#fff}}
 .sub{margin:8px 0 0;font-size:.95rem;letter-spacing:.18em;color:var(--gold-b);animation:subIn 1.1s ease 1.2s both}
-.sub .tw{color:#fff;font-weight:700;border-bottom:2px solid var(--gold-b);padding-bottom:1px}
 .mast-en{margin:4px 0 0;font:italic 500 .85rem var(--disp);color:#cfcab8;animation:fadeUp .8s ease 1.7s both}
 .credit{margin:12px 0 0;font-size:.8rem;color:#bdb8a6;letter-spacing:.06em;animation:fadeUp .8s ease 1.9s both}
 .credit b{color:#fff;font-weight:500}
 .links{margin:10px 0 0;display:flex;justify-content:center;gap:8px}
-.links a{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.08em;padding:3px 14px 3px 11px;border:1px solid rgba(255,255,255,.4);border-radius:99px;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.links a{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.08em;padding:4px 15px 4px 12px;border-radius:99px;font-weight:500;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
 .links a:nth-child(1){animation-delay:2.1s}.links a:nth-child(2){animation-delay:2.25s}
 .links svg{width:1.15em;height:1.15em;flex:none}
-.links a:hover{color:var(--gold-b);border-color:var(--gold-b)}
+.links .th{background:#fff;color:#000}
+.links .ig{background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);color:#fff}
+.links a:hover{filter:brightness(1.1);transform:translateY(-1px)}
 @keyframes chIn{from{opacity:0;transform:translateY(.55em) scale(.9);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes glint{0%,55%{background-position:90% 0}100%{background-position:10% 0}}
 @keyframes spot{from{opacity:.45;transform:translateX(-6%)}to{opacity:1;transform:translateX(6%)}}
@@ -70,7 +71,7 @@ a{color:var(--gold)}
 .chev{display:inline-block;font-size:.85rem;letter-spacing:0;transition:transform .25s ease}
 .group.collapsed .chev{transform:rotate(-90deg)}
 .gbody{display:grid;grid-template-rows:1fr;transition:grid-template-rows .25s ease;padding-top:8px}
-.gin{overflow:hidden;min-height:0}
+.gin{overflow:hidden;overflow:clip;min-height:0}
 .group.collapsed .gbody{grid-template-rows:0fr;padding-top:0}
 .group.collapsed .gin{visibility:hidden}
 
@@ -95,24 +96,6 @@ a{color:var(--gold)}
 main{min-width:0;padding-top:28px}
 .hint{margin:0 0 8px;font-size:.82rem;color:var(--mute)}
 
-/* 左側：目前這一年的代表照片，夾在左邊選單與時間軸之間（寬螢幕才顯示；窄螢幕改在年份旁顯示縮圖） */
-.yp{display:none;position:sticky;top:20px;align-self:start;padding-top:28px;transition:opacity .3s ease}
-.yp[hidden]{display:none!important}
-.yp.empty{opacity:0;pointer-events:none}
-.yp-body{transition:opacity .22s ease,transform .22s ease}
-.yp-body.swap{opacity:0;transform:translateY(8px)}
-.yp-y{margin:0;font:600 3.2rem/1 var(--num);letter-spacing:.02em;color:var(--ink)}
-.yp-y::after{content:"";display:block;width:40px;height:3px;margin:12px 0 16px;background:var(--gold-b)}
-.yp .shot{margin:0}
-.yp .shot img{max-height:min(58vh,480px)}
-.yp-t{margin:12px 0 0;font-size:.72rem;letter-spacing:.2em;color:var(--mute)}
-@media(min-width:1280px){
-  .layout.has-yp{max-width:1400px;grid-template-columns:220px 250px minmax(0,1fr);gap:36px}
-  .layout.has-yp .side{grid-column:1;grid-row:1}
-  .layout.has-yp .yp{display:block;grid-column:2;grid-row:1}
-  .layout.has-yp main{grid-column:3;grid-row:1}
-  .has-yp .ym-shot{display:none}
-}
 
 /* 圖片展示：背景透明，只顯示照片本身；點一下放大 */
 .shot{position:relative;display:block;width:fit-content;max-width:100%;margin-top:10px;line-height:0;cursor:zoom-in}
@@ -120,8 +103,23 @@ main{min-width:0;padding-top:28px}
 .shot::after{content:"⤢";position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:14px;line-height:26px;text-align:center;opacity:0;transition:opacity .2s}
 .shot:hover::after,.shot:focus-visible::after{opacity:1}
 @media(hover:none){.shot::after{opacity:.85}}
-.year-mark .ym-shot{grid-column:2;margin:0 0 6px .4rem;align-self:start}
-.year-mark .ym-shot img{max-width:150px;max-height:110px}
+
+/* 每年的代表照片：寬螢幕時出現在該年時間線的右邊（隨該年一起捲動，進場動畫與時間軸相同）；窄螢幕時放在年份旁邊 */
+.year-group{display:block}
+.yg-rows{list-style:none;margin:0;padding:0}
+.yg-photo{display:none;margin:0;padding-top:18px;align-self:start;position:sticky;top:20px}
+.yg-photo .shot{width:100%;margin:0}
+.yg-photo .shot img{width:100%;max-height:440px;object-fit:contain;object-position:left top}
+.yg-cap{margin:8px 0 0;font-size:.72rem;letter-spacing:.2em;color:var(--mute)}
+.year-mark .ym-shot{grid-column:2;width:min(100%,300px);margin:0 0 8px .4rem;align-self:start}
+.year-mark .ym-shot img{width:100%;max-height:260px;object-fit:contain;object-position:left top}
+@media(min-width:1200px){
+  .layout.has-yp{max-width:1280px}
+  .layout.has-yp .year-group.has-photo{display:grid;grid-template-columns:minmax(0,1fr) var(--ypw);column-gap:24px}
+  .layout.has-yp .yg-photo{display:block}
+  .has-yp .ym-shot{display:none}
+}
+@media(min-width:1400px){.layout.has-yp{--ypw:300px}}
 .lightbox{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.9);cursor:zoom-out}
 .lightbox[hidden]{display:none}
 .lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
@@ -152,8 +150,8 @@ main{min-width:0;padding-top:28px}
 
 .year-mark{padding:22px 0 2px}
 .year-mark::before{content:"";position:absolute;left:calc(var(--axis) - 5.5px);top:calc(22px + .85rem - 5.5px);width:11px;height:11px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 3px var(--bg)}
-.era-items>.year-mark:first-child{padding-top:12px}
-.era-items>.year-mark:first-child::before{top:calc(12px + .85rem - 5.5px)}
+.era-items>.year-group:first-child .year-mark{padding-top:12px}
+.era-items>.year-group:first-child .year-mark::before{top:calc(12px + .85rem - 5.5px)}
 .ym{grid-column:1;text-align:right;font:600 1.7rem/1 var(--num);letter-spacing:.03em;color:var(--ink)}
 
 .ev{padding:10px 0;cursor:pointer;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
@@ -239,10 +237,10 @@ footer p{margin:2px 0}
   .era-name i{display:none}
   .year-mark{padding-top:16px}
   .year-mark::before{top:calc(16px + .7rem - 5.5px)}
-  .era-items>.year-mark:first-child{padding-top:8px}
-  .era-items>.year-mark:first-child::before{top:calc(8px + .7rem - 5.5px)}
-  .year-mark .ym-shot img{max-width:120px;max-height:90px}
+  .era-items>.year-group:first-child .year-mark{padding-top:8px}
+  .era-items>.year-group:first-child .year-mark::before{top:calc(8px + .7rem - 5.5px)}
   .yt{max-width:100%}
+  .year-mark .ym-shot img{max-height:220px}
   .ym{font-size:1.4rem}
   .ev{padding:7px 0}
   .ev::before{top:calc(7px + .62rem)}
@@ -250,4 +248,4 @@ footer p{margin:2px 0}
   .date{font-size:.78rem}
   .theme-toggle{right:10px;bottom:10px;padding:6px 12px;font-size:.75rem}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more,.gbody,.chev,.yp,.era-group,.era-chev{transition:none}.mast *,.mast::before,.mast::after,.links a{animation:none!important}.mast::after{transform:none}.ch{-webkit-text-fill-color:#fff;background:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.mast *,.mast::before,.mast::after,.links a{animation:none!important}.mast::after{transform:none}.ch{-webkit-text-fill-color:#fff;background:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
