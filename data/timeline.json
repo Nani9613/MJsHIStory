@@ -1,7 +1,7 @@
 {
   "site": {
     "updated": "2026-12-13",
-    "update_note": "新增年度代表照片、簡介與 YouTube 欄位；移除單曲事件",
+    "update_note": "新增時期背景、時期可收合；MV 改稱短片",
     "banner_image": "images/banner.jpg",
     "banner_position": "center"
   },
@@ -12,25 +12,30 @@
     "tv": { "name_zh": "電視演出", "color": "#2f7fc1" },
     "award": { "name_zh": "頒獎與獲獎", "color": "#1b1b1b", "color_dark": "#e8e2cc" },
     "charity": { "name_zh": "慈善公益", "color": "#2e8b57" },
-    "video_film": { "name_zh": "MV／電影", "color": "#7e57c2" },
+    "video_film": { "name_zh": "短片／電影", "color": "#7e57c2" },
     "appearance": { "name_zh": "公開活動", "color": "#1b9aaa" },
     "history": { "name_zh": "歷史事件", "color": "#8a8a8a" }
   },
   "tags": {
     "taiwan": { "name_zh": "台灣", "color": "#b3261e", "color_dark": "#ef6a5e" }
   },
-  "year_images": {},
+  "year_images": {
+    "1983": "images/years/1983.png",
+    "1984": "images/years/1984.png",
+    "1993": "images/years/1993.png",
+    "1996": "images/years/1996.png"
+  },
   "eras": [
-    { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975" },
-    { "id": "jacksons", "name": "The Jacksons Era", "name_zh": "The Jacksons 時期", "years": "1976–1978" },
-    { "id": "offthewall", "name": "Off the Wall Era", "name_zh": "Off the Wall 時期", "years": "1979–1981" },
-    { "id": "thriller", "name": "Thriller Era", "name_zh": "Thriller 時期", "years": "1982–1986" },
-    { "id": "bad", "name": "Bad Era", "name_zh": "Bad 時期", "years": "1987–1990" },
-    { "id": "dangerous", "name": "Dangerous Era", "name_zh": "Dangerous 時期", "years": "1991–1994" },
-    { "id": "history", "name": "HIStory Era", "name_zh": "HIStory 時期", "years": "1995–2000" },
-    { "id": "invincible", "name": "Invincible Era", "name_zh": "Invincible 時期", "years": "2001–2003" },
-    { "id": "later", "name": "Later Years", "name_zh": "晚年", "years": "2004–2009" },
-    { "id": "posthumous", "name": "Posthumous", "name_zh": "逝世後", "years": "2009–" }
+    { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975", "icon": "mic", "bg": "images/eras/jackson5.jpg" },
+    { "id": "jacksons", "name": "The Jacksons Era", "name_zh": "The Jacksons 時期", "years": "1976–1978", "icon": "group", "bg": "images/eras/jacksons.jpg" },
+    { "id": "offthewall", "name": "Off the Wall Era", "name_zh": "Off the Wall 時期", "years": "1979–1981", "icon": "bowtie", "bg": "images/eras/offthewall.jpg" },
+    { "id": "thriller", "name": "Thriller Era", "name_zh": "Thriller 時期", "years": "1982–1986", "icon": "glove", "bg": "images/eras/thriller.jpg" },
+    { "id": "bad", "name": "Bad Era", "name_zh": "Bad 時期", "years": "1987–1990", "icon": "fedora", "bg": "images/eras/bad.jpg" },
+    { "id": "dangerous", "name": "Dangerous Era", "name_zh": "Dangerous 時期", "years": "1991–1994", "icon": "mask", "bg": "images/eras/dangerous.jpg" },
+    { "id": "history", "name": "HIStory Era", "name_zh": "HIStory 時期", "years": "1995–2000", "icon": "book", "bg": "images/eras/history.jpg" },
+    { "id": "invincible", "name": "Invincible Era", "name_zh": "Invincible 時期", "years": "2001–2003", "icon": "shield", "bg": "images/eras/invincible.jpg" },
+    { "id": "later", "name": "Later Years", "name_zh": "晚年", "years": "2004–2009", "icon": "hourglass", "bg": "images/eras/later.jpg" },
+    { "id": "posthumous", "name": "Posthumous", "name_zh": "逝世後", "years": "2009–", "icon": "heart", "bg": "images/eras/posthumous.jpg" }
   ],
   "events": [
     {
@@ -171,6 +176,7 @@
       "title": "Off the Wall released",
       "title_zh": "專輯《Off the Wall》發行",
       "category": "release", "era": "offthewall",
+      "summary": "與製作人昆西瓊斯（Quincy Jones）首次合作的個人專輯。",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Off_the_Wall"
     },
     {
@@ -213,6 +219,8 @@
       "title": "Thriller released",
       "title_zh": "專輯《Thriller》發行",
       "category": "release", "era": "thriller",
+      "summary": "麥可傑克森的第六張個人錄音室專輯，製作人為昆西瓊斯（Quincy Jones）。",
+      "image": "images/1982-thriller-album.png",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
     },
     {
@@ -234,6 +242,9 @@
       "title": "\"Thriller\" short film premieres",
       "title_zh": "〈Thriller〉短片首播",
       "category": "video_film", "era": "thriller",
+      "summary": "由約翰蘭迪斯（John Landis）執導的短片。\n首播日為 1983 年 12 月 2 日。",
+      "youtube": "https://www.youtube.com/watch?v=sOnqjkJTMaA",
+      "image": "images/1983-thriller-short-film.png",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Thriller_(music_video)"
     },
     {
@@ -364,8 +375,8 @@
     },
     {
       "date": "1991-11-14",
-      "title": "\"Black or White\" music video world premiere",
-      "title_zh": "〈Black or White〉MV 全球首播",
+      "title": "\"Black or White\" short film world premiere",
+      "title_zh": "〈Black or White〉短片全球首播",
       "category": "video_film", "era": "dangerous",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Black_or_White"
     },
@@ -395,6 +406,7 @@
       "title": "Super Bowl XXVII halftime show",
       "title_zh": "第 27 屆超級盃中場表演",
       "category": "performance", "era": "dangerous",
+      "image": "images/1993-super-bowl.png",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII"
     },
     {
@@ -425,6 +437,8 @@
       "title_zh": "Dangerous World Tour 台北第一場（台北市立體育場）",
       "category": "tour", "era": "dangerous",
       "tags": ["taiwan"],
+      "summary": "麥可傑克森首度來台演出的第一場，地點在台北市立體育場。",
+      "image": "images/1993-taipei-show.png",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
     {
@@ -477,10 +491,7 @@
       "title": "HIStory: Past, Present and Future, Book I released",
       "title_zh": "專輯《HIStory》發行",
       "category": "release", "era": "history",
-      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory",
-      "image": "images/historycover.webp",
-      "summary": "簡介文字，會顯示在英文名稱與圖片下面。可以用 \n 換行。",
-      "youtube": "https://www.youtube.com/watch?v=YgNTR3vhYck"
+      "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
     {
       "date": "1995-09-07",

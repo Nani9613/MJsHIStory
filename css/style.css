@@ -1,6 +1,6 @@
 :root{
   --bg:#fff;--paper:#f6f3ea;--ink:#141414;--line:#e4dfd0;
-  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;--bar-bg:rgba(255,255,255,.97);
+  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;--bar-bg:rgba(255,255,255,.97);--veil:rgba(255,255,255,.86);
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   --disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --num:"Oswald","Bebas Neue","Arial Narrow",sans-serif;   /* 年份用的字體 */
@@ -10,7 +10,7 @@
 /* 深色模式（網站右下角按鈕切換） */
 html[data-theme=dark]{
   --bg:#121212;--paper:#1d1c1a;--ink:#f0ece1;--line:#36332b;
-  --gold:#d4af37;--gold-b:#d4af37;--mute:#a8a291;--bar-bg:rgba(18,18,18,.97);
+  --gold:#d4af37;--gold-b:#d4af37;--mute:#a8a291;--bar-bg:rgba(18,18,18,.97);--veil:rgba(12,12,12,.70);
   color-scheme:dark;
 }
 /* 分類／標籤顏色：深色模式可用 color_dark 另外指定 */
@@ -33,13 +33,20 @@ a{color:var(--gold)}
 .credit{margin:12px 0 0;font-size:.8rem;color:#bdb8a6;letter-spacing:.06em}
 .credit b{color:#fff;font-weight:500}
 .links{margin:10px 0 0;display:flex;justify-content:center;gap:8px}
-.links a{color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.08em;padding:2px 14px;border:1px solid rgba(255,255,255,.4);border-radius:99px}
+.links a{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.08em;padding:3px 14px 3px 11px;border:1px solid rgba(255,255,255,.4);border-radius:99px}
+.links svg{width:1.15em;height:1.15em;flex:none}
 .links a:hover{color:var(--gold-b);border-color:var(--gold-b)}
 .mast h1,.sub,.mast-en,.credit,.links{animation:rise .8s ease both}
 .sub{animation-delay:.12s}.mast-en{animation-delay:.22s}.credit{animation-delay:.32s}.links{animation-delay:.4s}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
 .theme-toggle{position:fixed;right:14px;bottom:14px;z-index:50;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:7px 14px;font:inherit;font-size:.8rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+
+/* 時期背景：捲到哪個時期，整頁背景就漸變成那個時期的照片（加上一層遮罩，確保文字看得清楚） */
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.bgfx::after{content:"";position:absolute;inset:0;background:var(--veil)}
+.bg-layer{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity 1.4s ease}
+.bg-layer.on{opacity:1}
 
 /* 版面：左側選單 + 時間軸（+ 右側年度照片） */
 .layout{max-width:1080px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
@@ -65,7 +72,11 @@ a{color:var(--gold)}
 .count{margin:8px 0 0;font-size:.8rem;color:var(--mute)}
 #clear{background:none;border:0;padding:0;margin-left:6px;font:inherit;color:var(--gold);text-decoration:underline;cursor:pointer}
 .eras{display:flex;flex-direction:column}
-.eras a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--line);color:var(--ink);text-decoration:none;font-size:.92rem;line-height:1.4;user-select:none;-webkit-user-select:none}
+.eras a{display:flex;align-items:center;gap:9px;padding:6px 0 6px 10px;border-left:2px solid var(--line);color:var(--ink);text-decoration:none;font-size:.92rem;line-height:1.4;user-select:none;-webkit-user-select:none}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:1.2em;height:1.2em;flex:none;line-height:1}
+.ico svg,.ico img{display:block;width:100%;height:100%}
+.eras a .ico{font-size:1.15rem;color:var(--mute)}
+.eras a:hover .ico,.eras a.cur .ico{color:var(--gold)}
 .eras a small{display:block;color:var(--mute);font:500 .78rem var(--num);letter-spacing:.04em}
 .eras a:hover,.eras a.cur{border-left-color:var(--gold-b);color:var(--gold)}
 .eras a.off{opacity:.35}
@@ -82,7 +93,6 @@ main{min-width:0;padding-top:28px}
 .yp{display:none;position:sticky;top:20px;align-self:start;padding-top:28px;transition:opacity .3s ease}
 .yp[hidden]{display:none!important}
 .yp.empty{opacity:0;pointer-events:none}
-.yp .shot{margin:0;max-width:none;aspect-ratio:4/5}
 .yp-cap{margin:10px 0 0;display:flex;align-items:baseline;gap:10px}
 .yp-y{font:600 1.6rem/1 var(--num);letter-spacing:.03em}
 .yp-t{font-size:.75rem;letter-spacing:.15em;color:var(--mute)}
@@ -92,13 +102,16 @@ main{min-width:0;padding-top:28px}
   .has-yp .ym-shot{display:none}
 }
 
-/* 圖片展示：模糊背景 + 完整顯示，點一下放大 */
-.shot{position:relative;overflow:hidden;margin-top:10px;max-width:460px;aspect-ratio:16/10;border-radius:6px;background:#111;box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:zoom-in}
-.shot::before{content:"";position:absolute;inset:-20px;background:var(--bg-img) center/cover no-repeat;filter:blur(16px) brightness(.65);transform:scale(1.1)}
-.shot img{position:relative;display:block;width:100%;height:100%;object-fit:contain}
+/* 圖片展示：背景透明，只顯示照片本身；點一下放大 */
+.shot{position:relative;display:block;width:fit-content;max-width:100%;margin-top:10px;line-height:0;cursor:zoom-in}
+.shot img{display:block;max-width:100%;width:auto;height:auto;max-height:340px;border-radius:6px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.22))}
 .shot::after{content:"⤢";position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:14px;line-height:26px;text-align:center;opacity:0;transition:opacity .2s}
 .shot:hover::after,.shot:focus-visible::after{opacity:1}
 @media(hover:none){.shot::after{opacity:.85}}
+.yp .shot{margin:0}
+.yp .shot img{max-height:min(62vh,520px)}
+.year-mark .ym-shot{grid-column:2;margin:0 0 6px .4rem;align-self:start}
+.year-mark .ym-shot img{max-width:150px;max-height:110px}
 .lightbox{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.9);cursor:zoom-out}
 .lightbox[hidden]{display:none}
 .lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
@@ -113,16 +126,25 @@ main{min-width:0;padding-top:28px}
 .era-mark:first-child{padding-top:10px}
 .era-mark::before{content:"";position:absolute;left:calc(var(--axis) - 6.5px);top:calc(34px + .45rem);width:13px;height:13px;border:2px solid var(--gold-b);background:var(--bg);border-radius:50%}
 .era-mark:first-child::before{top:calc(10px + .45rem)}
+.era-name .ico{margin-right:.4em;vertical-align:-.25em;font-size:1.2em}
 .era-name{grid-column:2;padding-left:.4rem;font-size:.95rem;font-weight:700;color:var(--gold)}
 .era-name i{margin-left:.6em;font:italic 500 .9rem var(--disp);color:var(--mute)}
+.era-btn{all:unset;cursor:pointer}
+.era-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
+.era-count{margin-left:.7em;font:500 .75rem var(--sans);color:var(--mute)}
+.era-chev{display:inline-block;margin-left:.6em;font-size:.8em;transition:transform .25s ease}
+.era-mark.collapsed .era-chev{transform:rotate(-90deg)}
+.era-group{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
+.era-group.collapsed{grid-template-rows:0fr}
+.era-items{list-style:none;margin:0;padding:0;overflow:hidden;min-height:0}
+.era-group.collapsed .era-items{visibility:hidden}
 .era-name .yrs{margin-left:.7em;font:500 .85rem var(--num);letter-spacing:.04em;color:var(--mute)}
 
 .year-mark{padding:22px 0 2px}
-.era-mark+.year-mark{padding-top:12px}
 .year-mark::before{content:"";position:absolute;left:calc(var(--axis) - 5.5px);top:calc(22px + .85rem - 5.5px);width:11px;height:11px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 3px var(--bg)}
-.era-mark+.year-mark::before{top:calc(12px + .85rem - 5.5px)}
+.era-items>.year-mark:first-child{padding-top:12px}
+.era-items>.year-mark:first-child::before{top:calc(12px + .85rem - 5.5px)}
 .ym{grid-column:1;text-align:right;font:600 1.7rem/1 var(--num);letter-spacing:.03em;color:var(--ink)}
-.year-mark .ym-shot{grid-column:2;margin:0 0 6px .4rem;width:150px;aspect-ratio:4/3;align-self:start}
 
 .ev{padding:10px 0;cursor:pointer;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
 .ev::before{content:"";position:absolute;left:calc(var(--axis) - 4.5px);top:calc(10px + .62rem);width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px var(--bg)}
@@ -173,7 +195,8 @@ footer p{margin:2px 0}
   .g-eras .lbl-btn{display:none}
   .g-eras.collapsed .gin{visibility:visible}
   .eras{position:sticky;top:0;z-index:20;flex-direction:row;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;background:var(--bar-bg);margin:0 -14px;padding:8px 14px;border-bottom:1px solid var(--line)}
-  .eras a{border:1px solid var(--line);padding:2px 11px;border-radius:99px;font-size:.82rem}
+  .eras a{border:1px solid var(--line);padding:2px 11px 2px 9px;gap:5px;border-radius:99px;font-size:.82rem}
+  .eras a .ico{font-size:1rem}
   .eras a small{display:none}
   .eras a:hover,.eras a.cur{border-color:var(--gold-b)}
   .eras-filter{display:inline-block;flex:none;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:2px 12px;font:inherit;font-size:.82rem;cursor:pointer}
@@ -206,14 +229,15 @@ footer p{margin:2px 0}
   .era-name i{display:none}
   .year-mark{padding-top:16px}
   .year-mark::before{top:calc(16px + .7rem - 5.5px)}
-  .era-mark+.year-mark::before{top:calc(12px + .7rem - 5.5px)}
+  .era-items>.year-mark:first-child{padding-top:8px}
+  .era-items>.year-mark:first-child::before{top:calc(8px + .7rem - 5.5px)}
+  .year-mark .ym-shot img{max-width:120px;max-height:90px}
+  .yt{max-width:100%}
   .ym{font-size:1.4rem}
-  .year-mark .ym-shot{width:120px}
   .ev{padding:7px 0}
   .ev::before{top:calc(7px + .62rem)}
   .ev h3{font-size:1rem}
   .date{font-size:.78rem}
-  .shot,.yt{max-width:100%}
   .theme-toggle{right:10px;bottom:10px;padding:6px 12px;font-size:.75rem}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more,.gbody,.chev,.yp{transition:none}.mast h1,.sub,.mast-en,.credit,.links{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more,.gbody,.chev,.yp,.era-group,.era-chev,.bg-layer{transition:none}.mast h1,.sub,.mast-en,.credit,.links{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}

@@ -10,6 +10,10 @@ let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
 let curYear = null;           // 目前捲到的年份（右側年度照片用）
 let ypSrc = "";
+const bgLayers = {};          // era id -> 背景圖層
+let curBg = null;
+const collapsedEras = new Set(); // 已收合的時期（會記住）
+try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
 const $ = (id) => document.getElementById(id);
 function el(tag, cls, text) {
@@ -78,10 +82,12 @@ function applyTheme(theme) {
 }
 
 /* ---------- 圖片、放大檢視、YouTube ---------- */
+// CSS 的 url() 會以樣式表（css 資料夾）為基準，所以先轉成完整網址，避免找不到 images/ 裡的圖片
+function cssUrl(src) { return `url(${JSON.stringify(new URL(src, document.baseURI).href)})`; }
+
 // 圖片展示：模糊背景 + 完整顯示，點一下放大
 function buildShot(src, alt, extra) {
   const fig = el("div", "shot " + (extra || ""));
-  fig.style.setProperty("--bg-img", `url(${JSON.stringify(src)})`);
   const img = el("img");
   img.src = src; img.alt = alt; img.loading = "lazy"; img.decoding = "async";
   img.onerror = () => fig.remove(); // 圖片讀不到就隱藏，不顯示破圖
@@ -129,7 +135,7 @@ function buildVideo(vid, li, label) {
   const btn = el("button", "yt-play");
   btn.type = "button";
   btn.setAttribute("aria-label", "播放影片：" + label);
-  btn.style.setProperty("--bg-img", `url("https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg")`);
+  btn.style.setProperty("--bg-img", cssUrl(`https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg`));
   btn.append(el("span", "yt-icon"));
   btn.onclick = (e) => {
     e.stopPropagation();
@@ -146,16 +152,69 @@ function buildVideo(vid, li, label) {
   return box;
 }
 
+/* ---------- 小圖示（時期用） ---------- */
+// 內建圖示名稱。timeline.json 的時期可以用 "icon": "mic"；也可以填圖片路徑（images/icons/xxx.svg）或 emoji
+const ICONS = {
+  mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/>',
+  group: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15.5 14.3c3 .3 5.5 2.6 5.5 5.7"/>',
+  bowtie: '<path d="M12 12L4 7v10l8-5zM12 12l8-5v10l-8-5z"/><rect x="10.5" y="10.5" width="3" height="3" rx="1"/>',
+  glove: '<path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11M10 11V4.5a1.5 1.5 0 0 1 3 0V11M13 11V5.5a1.5 1.5 0 0 1 3 0V12M16 12V8.5a1.5 1.5 0 0 1 3 0V15c0 3.3-2.7 6-6 6h-1.5c-2 0-3.3-1-4.5-2.7L4.7 14.7a1.6 1.6 0 0 1 2.6-1.9L7 12z"/>',
+  fedora: '<path d="M3 16c0 1.7 4 3 9 3s9-1.3 9-3-4-2.5-9-2.5S3 14.3 3 16z"/><path d="M6.5 14c.3-4 1.5-8 5.5-8s5.2 4 5.5 8M7 12h10"/>',
+  mask: '<path d="M4 6c5 2 11 2 16 0v6c0 4.5-3.6 8-8 8s-8-3.5-8-8V6z"/><path d="M8 11c1 .8 2 .8 3 0M13 11c1 .8 2 .8 3 0M9 16c1.7 1.2 4.3 1.2 6 0"/>',
+  book: '<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>',
+  shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/>',
+  hourglass: '<path d="M6 3h12M6 21h12M7 3c0 5 5 5 5 9s-5 4-5 9M17 3c0 5-5 5-5 9s5 4 5 9"/>',
+  heart: '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>'
+};
+function iconEl(v) {
+  if (!v) return null;
+  const box = el("span", "ico");
+  box.setAttribute("aria-hidden", "true");
+  if (ICONS[v]) {
+    box.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + ICONS[v] + "</svg>";
+  } else if (/\.(svg|png|jpe?g|webp|gif)$/i.test(v) || /^https?:/.test(v)) {
+    const img = el("img"); img.src = v; img.alt = ""; box.append(img);
+  } else {
+    box.textContent = v; // emoji 或單一文字
+  }
+  return box;
+}
+
 /* ---------- 時間軸 ---------- */
 // 時期標記：時間軸上一個金色空心圓 + 名稱（不是大區塊）
-function buildEra(era) {
+function buildEra(era, count) {
   const li = el("li", "era-mark reveal");
   li.id = era.id;
-  const name = el("div", "era-name", era.name_zh || era.name);
-  if (era.name_zh) name.append(el("i", "", era.name));
-  name.append(el("span", "yrs", era.years));
+  const collapsed = collapsedEras.has(era.id);
+  if (collapsed) li.classList.add("collapsed");
+  const btn = el("button", "era-btn");
+  btn.type = "button";
+  btn.setAttribute("aria-expanded", String(!collapsed));
+  const ic = iconEl(era.icon);
+  if (ic) btn.append(ic);
+  btn.append(el("span", "era-zh", era.name_zh || era.name));
+  if (era.name_zh) btn.append(el("i", "", era.name));
+  btn.append(el("span", "yrs", era.years), el("span", "era-count", `${count} 筆`), el("span", "era-chev", "▾"));
+  btn.onclick = () => setEraCollapsed(era.id, !collapsedEras.has(era.id));
+  const name = el("div", "era-name");
+  name.append(btn);
   li.append(name);
   return li;
+}
+
+// 時期收合／展開（點時期名稱）
+function setEraCollapsed(id, on) {
+  if (on) collapsedEras.add(id); else collapsedEras.delete(id);
+  try { localStorage.setItem("mj-era-collapsed", JSON.stringify([...collapsedEras])); } catch (e) {}
+  const g = document.querySelector(`.era-group[data-era="${id}"]`);
+  const m = document.getElementById(id);
+  if (g) g.classList.toggle("collapsed", on);
+  if (m) {
+    m.classList.toggle("collapsed", on);
+    const b = m.querySelector(".era-btn");
+    if (b) b.setAttribute("aria-expanded", String(!on));
+  }
+  setTimeout(updateCurrent, 350);
 }
 
 // 年份標記：只有年份改變時，才在時間軸上標一次（有年度代表照片的話，窄螢幕會在旁邊放縮圖）
@@ -224,6 +283,7 @@ function buildEvent(ev) {
   li.addEventListener("click", (e) => {
     if (e.target.closest(".more") || e.target.closest("a")) return; // 點展開內容本身不收起
     btn.setAttribute("aria-expanded", li.classList.toggle("open"));
+    setTimeout(updateCurrent, 320); // 展開／收起後，版面高度改變，重新判斷目前的年份
   });
 
   const body = el("div", "body");
@@ -246,12 +306,17 @@ function render() {
     navLinks[era.id].classList.toggle("off", !list.length);
     if (!list.length) continue;
     shown += list.length;
-    ul.append(buildEra(era));
+    const group = el("li", "era-group"); // 同一時期的事件放在一組，才能整段收合
+    group.dataset.era = era.id;
+    if (collapsedEras.has(era.id)) group.classList.add("collapsed");
+    const items = el("ul", "era-items");
     for (const ev of list) {
       const y = dateParts(ev.date).y;
-      if (y !== prevYear) { ul.append(buildYear(y)); prevYear = y; }
-      ul.append(buildEvent(ev));
+      if (y !== prevYear) { items.append(buildYear(y)); prevYear = y; }
+      items.append(buildEvent(ev));
     }
+    group.append(items);
+    ul.append(buildEra(era, list.length), group);
   }
   if (shown) root.append(ul);
   else root.append(el("p", "empty", "找不到符合的事件。試試其他關鍵字，或取消篩選。"));
@@ -292,7 +357,6 @@ function showYear(y) {
   if (!src) { yp.classList.add("empty"); return; }
   ypSrc = src;
   const shot = yp.querySelector(".shot");
-  shot.style.setProperty("--bg-img", `url(${JSON.stringify(src)})`);
   const img = shot.querySelector("img");
   img.alt = `${y} 年代表照片`;
   img.src = src;
@@ -308,8 +372,9 @@ function updateCurrent() {
     else break;
   }
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
+  showBackground(curEra || (document.querySelector(".era-mark") || {}).id || null);
 
-  const marks = document.querySelectorAll(".year-mark");
+  const marks = document.querySelectorAll(".era-group:not(.collapsed) .year-mark");
   let y = marks.length ? marks[0].dataset.year : null;
   for (const m of marks) {
     if (m.getBoundingClientRect().top < window.innerHeight * 0.4) y = m.dataset.year;
@@ -322,6 +387,28 @@ window.addEventListener("scroll", () => {
   ticking = true;
   requestAnimationFrame(() => { ticking = false; updateCurrent(); });
 }, { passive: true });
+
+/* ---------- 時期背景：漸變 ---------- */
+function setupBackgrounds() {
+  const box = $("bgfx");
+  for (const era of DATA.eras) {
+    if (!era.bg) continue;
+    const d = el("div", "bg-layer");
+    d.dataset.src = era.bg;
+    box.append(d);
+    bgLayers[era.id] = d;
+  }
+}
+function loadBg(d) { if (d && !d.style.backgroundImage) d.style.backgroundImage = cssUrl(d.dataset.src); }
+function showBackground(id) {
+  if (id === curBg) return;
+  curBg = id;
+  for (const [k, d] of Object.entries(bgLayers)) {
+    if (k === id) { loadBg(d); d.classList.add("on"); } else d.classList.remove("on");
+  }
+  const i = DATA.eras.findIndex((e) => e.id === id); // 先載入下一個時期的背景，換的時候才不會卡
+  if (i >= 0 && DATA.eras[i + 1]) loadBg(bgLayers[DATA.eras[i + 1].id]);
+}
 
 /* ---------- 左側選單 ---------- */
 // 時期、分類、標籤：點標題可垂直收合／展開（會記住你的選擇）
@@ -387,10 +474,14 @@ function buildControls() {
   filterBtn.onclick = () => togglePanel();
   nav.append(filterBtn);
   for (const era of DATA.eras) {
-    const a = el("a", "", era.name_zh || era.name);
-    a.append(el("small", "", era.years));
+    const a = el("a");
+    const ic = iconEl(era.icon);
+    if (ic) a.append(ic);
+    const t = el("span", "era-t", era.name_zh || era.name);
+    t.append(el("small", "", era.years));
+    a.append(t);
     a.href = "#" + era.id;
-    a.addEventListener("click", () => togglePanel(false));
+    a.addEventListener("click", () => { togglePanel(false); if (collapsedEras.has(era.id)) setEraCollapsed(era.id, false); });
     nav.append(a);
     navLinks[era.id] = a;
   }
@@ -439,6 +530,7 @@ async function init() {
   }
   applySite();
   setupYearPhotos();
+  setupBackgrounds();
   buildControls();
   render();
   setBarHeight();
