@@ -2,7 +2,7 @@
   "site": {
     "updated": "2026-12-13",
     "update_note": "新增時期背景、時期可收合；MV 改稱短片",
-    "banner_image": "images/banner.jpg",
+    "banner_image": "images/banner.webp",
     "banner_position": "center"
   },
   "categories": {
@@ -491,6 +491,7 @@
       "title": "HIStory: Past, Present and Future, Book I released",
       "title_zh": "專輯《HIStory》發行",
       "category": "release", "era": "history",
+      "image" : "images/historycover.webp",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
     {
