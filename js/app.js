@@ -10,8 +10,6 @@ let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
 let curYear = null;           // 目前捲到的年份（右側年度照片用）
 let ypSrc = "";
-const bgLayers = {};          // era id -> 背景圖層
-let curBg = null;
 const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
@@ -70,6 +68,27 @@ function applySite() {
     if (s.update_note) text += "（" + s.update_note + "）";
     $("updated").textContent = text;
   }
+}
+
+/* ---------- 頁首標題：拆成一個一個字，才能逐字浮現與打光 ---------- */
+function splitTitle() {
+  const h = document.querySelector(".mast h1");
+  if (!h) return;
+  let i = 0;
+  const wrap = (txt) => {
+    const frag = document.createDocumentFragment();
+    for (const ch of [...txt]) {
+      const s = el("span", "ch", ch);
+      s.style.setProperty("--i", i++);
+      s.setAttribute("aria-hidden", "true");
+      frag.append(s);
+    }
+    return frag;
+  };
+  [...h.childNodes].forEach((n) => {
+    if (n.nodeType === 3) n.replaceWith(wrap(n.textContent));
+    else if (n.nodeType === 1) { const t = n.textContent; n.textContent = ""; n.append(wrap(t)); }
+  });
 }
 
 /* ---------- 深色模式 ---------- */
@@ -348,20 +367,29 @@ function startReveal() {
 }
 
 // 右側年度代表照片：換成目前捲到的那一年
+let ypTimer = null;
 function showYear(y) {
   if (y === curYear) return;
   curYear = y;
   const yp = $("yp");
   if (yp.hidden) return;
   const src = (DATA.year_images || {})[y];
-  if (!src) { yp.classList.add("empty"); return; }
-  ypSrc = src;
-  const shot = yp.querySelector(".shot");
-  const img = shot.querySelector("img");
-  img.alt = `${y} 年代表照片`;
-  img.src = src;
-  yp.querySelector(".yp-y").textContent = y;
-  yp.classList.remove("empty");
+  const body = yp.querySelector(".yp-body");
+  body.classList.add("swap"); // 先淡出，換好圖片與年份再淡入
+  clearTimeout(ypTimer);
+  ypTimer = setTimeout(() => {
+    if (src) {
+      ypSrc = src;
+      const img = yp.querySelector(".shot img");
+      img.alt = `${y} 年代表照片`;
+      img.src = src;
+      yp.querySelector(".yp-y").textContent = y;
+      yp.classList.remove("empty");
+    } else {
+      yp.classList.add("empty");
+    }
+    body.classList.remove("swap");
+  }, 220);
 }
 
 // 捲動時：導覽標示目前時期，右側換成目前年份的照片
@@ -372,7 +400,6 @@ function updateCurrent() {
     else break;
   }
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
-  showBackground(curEra || (document.querySelector(".era-mark") || {}).id || null);
 
   const marks = document.querySelectorAll(".era-group:not(.collapsed) .year-mark");
   let y = marks.length ? marks[0].dataset.year : null;
@@ -387,28 +414,6 @@ window.addEventListener("scroll", () => {
   ticking = true;
   requestAnimationFrame(() => { ticking = false; updateCurrent(); });
 }, { passive: true });
-
-/* ---------- 時期背景：漸變 ---------- */
-function setupBackgrounds() {
-  const box = $("bgfx");
-  for (const era of DATA.eras) {
-    if (!era.bg) continue;
-    const d = el("div", "bg-layer");
-    d.dataset.src = era.bg;
-    box.append(d);
-    bgLayers[era.id] = d;
-  }
-}
-function loadBg(d) { if (d && !d.style.backgroundImage) d.style.backgroundImage = cssUrl(d.dataset.src); }
-function showBackground(id) {
-  if (id === curBg) return;
-  curBg = id;
-  for (const [k, d] of Object.entries(bgLayers)) {
-    if (k === id) { loadBg(d); d.classList.add("on"); } else d.classList.remove("on");
-  }
-  const i = DATA.eras.findIndex((e) => e.id === id); // 先載入下一個時期的背景，換的時候才不會卡
-  if (i >= 0 && DATA.eras[i + 1]) loadBg(bgLayers[DATA.eras[i + 1].id]);
-}
 
 /* ---------- 左側選單 ---------- */
 // 時期、分類、標籤：點標題可垂直收合／展開（會記住你的選擇）
@@ -530,9 +535,9 @@ async function init() {
   }
   applySite();
   setupYearPhotos();
-  setupBackgrounds();
   buildControls();
   render();
   setBarHeight();
 }
+splitTitle();
 init();
