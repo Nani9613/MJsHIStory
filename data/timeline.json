@@ -1,8 +1,8 @@
 {
   "site": {
     "updated": "2026-12-13",
-    "update_note": "新增時期背景、時期可收合；MV 改稱短片",
-    "banner_image": "images/banner.webp",
+    "update_note": "年度照片移到左邊、頁首重新設計；移除時期背景",
+    "banner_image": "images/banner.jpg",
     "banner_position": "center"
   },
   "categories": {
@@ -26,16 +26,16 @@
     "1996": "images/years/1996.png"
   },
   "eras": [
-    { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975", "icon": "mic", "bg": "images/eras/jackson5.jpg" },
-    { "id": "jacksons", "name": "The Jacksons Era", "name_zh": "The Jacksons 時期", "years": "1976–1978", "icon": "group", "bg": "images/eras/jacksons.jpg" },
-    { "id": "offthewall", "name": "Off the Wall Era", "name_zh": "Off the Wall 時期", "years": "1979–1981", "icon": "bowtie", "bg": "images/eras/offthewall.jpg" },
-    { "id": "thriller", "name": "Thriller Era", "name_zh": "Thriller 時期", "years": "1982–1986", "icon": "glove", "bg": "images/eras/thriller.jpg" },
-    { "id": "bad", "name": "Bad Era", "name_zh": "Bad 時期", "years": "1987–1990", "icon": "fedora", "bg": "images/eras/bad.jpg" },
-    { "id": "dangerous", "name": "Dangerous Era", "name_zh": "Dangerous 時期", "years": "1991–1994", "icon": "mask", "bg": "images/eras/dangerous.jpg" },
-    { "id": "history", "name": "HIStory Era", "name_zh": "HIStory 時期", "years": "1995–2000", "icon": "book", "bg": "images/eras/history.jpg" },
-    { "id": "invincible", "name": "Invincible Era", "name_zh": "Invincible 時期", "years": "2001–2003", "icon": "shield", "bg": "images/eras/invincible.jpg" },
-    { "id": "later", "name": "Later Years", "name_zh": "晚年", "years": "2004–2009", "icon": "hourglass", "bg": "images/eras/later.jpg" },
-    { "id": "posthumous", "name": "Posthumous", "name_zh": "逝世後", "years": "2009–", "icon": "heart", "bg": "images/eras/posthumous.jpg" }
+    { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975", "icon": "mic" },
+    { "id": "jacksons", "name": "The Jacksons Era", "name_zh": "The Jacksons 時期", "years": "1976–1978", "icon": "group" },
+    { "id": "offthewall", "name": "Off the Wall Era", "name_zh": "Off the Wall 時期", "years": "1979–1981", "icon": "bowtie" },
+    { "id": "thriller", "name": "Thriller Era", "name_zh": "Thriller 時期", "years": "1982–1986", "icon": "glove" },
+    { "id": "bad", "name": "Bad Era", "name_zh": "Bad 時期", "years": "1987–1990", "icon": "fedora" },
+    { "id": "dangerous", "name": "Dangerous Era", "name_zh": "Dangerous 時期", "years": "1991–1994", "icon": "mask" },
+    { "id": "history", "name": "HIStory Era", "name_zh": "HIStory 時期", "years": "1995–2000", "icon": "book" },
+    { "id": "invincible", "name": "Invincible Era", "name_zh": "Invincible 時期", "years": "2001–2003", "icon": "shield" },
+    { "id": "later", "name": "Later Years", "name_zh": "晚年", "years": "2004–2009", "icon": "hourglass" },
+    { "id": "posthumous", "name": "Posthumous", "name_zh": "逝世後", "years": "2009–", "icon": "heart" }
   ],
   "events": [
     {
@@ -491,7 +491,6 @@
       "title": "HIStory: Past, Present and Future, Book I released",
       "title_zh": "專輯《HIStory》發行",
       "category": "release", "era": "history",
-      "image" : "images/historycover.webp",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
     {
