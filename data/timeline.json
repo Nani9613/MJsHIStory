@@ -2,7 +2,7 @@
   "site": {
     "updated": "2026-12-13",
     "update_note": "年度照片移到左邊、頁首重新設計；移除時期背景",
-    "banner_image": "images/banner.jpg",
+    "banner_image": "images/banner.webp",
     "banner_position": "center"
   },
   "categories": {
@@ -21,7 +21,7 @@
   },
   "year_images": {
     "1983": "images/years/1983.png",
-    "1984": "images/years/1984.png",
+    "1984": "images/years/1984.jpg",
     "1993": "images/years/1993.png",
     "1996": "images/years/1996.png"
   },
