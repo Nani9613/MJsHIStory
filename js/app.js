@@ -56,12 +56,7 @@ function matches(ev) {
 // 網站設定：頁首照片、最後更新日期（來自 timeline.json 的 "site"）
 function applySite() {
   const s = DATA.site || {};
-  if (s.banner_image) {
-    const m = $("intro");
-    m.style.backgroundImage =
-      `linear-gradient(rgba(8,8,8,.74),rgba(8,8,8,.74)), url(${JSON.stringify(s.banner_image)})`;
-    m.style.backgroundPosition = s.banner_position || "center";
-  }
+  if (typeof warpSetPhotos === "function") warpSetPhotos(collectPhotos());
   if (s.updated) {
     let text = "最後更新：" + dateLabel(s.updated);
     if (s.update_note) text += "（" + s.update_note + "）";
@@ -478,24 +473,189 @@ function setupYearPhotos() {
   if (Object.keys(DATA.year_images || {}).length) document.querySelector(".layout").classList.add("has-yp");
 }
 
+/* ---------- 進站畫面背景：在虛無中向前飛行 ----------
+   Canvas 2D 簡易 3D：星點與照片都有 z 深度，每一幀往鏡頭靠近，飛過鏡頭後（z 太小）就回到遠方重新出現。
+   照片從 timeline.json 收集（頁首照、年度照、事件照），用縮圖輪流使用，所以會一直循環。
+   進入時 mult（速度倍率）快速拉高，星點變成長長的光線，就是「加速前進」。 */
+const WZ = 2600, WZ_NEAR = 90, WBASE = 480;
+const WP = { c: null, ctx: null, W: 0, H: 0, dpr: 1, f: 700, stars: [], cards: [], seg: [], cnt: new Int32Array(8),
+             pool: [], pi: 0, ang: 0, thumbs: new Map(), loading: new Set(), mult: 1, raf: 0, last: 0,
+             camX: 0, camY: 0, tx: 0, ty: 0, enterAt: 0, t0: 0, mobile: false };
+
+function collectPhotos() {
+  const set = new Set(), s = DATA.site || {};
+  if (s.banner_image) set.add(s.banner_image);
+  Object.values(DATA.year_images || {}).forEach((u) => { if (u) set.add(u); });
+  (DATA.events || []).forEach((e) => { if (e.image) set.add(e.image); });
+  const a = [...set];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+function warpLoad(url) {
+  if (WP.thumbs.has(url) || WP.loading.has(url)) return;
+  WP.loading.add(url);
+  const img = new Image();
+  img.decoding = "async";
+  img.onload = () => {
+    WP.loading.delete(url);
+    try {
+      const sc = Math.min(1, 380 / Math.max(img.naturalWidth, img.naturalHeight, 1));
+      const c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(img.naturalWidth * sc)); c.height = Math.max(1, Math.round(img.naturalHeight * sc));
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      c.ratio = c.width / c.height;
+      WP.thumbs.set(url, c);
+    } catch (e) { WP.thumbs.set(url, null); }
+  };
+  img.onerror = () => { WP.loading.delete(url); WP.thumbs.set(url, null); };
+  img.src = url;
+}
+
+function warpNextPhoto() {
+  const n = WP.pool.length;
+  if (!n) return null;
+  if (WP.thumbs.size > 40) { // 縮圖太多就丟掉最舊且沒在使用的，控制記憶體
+    const used = new Set(WP.cards.map((c) => c.url));
+    for (const k of WP.thumbs.keys()) { if (!used.has(k)) { WP.thumbs.delete(k); if (WP.thumbs.size <= 32) break; } }
+  }
+  for (let t = 0; t < n; t++) {
+    const u = WP.pool[WP.pi++ % n];
+    if (WP.thumbs.get(u) !== null) { warpLoad(u); return u; }
+  }
+  return null;
+}
+
+function warpPlace(c, z) {
+  c.z = z;
+  WP.ang += 2.399963; // 黃金角：讓照片平均散開，不會擠在同一邊
+  const r = 330 + Math.random() * 620;
+  const xs = Math.min(1.5, Math.max(0.55, WP.W / WP.H * 1.1)), ys = Math.min(1.3, Math.max(0.8, WP.H / WP.W * 0.6));
+  c.x = Math.cos(WP.ang) * r * xs; c.y = Math.sin(WP.ang) * r * ys;
+  c.url = warpNextPhoto();
+}
+
+function warpSetPhotos(list) {
+  WP.pool = list || [];
+  if (!WP.c) return;
+  for (const c of WP.cards) if (!c.url) c.url = warpNextPhoto();
+}
+
+function warpResize() {
+  const c = WP.c; if (!c) return;
+  const r = c.getBoundingClientRect();
+  WP.W = r.width; WP.H = r.height;
+  WP.dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  c.width = Math.round(WP.W * WP.dpr); c.height = Math.round(WP.H * WP.dpr);
+  WP.ctx.setTransform(WP.dpr, 0, 0, WP.dpr, 0, 0);
+  WP.f = Math.max(WP.W, WP.H) * 0.62;
+}
+
+function warpFrame(now) {
+  WP.raf = requestAnimationFrame(warpFrame);
+  const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
+  WP.last = now;
+  if (WP.enterAt) { const e = Math.min(1, (now - WP.enterAt) / 1000); WP.mult = 1 + 44 * e * e * e; } // 加速
+  const ctx = WP.ctx, W = WP.W, H = WP.H, f = WP.f, cx = W / 2, cy = H / 2;
+  const sp = WBASE * WP.mult, dz = sp * dt, L = Math.min(900, sp * 0.03 + 10);
+  // 鏡頭輕微飄移：游標／手指位置 + 緩慢擺動
+  const t = (now - WP.t0) / 1000;
+  const gx = WP.tx + Math.sin(t * 0.31) * 110, gy = WP.ty + Math.cos(t * 0.23) * 70;
+  const sm = 1 - Math.exp(-dt * 2.5);
+  WP.camX += (gx - WP.camX) * sm; WP.camY += (gy - WP.camY) * sm;
+  const camX = WP.camX, camY = WP.camY;
+
+  ctx.clearRect(0, 0, W, H);
+
+  // ---- 星點：分 8 組（4 種遠近 × 白／金），每組一次畫完，比逐顆畫快 ----
+  WP.cnt.fill(0);
+  const seg = WP.seg;
+  for (const s of WP.stars) {
+    s.z -= dz;
+    if (s.z <= 40) { const a = Math.random() * 6.2832, r = 40 + Math.sqrt(Math.random()) * 1500; s.x = Math.cos(a) * r; s.y = Math.sin(a) * r; s.z += WZ; }
+    const k1 = f / s.z, k2 = f / (s.z + L);
+    const x1 = cx + (s.x - camX) * k1, y1 = cy + (s.y - camY) * k1;
+    if (x1 < -50 || x1 > W + 50 || y1 < -50 || y1 > H + 50) continue;
+    const d = s.z / WZ, b = (d < 0.25 ? 3 : d < 0.5 ? 2 : d < 0.75 ? 1 : 0) + (s.g ? 4 : 0);
+    const arr = seg[b], i = WP.cnt[b]; WP.cnt[b] = i + 4;
+    arr[i] = x1; arr[i + 1] = y1; arr[i + 2] = cx + (s.x - camX) * k2; arr[i + 3] = cy + (s.y - camY) * k2;
+  }
+  ctx.lineCap = "round";
+  const widths = [0.7, 1, 1.4, 1.9], alphas = [0.28, 0.5, 0.75, 0.95];
+  for (let b = 0; b < 8; b++) {
+    const n = WP.cnt[b]; if (!n) continue;
+    ctx.strokeStyle = b < 4 ? `rgba(243,239,230,${alphas[b]})` : `rgba(232,196,72,${alphas[b - 4]})`;
+    ctx.lineWidth = widths[b & 3];
+    ctx.beginPath();
+    const arr = seg[b];
+    for (let i = 0; i < n; i += 4) { ctx.moveTo(arr[i], arr[i + 1]); ctx.lineTo(arr[i + 2], arr[i + 3]); }
+    ctx.stroke();
+  }
+
+  // ---- 照片：遠的先畫；飛過鏡頭後回到遠方，換下一張（照片循環） ----
+  for (const c of WP.cards) { c.z -= dz; if (c.z < WZ_NEAR) warpPlace(c, WZ + Math.random() * 300); }
+  WP.cards.sort((a, b) => b.z - a.z);
+  for (const c of WP.cards) {
+    const th = c.url ? WP.thumbs.get(c.url) : null;
+    if (!th) continue;
+    const fade = Math.min(1, (WZ - c.z) / 650) * Math.min(1, (c.z - 150) / 320);
+    if (fade <= 0) continue;
+    const k = f / c.z, sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
+    const long = 360 * k, w = th.ratio >= 1 ? long : long * th.ratio, h = th.ratio >= 1 ? long / th.ratio : long;
+    if (sx + w / 2 < 0 || sx - w / 2 > W || sy + h / 2 < 0 || sy - h / 2 > H) continue;
+    ctx.globalAlpha = fade * 0.62;
+    ctx.drawImage(th, sx - w / 2, sy - h / 2, w, h);
+    ctx.globalAlpha = fade * 0.4;
+    ctx.strokeStyle = "#f3efe6"; ctx.lineWidth = 1;
+    ctx.strokeRect(sx - w / 2, sy - h / 2, w, h);
+  }
+  ctx.globalAlpha = 1;
+}
+
+function warpStart() {
+  const c = $("warpCanvas");
+  if (!c || !c.getContext) return;
+  WP.c = c; WP.ctx = c.getContext("2d");
+  warpResize();
+  WP.mobile = WP.W < 640;
+  const nStars = WP.mobile ? 260 : 520, nCards = WP.mobile ? 8 : 12;
+  WP.seg = Array.from({ length: 8 }, () => new Float32Array(nStars * 4));
+  WP.stars = Array.from({ length: nStars }, (_, i) => {
+    const a = Math.random() * 6.2832, r = 40 + Math.sqrt(Math.random()) * 1500;
+    return { x: Math.cos(a) * r, y: Math.sin(a) * r, z: 60 + Math.random() * WZ, g: i % 6 === 0 };
+  });
+  WP.cards = Array.from({ length: nCards }, (_, i) => { const o = {}; warpPlace(o, WZ * (i + 0.5) / nCards); return o; });
+  WP.t0 = WP.last = performance.now();
+  WP.raf = requestAnimationFrame(warpFrame);
+  window.addEventListener("resize", warpResize);
+  $("intro").addEventListener("pointermove", (e) => {
+    WP.tx = (e.clientX / (WP.W || 1) - 0.5) * 520; WP.ty = (e.clientY / (WP.H || 1) - 0.5) * 340;
+  });
+}
+function warpBoost() { WP.enterAt = performance.now(); }
+function warpStop() { cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); WP.cards = []; WP.stars = []; WP.thumbs.clear(); }
+
 /* ---------- 進站畫面標題：粒子文字（Canvas 2D） ----------
    做法：把標題／副標題畫在看不見的畫布上，每隔幾個像素取樣有顏色的點，當作每個小方點的「目標位置」。
    每個粒子受三種力：彈簧力（拉回目標）、游標排斥力（靠近就被推開）、阻尼（慢慢停下）。
-   被推離原位的粒子會暫時改用強調色（金色）。 */
-const PT = { canvas: null, ctx: null, parts: [], W: 0, H: 0, dpr: 1, px: -9999, py: -9999, raf: 0, last: 0, t0: 0, moved: 0,
+   被推離原位的粒子會暫時改用強調色（金色）。
+   取樣用 2～3 倍解析度（PT.S），小字（手機的副標題）的細筆畫才不會被漏掉。 */
+const PT = { canvas: null, ctx: null, parts: [], W: 0, H: 0, dpr: 1, S: 2, px: -9999, py: -9999, raf: 0, last: 0, t0: 0, moved: 0,
              settled: false, burst: false, base: "#f3efe6", accent: "#d4af37" };
 
-function ptSampleEl(o, off, cr, el, group, boost, out) {
+function ptSampleEl(o, off, cr, el, boost, out) {
   const r = document.createRange();
   r.selectNodeContents(el);
   const b = r.getBoundingClientRect();
   if (!b.width) return;
+  const S = PT.S;
   const cs = getComputedStyle(el);
   const fs = parseFloat(cs.fontSize);
-  const step = (group === 1 ? Math.max(2, Math.round(fs / 11)) : Math.max(2, Math.min(6, Math.round(fs / 30)))) + boost;
-  const size = step * 0.8;
-  o.clearRect(0, 0, off.width, off.height);
-  o.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  const stepC = Math.min(3.4, Math.max(1.5, fs / 14)) + boost * 0.5; // 取樣間距（CSS px）：字越小越密
+  const stepD = Math.max(2, Math.round(stepC * S));                    // 換算成高解析度畫布的像素
+  const size = Math.max(1.3, stepD / S * 0.95);
+  o.clearRect(0, 0, PT.W, PT.H);
+  o.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   o.fillStyle = "#000";
   o.textBaseline = "alphabetic";
   const m = o.measureText("M");
@@ -506,12 +666,13 @@ function ptSampleEl(o, off, cr, el, group, boost, out) {
   let x = left;
   for (const ch of [...el.textContent]) { o.fillText(ch, x, baseline); x += o.measureText(ch).width + ls; }
   const x0 = Math.max(0, Math.floor(left) - 6), y0 = Math.max(0, Math.floor(top) - 6);
-  const w = Math.min(off.width - x0, Math.ceil(b.width) + 14), h = Math.min(off.height - y0, Math.ceil(b.height) + 14);
+  const w = Math.min(Math.round(PT.W) - x0, Math.ceil(b.width) + 14), h = Math.min(Math.round(PT.H) - y0, Math.ceil(b.height) + 14);
   if (w <= 0 || h <= 0) return;
-  const d = o.getImageData(x0, y0, w, h).data;
-  for (let yy = 0; yy < h; yy += step) {
-    for (let xx = 0; xx < w; xx += step) {
-      if (d[(yy * w + xx) * 4 + 3] > 128) out.push({ x: x0 + xx + step / 2, y: y0 + yy + step / 2, s: size });
+  const wd = Math.round(w * S), hd = Math.round(h * S);
+  const d = o.getImageData(Math.round(x0 * S), Math.round(y0 * S), wd, hd).data;
+  for (let yy = 0; yy < hd; yy += stepD) {
+    for (let xx = 0; xx < wd; xx += stepD) {
+      if (d[(yy * wd + xx) * 4 + 3] > 90) out.push({ x: x0 + (xx + stepD / 2) / S, y: y0 + (yy + stepD / 2) / S, s: size });
     }
   }
 }
@@ -520,20 +681,22 @@ function ptBuild() {
   const c = PT.canvas, cr = c.getBoundingClientRect();
   PT.W = cr.width; PT.H = cr.height;
   PT.dpr = Math.min(window.devicePixelRatio || 1, 2);
+  PT.S = Math.min(3, Math.max(2, Math.ceil(window.devicePixelRatio || 1)));
   c.width = Math.round(PT.W * PT.dpr); c.height = Math.round(PT.H * PT.dpr);
   PT.ctx.setTransform(PT.dpr, 0, 0, PT.dpr, 0, 0);
   const off = document.createElement("canvas");
-  off.width = Math.round(PT.W); off.height = Math.round(PT.H);
+  off.width = Math.round(PT.W * PT.S); off.height = Math.round(PT.H * PT.S);
   const o = off.getContext("2d", { willReadFrequently: true });
+  o.setTransform(PT.S, 0, 0, PT.S, 0, 0);
   let targets, boost = 0;
-  do { // 粒子太多（約 6500 以上）就把取樣間距加大，避免手機卡頓
+  do { // 粒子太多（約 9000 以上）就把取樣間距加大，避免手機卡頓
     targets = [];
-    for (const [sel, group] of [[".ln-zh>span", 0], [".ln-en>span", 0], [".sub-t", 1]]) {
+    for (const sel of [".ln-zh>span", ".ln-en>span", ".sub-t", ".mast-en"]) {
       const el = document.querySelector(sel);
-      if (el) ptSampleEl(o, off, cr, el, group, boost, targets);
+      if (el) ptSampleEl(o, off, cr, el, boost, targets);
     }
     boost++;
-  } while (targets.length > 6500 && boost < 4);
+  } while (targets.length > 9000 && boost < 5);
   const parts = PT.parts;
   targets.forEach((t, i) => {
     let p = parts[i];
@@ -584,10 +747,10 @@ function ptFrame(now) {
   }
 }
 
-function ptBurst(cx, cy) { // 進入時：粒子往外炸開，配合整個畫面放大的「穿越」
+function ptBurst(cx, cy) { // 進入時：標題粒子從畫面中心往四周噴開，像是被加速甩到身後
   if (!PT.parts.length) return;
   PT.burst = true; PT.settled = false;
-  for (const p of PT.parts) { p.vx += (p.x - cx) * 0.02 + (Math.random() - 0.5) * 2; p.vy += (p.y - cy) * 0.02 + (Math.random() - 0.5) * 2; }
+  for (const p of PT.parts) { p.vx += (p.x - cx) * 0.045 + (Math.random() - 0.5) * 2; p.vy += (p.y - cy) * 0.045 + (Math.random() - 0.5) * 2; }
 }
 function ptStop() { cancelAnimationFrame(PT.raf); PT.raf = 0; PT.parts = []; }
 
@@ -602,7 +765,8 @@ function startParticleText() {
   intro.classList.add("pt-on"); // 原本的文字變透明，改由粒子顯示
   const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
   const fonts = Promise.race([
-    Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"), lf("500 20px 'Noto Sans TC'", "台灣粉絲")]),
+    Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
+                 lf("500 20px 'Noto Sans TC'", "台灣粉絲整理的繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "A Taiwanese fan-made Traditional Chinese edition")]),
     new Promise((r) => setTimeout(r, 2200)),
   ]);
   fonts.then(() => {
@@ -624,7 +788,9 @@ function startParticleText() {
   });
 }
 
-/* ---------- 進站畫面：按「進入時間軸」才會看到時間線 ---------- */
+/* ---------- 進站畫面：點任何地方，加速前進進入時間軸 ----------
+   時間表（毫秒）：0 開始加速、標題粒子噴開 → 500 閃光漸亮 → 950 閃光蓋住畫面，此時才切換到時間軸並讓它淡入
+   → 1650 移除進站畫面。中間只動 opacity／transform，不用 blur、不做大範圍重排，才不會卡。 */
 function closeIntroNow() {
   introOpen = false;
   const i = $("intro");
@@ -636,21 +802,25 @@ function enterSite() {
   if (!introOpen) return;
   const intro = $("intro");
   introOpen = false;
-  document.body.classList.remove("intro-open");
-  document.documentElement.classList.remove("intro-open");
-  // 「穿越」：以標題中心為原點，整個進站畫面（含粒子）往前放大衝過鏡頭，時間軸從遠處由小變大、由模糊變清楚
-  const en = document.querySelector(".ln-en>span");
-  if (en) {
-    const r = en.getBoundingClientRect();
-    intro.style.transformOrigin = `${r.left + Math.min(r.width, 520) / 2}px ${r.top + r.height / 2}px`;
-    ptBurst(r.left + Math.min(r.width, 520) / 2, r.top + r.height / 2);
-  }
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reveal = () => {
+    document.body.classList.remove("intro-open");
+    document.documentElement.classList.remove("intro-open");
+    if (!reduce) document.body.classList.add("entering");
+    startReveal();
+    updateCurrent();
+  };
   intro.classList.add("leaving");
-  document.body.classList.add("entering");
-  startReveal();
-  updateCurrent();
-  setTimeout(() => { intro.hidden = true; ptStop(); }, 1100);
-  setTimeout(() => document.body.classList.remove("entering"), 1350);
+  if (reduce) {
+    reveal();
+    setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 320);
+  } else {
+    warpBoost();
+    ptBurst(PT.W / 2, PT.H / 2);
+    setTimeout(() => requestAnimationFrame(() => { reveal(); intro.classList.add("out"); }), 950);
+    setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1650);
+    setTimeout(() => document.body.classList.remove("entering"), 2000);
+  }
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
   m.focus({ preventScroll: true });
@@ -661,13 +831,13 @@ function setupIntro() {
   if (location.hash) { closeIntroNow(); return; } // 從時期連結（網址帶 #）進來，就直接看時間軸
   document.body.classList.add("intro-open");
   document.documentElement.classList.add("intro-open");
-  $("enterBtn").addEventListener("click", enterSite);
   intro.addEventListener("click", (e) => { if (!e.target.closest("a")) enterSite(); }); // 點畫面任何地方都能進入
   intro.setAttribute("tabindex", "-1");
-  intro.focus({ preventScroll: true }); // 把焦點放在進站畫面上（不顯示外框），按 Tab 可選到連結與按鈕
+  intro.focus({ preventScroll: true }); // 把焦點放在進站畫面上（不顯示外框），按 Tab 可選到連結
   document.addEventListener("keydown", (e) => { // 按 Enter 也可以進入
     if (introOpen && e.key === "Enter" && !e.target.closest("a")) { e.preventDefault(); enterSite(); }
   });
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) warpStart();
   startParticleText();
 }
 
