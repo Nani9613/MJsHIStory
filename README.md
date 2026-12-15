@@ -130,8 +130,8 @@
 分享縮圖一定要用完整網址，所以這一步不能省。
 
 ## 進站畫面
-網站分兩階段：先看到進站畫面（標題動畫、作者資訊、Threads／Instagram），按「進入時間軸」才會看到時間線。上方的橫幅已經取消。
+網站分兩階段：先看到進站畫面（標題、作者資訊、Threads／Instagram），按「進入時間軸」才會看到時間線，進站畫面會像布幕一樣往上收起。上方的橫幅已經取消。
 - 進站畫面的文字在 index.html 的 id="intro" 區塊，可以直接修改。
-- 背景使用 timeline.json 的 site.banner_image（目前是 images/banner.webp），照片上會自動蓋一層暗色遮罩。
+- 背景使用 timeline.json 的 site.banner_image（目前是 images/banner.webp），照片上會自動蓋一層暗色遮罩；沒有照片就是純黑底。
 - 如果網址後面帶有 #（例如分享某個時期的連結），會直接略過進站畫面。
 - 作者與 Threads／Instagram 連結，頁尾也有一份。
