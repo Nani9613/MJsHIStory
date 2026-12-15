@@ -12,6 +12,9 @@ const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
 let introOpen = true;          // 還在進站畫面時，先不播放時間軸的進場動畫
+let tlReady = false;          // 時間軸已經切換到畫面上（此時才開始播放捲動進場動畫）
+let dataDone;                 // 資料讀完（或讀取失敗）時呼叫，進入動畫會等它
+const dataReady = new Promise((r) => { dataDone = r; });
 const $ = (id) => document.getElementById(id);
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -344,7 +347,7 @@ function render() {
 
 // 捲動進場動畫：元素進入畫面時才淡入（使用者設定「減少動態效果」時不動畫）
 function startReveal() {
-  if (introOpen) return; // 進入時間軸之後才播放
+  if (!tlReady) return; // 時間軸真的出現在畫面上之後才播放（資料晚到、進站畫面還蓋著時不能先播）
   const items = document.querySelectorAll(".reveal");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (io) io.disconnect();
@@ -560,6 +563,7 @@ function warpFrame(now) {
   WP.raf = requestAnimationFrame(warpFrame);
   const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
   WP.last = now;
+  if (!WP.W || !WP.H) warpResize(); // 手機第一次載入時版面偶爾還沒量到尺寸
   const entering = !!WP.enterAt;
   if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1100); WP.mult = 1 + 56 * Math.pow(e, 2.2); } // 加速
   const ctx = WP.ctx, W = WP.W, H = WP.H, f = WP.f, cx = W / 2, cy = H / 2;
@@ -886,7 +890,7 @@ function startParticleText() {
    → 1100 速度已經很快，此時切換到時間軸，進站畫面開始淡出（飛行仍繼續，所以是「穿過去」而不是閃一下）
    → 1900 移除進站畫面。中間只動 opacity／transform，不用 blur、不做大範圍重排，才不會卡。 */
 function closeIntroNow() {
-  introOpen = false;
+  introOpen = false; tlReady = true;
   const i = $("intro");
   if (i) i.hidden = true;
   document.body.classList.remove("intro-open");
@@ -901,6 +905,7 @@ function enterSite() {
     document.body.classList.remove("intro-open");
     document.documentElement.classList.remove("intro-open");
     if (!reduce) document.body.classList.add("entering");
+    tlReady = true;
     startReveal();
     updateCurrent();
   };
@@ -911,9 +916,14 @@ function enterSite() {
   } else {
     warpBoost();
     ptBurst(PT.W / 2, PT.H / 2);
-    setTimeout(() => requestAnimationFrame(() => { reveal(); intro.classList.add("out"); }), 1100);
-    setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1950);
-    setTimeout(() => document.body.classList.remove("entering"), 2350);
+    // 加速至少飛 1.1 秒；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
+    // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
+    const ready = Promise.race([dataReady, new Promise((r) => setTimeout(r, 8000))]);
+    setTimeout(() => ready.then(() => requestAnimationFrame(() => {
+      reveal(); intro.classList.add("out");
+      setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 850);
+      setTimeout(() => document.body.classList.remove("entering"), 1250);
+    })), 1100);
   }
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
@@ -936,13 +946,14 @@ function setupIntro() {
 }
 
 async function init() {
+  const pending = fetch("data/timeline.json"); // 先開始讀資料，不要等進站畫面準備好
   setupIntro();
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   $("themeToggle").onclick = () =>
     applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
   $("lightbox").addEventListener("click", closeLightbox);
   try {
-    const res = await fetch("data/timeline.json");
+    const res = await pending;
     if (!res.ok) throw new Error("HTTP " + res.status);
     DATA = await res.json();
   } catch (err) {
@@ -950,6 +961,7 @@ async function init() {
     box.append(el("p", "", "無法讀取 data/timeline.json。"),
       el("p", "", "可能原因：1) 直接雙擊開啟 index.html（請改用本機伺服器）；2) JSON 格式有誤（常見是漏掉逗號或引號）。錯誤訊息：" + err.message));
     $("timeline").append(box);
+    dataDone();
     return;
   }
   applySite();
@@ -957,5 +969,6 @@ async function init() {
   buildControls();
   render();
   setBarHeight();
+  dataDone();
 }
 init();
