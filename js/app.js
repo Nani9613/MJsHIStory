@@ -11,6 +11,7 @@ let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
 const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
+let introOpen = true;          // 還在進站畫面時，先不播放時間軸的進場動畫
 const $ = (id) => document.getElementById(id);
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -56,7 +57,7 @@ function matches(ev) {
 function applySite() {
   const s = DATA.site || {};
   if (s.banner_image) {
-    const m = $("mast");
+    const m = $("intro");
     m.style.backgroundImage =
       `linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)), url(${JSON.stringify(s.banner_image)})`;
     m.style.backgroundPosition = s.banner_position || "center";
@@ -70,7 +71,7 @@ function applySite() {
 
 /* ---------- 頁首標題：拆成一個一個字，才能逐字浮現與打光 ---------- */
 function splitTitle() {
-  const h = document.querySelector(".mast h1");
+  const h = document.querySelector(".intro h1");
   if (!h) return;
   let i = 0;
   const wrap = (txt) => {
@@ -369,6 +370,7 @@ function render() {
 
 // 捲動進場動畫：元素進入畫面時才淡入（使用者設定「減少動態效果」時不動畫）
 function startReveal() {
+  if (introOpen) return; // 進入時間軸之後才播放
   const items = document.querySelectorAll(".reveal");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (io) io.disconnect();
@@ -497,7 +499,35 @@ function setupYearPhotos() {
   if (Object.keys(DATA.year_images || {}).length) document.querySelector(".layout").classList.add("has-yp");
 }
 
+/* ---------- 進站畫面：按「進入時間軸」才會看到時間線 ---------- */
+function closeIntroNow() {
+  introOpen = false;
+  const i = $("intro");
+  if (i) i.hidden = true;
+  document.body.classList.remove("intro-open");
+}
+function enterSite() {
+  const intro = $("intro");
+  introOpen = false;
+  document.body.classList.remove("intro-open");
+  intro.classList.add("leaving");
+  startReveal();     // 進站畫面淡出的同時，時間軸開始進場
+  updateCurrent();
+  setTimeout(() => { intro.hidden = true; }, 950);
+  const m = document.querySelector("main");
+  m.setAttribute("tabindex", "-1");
+  m.focus({ preventScroll: true });
+}
+function setupIntro() {
+  if (!$("intro")) { introOpen = false; return; }
+  if (location.hash) { closeIntroNow(); return; } // 從時期連結（網址帶 #）進來，就直接看時間軸
+  document.body.classList.add("intro-open");
+  $("enterBtn").addEventListener("click", enterSite);
+  $("enterBtn").focus({ preventScroll: true });
+}
+
 async function init() {
+  setupIntro();
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   $("themeToggle").onclick = () =>
     applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
