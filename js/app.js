@@ -480,7 +480,11 @@ function setupYearPhotos() {
 const WZ = 2600, WZ_NEAR = 90, WBASE = 480;
 const WP = { c: null, ctx: null, W: 0, H: 0, dpr: 1, f: 700, stars: [], cards: [], seg: [], cnt: new Int32Array(8),
              pool: [], pi: 0, ang: 0, thumbs: new Map(), loading: new Set(), mult: 1, raf: 0, last: 0,
-             camX: 0, camY: 0, tx: 0, ty: 0, enterAt: 0, t0: 0, mobile: false };
+             camX: 0, camY: 0, tx: 0, ty: 0, enterAt: 0, t0: 0, mobile: false, xcards: [] };
+// 手機陀螺儀：nx／ny 是傾斜量（-1～1），sx／sy 是平滑後的值；ref 是「剛拿起手機時的角度」，以它當作正中央
+const GY = { on: false, got: false, ref: null, ang: -1, nx: 0, ny: 0, sx: 0, sy: 0 };
+const GY_SIGN_X = 1, GY_SIGN_Y = 1; // 如果覺得左右或上下方向相反，把對應的 1 改成 -1 就好
+const GY_RANGE = 20;                // 傾斜幾度算「推到底」
 
 function collectPhotos() {
   const set = new Set(), s = DATA.site || {};
@@ -526,10 +530,10 @@ function warpNextPhoto() {
   return null;
 }
 
-function warpPlace(c, z) {
+function warpPlace(c, z, wide) {
   c.z = z;
   WP.ang += 2.399963; // 黃金角：讓照片平均散開，不會擠在同一邊
-  const r = 330 + Math.random() * 620;
+  const r = wide ? 430 + Math.random() * 950 : 330 + Math.random() * 620; // wide：進入時額外的照片，從畫面兩側經過
   const xs = Math.min(1.5, Math.max(0.55, WP.W / WP.H * 1.1)), ys = Math.min(1.3, Math.max(0.8, WP.H / WP.W * 0.6));
   c.x = Math.cos(WP.ang) * r * xs; c.y = Math.sin(WP.ang) * r * ys;
   c.url = warpNextPhoto();
@@ -539,6 +543,7 @@ function warpSetPhotos(list) {
   WP.pool = list || [];
   if (!WP.c) return;
   for (const c of WP.cards) if (!c.url) c.url = warpNextPhoto();
+  for (const c of WP.xcards) if (!c.url) c.url = warpNextPhoto(); // 額外照片也先載入，進入時才不會是空白
 }
 
 function warpResize() {
@@ -555,12 +560,23 @@ function warpFrame(now) {
   WP.raf = requestAnimationFrame(warpFrame);
   const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
   WP.last = now;
-  if (WP.enterAt) { const e = Math.min(1, (now - WP.enterAt) / 1000); WP.mult = 1 + 44 * e * e * e; } // 加速
+  const entering = !!WP.enterAt;
+  if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1100); WP.mult = 1 + 56 * Math.pow(e, 2.2); } // 加速
   const ctx = WP.ctx, W = WP.W, H = WP.H, f = WP.f, cx = W / 2, cy = H / 2;
   const sp = WBASE * WP.mult, dz = sp * dt, L = Math.min(900, sp * 0.03 + 10);
   // 鏡頭輕微飄移：游標／手指位置 + 緩慢擺動
   const t = (now - WP.t0) / 1000;
   const gx = WP.tx + Math.sin(t * 0.31) * 110, gy = WP.ty + Math.cos(t * 0.23) * 70;
+  if (GY.got) { // 手機：用傾斜取代游標，鏡頭方向與標題粒子的「推開」都跟著手機傾斜走
+    const s2 = 1 - Math.exp(-dt * 7);
+    GY.sx += (GY.nx - GY.sx) * s2; GY.sy += (GY.ny - GY.sy) * s2;
+    WP.tx = GY.sx * 260; WP.ty = GY.sy * 170;
+    if (PT.parts.length) {
+      const g = Math.min(1, Math.max(0, (Math.hypot(GY.sx, GY.sy) - 0.15) / 0.35)); // 手機放平穩時不推；傾斜越多推得越用力
+      if (g > 0 || PT.rk > 0) { PT.px = PT.W * (0.5 + GY.sx * 0.5); PT.py = PT.H * (0.5 + GY.sy * 0.5); PT.moved = now; PT.settled = false; }
+      PT.rk = g;
+    }
+  }
   const sm = 1 - Math.exp(-dt * 2.5);
   WP.camX += (gx - WP.camX) * sm; WP.camY += (gy - WP.camY) * sm;
   const camX = WP.camX, camY = WP.camY;
@@ -571,8 +587,9 @@ function warpFrame(now) {
   WP.cnt.fill(0);
   const seg = WP.seg;
   for (const s of WP.stars) {
+    if (s.ex && !entering) continue; // 額外的星點只在進入時出現
     s.z -= dz;
-    if (s.z <= 40) { const a = Math.random() * 6.2832, r = 40 + Math.sqrt(Math.random()) * 1500; s.x = Math.cos(a) * r; s.y = Math.sin(a) * r; s.z += WZ; }
+    if (s.z <= 40) { const a = Math.random() * 6.2832, r = s.ex ? 110 + Math.sqrt(Math.random()) * 900 : 40 + Math.sqrt(Math.random()) * 1500; s.x = Math.cos(a) * r; s.y = Math.sin(a) * r; s.z += WZ; }
     const k1 = f / s.z, k2 = f / (s.z + L);
     const x1 = cx + (s.x - camX) * k1, y1 = cy + (s.y - camY) * k1;
     if (x1 < -50 || x1 > W + 50 || y1 < -50 || y1 > H + 50) continue;
@@ -593,9 +610,11 @@ function warpFrame(now) {
   }
 
   // ---- 照片：遠的先畫；飛過鏡頭後回到遠方，換下一張（照片循環） ----
-  for (const c of WP.cards) { c.z -= dz; if (c.z < WZ_NEAR) warpPlace(c, WZ + Math.random() * 300); }
-  WP.cards.sort((a, b) => b.z - a.z);
-  for (const c of WP.cards) {
+  const cl = entering ? WP.cards.concat(WP.xcards) : WP.cards; // 進入時多加一批照片，從身旁飛過
+  for (const c of cl) { c.z -= dz; if (c.z < WZ_NEAR) warpPlace(c, WZ + Math.random() * 300, c.ex); }
+  cl.sort((a, b) => b.z - a.z);
+  const pa = entering ? 0.62 + 0.3 * Math.min(1, (now - WP.enterAt) / 600) : 0.62;
+  for (const c of cl) {
     const th = c.url ? WP.thumbs.get(c.url) : null;
     if (!th) continue;
     const fade = Math.min(1, (WZ - c.z) / 650) * Math.min(1, (c.z - 150) / 320);
@@ -603,7 +622,7 @@ function warpFrame(now) {
     const k = f / c.z, sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
     const long = 360 * k, w = th.ratio >= 1 ? long : long * th.ratio, h = th.ratio >= 1 ? long / th.ratio : long;
     if (sx + w / 2 < 0 || sx - w / 2 > W || sy + h / 2 < 0 || sy - h / 2 > H) continue;
-    ctx.globalAlpha = fade * 0.62;
+    ctx.globalAlpha = fade * pa;
     ctx.drawImage(th, sx - w / 2, sy - h / 2, w, h);
     ctx.globalAlpha = fade * 0.4;
     ctx.strokeStyle = "#f3efe6"; ctx.lineWidth = 1;
@@ -619,21 +638,69 @@ function warpStart() {
   warpResize();
   WP.mobile = WP.W < 640;
   const nStars = WP.mobile ? 260 : 520, nCards = WP.mobile ? 8 : 12;
-  WP.seg = Array.from({ length: 8 }, () => new Float32Array(nStars * 4));
+  const nExS = WP.mobile ? 220 : 460, nExC = WP.mobile ? 8 : 14; // 進入時額外加入的星點與照片
+  WP.seg = Array.from({ length: 8 }, () => new Float32Array((nStars + nExS) * 4));
   WP.stars = Array.from({ length: nStars }, (_, i) => {
     const a = Math.random() * 6.2832, r = 40 + Math.sqrt(Math.random()) * 1500;
     return { x: Math.cos(a) * r, y: Math.sin(a) * r, z: 60 + Math.random() * WZ, g: i % 6 === 0 };
   });
+  for (let i = 0; i < nExS; i++) {
+    const a = Math.random() * 6.2832, r = 110 + Math.sqrt(Math.random()) * 900;
+    WP.stars.push({ x: Math.cos(a) * r, y: Math.sin(a) * r, z: 100 + Math.random() * WZ, g: i % 5 === 0, ex: true });
+  }
   WP.cards = Array.from({ length: nCards }, (_, i) => { const o = {}; warpPlace(o, WZ * (i + 0.5) / nCards); return o; });
+  WP.xcards = Array.from({ length: nExC }, (_, i) => { const o = { ex: true }; warpPlace(o, 500 + WZ * (i + 0.5) / nExC * 0.9, true); return o; });
   WP.t0 = WP.last = performance.now();
   WP.raf = requestAnimationFrame(warpFrame);
   window.addEventListener("resize", warpResize);
   $("intro").addEventListener("pointermove", (e) => {
+    if (GY.got) return; // 已經在用陀螺儀就不吃觸控位置
     WP.tx = (e.clientX / (WP.W || 1) - 0.5) * 520; WP.ty = (e.clientY / (WP.H || 1) - 0.5) * 340;
   });
 }
-function warpBoost() { WP.enterAt = performance.now(); }
-function warpStop() { cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); WP.cards = []; WP.stars = []; WP.thumbs.clear(); }
+function warpBoost() {
+  WP.enterAt = performance.now();
+  // 額外的星點與照片分散在整段距離上，一開始加速就已經有很多東西從兩側擦過
+  for (const s of WP.stars) if (s.ex) s.z = 100 + Math.random() * WZ;
+  WP.xcards.forEach((c, i) => warpPlace(c, 450 + (WZ - 450) * (i + Math.random()) / WP.xcards.length, true));
+}
+function warpStop() { cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); window.removeEventListener("deviceorientation", gyroHandler); GY.on = GY.got = false; WP.cards = []; WP.xcards = []; WP.stars = []; WP.thumbs.clear(); }
+
+
+/* ---------- 手機陀螺儀：用傾斜手機取代電腦版的游標 ----------
+   電腦版：游標移動 → 鏡頭方向改變、標題粒子被推開。手機版：傾斜手機 → 同樣的效果。
+   做法：拿第一筆角度當「正中央」，之後的傾斜量（除以 GY_RANGE 度）就是游標位置；正中央會慢慢跟著手握的角度走，不需要校正。
+   iOS 13 以上要使用者按一下才能授權，所以會多一顆「開啟傾斜控制」的小按鈕；Android 不需要。 */
+function gyroHandler(e) {
+  if (e.beta == null || e.gamma == null) return; // 電腦瀏覽器偶爾會送一筆空值
+  let a = (screen.orientation && screen.orientation.angle != null) ? screen.orientation.angle : (window.orientation || 0);
+  a = ((a % 360) + 360) % 360;
+  let h, v; // h：往螢幕右邊傾為正；v：螢幕上緣往上抬為正
+  if (a === 90) { h = e.beta; v = -e.gamma; }
+  else if (a === 270) { h = -e.beta; v = e.gamma; }
+  else if (a === 180) { h = -e.gamma; v = -e.beta; }
+  else { h = e.gamma; v = e.beta; }
+  if (!GY.ref || GY.ang !== a) { GY.ref = { h, v }; GY.ang = a; }
+  GY.ref.h += (h - GY.ref.h) * 0.003; GY.ref.v += (v - GY.ref.v) * 0.003; // 正中央慢慢跟著手勢走
+  const cl = (x) => Math.max(-1, Math.min(1, x));
+  GY.nx = cl((h - GY.ref.h) / GY_RANGE) * GY_SIGN_X;
+  GY.ny = cl(-(v - GY.ref.v) / GY_RANGE) * GY_SIGN_Y; // 上緣往後仰 → 往上看
+  GY.got = true;
+}
+function gyroSetup() {
+  if (!window.DeviceOrientationEvent || !window.matchMedia("(pointer: coarse)").matches) return; // 只在觸控裝置啟用
+  const btn = $("gyroBtn");
+  const needAsk = typeof DeviceOrientationEvent.requestPermission === "function"; // iOS
+  window.addEventListener("deviceorientation", gyroHandler);
+  GY.on = true;
+  if (needAsk && btn) {
+    setTimeout(() => { if (!GY.got && introOpen) btn.hidden = false; }, 700); // 700ms 內沒資料 = 還沒授權，才顯示按鈕
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation(); // 按按鈕不要當成「進入網站」
+      DeviceOrientationEvent.requestPermission().then((r) => { if (r === "granted") GY.ref = null; btn.hidden = true; }).catch(() => { btn.hidden = true; });
+    });
+  }
+}
 
 /* ---------- 進站畫面標題：粒子文字（Canvas 2D） ----------
    做法：把標題／副標題畫在看不見的畫布上，每隔幾個像素取樣有顏色的點，當作每個小方點的「目標位置」。
@@ -641,18 +708,30 @@ function warpStop() { cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEve
    被推離原位的粒子會暫時改用強調色（金色）。
    取樣用 2～3 倍解析度（PT.S），小字（手機的副標題）的細筆畫才不會被漏掉。 */
 const PT = { canvas: null, ctx: null, parts: [], W: 0, H: 0, dpr: 1, S: 2, px: -9999, py: -9999, raf: 0, last: 0, t0: 0, moved: 0,
-             settled: false, burst: false, base: "#f3efe6", accent: "#d4af37" };
+             settled: false, burst: false, rk: 1, base: "#f3efe6", accent: "#d4af37" };
 
+const PT_MOBILE = window.matchMedia("(max-width: 639px)"); // 與 CSS 的手機版斷點一致
 function ptSampleEl(o, off, cr, el, boost, out) {
-  const r = document.createRange();
-  r.selectNodeContents(el);
-  const b = r.getBoundingClientRect();
-  if (!b.width) return;
+  // 1) 用 Range 逐字量出「瀏覽器實際排版」的位置。不再自己算字寬，所以字距、斷行、標點壓縮都不會跑掉
+  const chars = [], rg = document.createRange(), tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  while (tw.nextNode()) {
+    const n = tw.currentNode; let i = 0;
+    for (const ch of n.nodeValue) {
+      const len = ch.length;
+      if (ch.trim()) {
+        rg.setStart(n, i); rg.setEnd(n, i + len);
+        const b = rg.getBoundingClientRect();
+        if (b.width) chars.push({ ch, left: b.left - cr.left, top: b.top - cr.top, w: b.width, h: b.height });
+      }
+      i += len;
+    }
+  }
+  if (!chars.length) return;
   const S = PT.S;
   const cs = getComputedStyle(el);
   const fs = parseFloat(cs.fontSize);
-  const stepC = Math.min(3.4, Math.max(1.5, fs / 14)) + boost * 0.5; // 取樣間距（CSS px）：字越小越密
-  const stepD = Math.max(2, Math.round(stepC * S));                    // 換算成高解析度畫布的像素
+  const stepC = Math.min(3, Math.max(1.4, fs / 14)) + boost * 0.5; // 取樣間距（CSS px）：字越小越密
+  const stepD = Math.max(2, Math.round(stepC * S));                // 換算成高解析度畫布的像素
   const size = Math.max(1.3, stepD / S * 0.95);
   o.clearRect(0, 0, PT.W, PT.H);
   o.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
@@ -660,19 +739,29 @@ function ptSampleEl(o, off, cr, el, boost, out) {
   o.textBaseline = "alphabetic";
   const m = o.measureText("M");
   const asc = m.fontBoundingBoxAscent, desc = m.fontBoundingBoxDescent;
-  const left = b.left - cr.left, top = b.top - cr.top;
-  const baseline = asc != null ? top + (b.height - (asc + desc)) / 2 + asc : top + b.height * 0.8;
-  const ls = parseFloat(cs.letterSpacing) || 0;
-  let x = left;
-  for (const ch of [...el.textContent]) { o.fillText(ch, x, baseline); x += o.measureText(ch).width + ls; }
-  const x0 = Math.max(0, Math.floor(left) - 6), y0 = Math.max(0, Math.floor(top) - 6);
-  const w = Math.min(Math.round(PT.W) - x0, Math.ceil(b.width) + 14), h = Math.min(Math.round(PT.H) - y0, Math.ceil(b.height) + 14);
+  let minL = Infinity, minT = Infinity, maxR = -Infinity, maxB = -Infinity;
+  for (const c of chars) {
+    const baseline = asc != null ? c.top + (c.h - (asc + desc)) / 2 + asc : c.top + c.h * 0.8;
+    o.fillText(c.ch, c.left, baseline);
+    minL = Math.min(minL, c.left); minT = Math.min(minT, c.top); maxR = Math.max(maxR, c.left + c.w); maxB = Math.max(maxB, c.top + c.h);
+  }
+  const x0 = Math.max(0, Math.floor(minL) - 8), y0 = Math.max(0, Math.floor(minT) - 8);
+  const w = Math.min(Math.round(PT.W) - x0, Math.ceil(maxR - minL) + 20), h = Math.min(Math.round(PT.H) - y0, Math.ceil(maxB - minT) + 20);
   if (w <= 0 || h <= 0) return;
   const wd = Math.round(w * S), hd = Math.round(h * S);
   const d = o.getImageData(Math.round(x0 * S), Math.round(y0 * S), wd, hd).data;
+  // 2) 每個格子看「覆蓋了多少」而不是只看中心那一個像素，細筆畫（橫、撇、點）才不會被漏掉；
+  //    粒子放在格子內有字的像素的重心，輪廓會比固定網格更貼近字形
+  const need = Math.max(2, Math.floor(stepD * stepD * 0.22));
   for (let yy = 0; yy < hd; yy += stepD) {
+    const ye = Math.min(hd, yy + stepD);
     for (let xx = 0; xx < wd; xx += stepD) {
-      if (d[(yy * wd + xx) * 4 + 3] > 90) out.push({ x: x0 + (xx + stepD / 2) / S, y: y0 + (yy + stepD / 2) / S, s: size });
+      const xe = Math.min(wd, xx + stepD);
+      let cnt = 0, sx = 0, sy = 0;
+      for (let y = yy; y < ye; y++) {
+        for (let x = xx, idx = (y * wd + xx) * 4 + 3; x < xe; x++, idx += 4) if (d[idx] > 110) { cnt++; sx += x; sy += y; }
+      }
+      if (cnt >= need) out.push({ x: x0 + ((sx / cnt + 0.5) + (xx + (xe - xx) / 2)) / 2 / S, y: y0 + ((sy / cnt + 0.5) + (yy + (ye - yy) / 2)) / 2 / S, s: size });
     }
   }
 }
@@ -691,7 +780,9 @@ function ptBuild() {
   let targets, boost = 0;
   do { // 粒子太多（約 9000 以上）就把取樣間距加大，避免手機卡頓
     targets = [];
-    for (const sel of [".ln-zh>span", ".ln-en>span", ".sub-t", ".mast-en"]) {
+    const sels = [".ln-zh>span", ".ln-en>span"];
+    if (!PT_MOBILE.matches) sels.push(".sub-t", ".mast-en"); // 手機只做主標題粒子，副標題維持一般文字
+    for (const sel of sels) {
       const el = document.querySelector(sel);
       if (el) ptSampleEl(o, off, cr, el, boost, targets);
     }
@@ -716,7 +807,7 @@ function ptFrame(now) {
   PT.last = now;
   if (PT.settled) return; // 全部回到定位、游標也沒動：不用再運算（省電）
   const k = dt * 60, parts = PT.parts, ctx = PT.ctx;
-  const R = Math.max(80, Math.min(170, PT.W * 0.11)), R2 = R * R; // 游標影響範圍
+  const R = Math.max(80, Math.min(170, PT.W * 0.11)) * PT.rk, R2 = R * R; // 游標（或手機傾斜）影響範圍
   const K = 0.055, F = 6.5;                                       // 彈簧強度、排斥力
   const damp = Math.pow(PT.burst ? 0.985 : 0.84, k);              // 阻尼
   const t = (now - PT.t0) / 1000;
@@ -763,6 +854,7 @@ function startParticleText() {
   PT.canvas = canvas; PT.ctx = ctx;
   PT.accent = getComputedStyle(document.documentElement).getPropertyValue("--gold-b").trim() || "#d4af37"; // 強調色沿用網站金色
   intro.classList.add("pt-on"); // 原本的文字變透明，改由粒子顯示
+  intro.classList.toggle("pt-sub", !PT_MOBILE.matches); // 電腦版：副標題也用粒子；手機版：副標題維持一般文字
   const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
   const fonts = Promise.race([
     Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
@@ -777,20 +869,22 @@ function startParticleText() {
       PT.raf = requestAnimationFrame(ptFrame);
     } catch (err) { intro.classList.remove("pt-on"); return; }
     intro.addEventListener("pointermove", (e) => {
+      if (GY.got) return;
       const r = canvas.getBoundingClientRect();
       PT.px = e.clientX - r.left; PT.py = e.clientY - r.top; PT.moved = performance.now(); PT.settled = false;
     });
-    intro.addEventListener("pointerleave", () => { PT.px = PT.py = -9999; PT.moved = performance.now(); PT.settled = false; });
+    intro.addEventListener("pointerleave", () => { if (GY.got) return; PT.px = PT.py = -9999; PT.moved = performance.now(); PT.settled = false; });
     const later = (fn, ms) => { let id; return () => { clearTimeout(id); id = setTimeout(fn, ms); }; };
-    const rebuild = later(() => { if (introOpen && PT.raf) ptBuild(); }, 200);
+    const rebuild = later(() => { if (introOpen && PT.raf) { intro.classList.toggle("pt-sub", !PT_MOBILE.matches); ptBuild(); } }, 200);
     window.addEventListener("resize", rebuild);
     intro.addEventListener("scroll", rebuild, { passive: true });
   });
 }
 
 /* ---------- 進站畫面：點任何地方，加速前進進入時間軸 ----------
-   時間表（毫秒）：0 開始加速、標題粒子噴開 → 500 閃光漸亮 → 950 閃光蓋住畫面，此時才切換到時間軸並讓它淡入
-   → 1650 移除進站畫面。中間只動 opacity／transform，不用 blur、不做大範圍重排，才不會卡。 */
+   時間表（毫秒）：0 開始加速（星點拉成光線、多出一大批星點與照片從兩側飛過）、標題粒子噴開
+   → 1100 速度已經很快，此時切換到時間軸，進站畫面開始淡出（飛行仍繼續，所以是「穿過去」而不是閃一下）
+   → 1900 移除進站畫面。中間只動 opacity／transform，不用 blur、不做大範圍重排，才不會卡。 */
 function closeIntroNow() {
   introOpen = false;
   const i = $("intro");
@@ -817,9 +911,9 @@ function enterSite() {
   } else {
     warpBoost();
     ptBurst(PT.W / 2, PT.H / 2);
-    setTimeout(() => requestAnimationFrame(() => { reveal(); intro.classList.add("out"); }), 950);
-    setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1650);
-    setTimeout(() => document.body.classList.remove("entering"), 2000);
+    setTimeout(() => requestAnimationFrame(() => { reveal(); intro.classList.add("out"); }), 1100);
+    setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1950);
+    setTimeout(() => document.body.classList.remove("entering"), 2350);
   }
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
@@ -831,13 +925,13 @@ function setupIntro() {
   if (location.hash) { closeIntroNow(); return; } // 從時期連結（網址帶 #）進來，就直接看時間軸
   document.body.classList.add("intro-open");
   document.documentElement.classList.add("intro-open");
-  intro.addEventListener("click", (e) => { if (!e.target.closest("a")) enterSite(); }); // 點畫面任何地方都能進入
+  intro.addEventListener("click", (e) => { if (!e.target.closest("a, button")) enterSite(); }); // 點畫面任何地方都能進入
   intro.setAttribute("tabindex", "-1");
   intro.focus({ preventScroll: true }); // 把焦點放在進站畫面上（不顯示外框），按 Tab 可選到連結
   document.addEventListener("keydown", (e) => { // 按 Enter 也可以進入
-    if (introOpen && e.key === "Enter" && !e.target.closest("a")) { e.preventDefault(); enterSite(); }
+    if (introOpen && e.key === "Enter" && !e.target.closest("a, button")) { e.preventDefault(); enterSite(); }
   });
-  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) warpStart();
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { warpStart(); gyroSetup(); }
   startParticleText();
 }
 
