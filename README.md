@@ -115,3 +115,16 @@
 
 ## 時期收合
 點時間軸上的時期名稱（旁邊有小箭頭），可以把整段時期收起來，再點一次展開，網站會記住你的選擇。
+
+## 網站圖示與分享縮圖（圖片請自己做）
+需要的檔案與位置：
+  favicon.ico                          放在最外層，跟 index.html 同一個位置（16/32/48px 的 ico）
+  images/site/favicon-32.png           32 x 32
+  images/site/apple-touch-icon.png     180 x 180（iPhone 加入主畫面）
+  images/site/icon-192.png             192 x 192
+  images/site/icon-512.png             512 x 512
+  images/site/og-image.jpg             1200 x 630（分享縮圖）
+檔名必須完全一樣，這樣程式不用改。
+
+還要做一件事：打開 index.html，搜尋 your-site.example，把 4 個地方都換成你網站的實際網址（結尾要有 /）。
+分享縮圖一定要用完整網址，所以這一步不能省。

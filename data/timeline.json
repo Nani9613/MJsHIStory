@@ -20,8 +20,8 @@
     "taiwan": { "name_zh": "台灣", "color": "#b3261e", "color_dark": "#ef6a5e" }
   },
   "year_images": {
-    "1983": "images/years/1983.jpg",
-    "1984": "images/years/1984.jpg",
+    "1983": "images/years/1983.png",
+    "1984": "images/years/1984.png",
     "1993": "images/years/1993.png",
     "1996": "images/years/1996.png"
   },
@@ -258,9 +258,6 @@
       "date": "1984-02-28",
       "title": "26th Grammy Awards: wins a record eight awards",
       "title_zh": "第 26 屆葛萊美獎：單屆獲得 8 座獎項",
-      "youtube": "https://www.youtube.com/watch?v=_WUc386E2wE",
-      "summary" : "1984年（第26屆）葛萊美獎 Michael Jackson 得獎名單（共8項）：\n1. 年度最佳專輯（Album of the Year）：《Thriller》（與製作人 Quincy Jones 共同獲得）\n2. 年度最佳製作（Record of the Year）：〈Beat It〉（與製作人 Quincy Jones 共同獲得）\n3. 最佳流行男歌手（Best Pop Vocal Performance, Male）：《Thriller》\n4. 最佳搖滾男歌手（Best Rock Vocal Performance, Male）：〈Beat It〉\n5. 最佳節奏藍調男歌手（Best R&B Vocal Performance, Male）：〈Billie Jean〉\n6. 最佳節奏藍調歌曲（Best Rhythm & Blues Song）：〈Billie Jean〉（以詞曲創作者身分獲得）\n7. 年度非古典類最佳製作人（Producer of the Year, Non-Classical）：與 Quincy Jones 共同獲得\n8. 最佳兒童錄音專輯（Best Recording for Children）：《E.T. the Extra-Terrestrial》（與製作人 Quincy Jones 共同獲得）",
-      "image" : "images/19840228.jpg",
       "category": "award", "era": "thriller",
       "source": "Wikipedia", "source_url": "https://en.wikipedia.org/wiki/26th_Annual_Grammy_Awards"
     },

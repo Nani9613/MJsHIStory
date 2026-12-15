@@ -255,7 +255,7 @@ function buildYearGroup(y, cont) {
   if (src) {
     g.classList.add("has-photo");
     const f = el("figure", "yg-photo reveal");
-    f.append(buildShot(src, `${y} 年代表照片`, "yg-shot"), el("figcaption", "yg-cap", `${y} 年代表照片`));
+    f.append(buildShot(src, `${y} 年代表照片`, "yg-shot"), el("figcaption", "yg-cap", String(y)));
     g.append(f);
   }
   return g;
@@ -376,13 +376,13 @@ function startReveal() {
     items.forEach((i) => i.classList.add("in"));
     return;
   }
+  // 往下滑、往上滑都會有進場動畫：進入畫面時淡入，完全離開畫面後重置，下次再進來又會播放一次
   io = new IntersectionObserver((entries) => {
     for (const e of entries) {
-      if (!e.isIntersecting) continue;
-      e.target.classList.add("in");
-      io.unobserve(e.target);
+      if (e.intersectionRatio >= 0.08) e.target.classList.add("in");
+      else if (e.intersectionRatio === 0) e.target.classList.remove("in");
     }
-  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.08 });
+  }, { rootMargin: "0px 0px -6% 0px", threshold: [0, 0.08] });
   items.forEach((i) => io.observe(i));
 }
 
