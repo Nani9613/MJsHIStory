@@ -29,7 +29,18 @@ a{color:var(--gold)}
 .intro{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;padding:clamp(18px,3.5vw,44px);background:#0c0c0c center/cover no-repeat;color:#f3efe6;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
 .intro::-webkit-scrollbar{display:none}
 .intro[hidden]{display:none}
-.intro.leaving{transform:translateY(-100%);transition:transform .9s cubic-bezier(.7,0,.2,1)}
+.intro{cursor:pointer;-webkit-user-select:none;user-select:none}
+.intro.leaving{animation:warpOut 1.1s cubic-bezier(.5,0,.85,.35) both}
+@keyframes warpOut{0%{transform:scale(1);opacity:1;filter:blur(0)}55%{opacity:1}100%{transform:scale(7);opacity:0;filter:blur(10px)}}
+body.entering .layout,body.entering footer{animation:arrive 1.25s cubic-bezier(.16,.8,.3,1) both}
+@keyframes arrive{from{opacity:0;transform:scale(.88);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+/* 粒子文字：標題與副標題改由 Canvas 畫出，原本的文字保留在版面中（透明），用來定位與給螢幕閱讀器 */
+.pt-canvas{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.intro-inner{position:relative;z-index:1}
+.pt-on .ln>span{animation:none;color:transparent}
+.pt-on .sub-t{color:transparent}
+.pt-on .sub{animation-name:fadeIn}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
 html.intro-open,body.intro-open{overflow:hidden}
 html.intro-open{scrollbar-gutter:auto}
 .intro-inner{flex:1;display:flex;flex-direction:column;width:100%;max-width:1180px;margin:0 auto}
@@ -50,6 +61,8 @@ html.intro-open{scrollbar-gutter:auto}
 .credit{margin:0;font-size:.85rem;letter-spacing:.06em;color:rgba(243,239,230,.8)}
 .credit b{color:#fff;font-weight:500}
 .intro .links{justify-content:flex-start;margin-top:12px}
+.intro-go{display:flex;flex-direction:column;align-items:flex-end}
+.intro-hint{margin:10px 0 0;font-size:.72rem;letter-spacing:.1em;color:rgba(243,239,230,.55)}
 .enter{display:inline-flex;align-items:center;gap:16px;background:var(--gold-b);color:#0c0c0c;border:0;border-radius:2px;padding:15px 30px;font:inherit;font-size:1rem;font-weight:700;letter-spacing:.24em;cursor:pointer}
 .enter i{font-style:normal;transition:transform .25s ease}
 .enter:hover{background:#f3efe6}
@@ -74,6 +87,8 @@ html.intro-open{scrollbar-gutter:auto}
   .sub::before{width:24px}
   .mast-en{margin-left:0}
   .intro-bottom{flex-direction:column;align-items:stretch}
+  .intro-go{align-items:stretch}
+  .intro-hint{text-align:center}
   .enter{justify-content:space-between;width:100%}
 }
 
@@ -266,4 +281,4 @@ footer p{margin:2px 0}
   .date{font-size:.78rem}
   .theme-toggle{right:10px;bottom:10px;padding:6px 12px;font-size:.75rem}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{transition:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
