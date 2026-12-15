@@ -59,7 +59,7 @@ function applySite() {
   if (s.banner_image) {
     const m = $("intro");
     m.style.backgroundImage =
-      `linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)), url(${JSON.stringify(s.banner_image)})`;
+      `linear-gradient(rgba(8,8,8,.74),rgba(8,8,8,.74)), url(${JSON.stringify(s.banner_image)})`;
     m.style.backgroundPosition = s.banner_position || "center";
   }
   if (s.updated) {
@@ -67,27 +67,6 @@ function applySite() {
     if (s.update_note) text += "（" + s.update_note + "）";
     $("updated").textContent = text;
   }
-}
-
-/* ---------- 頁首標題：拆成一個一個字，才能逐字浮現與打光 ---------- */
-function splitTitle() {
-  const h = document.querySelector(".intro h1");
-  if (!h) return;
-  let i = 0;
-  const wrap = (txt) => {
-    const frag = document.createDocumentFragment();
-    for (const ch of [...txt]) {
-      const s = el("span", "ch", ch);
-      s.style.setProperty("--i", i++);
-      s.setAttribute("aria-hidden", "true");
-      frag.append(s);
-    }
-    return frag;
-  };
-  [...h.childNodes].forEach((n) => {
-    if (n.nodeType === 3) n.replaceWith(wrap(n.textContent));
-    else if (n.nodeType === 1) { const t = n.textContent; n.textContent = ""; n.append(wrap(t)); }
-  });
 }
 
 /* ---------- 深色模式 ---------- */
@@ -505,11 +484,14 @@ function closeIntroNow() {
   const i = $("intro");
   if (i) i.hidden = true;
   document.body.classList.remove("intro-open");
+  document.documentElement.classList.remove("intro-open");
 }
 function enterSite() {
+  if (!introOpen) return;
   const intro = $("intro");
   introOpen = false;
   document.body.classList.remove("intro-open");
+  document.documentElement.classList.remove("intro-open");
   intro.classList.add("leaving");
   startReveal();     // 進站畫面淡出的同時，時間軸開始進場
   updateCurrent();
@@ -519,11 +501,17 @@ function enterSite() {
   m.focus({ preventScroll: true });
 }
 function setupIntro() {
-  if (!$("intro")) { introOpen = false; return; }
+  const intro = $("intro");
+  if (!intro) { introOpen = false; return; }
   if (location.hash) { closeIntroNow(); return; } // 從時期連結（網址帶 #）進來，就直接看時間軸
   document.body.classList.add("intro-open");
+  document.documentElement.classList.add("intro-open");
   $("enterBtn").addEventListener("click", enterSite);
-  $("enterBtn").focus({ preventScroll: true });
+  intro.setAttribute("tabindex", "-1");
+  intro.focus({ preventScroll: true }); // 把焦點放在進站畫面上（不顯示外框），按 Tab 可選到連結與按鈕
+  document.addEventListener("keydown", (e) => { // 按 Enter 也可以進入
+    if (introOpen && e.key === "Enter" && !e.target.closest("a")) { e.preventDefault(); enterSite(); }
+  });
 }
 
 async function init() {
@@ -549,5 +537,4 @@ async function init() {
   render();
   setBarHeight();
 }
-splitTitle();
 init();
