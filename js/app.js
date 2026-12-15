@@ -478,6 +478,152 @@ function setupYearPhotos() {
   if (Object.keys(DATA.year_images || {}).length) document.querySelector(".layout").classList.add("has-yp");
 }
 
+/* ---------- 進站畫面標題：粒子文字（Canvas 2D） ----------
+   做法：把標題／副標題畫在看不見的畫布上，每隔幾個像素取樣有顏色的點，當作每個小方點的「目標位置」。
+   每個粒子受三種力：彈簧力（拉回目標）、游標排斥力（靠近就被推開）、阻尼（慢慢停下）。
+   被推離原位的粒子會暫時改用強調色（金色）。 */
+const PT = { canvas: null, ctx: null, parts: [], W: 0, H: 0, dpr: 1, px: -9999, py: -9999, raf: 0, last: 0, t0: 0, moved: 0,
+             settled: false, burst: false, base: "#f3efe6", accent: "#d4af37" };
+
+function ptSampleEl(o, off, cr, el, group, boost, out) {
+  const r = document.createRange();
+  r.selectNodeContents(el);
+  const b = r.getBoundingClientRect();
+  if (!b.width) return;
+  const cs = getComputedStyle(el);
+  const fs = parseFloat(cs.fontSize);
+  const step = (group === 1 ? Math.max(2, Math.round(fs / 11)) : Math.max(2, Math.min(6, Math.round(fs / 30)))) + boost;
+  const size = step * 0.8;
+  o.clearRect(0, 0, off.width, off.height);
+  o.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  o.fillStyle = "#000";
+  o.textBaseline = "alphabetic";
+  const m = o.measureText("M");
+  const asc = m.fontBoundingBoxAscent, desc = m.fontBoundingBoxDescent;
+  const left = b.left - cr.left, top = b.top - cr.top;
+  const baseline = asc != null ? top + (b.height - (asc + desc)) / 2 + asc : top + b.height * 0.8;
+  const ls = parseFloat(cs.letterSpacing) || 0;
+  let x = left;
+  for (const ch of [...el.textContent]) { o.fillText(ch, x, baseline); x += o.measureText(ch).width + ls; }
+  const x0 = Math.max(0, Math.floor(left) - 6), y0 = Math.max(0, Math.floor(top) - 6);
+  const w = Math.min(off.width - x0, Math.ceil(b.width) + 14), h = Math.min(off.height - y0, Math.ceil(b.height) + 14);
+  if (w <= 0 || h <= 0) return;
+  const d = o.getImageData(x0, y0, w, h).data;
+  for (let yy = 0; yy < h; yy += step) {
+    for (let xx = 0; xx < w; xx += step) {
+      if (d[(yy * w + xx) * 4 + 3] > 128) out.push({ x: x0 + xx + step / 2, y: y0 + yy + step / 2, s: size });
+    }
+  }
+}
+
+function ptBuild() {
+  const c = PT.canvas, cr = c.getBoundingClientRect();
+  PT.W = cr.width; PT.H = cr.height;
+  PT.dpr = Math.min(window.devicePixelRatio || 1, 2);
+  c.width = Math.round(PT.W * PT.dpr); c.height = Math.round(PT.H * PT.dpr);
+  PT.ctx.setTransform(PT.dpr, 0, 0, PT.dpr, 0, 0);
+  const off = document.createElement("canvas");
+  off.width = Math.round(PT.W); off.height = Math.round(PT.H);
+  const o = off.getContext("2d", { willReadFrequently: true });
+  let targets, boost = 0;
+  do { // 粒子太多（約 6500 以上）就把取樣間距加大，避免手機卡頓
+    targets = [];
+    for (const [sel, group] of [[".ln-zh>span", 0], [".ln-en>span", 0], [".sub-t", 1]]) {
+      const el = document.querySelector(sel);
+      if (el) ptSampleEl(o, off, cr, el, group, boost, targets);
+    }
+    boost++;
+  } while (targets.length > 6500 && boost < 4);
+  const parts = PT.parts;
+  targets.forEach((t, i) => {
+    let p = parts[i];
+    if (!p) { // 新粒子：從畫面各處的隨機位置出發，每顆延遲一點點，才會陸續飛來
+      p = { x: Math.random() * PT.W, y: Math.random() * PT.H, vx: 0, vy: 0, heat: 0, sc: 0, delay: Math.random() * 0.9 };
+      parts.push(p);
+    }
+    p.tx = t.x; p.ty = t.y; p.s = t.s;
+  });
+  parts.length = targets.length;
+  PT.settled = false;
+}
+
+function ptFrame(now) {
+  PT.raf = requestAnimationFrame(ptFrame);
+  const dt = Math.min(0.05, (now - PT.last) / 1000 || 0.016);
+  PT.last = now;
+  if (PT.settled) return; // 全部回到定位、游標也沒動：不用再運算（省電）
+  const k = dt * 60, parts = PT.parts, ctx = PT.ctx;
+  const R = Math.max(80, Math.min(170, PT.W * 0.11)), R2 = R * R; // 游標影響範圍
+  const K = 0.055, F = 6.5;                                       // 彈簧強度、排斥力
+  const damp = Math.pow(PT.burst ? 0.985 : 0.84, k);              // 阻尼
+  const t = (now - PT.t0) / 1000;
+  let energy = 0;
+  for (const p of parts) {
+    if (t < p.delay) { p.sc = 0; continue; }
+    p.sc = Math.min(1, (t - p.delay) / 0.35);
+    let ax = 0, ay = 0;
+    if (!PT.burst) {
+      ax = (p.tx - p.x) * K; ay = (p.ty - p.y) * K;
+      const mx = p.x - PT.px, my = p.y - PT.py, d2 = mx * mx + my * my;
+      if (d2 < R2) { const d = Math.sqrt(d2) || 1, f = (1 - d / R) * F; ax += mx / d * f; ay += my / d * f; }
+    }
+    p.vx = (p.vx + ax * k) * damp; p.vy = (p.vy + ay * k) * damp;
+    p.x += p.vx * k; p.y += p.vy * k;
+    const disp = Math.abs(p.x - p.tx) + Math.abs(p.y - p.ty);
+    p.heat += ((disp > 6 ? 1 : 0) - p.heat) * Math.min(1, 0.18 * k); // 離開原位 → 強調色，回來 → 恢復
+    energy += disp + Math.abs(p.vx) + Math.abs(p.vy);
+  }
+  ctx.clearRect(0, 0, PT.W, PT.H);
+  ctx.fillStyle = PT.base;
+  for (const p of parts) if (p.sc > 0 && p.heat <= 0.4) { const s = p.s * p.sc; ctx.fillRect(p.x - s / 2, p.y - s / 2, s, s); }
+  ctx.fillStyle = PT.accent;
+  for (const p of parts) if (p.sc > 0 && p.heat > 0.4) { const s = p.s * p.sc; ctx.fillRect(p.x - s / 2, p.y - s / 2, s, s); }
+  if (!PT.burst && t > 3 && now - PT.moved > 800 && energy < parts.length * 0.05) {
+    for (const p of parts) { p.x = p.tx; p.y = p.ty; p.vx = p.vy = 0; p.heat = 0; }
+    PT.settled = true;
+  }
+}
+
+function ptBurst(cx, cy) { // 進入時：粒子往外炸開，配合整個畫面放大的「穿越」
+  if (!PT.parts.length) return;
+  PT.burst = true; PT.settled = false;
+  for (const p of PT.parts) { p.vx += (p.x - cx) * 0.02 + (Math.random() - 0.5) * 2; p.vy += (p.y - cy) * 0.02 + (Math.random() - 0.5) * 2; }
+}
+function ptStop() { cancelAnimationFrame(PT.raf); PT.raf = 0; PT.parts = []; }
+
+function startParticleText() {
+  const intro = $("intro"), canvas = $("ptCanvas");
+  if (!intro || !canvas || !canvas.getContext) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; // 使用者要求減少動態效果：直接顯示一般文字
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  PT.canvas = canvas; PT.ctx = ctx;
+  PT.accent = getComputedStyle(document.documentElement).getPropertyValue("--gold-b").trim() || "#d4af37"; // 強調色沿用網站金色
+  intro.classList.add("pt-on"); // 原本的文字變透明，改由粒子顯示
+  const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
+  const fonts = Promise.race([
+    Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"), lf("500 20px 'Noto Sans TC'", "台灣粉絲")]),
+    new Promise((r) => setTimeout(r, 2200)),
+  ]);
+  fonts.then(() => {
+    if (!introOpen) return;
+    try {
+      ptBuild();
+      PT.t0 = performance.now(); PT.last = PT.t0; PT.moved = PT.t0;
+      PT.raf = requestAnimationFrame(ptFrame);
+    } catch (err) { intro.classList.remove("pt-on"); return; }
+    intro.addEventListener("pointermove", (e) => {
+      const r = canvas.getBoundingClientRect();
+      PT.px = e.clientX - r.left; PT.py = e.clientY - r.top; PT.moved = performance.now(); PT.settled = false;
+    });
+    intro.addEventListener("pointerleave", () => { PT.px = PT.py = -9999; PT.moved = performance.now(); PT.settled = false; });
+    const later = (fn, ms) => { let id; return () => { clearTimeout(id); id = setTimeout(fn, ms); }; };
+    const rebuild = later(() => { if (introOpen && PT.raf) ptBuild(); }, 200);
+    window.addEventListener("resize", rebuild);
+    intro.addEventListener("scroll", rebuild, { passive: true });
+  });
+}
+
 /* ---------- 進站畫面：按「進入時間軸」才會看到時間線 ---------- */
 function closeIntroNow() {
   introOpen = false;
@@ -492,10 +638,19 @@ function enterSite() {
   introOpen = false;
   document.body.classList.remove("intro-open");
   document.documentElement.classList.remove("intro-open");
+  // 「穿越」：以標題中心為原點，整個進站畫面（含粒子）往前放大衝過鏡頭，時間軸從遠處由小變大、由模糊變清楚
+  const en = document.querySelector(".ln-en>span");
+  if (en) {
+    const r = en.getBoundingClientRect();
+    intro.style.transformOrigin = `${r.left + Math.min(r.width, 520) / 2}px ${r.top + r.height / 2}px`;
+    ptBurst(r.left + Math.min(r.width, 520) / 2, r.top + r.height / 2);
+  }
   intro.classList.add("leaving");
-  startReveal();     // 進站畫面淡出的同時，時間軸開始進場
+  document.body.classList.add("entering");
+  startReveal();
   updateCurrent();
-  setTimeout(() => { intro.hidden = true; }, 950);
+  setTimeout(() => { intro.hidden = true; ptStop(); }, 1100);
+  setTimeout(() => document.body.classList.remove("entering"), 1350);
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
   m.focus({ preventScroll: true });
@@ -507,11 +662,13 @@ function setupIntro() {
   document.body.classList.add("intro-open");
   document.documentElement.classList.add("intro-open");
   $("enterBtn").addEventListener("click", enterSite);
+  intro.addEventListener("click", (e) => { if (!e.target.closest("a")) enterSite(); }); // 點畫面任何地方都能進入
   intro.setAttribute("tabindex", "-1");
   intro.focus({ preventScroll: true }); // 把焦點放在進站畫面上（不顯示外框），按 Tab 可選到連結與按鈕
   document.addEventListener("keydown", (e) => { // 按 Enter 也可以進入
     if (introOpen && e.key === "Enter" && !e.target.closest("a")) { e.preventDefault(); enterSite(); }
   });
+  startParticleText();
 }
 
 async function init() {
