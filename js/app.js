@@ -70,12 +70,40 @@ function applySite() {
 }
 
 /* ---------- 深色模式 ---------- */
-function applyTheme(theme) {
+function setTheme(theme) {
   document.documentElement.dataset.theme = theme;
   const b = $("themeToggle");
-  b.textContent = theme === "dark" ? "☀ 淺色模式" : "☾ 深色模式";
+  b.textContent = "";
+  b.append(el("span", "ti", theme === "dark" ? "☀" : "☾"), document.createTextNode(theme === "dark" ? " 淺色模式" : " 深色模式"));
   b.setAttribute("aria-pressed", String(theme === "dark"));
   try { localStorage.setItem("mj-theme", theme); } catch (e) {}
+}
+function applyTheme(theme) { setTheme(theme); } // 載入時直接套用，不播動畫
+
+/* 日夜轉換動畫：從切換按鈕的位置，像日出／日落一樣，新的主題以圓形向外擴散蓋過整個畫面。
+   使用瀏覽器的 View Transitions；不支援的瀏覽器改成短暫的顏色漸變。使用者設定「減少動態效果」時不播動畫。 */
+function toggleTheme() {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  const b = $("themeToggle");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const swap = () => { b.classList.remove("swap"); void b.offsetWidth; setTheme(next); b.classList.add("swap"); };
+  if (reduce) { setTheme(next); return; }
+  if (!document.startViewTransition) {
+    const root = document.documentElement;
+    root.classList.add("theme-anim");
+    swap();
+    setTimeout(() => root.classList.remove("theme-anim"), 800);
+    return;
+  }
+  const r = b.getBoundingClientRect();
+  const x = r.left + r.width / 2, y = r.top + r.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  const vt = document.startViewTransition(swap);
+  vt.ready.then(() => {
+    document.documentElement.animate(
+      { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+      { duration: 900, easing: "cubic-bezier(.45,0,.2,1)", pseudoElement: "::view-transition-new(root)" });
+  }).catch(() => {});
 }
 
 /* ---------- 圖片、放大檢視、YouTube ---------- */
@@ -1127,8 +1155,7 @@ async function init() {
   const pending = fetch("data/timeline.json"); // 先開始讀資料，不要等進站畫面準備好
   setupIntro();
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
-  $("themeToggle").onclick = () =>
-    applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  $("themeToggle").onclick = toggleTheme;
   $("lightbox").addEventListener("click", closeLightbox);
   try {
     const res = await pending;
