@@ -436,9 +436,9 @@ function setBarHeight() {
 
 /* ---------- 時間軸捲軸：拖曳左邊時間軸上的金色滑塊，整條時間軸跟著移動，並顯示目前的年份 ----------
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
-   拖曳滑塊、或在軸線上按住往上下拖，都可以快速移動；拖曳時會在旁邊顯示年份與時期。
+   只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸右邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
-const SC = { box: null, thumb: null, yEl: null, eEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0 };
+const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0 };
 
 function scrubGeom() {
   const ul = document.querySelector("#timeline .events");
@@ -453,17 +453,13 @@ function scrubGeom() {
 
 function scrubLabel() { // 以畫面上方 40% 處為基準，找出目前的年份與時期（與上方時期選單判斷方式一致）
   const ref = window.innerHeight * 0.4;
-  let year = null, first = null, era = null;
+  let year = null, first = null;
   for (const m of document.querySelectorAll("#timeline .year-mark")) {
     if (m.closest(".era-group.collapsed")) continue;
     if (first === null) first = m.dataset.year;
     if (m.getBoundingClientRect().top < ref) year = m.dataset.year; else break;
   }
-  for (const m of document.querySelectorAll("#timeline .era-mark")) {
-    if (m.getBoundingClientRect().top < ref) era = m.id; else break;
-  }
   SC.yEl.textContent = year || first || "";
-  SC.eEl.textContent = era && eraName[era] ? eraName[era] : "";
 }
 
 function scrubUpdate() {
@@ -501,8 +497,8 @@ function setupScrubber() {
   box.setAttribute("aria-hidden", "true");
   const thumb = el("div", "scrub-thumb");
   const tip = el("div", "scrub-tip");
-  SC.yEl = el("span", "scrub-year"); SC.eEl = el("span", "scrub-era");
-  tip.append(SC.yEl, SC.eEl);
+  SC.yEl = el("span", "scrub-year");
+  tip.append(SC.yEl);
   thumb.append(el("span", "scrub-bar"), tip);
   box.append(thumb);
   document.body.append(box);
@@ -515,19 +511,17 @@ function setupScrubber() {
     document.body.classList.add("scrubbing");
     scrubPoke();
   };
-  box.addEventListener("pointerdown", (e) => {
+  thumb.addEventListener("pointerdown", (e) => { // 只有按住滑塊才會開始拖曳
     if (e.button > 0) return;
     const tr = thumb.getBoundingClientRect();
-    const onThumb = e.clientY >= tr.top && e.clientY <= tr.bottom;
-    SC.grab = onThumb ? e.clientY - (tr.top + tr.height / 2) : 0; // 抓在滑塊上就維持相對位置；抓在軸線上，滑塊會跳到手指下
-    SC.pend = { y: e.clientY, id: e.pointerId };
-    try { box.setPointerCapture(e.pointerId); } catch (err) {}
-    if (onThumb) begin();
+    SC.grab = e.clientY - (tr.top + tr.height / 2); // 維持手指與滑塊的相對位置，按下去滑塊不會跳動
+    SC.pend = { id: e.pointerId };
+    try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
+    begin();
     e.preventDefault();
   });
-  box.addEventListener("pointermove", (e) => {
-    if (!SC.pend || e.pointerId !== SC.pend.id) return;
-    if (!SC.drag) { if (Math.abs(e.clientY - SC.pend.y) < 5) return; begin(); } // 在軸線上要先拖一小段才算，避免誤觸
+  thumb.addEventListener("pointermove", (e) => {
+    if (!SC.drag || !SC.pend || e.pointerId !== SC.pend.id) return;
     scrubMove(e.clientY);
   });
   const end = (e) => {
@@ -542,9 +536,9 @@ function setupScrubber() {
       updateCurrent();
     }
   };
-  box.addEventListener("pointerup", end);
-  box.addEventListener("pointercancel", end);
-  box.addEventListener("lostpointercapture", end);
+  thumb.addEventListener("pointerup", end);
+  thumb.addEventListener("pointercancel", end);
+  thumb.addEventListener("lostpointercapture", end);
 
   SC.lastY = window.scrollY;
   window.addEventListener("scroll", () => {
