@@ -108,13 +108,14 @@ html.intro-open{scrollbar-gutter:auto}
 .scrub.drag .scrub-thumb{cursor:grabbing}
 .scrub.drag .scrub-bar{box-shadow:0 0 0 4px rgba(212,175,55,.25)}
 /* 年份：只有字，沒有底色；用同底色的柔和外光暈讓字壓在內容上也看得清楚 */
-.scrub-tip{position:absolute;left:calc(100% + 8px);top:50%;transform:translate(-6px,-50%);opacity:0;pointer-events:none;white-space:nowrap;transition:opacity .2s,transform .2s}
+.scrub-tip{position:absolute;right:calc(100% + 8px);top:50%;transform:translate(6px,-50%);opacity:0;pointer-events:none;white-space:nowrap;transition:opacity .2s,transform .2s}
 .scrub.active .scrub-tip{opacity:1;transform:translate(0,-50%)}
 .scrub-year{display:block;font:600 2.4rem/1 var(--num);letter-spacing:.02em;color:var(--gold-b);text-shadow:0 0 4px var(--bg),0 0 8px var(--bg),0 0 14px var(--bg),0 0 22px var(--bg)}
 html.scrubbing{scroll-behavior:auto}
 body.scrubbing{-webkit-user-select:none;user-select:none;cursor:grabbing}
 @media(pointer:coarse){.scrub{width:32px}.scrub-thumb{height:72px}}
 @media(max-width:899px){.scrub{--scrub-top:var(--bar-h,46px)}}
+@media(max-width:639px){.scrub-year{font-size:1.7rem}}
 
 /* 版面：左側選單 + 時間軸（+ 右側年度照片） */
 .layout{max-width:1080px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
