@@ -1,6 +1,6 @@
 :root{
   --bg:#fff;--paper:#f6f3ea;--ink:#141414;--line:#e4dfd0;
-  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;--bar-bg:rgba(255,255,255,.97);--glass:rgba(255,255,255,.5);--glass-line:rgba(255,255,255,.55);--glass-sep:rgba(20,20,20,.1);
+  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;--bar-bg:rgba(255,255,255,.97);--glass:rgba(255,255,255,.3);--glass-line:rgba(255,255,255,.55);--glass-sep:rgba(20,20,20,.1);
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   --disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --num:"Oswald","Bebas Neue","Arial Narrow",sans-serif;   /* 年份用的字體 */
@@ -10,7 +10,7 @@
 /* 深色模式（網站右下角按鈕切換） */
 html[data-theme=dark]{
   --bg:#121212;--paper:#1d1c1a;--ink:#f0ece1;--line:#36332b;
-  --gold:#d4af37;--gold-b:#d4af37;--mute:#a8a291;--bar-bg:rgba(18,18,18,.97);--glass:rgba(34,34,34,.46);--glass-line:rgba(255,255,255,.16);--glass-sep:rgba(255,255,255,.12);
+  --gold:#d4af37;--gold-b:#d4af37;--mute:#a8a291;--bar-bg:rgba(18,18,18,.97);--glass:rgba(34,34,34,.28);--glass-line:rgba(255,255,255,.16);--glass-sep:rgba(255,255,255,.12);
   color-scheme:dark;
 }
 /* 分類／標籤顏色：深色模式可用 color_dark 另外指定 */
@@ -280,7 +280,7 @@ footer p{margin:2px 0}
   .eras-pick .car{flex:none;color:var(--mute);transition:transform .2s}
   body.era-open .eras-pick{border-color:var(--gold-b);color:var(--gold)}
   body.era-open .eras-pick .car{transform:rotate(180deg)}
-  .era-list{display:flex;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;flex-direction:column;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:2px 14px 10px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto;white-space:normal}
+  .era-list{display:flex;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;flex-direction:column;background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.6);backdrop-filter:blur(8px) saturate(1.6);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:2px 14px 10px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto;white-space:normal}
   body.era-open .era-list{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 -30px -40px -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
   /* 展開時，項目依序淡入、由上往下滑入 */
   .era-list a{opacity:0;transform:translateY(-6px);transition:opacity .2s ease,transform .2s ease}
@@ -293,7 +293,7 @@ footer p{margin:2px 0}
   .eras a small{display:inline}
   .eras a:hover,.eras a.cur{color:var(--gold);background:rgba(212,175,55,.08)}
   .eras-filter{display:inline-block;flex:none;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:2px 12px;font:inherit;font-size:.82rem;cursor:pointer}
-  .panel{display:block;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:12px 14px 14px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto}
+  .panel{display:block;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.6);backdrop-filter:blur(8px) saturate(1.6);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:12px 14px 14px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto}
   body.panel-open .panel{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 -30px -40px -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
   /* 搜尋／篩選：各區塊依序淡入、由上往下滑入 */
   .panel>.group,.panel>.panel-close{opacity:0;transform:translateY(-6px);transition:opacity .2s ease,transform .2s ease}
