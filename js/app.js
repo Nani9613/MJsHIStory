@@ -1068,7 +1068,7 @@ function startParticleText() {
   const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
   const fonts = Promise.race([
     Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
-                 lf("500 20px 'Noto Sans TC'", "台灣粉絲整理的繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "A Taiwanese fan-made Traditional Chinese edition")]),
+                 lf("500 20px 'Noto Sans TC'", "台灣粉絲自製繁中MJ生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Fan-made Traditional Chinese MJ career timeline")]),
     new Promise((r) => setTimeout(r, 2200)),
   ]);
   fonts.then(() => {
