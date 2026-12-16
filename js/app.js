@@ -8,6 +8,7 @@ let query = "";
 let ticking = false;
 let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
+let eraTrigger = null, eraMenuItems = {}, eraTriggerId = undefined; // 手機版「時期」下拉選單
 const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
@@ -315,6 +316,7 @@ function render() {
       .filter((e) => e.era === era.id && matches(e))
       .sort((a, b) => dateKey(a.date) - dateKey(b.date));
     navLinks[era.id].classList.toggle("off", !list.length);
+    if (eraMenuItems[era.id]) eraMenuItems[era.id].classList.toggle("off", !list.length);
     if (!list.length) continue;
     shown += list.length;
     const group = el("li", "era-group"); // 同一時期的事件放在一組，才能整段收合
@@ -374,6 +376,8 @@ function updateCurrent() {
     else break;
   }
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
+  for (const [id, b] of Object.entries(eraMenuItems)) b.classList.toggle("cur", id === curEra);
+  setEraTrigger(curEra);
 }
 window.addEventListener("scroll", () => {
   if (ticking) return;
@@ -406,14 +410,42 @@ function setupGroups() {
 function togglePanel(open) {
   const on = open === undefined ? !document.body.classList.contains("panel-open") : open;
   if (on) { // 先把時期按鈕列捲到最上方，面板才會剛好出現在它下面
+    document.body.classList.remove("era-open");
     const top = $("eraNav").getBoundingClientRect().top;
     if (top > 1) window.scrollTo({ top: top + window.scrollY, behavior: "auto" });
   }
   document.body.classList.toggle("panel-open", on);
 }
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") { closeLightbox(); togglePanel(false); }
+  if (e.key === "Escape") { closeLightbox(); togglePanel(false); toggleEraMenu(false); }
 });
+
+// 手機：時期下拉選單
+function toggleEraMenu(open) {
+  const on = open === undefined ? !document.body.classList.contains("era-open") : open;
+  if (on) {
+    document.body.classList.remove("panel-open");
+    const top = $("eraNav").getBoundingClientRect().top;
+    if (top > 1) window.scrollTo({ top: top + window.scrollY, behavior: "auto" });
+  }
+  document.body.classList.toggle("era-open", on);
+}
+function jumpToEra(id) {
+  if (collapsedEras.has(id)) setEraCollapsed(id, false);
+  const m = document.getElementById(id);
+  if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+// 下拉按鈕上顯示「目前捲到的時期」
+function setEraTrigger(id) {
+  if (!eraTrigger || id === eraTriggerId) return;
+  eraTriggerId = id;
+  const era = DATA.eras.find((e) => e.id === id);
+  const ico = eraTrigger.querySelector(".era-ico");
+  ico.replaceChildren();
+  const ic = era && iconEl(era.icon);
+  if (ic) ico.append(ic);
+  eraTrigger.querySelector(".era-cur").textContent = era ? (era.name_zh || era.name) : "選擇時期";
+}
 
 function setBarHeight() {
   document.documentElement.style.setProperty("--bar-h", $("eraNav").offsetHeight + "px");
@@ -456,6 +488,28 @@ function buildControls() {
     nav.append(a);
     navLinks[era.id] = a;
   }
+  // 手機版：時期下拉選單（電腦版仍然是左邊的時期清單）
+  eraTrigger = el("button", "era-trigger");
+  eraTrigger.type = "button";
+  eraTrigger.setAttribute("aria-haspopup", "true");
+  eraTrigger.append(el("span", "era-ico"), el("span", "era-cur", "選擇時期"), el("span", "era-caret", "▾"));
+  eraTrigger.onclick = () => toggleEraMenu();
+  nav.append(eraTrigger);
+  const menu = el("div", "era-menu");
+  for (const era of DATA.eras) {
+    const b = el("button");
+    b.type = "button";
+    const ic = iconEl(era.icon);
+    if (ic) b.append(ic);
+    b.append(el("span", "t", era.name_zh || era.name), el("span", "y", era.years));
+    b.onclick = () => { toggleEraMenu(false); jumpToEra(era.id); };
+    menu.append(b);
+    eraMenuItems[era.id] = b;
+  }
+  document.body.append(menu);
+  document.addEventListener("click", (e) => { // 點選單以外的地方就收起來
+    if (document.body.classList.contains("era-open") && !e.target.closest(".era-menu, .era-trigger")) toggleEraMenu(false);
+  });
   buildChips("catChips", DATA.categories, activeCats);
   if (DATA.tags && Object.keys(DATA.tags).length) buildChips("tagChips", DATA.tags, activeTags);
   else $("tagGroup").hidden = true;
