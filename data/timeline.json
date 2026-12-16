@@ -20,10 +20,10 @@
     "taiwan": { "name_zh": "台灣", "color": "#b3261e", "color_dark": "#ef6a5e" }
   },
   "year_images": {
-    "1983": "images/years/1983.png",
-    "1984": "images/years/1984.png",
-    "1993": "images/years/1993.png",
-    "1996": "images/years/1996.png"
+    "1983": "images/years/1983.jpg",
+    "1984": "images/years/1984.jpg",
+    "1993": "images/years/1993.jpg",
+    "1996": "images/years/1996.jpg"
   },
   "eras": [
     { "id": "jackson5", "name": "Jackson 5 Era", "name_zh": "Jackson 5 時期", "years": "1958–1975", "icon": "mic" },
