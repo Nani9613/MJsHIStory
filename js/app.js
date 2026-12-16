@@ -451,8 +451,9 @@ function scrubGeom() {
   return { x: r.left + axis, top: r.top, bottom: r.bottom, startY, endY, ok: span >= 160, p: span > 0 ? Math.min(1, Math.max(0, (window.scrollY - startY) / span)) : 0 };
 }
 
-function scrubLabel() { // 以畫面上方 40% 處為基準，找出目前的年份與時期（與上方時期選單判斷方式一致）
-  const ref = window.innerHeight * 0.4;
+function scrubLabel() { // 以「滑塊中心在畫面上的高度」為基準，顯示滑塊旁邊時間軸上的年份（滑塊指到哪一年，就顯示哪一年）
+  const tr = SC.thumb.getBoundingClientRect();
+  const ref = tr.top + tr.height / 2;
   let year = null, first = null;
   for (const m of document.querySelectorAll("#timeline .year-mark")) {
     if (m.closest(".era-group.collapsed")) continue;
