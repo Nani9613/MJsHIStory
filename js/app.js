@@ -436,7 +436,7 @@ function setBarHeight() {
 
 /* ---------- 時間軸捲軸：拖曳左邊時間軸上的金色滑塊，整條時間軸跟著移動，並顯示目前的年份 ----------
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
-   只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸右邊顯示年份。
+   只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸左邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
 const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0 };
 
@@ -448,7 +448,7 @@ function scrubGeom() {
   const startY = Math.max(0, r.top + window.scrollY - 8);
   const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
   const span = endY - startY;
-  return { x: r.left + axis, startY, endY, ok: span >= 160, p: span > 0 ? Math.min(1, Math.max(0, (window.scrollY - startY) / span)) : 0 };
+  return { x: r.left + axis, top: r.top, bottom: r.bottom, startY, endY, ok: span >= 160, p: span > 0 ? Math.min(1, Math.max(0, (window.scrollY - startY) / span)) : 0 };
 }
 
 function scrubLabel() { // 以畫面上方 40% 處為基準，找出目前的年份與時期（與上方時期選單判斷方式一致）
@@ -472,7 +472,13 @@ function scrubUpdate() {
   SC.box.style.left = (g.x - SC.box.offsetWidth / 2) + "px";
   const railH = SC.box.clientHeight, th = SC.thumb.offsetHeight;
   const p = SC.drag ? SC.p : g.p;
-  SC.thumb.style.transform = `translateY(${(p * (railH - th)).toFixed(1)}px)`;
+  // 滑塊只能待在時間軸線的範圍內：軸線上端還沒進畫面、或下端已經在頁尾上方時，滑塊停在軸線的端點，不會超出去
+  // （滑塊本體上下各有 12px 的透明邊，金色條才是看得到的部分）
+  const boxTop = SC.box.getBoundingClientRect().top;
+  const minY = g.top - boxTop - 12, maxY = g.bottom - boxTop - th + 12;
+  const rawY = p * (railH - th);
+  const y = Math.min(Math.max(rawY, minY), Math.max(minY, maxY));
+  SC.thumb.style.transform = `translateY(${y.toFixed(1)}px)`;
   if (SC.box.classList.contains("active")) scrubLabel();
 }
 function scrubSchedule() { if (!SC.raf) SC.raf = requestAnimationFrame(scrubUpdate); }
@@ -513,8 +519,10 @@ function setupScrubber() {
   };
   thumb.addEventListener("pointerdown", (e) => { // 只有按住滑塊才會開始拖曳
     if (e.button > 0) return;
-    const tr = thumb.getBoundingClientRect();
-    SC.grab = e.clientY - (tr.top + tr.height / 2); // 維持手指與滑塊的相對位置，按下去滑塊不會跳動
+    const g0 = scrubGeom(), br0 = box.getBoundingClientRect(), th0 = thumb.offsetHeight;
+    SC.p = g0 ? g0.p : 0;
+    // 用「實際捲動進度」算出的位置當基準（滑塊畫面位置可能被限制在軸線內），按下去時頁面才不會跳動
+    SC.grab = e.clientY - (br0.top + SC.p * Math.max(1, br0.height - th0) + th0 / 2);
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
