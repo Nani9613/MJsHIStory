@@ -433,6 +433,130 @@ function setBarHeight() {
   document.documentElement.style.setProperty("--bar-h", $("eraNav").offsetHeight + "px");
 }
 
+
+/* ---------- 時間軸捲軸：拖曳左邊時間軸上的金色滑塊，整條時間軸跟著移動，並顯示目前的年份 ----------
+   滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
+   拖曳滑塊、或在軸線上按住往上下拖，都可以快速移動；拖曳時會在旁邊顯示年份與時期。
+   平常快速滑動頁面時，年份也會短暫浮現。 */
+const SC = { box: null, thumb: null, yEl: null, eEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0 };
+
+function scrubGeom() {
+  const ul = document.querySelector("#timeline .events");
+  if (!ul) return null;
+  const r = ul.getBoundingClientRect();
+  const axis = parseFloat(getComputedStyle(ul, "::before").left) || 0; // 軸線離時間軸左邊多遠
+  const startY = Math.max(0, r.top + window.scrollY - 8);
+  const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  const span = endY - startY;
+  return { x: r.left + axis, startY, endY, ok: span >= 160, p: span > 0 ? Math.min(1, Math.max(0, (window.scrollY - startY) / span)) : 0 };
+}
+
+function scrubLabel() { // 以畫面上方 40% 處為基準，找出目前的年份與時期（與上方時期選單判斷方式一致）
+  const ref = window.innerHeight * 0.4;
+  let year = null, first = null, era = null;
+  for (const m of document.querySelectorAll("#timeline .year-mark")) {
+    if (m.closest(".era-group.collapsed")) continue;
+    if (first === null) first = m.dataset.year;
+    if (m.getBoundingClientRect().top < ref) year = m.dataset.year; else break;
+  }
+  for (const m of document.querySelectorAll("#timeline .era-mark")) {
+    if (m.getBoundingClientRect().top < ref) era = m.id; else break;
+  }
+  SC.yEl.textContent = year || first || "";
+  SC.eEl.textContent = era && eraName[era] ? eraName[era] : "";
+}
+
+function scrubUpdate() {
+  SC.raf = 0;
+  const g = scrubGeom(), body = document.body;
+  if (!g || body.classList.contains("intro-open")) { SC.box.hidden = true; return; }
+  if (body.classList.contains("entering")) { SC.box.hidden = true; setTimeout(scrubSchedule, 250); return; } // 進場動畫期間版面在縮放，先不顯示
+  SC.box.hidden = !g.ok;
+  if (!g.ok) return;
+  SC.box.style.left = (g.x - SC.box.offsetWidth / 2) + "px";
+  const railH = SC.box.clientHeight, th = SC.thumb.offsetHeight;
+  const p = SC.drag ? SC.p : g.p;
+  SC.thumb.style.transform = `translateY(${(p * (railH - th)).toFixed(1)}px)`;
+  if (SC.box.classList.contains("active")) scrubLabel();
+}
+function scrubSchedule() { if (!SC.raf) SC.raf = requestAnimationFrame(scrubUpdate); }
+function scrubPoke() { // 顯示年份，停止移動 0.9 秒後淡出（拖曳中不淡出）
+  SC.box.classList.add("active");
+  clearTimeout(SC.hideT);
+  if (!SC.drag) SC.hideT = setTimeout(() => SC.box.classList.remove("active"), 900);
+}
+
+function scrubMove(clientY) {
+  const g = scrubGeom(); if (!g || !g.ok) return;
+  const br = SC.box.getBoundingClientRect(), th = SC.thumb.offsetHeight;
+  SC.p = Math.min(1, Math.max(0, (clientY - SC.grab - br.top - th / 2) / Math.max(1, br.height - th)));
+  window.scrollTo(0, g.startY + SC.p * (g.endY - g.startY));
+  scrubUpdate();
+}
+
+function setupScrubber() {
+  if (SC.box) return;
+  const box = el("div", "scrub");
+  box.hidden = true;
+  box.setAttribute("aria-hidden", "true");
+  const thumb = el("div", "scrub-thumb");
+  const tip = el("div", "scrub-tip");
+  SC.yEl = el("span", "scrub-year"); SC.eEl = el("span", "scrub-era");
+  tip.append(SC.yEl, SC.eEl);
+  thumb.append(el("span", "scrub-bar"), tip);
+  box.append(thumb);
+  document.body.append(box);
+  SC.box = box; SC.thumb = thumb;
+
+  const begin = () => {
+    SC.drag = true;
+    box.classList.add("drag");
+    document.documentElement.classList.add("scrubbing"); // 拖曳時關掉平滑捲動，才會即時跟手
+    document.body.classList.add("scrubbing");
+    scrubPoke();
+  };
+  box.addEventListener("pointerdown", (e) => {
+    if (e.button > 0) return;
+    const tr = thumb.getBoundingClientRect();
+    const onThumb = e.clientY >= tr.top && e.clientY <= tr.bottom;
+    SC.grab = onThumb ? e.clientY - (tr.top + tr.height / 2) : 0; // 抓在滑塊上就維持相對位置；抓在軸線上，滑塊會跳到手指下
+    SC.pend = { y: e.clientY, id: e.pointerId };
+    try { box.setPointerCapture(e.pointerId); } catch (err) {}
+    if (onThumb) begin();
+    e.preventDefault();
+  });
+  box.addEventListener("pointermove", (e) => {
+    if (!SC.pend || e.pointerId !== SC.pend.id) return;
+    if (!SC.drag) { if (Math.abs(e.clientY - SC.pend.y) < 5) return; begin(); } // 在軸線上要先拖一小段才算，避免誤觸
+    scrubMove(e.clientY);
+  });
+  const end = (e) => {
+    if (!SC.pend || (e && e.pointerId !== SC.pend.id)) return;
+    SC.pend = null;
+    if (SC.drag) {
+      SC.drag = false;
+      box.classList.remove("drag");
+      document.documentElement.classList.remove("scrubbing");
+      document.body.classList.remove("scrubbing");
+      scrubPoke();
+      updateCurrent();
+    }
+  };
+  box.addEventListener("pointerup", end);
+  box.addEventListener("pointercancel", end);
+  box.addEventListener("lostpointercapture", end);
+
+  SC.lastY = window.scrollY;
+  window.addEventListener("scroll", () => {
+    const d = Math.abs(window.scrollY - SC.lastY); SC.lastY = window.scrollY;
+    if (d > 40 && !box.hidden) scrubPoke(); // 快速滑動頁面時，也讓年份浮現
+    scrubSchedule();
+  }, { passive: true });
+  window.addEventListener("resize", scrubSchedule);
+  if (window.ResizeObserver) new ResizeObserver(scrubSchedule).observe($("timeline")); // 事件展開／收合、篩選後，總長度改變
+  scrubSchedule();
+}
+
 // 建立一組篩選按鈕（分類或標籤）
 function buildChips(containerId, items, activeSet) {
   const box = $(containerId);
@@ -1020,6 +1144,7 @@ async function init() {
   buildControls();
   render();
   setBarHeight();
+  setupScrubber();
   dataDone();
 }
 init();
