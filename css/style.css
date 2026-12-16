@@ -1,6 +1,6 @@
 :root{
   --bg:#fff;--paper:#f6f3ea;--ink:#141414;--line:#e4dfd0;
-  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;--bar-bg:rgba(255,255,255,.97);--glass:rgba(255,255,255,.66);--glass-line:rgba(20,20,20,.12);--scrim:rgba(20,20,20,.22);
+  --gold:#8a6a12;--gold-b:#d4af37;--mute:#6d675a;--bar-bg:rgba(255,255,255,.97);--glass:rgba(255,255,255,.5);--glass-line:rgba(255,255,255,.55);--glass-sep:rgba(20,20,20,.1);
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   --disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --num:"Oswald","Bebas Neue","Arial Narrow",sans-serif;   /* 年份用的字體 */
@@ -10,7 +10,7 @@
 /* 深色模式（網站右下角按鈕切換） */
 html[data-theme=dark]{
   --bg:#121212;--paper:#1d1c1a;--ink:#f0ece1;--line:#36332b;
-  --gold:#d4af37;--gold-b:#d4af37;--mute:#a8a291;--bar-bg:rgba(18,18,18,.97);--glass:rgba(24,24,24,.6);--glass-line:rgba(255,255,255,.14);--scrim:rgba(0,0,0,.4);
+  --gold:#d4af37;--gold-b:#d4af37;--mute:#a8a291;--bar-bg:rgba(18,18,18,.97);--glass:rgba(34,34,34,.46);--glass-line:rgba(255,255,255,.16);--glass-sep:rgba(255,255,255,.12);
   color-scheme:dark;
 }
 /* 分類／標籤顏色：深色模式可用 color_dark 另外指定 */
@@ -280,28 +280,25 @@ footer p{margin:2px 0}
   .eras-pick .car{flex:none;color:var(--mute);transition:transform .2s}
   body.era-open .eras-pick{border-color:var(--gold-b);color:var(--gold)}
   body.era-open .eras-pick .car{transform:rotate(180deg)}
-  .era-list{display:flex;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px);clip-path:inset(0 0 100% 0);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:0;right:0;top:var(--bar-h,46px);z-index:19;flex-direction:column;background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border-bottom:1px solid var(--glass-line);box-shadow:0 14px 32px rgba(0,0,0,.2);padding:2px 14px 10px;max-height:calc(100vh - var(--bar-h,46px));overflow-y:auto;white-space:normal}
-  body.era-open .era-list{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 0 -40px 0);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
+  .era-list{display:flex;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;flex-direction:column;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:2px 14px 10px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto;white-space:normal}
+  body.era-open .era-list{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 -30px -40px -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
   /* 展開時，項目依序淡入、由上往下滑入 */
   .era-list a{opacity:0;transform:translateY(-6px);transition:opacity .2s ease,transform .2s ease}
   body.era-open .era-list a{opacity:1;transform:none;transition:opacity .3s ease calc(.05s + var(--i,0)*.035s),transform .35s cubic-bezier(.2,.8,.2,1) calc(.05s + var(--i,0)*.035s),color .2s,background .2s}
   .era-list a:nth-child(1){--i:0}.era-list a:nth-child(2){--i:1}.era-list a:nth-child(3){--i:2}.era-list a:nth-child(4){--i:3}.era-list a:nth-child(5){--i:4}.era-list a:nth-child(6){--i:5}.era-list a:nth-child(7){--i:6}.era-list a:nth-child(8){--i:7}.era-list a:nth-child(n+9){--i:8}
-  .eras a{border:0;border-bottom:1px solid var(--glass-line);border-radius:0;padding:11px 4px;gap:10px;font-size:.95rem}
+  .eras a{border:0;border-bottom:1px solid var(--glass-sep);border-radius:0;padding:11px 4px;gap:10px;font-size:.95rem}
   .eras a:last-child{border-bottom:0}
   .eras a .ico{font-size:1.1rem}
   .eras a .era-t{flex:1;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
   .eras a small{display:inline}
   .eras a:hover,.eras a.cur{color:var(--gold);background:rgba(212,175,55,.08)}
   .eras-filter{display:inline-block;flex:none;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:2px 12px;font:inherit;font-size:.82rem;cursor:pointer}
-  .panel{display:block;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px);clip-path:inset(0 0 100% 0);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:0;right:0;top:var(--bar-h,46px);z-index:19;background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border-bottom:1px solid var(--glass-line);box-shadow:0 14px 32px rgba(0,0,0,.2);padding:12px 14px 14px;max-height:calc(100vh - var(--bar-h,46px));overflow-y:auto}
-  body.panel-open .panel{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 0 -40px 0);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
+  .panel{display:block;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:12px 14px 14px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto}
+  body.panel-open .panel{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 -30px -40px -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
   /* 搜尋／篩選：各區塊依序淡入、由上往下滑入 */
   .panel>.group,.panel>.panel-close{opacity:0;transform:translateY(-6px);transition:opacity .2s ease,transform .2s ease}
   body.panel-open .panel>.group,body.panel-open .panel>.panel-close{opacity:1;transform:none;transition:opacity .3s ease calc(.06s + var(--i,0)*.06s),transform .35s cubic-bezier(.2,.8,.2,1) calc(.06s + var(--i,0)*.06s)}
   .panel>.group:nth-child(1){--i:0}.panel>.group:nth-child(2){--i:1}.panel>.group:nth-child(3){--i:2}.panel>.panel-close{--i:3}
-  /* 選單打開時，後面的頁面變暗並模糊（不擋住操作） */
-  body::after{content:"";position:fixed;left:0;right:0;bottom:0;top:var(--bar-h,46px);z-index:18;pointer-events:none;background:var(--scrim);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s linear .3s}
-  body.era-open::after,body.panel-open::after{opacity:1;visibility:visible;transition:opacity .3s ease,visibility 0s}
   .panel .group{margin-top:14px}
   .panel .g-search{margin-top:0}
   .panel #search{background:rgba(127,127,127,.12);border-color:var(--glass-line)}
@@ -336,4 +333,4 @@ footer p{margin:2px 0}
   .theme-toggle{right:10px;bottom:10px;padding:6px 12px;font-size:.75rem}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:var(--bg)}html[data-theme=dark]{--glass:#181818}}
-@media(prefers-reduced-motion:reduce){.panel,.panel>*,body::after{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
