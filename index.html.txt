@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麥可傑克森的HIStory｜台灣粉絲整理的繁體中文生涯時間軸 | Michael Jackson Timeline</title>
+<meta name="description" content="麥可傑克森（Michael Jackson Timeline）台灣粉絲整理的繁體中文生涯時間軸：專輯、巡迴、表演與重要事件索引。製作：哪尼 Christina @mjj.58_christina">
+<meta name="author" content="哪尼 Christina (@mjj.58_christina)">
+<meta name="theme-color" content="#0e0e0e">
+
+<!-- 網站圖示（圖片檔請自己放，檔名與位置請看 README） -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/site/favicon-32.png">
+<link rel="apple-touch-icon" href="images/site/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- 分享縮圖（貼到 Threads、IG、Facebook、LINE 時顯示的預覽）
+     ★ 下面「https://your-site.example」共有 4 處，請全部換成你網站的實際網址（結尾要有 /） -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="麥可傑克森的HIStory">
+<meta property="og:title" content="麥可傑克森的HIStory｜台灣粉絲整理的繁體中文生涯時間軸">
+<meta property="og:description" content="麥可傑克森（Michael Jackson）專輯、巡迴、表演與重要事件的繁體中文歷史索引，由台灣粉絲整理。">
+<meta property="og:url" content="https://your-site.example/">
+<meta property="og:image" content="https://your-site.example/images/site/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="麥可傑克森的HIStory：台灣粉絲整理的繁體中文生涯時間軸">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="麥可傑克森的HIStory｜台灣粉絲整理的繁體中文生涯時間軸">
+<meta name="twitter:description" content="麥可傑克森專輯、巡迴、表演與重要事件的繁體中文歷史索引。">
+<meta name="twitter:image" content="https://your-site.example/images/site/og-image.jpg">
+<script>try{if(localStorage.getItem("mj-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="preload" href="data/timeline.json" as="fetch" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Noto+Sans+TC:wght@400;500;700&family=Oswald:wght@400;500;600&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="歡迎來到麥可傑克森的HIStory">
+  <canvas id="warpCanvas" class="warp-canvas" aria-hidden="true"></canvas>
+  <div class="warp-shade" aria-hidden="true"></div>
+  <canvas id="ptCanvas" class="pt-canvas" aria-hidden="true"></canvas>
+  <div class="intro-inner">
+    <div class="intro-top"><span>Michael Jackson Timeline</span><span>Fan-made in Taiwan</span></div>
+    <div class="rule"></div>
+    <div class="intro-main">
+      <h1 aria-label="麥可傑克森的HIStory">
+        <span class="ln ln-zh" aria-hidden="true"><span>麥可傑克森的</span></span>
+        <span class="ln ln-en" aria-hidden="true"><span>HIStory</span></span>
+      </h1>
+      <p class="sub"><span class="sub-t">台灣粉絲整理的繁體中文生涯時間軸</span></p>
+      <p class="mast-en">A Taiwanese fan-made Traditional Chinese edition</p>
+    </div>
+    <div class="rule"></div>
+    <div class="intro-bottom">
+      <button id="gyroBtn" class="gyro-btn" type="button" hidden>◎ 開啟傾斜控制</button>
+      <p class="intro-hint">點擊任何地方進入</p>
+      <div class="intro-by">
+        <p class="credit">製作　<b>哪尼 Christina</b>　@mjj.58_christina</p>
+        <p class="links">
+    <a class="th" href="https://www.threads.com/@mjj.58_christina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>Threads</a>
+    <a class="ig" href="https://www.instagram.com/mjj.58_christina/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>Instagram</a>
+  </p>
+      </div>
+    </div>
+    <p class="intro-note">非官方粉絲網站，與麥可傑克森本人、家族及相關公司無關。</p>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="side" id="side">
+    <div class="side-body">
+      <div class="group g-eras" data-key="eras">
+        <button class="lbl lbl-btn" type="button" aria-expanded="true"><span>時期　ERAS</span><span class="chev" aria-hidden="true">▾</span></button>
+        <div class="gbody"><div class="gin">
+          <nav class="eras" id="eraNav" aria-label="時期快速跳轉"></nav>
+        </div></div>
+      </div>
+      <div class="panel" id="panel">
+        <div class="group g-search">
+          <p class="lbl">搜尋　SEARCH</p>
+          <input id="search" type="search" placeholder="事件、年份、分類…" aria-label="關鍵字搜尋">
+          <p class="count"><span id="count"></span> <button id="clear" type="button" hidden>清除篩選</button></p>
+        </div>
+        <div class="group g-cats" data-key="cats">
+          <button class="lbl lbl-btn" type="button" aria-expanded="true"><span>分類　CATEGORY</span><span class="chev" aria-hidden="true">▾</span></button>
+          <div class="gbody"><div class="gin">
+            <div class="chips" id="catChips"></div>
+          </div></div>
+        </div>
+        <div class="group g-tags" id="tagGroup" data-key="tags">
+          <button class="lbl lbl-btn" type="button" aria-expanded="true"><span>標籤　TAG</span><span class="chev" aria-hidden="true">▾</span></button>
+          <div class="gbody"><div class="gin">
+            <div class="chips" id="tagChips"></div>
+          </div></div>
+        </div>
+        <button id="panelClose" class="panel-close" type="button">完成</button>
+      </div>
+    </div>
+  </aside>
+  <main>
+    <p class="hint">滑鼠移到事件上可預覽，點一下可固定展開（手機點一下展開／收合）。點時期名稱可以收合整段時期。</p>
+    <div id="timeline"></div>
+  </main>
+</div>
+
+<footer>
+  <p>製作：哪尼 Christina　@mjj.58_christina</p>
+  <p class="links foot-links">
+    <a class="th" href="https://www.threads.com/@mjj.58_christina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>Threads</a>
+    <a class="ig" href="https://www.instagram.com/mjj.58_christina/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>Instagram</a>
+  </p>
+  <p>非官方粉絲網站，與麥可傑克森本人、家族及相關公司無關。資料僅供索引與查證之用。</p>
+  <p id="updated" class="updated"></p>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-label="放大圖片">
+  <img alt="">
+  <button class="lb-x" type="button" aria-label="關閉">×</button>
+</div>
+<button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">☾ 深色模式</button>
+<script src="js/app.js"></script>
+</body>
+</html>
