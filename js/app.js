@@ -8,7 +8,8 @@ let query = "";
 let ticking = false;
 let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
-let eraTrigger = null, eraMenuItems = {}, eraTriggerId = undefined; // 手機版「時期」下拉選單
+let eraBtn = null, eraLabel = null; // 手機版「時期」下拉選單按鈕與其文字
+const eraName = {};           // era id -> 名稱
 const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
 
@@ -316,7 +317,6 @@ function render() {
       .filter((e) => e.era === era.id && matches(e))
       .sort((a, b) => dateKey(a.date) - dateKey(b.date));
     navLinks[era.id].classList.toggle("off", !list.length);
-    if (eraMenuItems[era.id]) eraMenuItems[era.id].classList.toggle("off", !list.length);
     if (!list.length) continue;
     shown += list.length;
     const group = el("li", "era-group"); // 同一時期的事件放在一組，才能整段收合
@@ -376,8 +376,7 @@ function updateCurrent() {
     else break;
   }
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
-  for (const [id, b] of Object.entries(eraMenuItems)) b.classList.toggle("cur", id === curEra);
-  setEraTrigger(curEra);
+  if (eraLabel) eraLabel.textContent = curEra && eraName[curEra] ? "時期：" + eraName[curEra] : "選擇時期";
 }
 window.addEventListener("scroll", () => {
   if (ticking) return;
@@ -407,45 +406,28 @@ function setupGroups() {
 }
 
 // 手機：搜尋／篩選面板
+function barToTop() { // 先把上方的按鈕列捲到最上方，面板／選單才會剛好出現在它下面
+  const top = $("eraNav").getBoundingClientRect().top;
+  if (top > 1) window.scrollTo({ top: top + window.scrollY, behavior: "auto" });
+}
 function togglePanel(open) {
   const on = open === undefined ? !document.body.classList.contains("panel-open") : open;
-  if (on) { // 先把時期按鈕列捲到最上方，面板才會剛好出現在它下面
-    document.body.classList.remove("era-open");
-    const top = $("eraNav").getBoundingClientRect().top;
-    if (top > 1) window.scrollTo({ top: top + window.scrollY, behavior: "auto" });
-  }
+  if (on) { barToTop(); toggleEraList(false); }
   document.body.classList.toggle("panel-open", on);
 }
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") { closeLightbox(); togglePanel(false); toggleEraMenu(false); }
-});
-
-// 手機：時期下拉選單
-function toggleEraMenu(open) {
+// 手機：時期下拉選單（和搜尋／篩選面板不會同時開著）
+function toggleEraList(open) {
   const on = open === undefined ? !document.body.classList.contains("era-open") : open;
-  if (on) {
-    document.body.classList.remove("panel-open");
-    const top = $("eraNav").getBoundingClientRect().top;
-    if (top > 1) window.scrollTo({ top: top + window.scrollY, behavior: "auto" });
-  }
+  if (on) { barToTop(); document.body.classList.remove("panel-open"); }
   document.body.classList.toggle("era-open", on);
+  if (eraBtn) eraBtn.setAttribute("aria-expanded", String(on));
 }
-function jumpToEra(id) {
-  if (collapsedEras.has(id)) setEraCollapsed(id, false);
-  const m = document.getElementById(id);
-  if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
-}
-// 下拉按鈕上顯示「目前捲到的時期」
-function setEraTrigger(id) {
-  if (!eraTrigger || id === eraTriggerId) return;
-  eraTriggerId = id;
-  const era = DATA.eras.find((e) => e.id === id);
-  const ico = eraTrigger.querySelector(".era-ico");
-  ico.replaceChildren();
-  const ic = era && iconEl(era.icon);
-  if (ic) ico.append(ic);
-  eraTrigger.querySelector(".era-cur").textContent = era ? (era.name_zh || era.name) : "選擇時期";
-}
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { closeLightbox(); togglePanel(false); toggleEraList(false); }
+});
+document.addEventListener("click", (e) => { // 點選單以外的地方就收起來
+  if (document.body.classList.contains("era-open") && !e.target.closest("#eraNav")) toggleEraList(false);
+});
 
 function setBarHeight() {
   document.documentElement.style.setProperty("--bar-h", $("eraNav").offsetHeight + "px");
@@ -472,11 +454,22 @@ function buildChips(containerId, items, activeSet) {
 
 function buildControls() {
   const nav = $("eraNav");
+  eraBtn = el("button", "eras-pick");
+  eraBtn.type = "button";
+  eraBtn.setAttribute("aria-haspopup", "true");
+  eraBtn.setAttribute("aria-expanded", "false");
+  eraLabel = el("span", "eras-pick-t", "選擇時期");
+  eraBtn.append(eraLabel, el("span", "car", "▾"));
+  eraBtn.onclick = () => toggleEraList();
+  nav.append(eraBtn);
   filterBtn = el("button", "eras-filter", "搜尋／篩選");
   filterBtn.type = "button";
   filterBtn.onclick = () => togglePanel();
   nav.append(filterBtn);
+  const eraList = el("div", "era-list"); // 電腦版是側邊列表；手機版是點開才出現的下拉選單
+  nav.append(eraList);
   for (const era of DATA.eras) {
+    eraName[era.id] = era.name_zh || era.name;
     const a = el("a");
     const ic = iconEl(era.icon);
     if (ic) a.append(ic);
@@ -484,32 +477,10 @@ function buildControls() {
     t.append(el("small", "", era.years));
     a.append(t);
     a.href = "#" + era.id;
-    a.addEventListener("click", () => { togglePanel(false); if (collapsedEras.has(era.id)) setEraCollapsed(era.id, false); });
-    nav.append(a);
+    a.addEventListener("click", () => { togglePanel(false); toggleEraList(false); if (collapsedEras.has(era.id)) setEraCollapsed(era.id, false); });
+    eraList.append(a);
     navLinks[era.id] = a;
   }
-  // 手機版：時期下拉選單（電腦版仍然是左邊的時期清單）
-  eraTrigger = el("button", "era-trigger");
-  eraTrigger.type = "button";
-  eraTrigger.setAttribute("aria-haspopup", "true");
-  eraTrigger.append(el("span", "era-ico"), el("span", "era-cur", "選擇時期"), el("span", "era-caret", "▾"));
-  eraTrigger.onclick = () => toggleEraMenu();
-  nav.append(eraTrigger);
-  const menu = el("div", "era-menu");
-  for (const era of DATA.eras) {
-    const b = el("button");
-    b.type = "button";
-    const ic = iconEl(era.icon);
-    if (ic) b.append(ic);
-    b.append(el("span", "t", era.name_zh || era.name), el("span", "y", era.years));
-    b.onclick = () => { toggleEraMenu(false); jumpToEra(era.id); };
-    menu.append(b);
-    eraMenuItems[era.id] = b;
-  }
-  document.body.append(menu);
-  document.addEventListener("click", (e) => { // 點選單以外的地方就收起來
-    if (document.body.classList.contains("era-open") && !e.target.closest(".era-menu, .era-trigger")) toggleEraMenu(false);
-  });
   buildChips("catChips", DATA.categories, activeCats);
   if (DATA.tags && Object.keys(DATA.tags).length) buildChips("tagChips", DATA.tags, activeTags);
   else $("tagGroup").hidden = true;
@@ -577,7 +548,7 @@ function warpNextPhoto() {
   const n = WP.pool.length;
   if (!n) return null;
   if (WP.thumbs.size > 40) { // 縮圖太多就丟掉最舊且沒在使用的，控制記憶體
-    const used = new Set(WP.cards.map((c) => c.url));
+    const used = new Set(WP.cards.concat(WP.xcards).map((c) => c.url));
     for (const k of WP.thumbs.keys()) { if (!used.has(k)) { WP.thumbs.delete(k); if (WP.thumbs.size <= 32) break; } }
   }
   for (let t = 0; t < n; t++) {
@@ -587,13 +558,19 @@ function warpNextPhoto() {
   return null;
 }
 
-function warpPlace(c, z, wide) {
+function warpNextLoaded() { // 優先挑已經載入好的照片，沒有的話才挑新的
+  const n = WP.pool.length;
+  for (let t = 0; t < n; t++) { const u = WP.pool[WP.pi++ % n]; if (WP.thumbs.get(u)) return u; }
+  return warpNextPhoto();
+}
+function warpPlace(c, z, wide, keep) {
   c.z = z;
+  c.ph = 0.6 + Math.random() * 0.9; // 照片還沒載入時，用這個長寬比畫「相框」代替
   WP.ang += 2.399963; // 黃金角：讓照片平均散開，不會擠在同一邊
   const r = wide ? 430 + Math.random() * 950 : 330 + Math.random() * 620; // wide：進入時額外的照片，從畫面兩側經過
   const xs = Math.min(1.5, Math.max(0.55, WP.W / WP.H * 1.1)), ys = Math.min(1.3, Math.max(0.8, WP.H / WP.W * 0.6));
   c.x = Math.cos(WP.ang) * r * xs; c.y = Math.sin(WP.ang) * r * ys;
-  c.url = warpNextPhoto();
+  if (!keep) c.url = wide ? warpNextLoaded() : warpNextPhoto();
 }
 
 function warpSetPhotos(list) {
@@ -619,7 +596,7 @@ function warpFrame(now) {
   WP.last = now;
   if (!WP.W || !WP.H) warpResize(); // 手機第一次載入時版面偶爾還沒量到尺寸
   const entering = !!WP.enterAt;
-  if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1100); WP.mult = 1 + 56 * Math.pow(e, 2.2); } // 加速
+  if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1100); WP.mult = 4 + 54 * Math.pow(e, 1.8); } // 加速
   const ctx = WP.ctx, W = WP.W, H = WP.H, f = WP.f, cx = W / 2, cy = H / 2;
   const sp = WBASE * WP.mult, dz = sp * dt, L = Math.min(900, sp * 0.03 + 10);
   // 鏡頭輕微飄移：游標／手指位置 + 緩慢擺動
@@ -674,14 +651,16 @@ function warpFrame(now) {
   const pa = entering ? 0.62 + 0.3 * Math.min(1, (now - WP.enterAt) / 600) : 0.62;
   for (const c of cl) {
     const th = c.url ? WP.thumbs.get(c.url) : null;
-    if (!th) continue;
+    if (!th && !(entering && c.ex)) continue; // 沒有縮圖：只有進入動畫的額外物件會畫成相框
     const fade = Math.min(1, (WZ - c.z) / 650) * Math.min(1, (c.z - 150) / 320);
     if (fade <= 0) continue;
     const k = f / c.z, sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
-    const long = 360 * k, w = th.ratio >= 1 ? long : long * th.ratio, h = th.ratio >= 1 ? long / th.ratio : long;
+    const ratio = th ? th.ratio : c.ph;
+    const long = 360 * k, w = ratio >= 1 ? long : long * ratio, h = ratio >= 1 ? long / ratio : long;
     if (sx + w / 2 < 0 || sx - w / 2 > W || sy + h / 2 < 0 || sy - h / 2 > H) continue;
     ctx.globalAlpha = fade * pa;
-    ctx.drawImage(th, sx - w / 2, sy - h / 2, w, h);
+    if (th) ctx.drawImage(th, sx - w / 2, sy - h / 2, w, h);
+    else { ctx.fillStyle = "rgba(243,239,230,.08)"; ctx.fillRect(sx - w / 2, sy - h / 2, w, h); ctx.strokeStyle = "rgba(232,196,72,.9)"; ctx.lineWidth = 1.5; ctx.strokeRect(sx - w / 2, sy - h / 2, w, h); }
     ctx.globalAlpha = fade * 0.4;
     ctx.strokeStyle = "#f3efe6"; ctx.lineWidth = 1;
     ctx.strokeRect(sx - w / 2, sy - h / 2, w, h);
@@ -720,7 +699,7 @@ function warpBoost() {
   WP.enterAt = performance.now();
   // 額外的星點與照片分散在整段距離上，一開始加速就已經有很多東西從兩側擦過
   for (const s of WP.stars) if (s.ex) s.z = 100 + Math.random() * WZ;
-  WP.xcards.forEach((c, i) => warpPlace(c, 450 + (WZ - 450) * (i + Math.random()) / WP.xcards.length, true));
+  WP.xcards.forEach((c, i) => { if (!(c.url && WP.thumbs.get(c.url))) c.url = warpNextLoaded() || c.url; warpPlace(c, 450 + (WZ - 450) * (i + Math.random()) / WP.xcards.length, true, true); });
 }
 function warpStop() { cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); window.removeEventListener("deviceorientation", gyroHandler); GY.on = GY.got = false; WP.cards = []; WP.xcards = []; WP.stars = []; WP.thumbs.clear(); }
 
