@@ -97,6 +97,15 @@ html.intro-open{scrollbar-gutter:auto}
 }
 
 .theme-toggle{position:fixed;right:14px;bottom:14px;z-index:50;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:7px 14px;font:inherit;font-size:.8rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+/* 日夜轉換動畫：新主題從按鈕位置以圓形擴散（clip-path 由 JS 設定），這裡關掉預設的淡入淡出 */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(root){z-index:1}
+::view-transition-new(root){z-index:2}
+.theme-toggle .ti{display:inline-block}
+.theme-toggle.swap .ti{animation:tiSwap .9s cubic-bezier(.3,1.4,.5,1)}
+@keyframes tiSwap{from{transform:rotate(-220deg) scale(.2);opacity:0}to{transform:none;opacity:1}}
+/* 不支援 View Transitions 的瀏覽器：短暫的顏色漸變 */
+html.theme-anim,html.theme-anim *{transition:background-color .7s ease,color .7s ease,border-color .7s ease,fill .7s ease!important}
 
 
 /* ---------- 時間軸捲軸（拖曳金色滑塊移動整條時間軸，並顯示年份） ---------- */
