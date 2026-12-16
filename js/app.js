@@ -615,6 +615,10 @@ function warpFrame(now) {
   const sm = 1 - Math.exp(-dt * 2.5);
   WP.camX += (gx - WP.camX) * sm; WP.camY += (gy - WP.camY) * sm;
   const camX = WP.camX, camY = WP.camY;
+  if (WP.intro && (Math.abs(camX - WP.vx) > 0.5 || Math.abs(camY - WP.vy) > 0.5)) { // 把鏡頭位置交給 CSS，文字與按鈕依各自的景深位移
+    WP.vx = camX; WP.vy = camY;
+    WP.intro.style.setProperty("--cx", camX.toFixed(1)); WP.intro.style.setProperty("--cy", camY.toFixed(1));
+  }
 
   ctx.clearRect(0, 0, W, H);
 
@@ -672,6 +676,7 @@ function warpStart() {
   const c = $("warpCanvas");
   if (!c || !c.getContext) return;
   WP.c = c; WP.ctx = c.getContext("2d");
+  WP.intro = $("intro"); WP.vx = WP.vy = 1e9;
   warpResize();
   WP.mobile = WP.W < 640;
   const nStars = WP.mobile ? 260 : 520, nCards = WP.mobile ? 8 : 12;
@@ -803,6 +808,7 @@ function ptSampleEl(o, off, cr, el, boost, out) {
   }
 }
 
+const PT_DEPTH = { ".ln-zh>span": 0.03, ".ln-en>span": 0.03, ".sub-t": 0.05, ".mast-en": 0.025 };
 function ptBuild() {
   const c = PT.canvas, cr = c.getBoundingClientRect();
   PT.W = cr.width; PT.H = cr.height;
@@ -821,7 +827,10 @@ function ptBuild() {
     if (!PT_MOBILE.matches) sels.push(".sub-t", ".mast-en"); // 手機只做主標題粒子，副標題維持一般文字
     for (const sel of sels) {
       const el = document.querySelector(sel);
-      if (el) ptSampleEl(o, off, cr, el, boost, targets);
+      if (!el) continue;
+      const n0 = targets.length;
+      ptSampleEl(o, off, cr, el, boost, targets);
+      for (let i = n0; i < targets.length; i++) targets[i].f = PT_DEPTH[sel]; // 這組粒子的景深（越大越近、越跟著鏡頭動）
     }
     boost++;
   } while (targets.length > 9000 && boost < 5);
@@ -832,17 +841,30 @@ function ptBuild() {
       p = { x: Math.random() * PT.W, y: Math.random() * PT.H, vx: 0, vy: 0, heat: 0, sc: 0, delay: Math.random() * 0.9 };
       parts.push(p);
     }
-    p.tx = t.x; p.ty = t.y; p.s = t.s;
+    p.tx = t.x; p.ty = t.y; p.s = t.s; p.f = t.f || 0;
   });
   parts.length = targets.length;
   PT.settled = false;
 }
 
+function ptDraw() {
+  const ctx = PT.ctx, parts = PT.parts, cx = WP.camX, cy = WP.camY;
+  ctx.clearRect(0, 0, PT.W, PT.H);
+  ctx.fillStyle = PT.base;
+  for (const p of parts) if (p.sc > 0 && p.heat <= 0.4) { const s = p.s * p.sc; ctx.fillRect(p.x - cx * p.f - s / 2, p.y - cy * p.f - s / 2, s, s); }
+  ctx.fillStyle = PT.accent;
+  for (const p of parts) if (p.sc > 0 && p.heat > 0.4) { const s = p.s * p.sc; ctx.fillRect(p.x - cx * p.f - s / 2, p.y - cy * p.f - s / 2, s, s); }
+  PT.lcx = cx; PT.lcy = cy;
+}
 function ptFrame(now) {
   PT.raf = requestAnimationFrame(ptFrame);
   const dt = Math.min(0.05, (now - PT.last) / 1000 || 0.016);
   PT.last = now;
-  if (PT.settled) return; // 全部回到定位、游標也沒動：不用再運算（省電）
+  if (PT.settled) { // 全部回到定位、游標也沒動：不用再運算（省電）；只有鏡頭位置明顯改變時才重畫一次景深位移
+    if (Math.abs(WP.camX - PT.lcx) < 5 && Math.abs(WP.camY - PT.lcy) < 5) return;
+    ptDraw();
+    return;
+  }
   const k = dt * 60, parts = PT.parts, ctx = PT.ctx;
   const R = Math.max(80, Math.min(170, PT.W * 0.11)) * PT.rk, R2 = R * R; // 游標（或手機傾斜）影響範圍
   const K = 0.055, F = 6.5;                                       // 彈簧強度、排斥力
@@ -864,11 +886,7 @@ function ptFrame(now) {
     p.heat += ((disp > 6 ? 1 : 0) - p.heat) * Math.min(1, 0.18 * k); // 離開原位 → 強調色，回來 → 恢復
     energy += disp + Math.abs(p.vx) + Math.abs(p.vy);
   }
-  ctx.clearRect(0, 0, PT.W, PT.H);
-  ctx.fillStyle = PT.base;
-  for (const p of parts) if (p.sc > 0 && p.heat <= 0.4) { const s = p.s * p.sc; ctx.fillRect(p.x - s / 2, p.y - s / 2, s, s); }
-  ctx.fillStyle = PT.accent;
-  for (const p of parts) if (p.sc > 0 && p.heat > 0.4) { const s = p.s * p.sc; ctx.fillRect(p.x - s / 2, p.y - s / 2, s, s); }
+  ptDraw();
   if (!PT.burst && t > 3 && now - PT.moved > 800 && energy < parts.length * 0.05) {
     for (const p of parts) { p.x = p.tx; p.y = p.ty; p.vx = p.vy = 0; p.heat = 0; }
     PT.settled = true;
