@@ -335,6 +335,7 @@ function buildEvent(ev) {
 }
 
 function render() {
+  if (SC.box) scrubInvalidate(); // 內容換了，進度條要重新量
   const root = $("timeline");
   root.replaceChildren();
   const ul = el("ul", "events"); // 所有時期共用同一條時間軸
@@ -407,7 +408,7 @@ function updateCurrent() {
   if (eraLabel) eraLabel.textContent = curEra && eraName[curEra] ? "時期：" + eraName[curEra] : "選擇時期";
 }
 window.addEventListener("scroll", () => {
-  if (ticking) return;
+  if (ticking || SC.drag) return;
   ticking = true;
   requestAnimationFrame(() => { ticking = false; updateCurrent(); });
 }, { passive: true });
@@ -466,64 +467,72 @@ function setBarHeight() {
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
    只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸左邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
-const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0 };
+const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "" };
+const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
-function scrubGeom() {
+// 量測：會觸發版面計算，所以只在版面改變時做一次（視窗大小、時間軸高度、篩選、展開收合）。
+// 捲動與拖曳時只用這份快取來算位置，不再讀取版面（iPad 上拖曳進度條卡頓的主因）。
+function scrubMeasure() {
+  SC.dirty = false;
   const ul = document.querySelector("#timeline .events");
-  if (!ul) return null;
-  const r = ul.getBoundingClientRect();
+  if (!ul) { SC.m = null; return; }
+  const sy = window.scrollY, r = ul.getBoundingClientRect();
   const axis = parseFloat(getComputedStyle(ul, "::before").left) || 0; // 軸線離時間軸左邊多遠
-  const startY = Math.max(0, r.top + window.scrollY - 8);
-  const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-  const span = endY - startY;
-  return { x: r.left + axis, top: r.top, bottom: r.bottom, startY, endY, ok: span >= 160, p: span > 0 ? Math.min(1, Math.max(0, (window.scrollY - startY) / span)) : 0 };
-}
-
-function scrubLabel() { // 以「滑塊中心在畫面上的高度」為基準，顯示滑塊旁邊時間軸上的年份（滑塊指到哪一年，就顯示哪一年）
-  const tr = SC.thumb.getBoundingClientRect();
-  const ref = tr.top + tr.height / 2;
-  let year = null, first = null;
-  for (const m of document.querySelectorAll("#timeline .year-mark")) {
-    if (m.closest(".era-group.collapsed")) continue;
-    if (first === null) first = m.dataset.year;
-    if (m.getBoundingClientRect().top < ref) year = m.dataset.year; else break;
+  const wasHidden = SC.box.hidden; SC.box.hidden = false; // 隱藏中的元素量不到尺寸，量的時候先顯示
+  const br = SC.box.getBoundingClientRect(), th = SC.thumb.offsetHeight, bw = SC.box.offsetWidth;
+  SC.box.hidden = wasHidden;
+  const marks = [];
+  for (const mk of ul.querySelectorAll(".year-mark")) {
+    if (mk.closest(".era-group.collapsed")) continue;
+    marks.push({ y: mk.dataset.year, t: mk.getBoundingClientRect().top + sy }); // 年份標記在整頁的位置
   }
-  SC.yEl.textContent = year || first || "";
+  const startY = Math.max(0, r.top + sy - 8);
+  const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  SC.m = { ulTop: r.top + sy, ulBottom: r.bottom + sy, startY, endY, ok: endY - startY >= 160 && br.height > 0, marks, boxTop: br.top, railH: br.height, th };
+  SC.box.style.left = (r.left + axis - bw / 2) + "px";
 }
 
 function scrubUpdate() {
   SC.raf = 0;
-  const g = scrubGeom(), body = document.body;
-  if (!g || body.classList.contains("intro-open")) { SC.box.hidden = true; return; }
-  if (body.classList.contains("entering")) { SC.box.hidden = true; setTimeout(scrubSchedule, 250); return; } // 進場動畫期間版面在縮放，先不顯示
-  SC.box.hidden = !g.ok;
-  if (!g.ok) return;
-  SC.box.style.left = (g.x - SC.box.offsetWidth / 2) + "px";
-  const railH = SC.box.clientHeight, th = SC.thumb.offsetHeight;
-  const p = SC.drag ? SC.p : g.p;
-  // 滑塊只能待在時間軸線的範圍內：軸線上端還沒進畫面、或下端已經在頁尾上方時，滑塊停在軸線的端點，不會超出去
-  // （滑塊本體上下各有 12px 的透明邊，金色條才是看得到的部分）
-  const boxTop = SC.box.getBoundingClientRect().top;
-  const minY = g.top - boxTop - 12, maxY = g.bottom - boxTop - th + 12;
-  const rawY = p * (railH - th);
-  const y = Math.min(Math.max(rawY, minY), Math.max(minY, maxY));
-  SC.thumb.style.transform = `translateY(${y.toFixed(1)}px)`;
-  if (SC.box.classList.contains("active")) scrubLabel();
+  const body = document.body;
+  if (body.classList.contains("intro-open")) { SC.box.hidden = true; return; }
+  if (body.classList.contains("entering")) { SC.box.hidden = true; SC.dirty = true; setTimeout(scrubSchedule, 250); return; } // 進場動畫期間先不顯示
+  if (SC.dirty || !SC.m) scrubMeasure();
+  const m = SC.m;
+  if (!m) { SC.box.hidden = true; return; }
+  SC.box.hidden = !m.ok;
+  if (!m.ok) return;
+  const span = m.endY - m.startY, th = m.th;
+  if (SC.py !== null) { // 拖曳：每一幀只處理最新的手指位置（合併多餘的 pointermove）
+    SC.p = clamp01((SC.py - SC.grab - m.boxTop - th / 2) / Math.max(1, m.railH - th));
+    SC.py = null;
+    window.scrollTo(0, m.startY + SC.p * span);
+  }
+  const sy = window.scrollY;
+  const p = SC.drag ? SC.p : (span > 0 ? clamp01((sy - m.startY) / span) : 0);
+  // 滑塊只能待在時間軸線的範圍內（滑塊本體上下各有 12px 的透明邊，金色條才是看得到的部分）
+  const minY = m.ulTop - sy - m.boxTop - 12, maxY = m.ulBottom - sy - m.boxTop - th + 12;
+  const y = Math.min(Math.max(p * (m.railH - th), minY), Math.max(minY, maxY));
+  SC.thumb.style.transform = `translate3d(0,${y.toFixed(1)}px,0)`;
+  if (SC.box.classList.contains("active")) { // 年份：滑塊中心對到的那一年
+    const ref = sy + m.boxTop + y + th / 2;
+    let yr = null;
+    for (const mk of m.marks) { if (mk.t < ref) yr = mk.y; else break; }
+    if (yr === null && m.marks.length) yr = m.marks[0].y;
+    yr = yr || "";
+    if (yr !== SC.year) { SC.year = yr; SC.yEl.textContent = yr; }
+  }
 }
 function scrubSchedule() { if (!SC.raf) SC.raf = requestAnimationFrame(scrubUpdate); }
+function scrubInvalidate() { SC.dirty = true; scrubSchedule(); }
 function scrubPoke() { // 顯示年份，停止移動 0.9 秒後淡出（拖曳中不淡出）
   SC.box.classList.add("active");
   clearTimeout(SC.hideT);
   if (!SC.drag) SC.hideT = setTimeout(() => SC.box.classList.remove("active"), 900);
+  scrubSchedule();
 }
 
-function scrubMove(clientY) {
-  const g = scrubGeom(); if (!g || !g.ok) return;
-  const br = SC.box.getBoundingClientRect(), th = SC.thumb.offsetHeight;
-  SC.p = Math.min(1, Math.max(0, (clientY - SC.grab - br.top - th / 2) / Math.max(1, br.height - th)));
-  window.scrollTo(0, g.startY + SC.p * (g.endY - g.startY));
-  scrubUpdate();
-}
+function scrubMove(clientY) { SC.py = clientY; scrubSchedule(); }
 
 function setupScrubber() {
   if (SC.box) return;
@@ -548,10 +557,12 @@ function setupScrubber() {
   };
   thumb.addEventListener("pointerdown", (e) => { // 只有按住滑塊才會開始拖曳
     if (e.button > 0) return;
-    const g0 = scrubGeom(), br0 = box.getBoundingClientRect(), th0 = thumb.offsetHeight;
-    SC.p = g0 ? g0.p : 0;
+    scrubMeasure(); // 按下去時重新量一次，確保快取是最新的
+    const m0 = SC.m; if (!m0 || !m0.ok) return;
+    const span0 = m0.endY - m0.startY;
+    SC.p = span0 > 0 ? clamp01((window.scrollY - m0.startY) / span0) : 0;
     // 用「實際捲動進度」算出的位置當基準（滑塊畫面位置可能被限制在軸線內），按下去時頁面才不會跳動
-    SC.grab = e.clientY - (br0.top + SC.p * Math.max(1, br0.height - th0) + th0 / 2);
+    SC.grab = e.clientY - (m0.boxTop + SC.p * Math.max(1, m0.railH - m0.th) + m0.th / 2);
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
@@ -583,8 +594,10 @@ function setupScrubber() {
     if (d > 40 && !box.hidden) scrubPoke(); // 快速滑動頁面時，也讓年份浮現
     scrubSchedule();
   }, { passive: true });
-  window.addEventListener("resize", scrubSchedule);
-  if (window.ResizeObserver) new ResizeObserver(scrubSchedule).observe($("timeline")); // 事件展開／收合、篩選後，總長度改變
+  window.addEventListener("resize", scrubInvalidate);
+  window.addEventListener("load", scrubInvalidate);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(scrubInvalidate);
+  if (window.ResizeObserver) new ResizeObserver(scrubInvalidate).observe($("timeline")); // 事件展開／收合、篩選後，總長度改變
   scrubSchedule();
 }
 
@@ -739,7 +752,7 @@ function warpResize() {
   const c = WP.c; if (!c) return;
   const r = c.getBoundingClientRect();
   WP.W = r.width; WP.H = r.height;
-  WP.dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  WP.dpr = Math.min(window.devicePixelRatio || 1, WP.lowQ ? 1 : 1.5);
   c.width = Math.round(WP.W * WP.dpr); c.height = Math.round(WP.H * WP.dpr);
   WP.ctx.setTransform(WP.dpr, 0, 0, WP.dpr, 0, 0);
   WP.f = Math.max(WP.W, WP.H) * 0.62;
@@ -749,6 +762,15 @@ function warpFrame(now) {
   WP.raf = requestAnimationFrame(warpFrame);
   const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
   WP.last = now;
+  if (!WP.lowQ && !WP.enterAt && now - WP.t0 > 600 && now - WP.t0 < 6000) { // 效能偵測：連續太多幀太慢，就自動降低畫質（解析度降為 1x、星點與照片減半）
+    WP.slow = (WP.slow || 0) + (dt > 0.034 ? 1 : 0);
+    if (WP.slow > 25) {
+      WP.lowQ = true; warpResize();
+      WP.stars = WP.stars.filter((_, i) => i % 2 === 0);
+      WP.cards.length = Math.max(4, Math.ceil(WP.cards.length / 2));
+      WP.xcards.length = Math.ceil(WP.xcards.length / 2);
+    }
+  }
   if (!WP.W || !WP.H) warpResize(); // 手機第一次載入時版面偶爾還沒量到尺寸
   const entering = !!WP.enterAt;
   if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1100); WP.mult = 4 + 54 * Math.pow(e, 1.8); } // 加速
@@ -857,6 +879,7 @@ function warpStart() {
 }
 function warpBoost() {
   WP.enterAt = performance.now();
+  window.removeEventListener("resize", warpResize); // 進入時網址列縮放會觸發 resize，重設畫布會讓畫面閃一下，所以不再處理
   // 額外的星點與照片分散在整段距離上，一開始加速就已經有很多東西從兩側擦過
   for (const s of WP.stars) if (s.ex) s.z = 100 + Math.random() * WZ;
   WP.xcards.forEach((c, i) => { if (!(c.url && WP.thumbs.get(c.url))) c.url = warpNextLoaded() || c.url; warpPlace(c, 450 + (WZ - 450) * (i + Math.random()) / WP.xcards.length, true, true); });
@@ -1125,11 +1148,17 @@ function enterSite() {
     // 加速至少飛 1.1 秒；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
     // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
     const ready = Promise.race([dataReady, new Promise((r) => setTimeout(r, 8000))]);
-    setTimeout(() => ready.then(() => requestAnimationFrame(() => {
-      reveal(); intro.classList.add("out");
+    let done = false;
+    const finish = () => { // 不再依賴 requestAnimationFrame（部分安卓瀏覽器會暫停它，造成卡在畫面上）；先淡出，再切換，出錯也不會卡住
+      if (done) return; done = true;
+      intro.classList.add("out");
+      try { reveal(); } catch (err) { console.error(err); }
       setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 850);
       setTimeout(() => document.body.classList.remove("entering"), 1250);
-    })), 1100);
+    };
+    setTimeout(() => ready.then(finish, finish), 1100);
+    setTimeout(finish, 9600); // 保險：不論如何最晚這時一定會進入
+    setTimeout(ptStop, 900);  // 標題粒子早已淡出，提前停止繪製，把效能留給星空
   }
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
