@@ -42,6 +42,10 @@
     "history": {
       "name_zh": "歷史事件",
       "color": "#8a8a8a"
+    },
+    "writing/recording": {
+      "name_zh": "測試",
+      "color": "#6F00D2"
     }
   },
   "tags": {
@@ -174,7 +178,7 @@
       "date": "1967-11",
       "title": "",
       "title_zh": "錄製 〈Big Boy〉",
-      "category": "",
+      "category": "writing/recording",
       "era": "jackson5"
     },
     {
