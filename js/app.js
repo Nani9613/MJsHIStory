@@ -774,6 +774,7 @@ function warpFrame(now) {
   if (!WP.W || !WP.H) warpResize(); // 手機第一次載入時版面偶爾還沒量到尺寸
   const entering = !!WP.enterAt;
   if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1100); WP.mult = 4 + 54 * Math.pow(e, 1.8); } // 加速
+  else if (WP.mult > 1.02) WP.mult = 1 + (WP.mult - 1) * Math.exp(-dt * 2.4); // 返回首頁：從高速慢慢減速回到巡航速度
   const ctx = WP.ctx, W = WP.W, H = WP.H, f = WP.f, cx = W / 2, cy = H / 2;
   const sp = WBASE * WP.mult, dz = sp * dt, L = Math.min(900, sp * 0.03 + 10);
   // 鏡頭輕微飄移：游標／手指位置 + 緩慢擺動
@@ -854,6 +855,7 @@ function warpStart() {
   if (!c || !c.getContext) return;
   WP.c = c; WP.ctx = c.getContext("2d");
   WP.intro = $("intro"); WP.vx = WP.vy = 1e9;
+  WP.enterAt = 0; WP.mult = 1; WP.slow = 0; // 返回首頁時會重新啟動，要把進入時的狀態清掉
   warpResize();
   WP.mobile = WP.W < 640;
   const nStars = WP.mobile ? 260 : 520, nCards = WP.mobile ? 8 : 12;
@@ -872,6 +874,8 @@ function warpStart() {
   WP.t0 = WP.last = performance.now();
   WP.raf = requestAnimationFrame(warpFrame);
   window.addEventListener("resize", warpResize);
+  if (WP.bound) return;
+  WP.bound = true;
   $("intro").addEventListener("pointermove", (e) => {
     if (GY.got) return; // 已經在用陀螺儀就不吃觸控位置
     WP.tx = (e.clientX / (WP.W || 1) - 0.5) * 520; WP.ty = (e.clientY / (WP.H || 1) - 0.5) * 340;
@@ -913,7 +917,8 @@ function gyroSetup() {
   const needAsk = typeof DeviceOrientationEvent.requestPermission === "function"; // iOS
   window.addEventListener("deviceorientation", gyroHandler);
   GY.on = true;
-  if (needAsk && btn) {
+  if (needAsk && btn && !GY.btnBound) {
+    GY.btnBound = true;
     setTimeout(() => { if (!GY.got && introOpen) btn.hidden = false; }, 700); // 700ms 內沒資料 = 還沒授權，才顯示按鈕
     btn.addEventListener("click", (e) => {
       e.stopPropagation(); // 按按鈕不要當成「進入網站」
@@ -1097,10 +1102,13 @@ function startParticleText() {
   fonts.then(() => {
     if (!introOpen) return;
     try {
+      PT.burst = false; PT.px = PT.py = -9999;
       ptBuild();
       PT.t0 = performance.now(); PT.last = PT.t0; PT.moved = PT.t0;
       PT.raf = requestAnimationFrame(ptFrame);
     } catch (err) { intro.classList.remove("pt-on"); return; }
+    if (PT.bound) return; // 返回首頁再次啟動時，監聽器不重複綁
+    PT.bound = true;
     intro.addEventListener("pointermove", (e) => {
       if (GY.got) return;
       const r = canvas.getBoundingClientRect();
@@ -1125,8 +1133,9 @@ function closeIntroNow() {
   document.body.classList.remove("intro-open");
   document.documentElement.classList.remove("intro-open");
 }
+let homeBusy = false;        // 返回首頁的動畫進行中，先不讓使用者再按一次進入
 function enterSite() {
-  if (!introOpen) return;
+  if (!introOpen || homeBusy) return;
   const intro = $("intro");
   introOpen = false;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1164,6 +1173,31 @@ function enterSite() {
   m.setAttribute("tabindex", "-1");
   m.focus({ preventScroll: true });
 }
+/* ---------- 返回首頁：進入動畫的反向 ----------
+   進站畫面以閃光的亮度淡入蓋住時間軸 → 星空從高速減速 → 標題粒子重新飛來聚合。
+   進站畫面完全蓋住後（約 0.55 秒）才把頁面捲回最上方並鎖住捲動，避免看到畫面跳動。 */
+function returnHome() {
+  const intro = $("intro");
+  if (!intro || introOpen || homeBusy) return;
+  homeBusy = true;
+  introOpen = true;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const lock = () => {
+    document.body.classList.add("intro-open");
+    document.documentElement.classList.add("intro-open");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  };
+  intro.classList.remove("out", "leaving");
+  intro.hidden = false;
+  if (reduce) { lock(); homeBusy = false; intro.focus({ preventScroll: true }); return; }
+  intro.classList.add("leaving", "arriving", "returning");
+  warpStart(); WP.mult = 58;
+  gyroSetup();
+  startParticleText();
+  setTimeout(() => { lock(); intro.classList.remove("leaving"); }, 550);
+  setTimeout(() => { intro.classList.remove("arriving", "returning"); homeBusy = false; }, 1500);
+  intro.focus({ preventScroll: true });
+}
 function setupIntro() {
   const intro = $("intro");
   if (!intro) { introOpen = false; return; }
@@ -1185,6 +1219,7 @@ async function init() {
   setupIntro();
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   $("themeToggle").onclick = toggleTheme;
+  $("homeBtn").onclick = returnHome;
   $("lightbox").addEventListener("click", closeLightbox);
   try {
     const res = await pending;
