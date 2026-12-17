@@ -38,8 +38,7 @@ a{color:var(--gold)}
 .intro.leaving .intro-inner{opacity:0;transition:opacity .6s ease-in}
 .intro.leaving .pt-canvas{opacity:0;transition:opacity .55s ease .2s}
 .intro.out{opacity:0;pointer-events:none;transition:opacity .8s ease}
-body.entering .layout,body.entering footer{animation:arrive .95s cubic-bezier(.16,.8,.3,1) both}
-@keyframes arrive{from{opacity:0;transform:scale(1.12)}to{opacity:1;transform:none}}
+/* 不再對整個 .layout 做縮放／淡入動畫：它是整頁高度的超大圖層，安卓手機會因為記憶體不足而閃白或顯示不全。改成只淡出（畫面大小的）進站畫面 */
 /* 粒子文字：標題與副標題改由 Canvas 畫出，原本的文字保留在版面中（透明），用來定位與給螢幕閱讀器 */
 .pt-on .ln>span{animation:none;color:transparent}
 .pt-sub .sub-t,.pt-sub .mast-en{color:transparent} /* 只有電腦版的副標題用粒子（手機版沒有 pt-sub） */
