@@ -144,7 +144,8 @@
       "title": "testing123",
       "title_zh": "測試資料123",
       "category": "history",
-      "era": "jackson5"
+      "era": "jackson5",
+      "summary": "第一行 abc\n第二行 hee hee"
     },
     {
       "date": "1964",
