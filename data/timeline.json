@@ -648,7 +648,7 @@
     {
       "date": "1993-09-03",
       "title": "Arrives in Taiwan for the first time with Elizabeth Taylor; stays at the Regent Taipei",
-      "title_zh": "首度抵達台灣（與伊麗莎白泰勒同行），下榻台北晶華酒店",
+      "title_zh": "首度抵達臺灣（與伊麗莎白泰勒同行），下榻臺北晶華酒店",
       "category": "appearance",
       "era": "dangerous",
       "tags": [
@@ -660,7 +660,7 @@
     {
       "date": "1993-09-04",
       "title": "Dangerous World Tour: first Taipei show, Taipei Municipal Stadium",
-      "title_zh": "Dangerous World Tour 台北第一場（台北市立體育場）",
+      "title_zh": "Dangerous World Tour 臺北首場（臺北市立體育場）",
       "category": "tour",
       "era": "dangerous",
       "tags": [
@@ -674,7 +674,7 @@
     {
       "date": "1993-09-05",
       "title": "Shops at Toys \"R\" Us in Taipei; bodyguards scuffle with reporters",
-      "title_zh": "在台北逛玩具反斗城，保鑣與記者發生衝突（台北警方當晚撤除特別護送）",
+      "title_zh": "在臺北逛玩具反斗城，保鑣與記者發生衝突（臺北警方當晚撤除特別護送）",
       "category": "appearance",
       "era": "dangerous",
       "tags": [
@@ -686,7 +686,7 @@
     {
       "date": "1993-09-06",
       "title": "Dangerous World Tour: second Taipei show, Taipei Municipal Stadium",
-      "title_zh": "Dangerous World Tour 台北第二場（台北市立體育場）",
+      "title_zh": "Dangerous World Tour 臺北第二場（臺北市立體育場）",
       "category": "tour",
       "era": "dangerous",
       "tags": [
@@ -698,7 +698,7 @@
     {
       "date": "1993-09-07",
       "title": "Leaves Taiwan for Japan",
-      "title_zh": "離開台灣前往日本",
+      "title_zh": "離開臺灣前往日本",
       "category": "appearance",
       "era": "dangerous",
       "tags": [
@@ -781,7 +781,7 @@
     },
     {
       "date": "1996-10-14",
-      "title": "Stays at the Grand Hi-Lai Hotel in Kaohsiung (per media reports)",
+      "title": "Arrives in Taiwan, stays at the Regent Taipei",
       "title_zh": "麥可傑克森抵達桃園國際機場，下榻臺北晶華酒店",
       "category": "appearance",
       "era": "history",
@@ -792,9 +792,16 @@
       "source_url": "https://www.nownews.com/news/6836033"
     },
     {
+      "date": "1996-10-15",
+      "title": "",
+      "title_zh": "麥可傑克森前往泰一電器行和淘兒唱片購物",
+      "category": "",
+      "era": ""
+    },
+    {
       "date": "1996-10-18",
       "title": "HIStory World Tour: first Taipei show, Zhongshan Soccer Stadium",
-      "title_zh": "HIStory World Tour 台北第一場（中山足球場）",
+      "title_zh": "HIStory World Tour 臺北首場（中山足球場）",
       "category": "tour",
       "era": "history",
       "tags": [
@@ -818,7 +825,7 @@
     {
       "date": "1996-10-22",
       "title": "HIStory World Tour: second Taipei show, Zhongshan Soccer Stadium",
-      "title_zh": "HIStory World Tour 台北第二場（中山足球場）",
+      "title_zh": "HIStory World Tour 臺北第二場（中山足球場）",
       "category": "tour",
       "era": "history",
       "tags": [
