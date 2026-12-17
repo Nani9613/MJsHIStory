@@ -140,6 +140,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "date": "1959",
+      "title": "testing",
+      "title_zh": "測試資料",
+      "category": "history",
+      "era": "jackson5"
+    },
+    {
       "date": "1964",
       "title": "The Jackson 5 formed",
       "title_zh": "Jackson 5 成軍",
