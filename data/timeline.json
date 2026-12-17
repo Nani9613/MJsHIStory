@@ -795,7 +795,14 @@
       "date": "1996-10-15",
       "title": "",
       "title_zh": "麥可傑克森前往泰一電器行和淘兒唱片購物",
-      "category": "tour",
+      "category": "appearance",
+      "era": "history"
+    },
+    {
+      "date": "1996-10-17",
+      "title": "",
+      "title_zh": "麥可傑克森前往新北市三重區湯城園區購物",
+      "category": "appearance",
       "era": "history"
     },
     {
@@ -811,6 +818,13 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "date": "1996-10-19",
+      "title": "",
+      "title_zh": "麥可傑克森搭乘國內航班飛往高雄，下榻漢來飯店",
+      "category": "appearance",
+      "era": "history"
+    },
+    {
       "date": "1996-10-20",
       "title": "HIStory World Tour: Kaohsiung show, Chungcheng Stadium",
       "title_zh": "HIStory World Tour 高雄場（中正運動場）",
@@ -821,6 +835,13 @@
       ],
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Chungcheng_Stadium"
+    },
+    {
+      "date": "1996-10-21",
+      "title": "",
+      "title_zh": "麥可傑克森搭乘國內航班返回臺北，為臺北第二場演出作準備",
+      "category": "appearance",
+      "era": "history"
     },
     {
       "date": "1996-10-22",
@@ -835,6 +856,13 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "date": "1996-10-23",
+      "title": "",
+      "title_zh": "結束三場在臺灣的演出，麥可前往桃園國際機場飛往新加坡",
+      "category": "appearance",
+      "era": "history"
+    },
+    {
       "date": "1997-01",
       "title": "Jackson 5 inducted into the Rock and Roll Hall of Fame",
       "title_zh": "Jackson 5 入選搖滾名人堂",
@@ -846,7 +874,7 @@
     {
       "date": "1997-05",
       "title": "Blood on the Dance Floor: HIStory in the Mix released",
-      "title_zh": "專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
+      "title_zh": "混音專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
       "category": "release",
       "era": "history",
       "source": "Wikipedia",
