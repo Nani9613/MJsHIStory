@@ -495,7 +495,7 @@
     {
       "date": "1984-12-09",
       "title": "Victory Tour final show, Dodger Stadium",
-      "title_zh": "Victory Tour 最終場（洛杉磯道奇球場）",
+      "title_zh": "Victory Tour 於洛杉磯道奇球場落幕",
       "category": "tour",
       "era": "thriller",
       "source": "Wikipedia",
@@ -540,11 +540,18 @@
     {
       "date": "1987-09-12",
       "title": "Bad World Tour opening show, Tokyo",
-      "title_zh": "Bad World Tour 開幕場（東京）",
+      "title_zh": "Bad World Tour 於日本東京開幕",
       "category": "tour",
       "era": "bad",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
+    },
+    {
+      "date": "1987-11-28",
+      "title": "",
+      "title_zh": "Bad World Tour 於澳洲布里斯本舉行，嘉賓 Stevie Wonder",
+      "category": "tour",
+      "era": "bad"
     },
     {
       "date": "1988-02-01",
@@ -576,7 +583,7 @@
     {
       "date": "1988-07-16",
       "title": "Wembley Stadium show attended by Prince Charles and Princess Diana",
-      "title_zh": "Bad World Tour 溫布利球場場次（查爾斯王子與黛安娜王妃到場）",
+      "title_zh": "Bad World Tour 於英國溫布利舉行（查爾斯王子與黛安娜王妃出席）",
       "category": "tour",
       "era": "bad",
       "source": "Wikipedia",
@@ -585,7 +592,7 @@
     {
       "date": "1989-01-27",
       "title": "Bad World Tour final show, Los Angeles",
-      "title_zh": "Bad World Tour 最終場（洛杉磯）",
+      "title_zh": "Bad World Tour 於美國洛杉磯落幕",
       "category": "tour",
       "era": "bad",
       "source": "Wikipedia",
@@ -639,11 +646,18 @@
     {
       "date": "1992-06-27",
       "title": "Dangerous World Tour begins in Munich",
-      "title_zh": "Dangerous World Tour 於慕尼黑開跑",
+      "title_zh": "Dangerous World Tour 於德國慕尼黑開幕",
       "category": "tour",
       "era": "dangerous",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "date": "1992-12-30",
+      "title": "",
+      "title_zh": "Dangerous World Tour 於日本東京舉行，嘉賓 Slash",
+      "category": "tour",
+      "era": "dangerous"
     },
     {
       "date": "1993-01-31",
@@ -738,7 +752,7 @@
     {
       "date": "1993-11-11",
       "title": "Dangerous World Tour final show, Mexico City (tour ends early)",
-      "title_zh": "Dangerous World Tour 最終場（墨西哥城），巡迴提前結束",
+      "title_zh": "Dangerous World Tour 於墨西哥城落幕，巡迴提前結束",
       "category": "tour",
       "era": "dangerous",
       "source": "Wikipedia",
