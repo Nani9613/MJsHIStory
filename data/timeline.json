@@ -212,7 +212,7 @@
       "era": "jackson5"
     },
     {
-      "date": "1969-12-08",
+      "date": "1969-12-12",
       "title": "Diana Ross Presents The Jackson 5 released",
       "title_zh": "專輯《Diana Ross Presents The Jackson 5》發行",
       "category": "release",
@@ -239,13 +239,20 @@
       "source_url": "https://en.wikipedia.org/wiki/I_Want_You_Back_(Jackson_5_song)"
     },
     {
-      "date": "1970-05",
+      "date": "1970-05-08",
       "title": "ABC released",
       "title_zh": "專輯《ABC》發行",
       "category": "release",
       "era": "jackson5",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/ABC_(Jackson_5_album)"
+    },
+    {
+      "date": "1970-09-08",
+      "title": "",
+      "title_zh": "專輯《Third Album》發行",
+      "category": "release",
+      "era": "jackson5"
     },
     {
       "date": "1971-05",
@@ -255,7 +262,7 @@
       "era": "jackson5"
     },
     {
-      "date": "1971-09",
+      "date": "1971-09-11",
       "title": "The Jackson 5ive animated series premieres",
       "title_zh": "動畫影集《The Jackson 5ive》首播",
       "category": "tv",
@@ -300,7 +307,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Music_%26_Me"
     },
     {
-      "date": "1975-01",
+      "date": "1975-01-16",
       "title": "Forever, Michael released (last Motown solo album)",
       "title_zh": "專輯《Forever, Michael》發行（Motown 最後一張個人專輯）",
       "category": "release",
@@ -327,7 +334,7 @@
       "source_url": "https://en.wikipedia.org/wiki/The_Jacksons"
     },
     {
-      "date": "1976-11",
+      "date": "1976-11-05",
       "title": "The Jacksons (album) released on Epic Records",
       "title_zh": "專輯《The Jacksons》發行",
       "category": "release",
@@ -336,7 +343,7 @@
       "source_url": "https://en.wikipedia.org/wiki/The_Jacksons_(album)"
     },
     {
-      "date": "1977-10",
+      "date": "1977-10-18",
       "title": "Goin' Places released",
       "title_zh": "專輯《Goin' Places》發行",
       "category": "release",
@@ -361,7 +368,7 @@
       "source_url": "https://en.wikipedia.org/wiki/The_Wiz_(film)"
     },
     {
-      "date": "1978-12",
+      "date": "1978-12-17",
       "title": "Destiny released",
       "title_zh": "專輯《Destiny》發行",
       "category": "release",
@@ -391,7 +398,7 @@
       "title": "",
       "title_zh": "Destiny World Tour 於美國檀香山閉幕",
       "category": "tour",
-      "era": "jacksons"
+      "era": "offthewall"
     },
     {
       "date": "1980-02-27",
@@ -403,7 +410,7 @@
       "source_url": "https://en.wikipedia.org/wiki/22nd_Annual_Grammy_Awards"
     },
     {
-      "date": "1980-10",
+      "date": "1980-09-26",
       "title": "Triumph (The Jacksons) released",
       "title_zh": "The Jacksons 專輯《Triumph》發行",
       "category": "release",
@@ -428,6 +435,13 @@
       "era": "offthewall",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
+    },
+    {
+      "date": "1981-11-11",
+      "title": "",
+      "title_zh": "演唱會實況專輯《The Jacksons Live!》發行",
+      "category": "release",
+      "era": "offthewall"
     },
     {
       "date": "1982-11-15",
@@ -514,7 +528,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
-      "date": "1984-07",
+      "date": "1984-07-02",
       "title": "Victory (The Jacksons) released",
       "title_zh": "The Jacksons 專輯《Victory》發行",
       "category": "release",
@@ -541,15 +555,6 @@
       "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
     },
     {
-      "date": "1985",
-      "title": "Acquires the ATV Music Publishing catalog",
-      "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
-      "category": "history",
-      "era": "thriller",
-      "source": "Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
-    },
-    {
       "date": "1985-01-28",
       "title": "\"We Are the World\" recording session",
       "title_zh": "群星錄製〈We Are the World〉",
@@ -566,6 +571,15 @@
       "era": "thriller"
     },
     {
+      "date": "1985-08-10",
+      "title": "Acquires the ATV Music Publishing catalog",
+      "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
+      "category": "history",
+      "era": "thriller",
+      "source": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
       "date": "1985-10-02",
       "title": "",
       "title_zh": "創作歌曲〈The Way You Make Me Feel〉",
@@ -580,7 +594,7 @@
       "era": "thriller"
     },
     {
-      "date": "1986-09",
+      "date": "1986-09-12",
       "title": "Captain EO premieres at Disneyland",
       "title_zh": "3D 短片《Captain EO》在迪士尼樂園首映",
       "category": "video_film",
@@ -666,7 +680,7 @@
       "era": "bad"
     },
     {
-      "date": "1990-01",
+      "date": "1990-02-20",
       "title": "American Music Awards \"Artist of the Decade\"",
       "title_zh": "美國音樂獎「十年最佳藝人」",
       "category": "award",
@@ -716,7 +730,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_(Michael_Jackson_album)"
     },
     {
-      "date": "1992",
+      "date": "1992-02-05",
       "title": "Heal the World Foundation established",
       "title_zh": "成立 Heal the World 基金會",
       "category": "charity",
@@ -751,7 +765,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII"
     },
     {
-      "date": "1993-02",
+      "date": "1993-02-24",
       "title": "Receives the Grammy Legend Award",
       "title_zh": "獲頒葛萊美傳奇獎",
       "category": "award",
@@ -849,7 +863,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
-      "date": "1995-06",
+      "date": "1995-06-14",
       "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 接受黛安·索耶專訪",
       "category": "tv",
@@ -1001,7 +1015,14 @@
       ]
     },
     {
-      "date": "1997-01",
+      "date": "1997-03-21",
+      "title": "",
+      "title_zh": "單曲〈Blood on the Dance Floor〉搶先發行",
+      "category": "release",
+      "era": "history"
+    },
+    {
+      "date": "1997-05-06",
       "title": "Jackson 5 inducted into the Rock and Roll Hall of Fame",
       "title_zh": "Jackson 5 入選搖滾名人堂",
       "category": "award",
@@ -1010,7 +1031,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
     },
     {
-      "date": "1997-05",
+      "date": "1997-05-14",
       "title": "Blood on the Dance Floor: HIStory in the Mix released",
       "title_zh": "混音專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
       "category": "release",
@@ -1054,7 +1075,7 @@
       "era": "history"
     },
     {
-      "date": "2001-03",
+      "date": "2001-03-19",
       "title": "Inducted into the Rock and Roll Hall of Fame as a solo artist",
       "title_zh": "以個人身分入選搖滾名人堂",
       "category": "award",
@@ -1108,7 +1129,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
     },
     {
-      "date": "2003-11",
+      "date": "2003-11-18",
       "title": "Number Ones released",
       "title_zh": "精選輯《Number Ones》發行",
       "category": "release",
@@ -1135,7 +1156,7 @@
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
     },
     {
-      "date": "2008-02",
+      "date": "2008-02-11",
       "title": "Thriller 25 released",
       "title_zh": "紀念專輯《Thriller 25》發行",
       "category": "release",
@@ -1279,7 +1300,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_One"
     },
     {
-      "date": "2014-05",
+      "date": "2014-05-13",
       "title": "Xscape released",
       "title_zh": "專輯《Xscape》發行",
       "category": "release",
@@ -1328,9 +1349,9 @@
       ]
     },
     {
-      "date": "2026-04",
+      "date": "2026-04-22",
       "title": "Biopic Michael released in Taiwan (as 麥可傑克森)",
-      "title_zh": "傳記電影《麥可傑克森》在台灣上映",
+      "title_zh": "傳記電影《麥可傑克森》在臺灣上映",
       "category": "video_film",
       "era": "posthumous",
       "tags": [
