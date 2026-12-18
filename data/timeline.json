@@ -123,7 +123,8 @@
       "name": "Blood On the Dance Floor Era",
       "name_zh": "BOTDF 時期",
       "start": "1997-03-21",
-      "end": "2001-08-21"
+      "end": "2001-08-21",
+      "icon": "blood"
     },
     {
       "id": "invincible",
