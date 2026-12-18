@@ -1059,6 +1059,7 @@
       "title_zh": "專輯《Bad》發行",
       "category": "release",
       "era": "bad",
+      "image": "images/1987-badcover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_(Michael_Jackson_album)"
     },
@@ -1388,7 +1389,7 @@
         "taiwan"
       ],
       "summary": "麥可傑克森首度來台演出的第一場，地點在台北市立體育場。",
-      "image": "images/1993-taipei-show.png",
+      "image": "images/1993-taipei-show.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
@@ -1475,6 +1476,7 @@
       "title_zh": "專輯《HIStory》發行",
       "category": "release",
       "era": "history",
+      "image": "images/1995-historycover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
@@ -1756,6 +1758,7 @@
       "title_zh": "專輯《Invincible》發行",
       "category": "release",
       "era": "invincible",
+      "image": "images/2001-invinciblecover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)"
     },
@@ -1836,6 +1839,7 @@
       "title_zh": "紀念專輯《Thriller 25》發行",
       "category": "release",
       "era": "later",
+      "image": "images/2008-thriller25cover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Thriller_25"
     },
@@ -1945,6 +1949,7 @@
       "title_zh": "紀念專輯《Bad 25》發行",
       "category": "release",
       "era": "posthumous",
+      "image": "images/2012-bad25cover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_25"
     },
