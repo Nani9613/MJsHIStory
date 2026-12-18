@@ -679,13 +679,13 @@
       "date": "1980-01-18",
       "title": "",
       "title_zh": "第 7 屆全美音樂獎，專輯《Off the Wall》抱回三座獎項",
-      "category": "",
-      "era": ""
+      "category": "award",
+      "era": "offthewall"
     },
     {
       "date": "1980-02-27",
       "title": "Wins first Grammy Award (\"Don't Stop 'Til You Get Enough\")",
-      "title_zh": "獲得生涯首座葛萊美獎（最佳 R&B 男歌手演唱）",
+      "title_zh": "獲得生涯首座葛萊美獎，最佳 R&B 男歌手獎項，因未入圍年度專輯拒絕出席",
       "category": "award",
       "era": "offthewall",
       "source": "Wikipedia",
@@ -697,6 +697,13 @@
       "title_zh": "單曲〈She's Out of My Life〉發行",
       "category": "release",
       "era": "offthewall"
+    },
+    {
+      "date": "1980-07",
+      "title": "",
+      "title_zh": "前往歌手 Paul Anka 住所，創作三首歌曲，包含〈Love Never Felt So Good〉、〈I Never Heard〉和〈It Don't Matter To Me〉",
+      "category": "",
+      "era": ""
     },
     {
       "date": "1980-07-04",
