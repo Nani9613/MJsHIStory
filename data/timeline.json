@@ -7,7 +7,7 @@
   },
   "categories": {
     "release": {
-      "name_zh": "專輯發行",
+      "name_zh": "官方發行",
       "color": "#b8901f"
     },
     "tour": {
@@ -15,7 +15,7 @@
       "color": "#d9622b"
     },
     "performance": {
-      "name_zh": "特殊表演",
+      "name_zh": "特別表演",
       "color": "#c2185b"
     },
     "tv": {
@@ -23,7 +23,7 @@
       "color": "#2f7fc1"
     },
     "award": {
-      "name_zh": "頒獎與獲獎",
+      "name_zh": "頒獎典禮",
       "color": "#1b1b1b",
       "color_dark": "#e8e2cc"
     },
@@ -44,7 +44,7 @@
       "color": "#8a8a8a"
     },
     "writing/recording": {
-      "name_zh": "測試",
+      "name_zh": "創作／錄製",
       "color": "#6F00D2"
     }
   },
