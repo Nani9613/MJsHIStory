@@ -420,11 +420,18 @@
     {
       "date": "1976-06",
       "title": "The Jacksons variety series premieres on CBS",
-      "title_zh": "綜藝節目《The Jacksons》在 CBS 首播",
+      "title_zh": "綜藝節目《the Jacksons》在 CBS 首播",
       "category": "tv",
       "era": "jacksons",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/The_Jacksons"
+    },
+    {
+      "date": "1976-10-22",
+      "title": "",
+      "title_zh": "先行單曲〈Enjoy Yourself〉發行",
+      "category": "release",
+      "era": "jacksons"
     },
     {
       "date": "1976-11-05",
@@ -434,6 +441,20 @@
       "era": "jacksons",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/The_Jacksons_(album)"
+    },
+    {
+      "date": "1977-03-07",
+      "title": "",
+      "title_zh": "單曲〈Show You the Way to Go〉發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
+      "date": "1977-07-29",
+      "title": "",
+      "title_zh": "單曲〈Dreamer〉發行",
+      "category": "release",
+      "era": "jacksons"
     },
     {
       "date": "1977-10-18",
@@ -447,7 +468,7 @@
     {
       "date": "1977-10-21",
       "title": "",
-      "title_zh": "單曲〈Goin' Places〉發行+",
+      "title_zh": "單曲〈Goin' Places〉發行",
       "category": "release",
       "era": "jacksons"
     },
@@ -505,6 +526,13 @@
       "title": "",
       "title_zh": "錄製〈Working Day and Night〉、〈Don't Stop Till You Get Enough〉演示歌曲",
       "category": "writing/recording",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-09-08",
+      "title": "",
+      "title_zh": "先行單曲〈Blame It on the Boogie〉發行",
+      "category": "release",
       "era": "jacksons"
     },
     {
@@ -575,16 +603,16 @@
       "source_url": "https://en.wikipedia.org/wiki/Destiny_(The_Jacksons_album)"
     },
     {
-      "date": "1979-01-11",
+      "date": "1978-12-29",
       "title": "",
-      "title_zh": "電影單曲〈You Can't Win〉發行",
+      "title_zh": "單曲〈Destiny〉發行",
       "category": "release",
       "era": "jacksons"
     },
     {
-      "date": "1979-01-18",
+      "date": "1979-01-11",
       "title": "",
-      "title_zh": "單曲〈Shake Your Body〉發行",
+      "title_zh": "電影單曲〈You Can't Win〉發行",
       "category": "release",
       "era": "jacksons"
     },
@@ -600,6 +628,13 @@
       "title": "",
       "title_zh": "Destiny World Tour 於德國不來梅開幕",
       "category": "tour",
+      "era": "jacksons"
+    },
+    {
+      "date": "1979-02-12",
+      "title": "",
+      "title_zh": "單曲〈Shake Your Body〉發行",
+      "category": "release",
       "era": "jacksons"
     },
     {
@@ -626,7 +661,7 @@
     {
       "date": "1979-08-10",
       "title": "Off the Wall released",
-      "title_zh": "專輯《Off the Wall》發行",
+      "title_zh": "個人專輯《Off the Wall》發行",
       "category": "release",
       "era": "offthewall",
       "summary": "與製作人 Quincy Jones 首次合作的個人專輯",
@@ -713,13 +748,48 @@
       "era": "offthewall"
     },
     {
+      "date": "1980-09-03",
+      "title": "",
+      "title_zh": "the Jacksons 獲頒好萊塢星光大道星星",
+      "category": "history",
+      "era": "offthewall"
+    },
+    {
+      "date": "1980-09-23",
+      "title": "",
+      "title_zh": "the Jacksons 先行單曲〈Lovely One〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
       "date": "1980-09-26",
       "title": "Triumph (The Jacksons) released",
-      "title_zh": "The Jacksons 專輯《Triumph》發行",
+      "title_zh": "the Jacksons 專輯《Triumph》發行",
       "category": "release",
       "era": "offthewall",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Triumph_(The_Jacksons_album)"
+    },
+    {
+      "date": "1980-11-05",
+      "title": "",
+      "title_zh": "the Jacksons 單曲〈Heartbreak Hotel〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
+      "date": "1981-02-13",
+      "title": "",
+      "title_zh": "the Jacksons 單曲〈Can You Feel It〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
+      "date": "1981-06-15",
+      "title": "",
+      "title_zh": "the Jacksons 單曲〈Walk Right Now〉發行",
+      "category": "release",
+      "era": "offthewall"
     },
     {
       "date": "1981-07-08",
@@ -742,7 +812,7 @@
     {
       "date": "1981-11-11",
       "title": "",
-      "title_zh": "演唱會實況專輯《The Jacksons Live!》發行",
+      "title_zh": "the Jacksons 演唱會專輯《The Jacksons Live!》發行",
       "category": "release",
       "era": "offthewall"
     },
@@ -838,9 +908,16 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "date": "1984-06-18",
+      "title": "",
+      "title_zh": "the Jacksons 先行單曲〈State of Shock〉發行",
+      "category": "release",
+      "era": "thriller"
+    },
+    {
       "date": "1984-07-02",
       "title": "Victory (The Jacksons) released",
-      "title_zh": "The Jacksons 專輯《Victory》發行",
+      "title_zh": "the Jacksons 專輯《Victory》發行",
       "category": "release",
       "era": "thriller",
       "source": "Wikipedia",
@@ -854,6 +931,13 @@
       "era": "thriller",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
+    },
+    {
+      "date": "1984-08-16",
+      "title": "",
+      "title_zh": "the Jacksons 單曲〈Torture〉發行",
+      "category": "release",
+      "era": "thriller"
     },
     {
       "date": "1984-12-09",
@@ -988,6 +1072,20 @@
       "era": "bad",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
+    },
+    {
+      "date": "1989-04-16",
+      "title": "",
+      "title_zh": "the Jacksons 先行單曲〈2300 Jackson Street〉發行",
+      "category": "release",
+      "era": "bad"
+    },
+    {
+      "date": "1989-05-23",
+      "title": "",
+      "title_zh": "the Jacksons 專輯《2300 Jackson Street》發行（麥可僅參與一首歌曲）",
+      "category": "release",
+      "era": "bad"
     },
     {
       "date": "1989-09-17",
