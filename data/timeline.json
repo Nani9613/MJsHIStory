@@ -75,62 +75,69 @@
       "name": "The Jacksons Era",
       "name_zh": "The Jacksons 時期",
       "start": "1975-07-01",
-      "end": "1978-12-31",
+      "end": "1979-07-9",
       "icon": "group"
     },
     {
       "id": "offthewall",
       "name": "Off the Wall Era",
       "name_zh": "Off the Wall 時期",
-      "start": "1979-08-10",
-      "end": "1981-12-31",
+      "start": "1979-07-10",
+      "end": "1982-10-17",
       "icon": "bowtie"
     },
     {
       "id": "thriller",
       "name": "Thriller Era",
       "name_zh": "Thriller 時期",
-      "start": "1982",
-      "end": "1986-12-31",
+      "start": "1982-10-18",
+      "end": "1987-07-19",
       "icon": "glove"
     },
     {
       "id": "bad",
       "name": "Bad Era",
       "name_zh": "Bad 時期",
-      "start": "1987",
-      "end": "1990-12-31",
+      "start": "1987-07-20",
+      "end": "1991-11-03",
       "icon": "fedora"
     },
     {
       "id": "dangerous",
       "name": "Dangerous Era",
       "name_zh": "Dangerous 時期",
-      "start": "1991",
-      "end": "1994-12-31",
+      "start": "1991-11-04",
+      "end": "1995-05-29",
       "icon": "mask"
     },
     {
       "id": "history",
       "name": "HIStory Era",
       "name_zh": "HIStory 時期",
-      "start": "1995",
-      "end": "2000-12-31",
+      "start": "1995-05-29",
+      "end": "1997-03-20",
       "icon": "book"
+    },
+    {
+      "id": "blood",
+      "name": "Blood On the Dance Floor Era",
+      "name_zh": "Blood On the Dance Floor 時期",
+      "start": "1997-03-21",
+      "end": "2001-08-21"
     },
     {
       "id": "invincible",
       "name": "Invincible Era",
       "name_zh": "Invincible 時期",
-      "start": "2001",
-      "end": "2003-12-31",
+      "start": "2001-08-22",
+      "end": "2003-02-02",
       "icon": "shield"
     },
     {
       "id": "later",
       "name": "Later Years",
       "name_zh": "晚年",
-      "start": "2004",
+      "start": "2003-02-03",
       "end": "2009-06-25",
       "icon": "hourglass"
     },
@@ -385,7 +392,7 @@
       "title": "",
       "title_zh": "Destiny World Tour 於美國檀香山閉幕",
       "category": "tour",
-      "era": "jacksons"
+      "era": "offthewall"
     },
     {
       "date": "1980-02-27",
@@ -429,6 +436,13 @@
       "title_zh": "演唱會實況專輯《The Jacksons Live!》發行",
       "category": "release",
       "era": "offthewall"
+    },
+    {
+      "date": "1982-10-18",
+      "title": "",
+      "title_zh": "The Girl Is Mine",
+      "category": "release",
+      "era": "thriller"
     },
     {
       "date": "1982-11-15",
@@ -590,6 +604,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Captain_EO"
     },
     {
+      "date": "1987-07-20",
+      "title": "",
+      "title_zh": "I Just Can't Stop Loving You",
+      "category": "release",
+      "era": "bad"
+    },
+    {
       "date": "1987-08-31",
       "title": "Bad released",
       "title_zh": "專輯《Bad》發行",
@@ -687,7 +708,7 @@
       "title": "Signs record contract with Sony Music",
       "title_zh": "與 Sony Music 簽下唱片合約",
       "category": "history",
-      "era": "dangerous",
+      "era": "bad",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -696,6 +717,13 @@
       "title": "",
       "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
       "category": "appearance",
+      "era": "bad"
+    },
+    {
+      "date": "1991-11-04",
+      "title": "",
+      "title_zh": "Black or White",
+      "category": "release",
       "era": "dangerous"
     },
     {
@@ -850,6 +878,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "date": "1995-05-29",
+      "title": "",
+      "title_zh": "Scream／Childhood",
+      "category": "",
+      "era": "history"
+    },
+    {
       "date": "1995-06-14",
       "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 接受黛安·索耶專訪",
@@ -928,7 +963,7 @@
     {
       "date": "1996-10-17",
       "title": "",
-      "title_zh": "前往新北市三重區湯城園區購物",
+      "title_zh": "前往湯城園區購物，回酒店為億碩（Esonic）產品拍攝照片",
       "category": "appearance",
       "era": "history",
       "tags": [
@@ -1006,14 +1041,14 @@
       "title": "",
       "title_zh": "單曲〈Blood on the Dance Floor〉搶先發行",
       "category": "release",
-      "era": "history"
+      "era": "blood"
     },
     {
       "date": "1997-05-06",
       "title": "Jackson 5 inducted into the Rock and Roll Hall of Fame",
       "title_zh": "Jackson 5 入選搖滾名人堂",
       "category": "award",
-      "era": "history",
+      "era": "blood",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
     },
@@ -1022,7 +1057,7 @@
       "title": "Blood on the Dance Floor: HIStory in the Mix released",
       "title_zh": "混音專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
       "category": "release",
-      "era": "history",
+      "era": "blood",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
     },
@@ -1031,7 +1066,7 @@
       "title": "",
       "title_zh": "與臺灣電子公司億碩（Esonic）簽訂代言合約",
       "category": "history",
-      "era": "history",
+      "era": "blood",
       "tags": [
         "taiwan"
       ]
@@ -1041,7 +1076,7 @@
       "title": "HIStory World Tour ends in Durban, South Africa",
       "title_zh": "HIStory World Tour 於南非德班閉幕",
       "category": "tour",
-      "era": "history",
+      "era": "blood",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
@@ -1050,7 +1085,7 @@
       "title": "Michael Jackson & Friends benefit concerts (Seoul and Munich)",
       "title_zh": "MJ & Friends 慈善演唱會於韓國首爾舉行",
       "category": "charity",
-      "era": "history",
+      "era": "blood",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1059,16 +1094,23 @@
       "title": "",
       "title_zh": "MJ & Friends 慈善演唱會於德國慕尼黑舉行",
       "category": "charity",
-      "era": "history"
+      "era": "blood"
     },
     {
       "date": "2001-03-19",
       "title": "Inducted into the Rock and Roll Hall of Fame as a solo artist",
       "title_zh": "以個人身分入選搖滾名人堂",
       "category": "award",
-      "era": "invincible",
+      "era": "blood",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
+    },
+    {
+      "date": "2001-08-22",
+      "title": "",
+      "title_zh": "單曲〈You Rock My World〉搶先發行",
+      "category": "release",
+      "era": "invincible"
     },
     {
       "date": "2001-09-07",
