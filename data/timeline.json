@@ -685,12 +685,12 @@
     {
       "date": "1979-10",
       "title": "",
-      "title_zh": "音樂錄影帶〈Don’t Stop Till You Get Enough〉推出",
+      "title_zh": "音樂錄影帶〈Don't Stop Till You Get Enough〉推出",
       "category": "video_film",
       "era": "offthewall"
     },
     {
-      "date": "1979-10",
+      "date": "1979-11-03",
       "title": "",
       "title_zh": "單曲〈Rock with You〉發行",
       "category": "release",
@@ -833,7 +833,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
     },
     {
-      "date": "1982-11-30",
+      "date": "1982-11-29",
       "title": "Thriller released",
       "title_zh": "專輯《Thriller》發行",
       "category": "release",
@@ -842,6 +842,20 @@
       "image": "images/1982-thriller-album.png",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
+    },
+    {
+      "date": "1983-01-03",
+      "title": "",
+      "title_zh": "單曲〈Billie Jean〉發行",
+      "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-02-21",
+      "title": "",
+      "title_zh": "單曲〈Beat It〉發行",
+      "category": "release",
+      "era": "thriller"
     },
     {
       "date": "1983-03-25",
@@ -853,6 +867,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
     },
     {
+      "date": "1983-05-09",
+      "title": "",
+      "title_zh": "單曲〈Wanna Be Startin' Somethin'〉發行",
+      "category": "release",
+      "era": "thriller"
+    },
+    {
       "date": "1983-05-16",
       "title": "Motown 25 special airs on NBC",
       "title_zh": "《Motown 25》特別節目在 NBC 首播",
@@ -862,10 +883,31 @@
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
     },
     {
+      "date": "1983-07-04",
+      "title": "",
+      "title_zh": "單曲〈Human Nature〉發行",
+      "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-09-19",
+      "title": "",
+      "title_zh": "單曲〈P.T.Y. (Pretty Young Thing)〉發行",
+      "category": "release",
+      "era": "thriller"
+    },
+    {
       "date": "1983-11",
       "title": "",
-      "title_zh": "創作包含〈Liberian Girl〉、〈Dirty Diana〉在內的歌曲",
+      "title_zh": "創作包含〈Liberian Girl〉和〈Dirty Diana〉在內的歌曲",
       "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-11-11",
+      "title": "",
+      "title_zh": "單曲〈Thriller〉發行",
+      "category": "release",
       "era": "thriller"
     },
     {
@@ -1011,6 +1053,13 @@
       "era": "bad",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_(Michael_Jackson_album)"
+    },
+    {
+      "date": "1987-09-07",
+      "title": "",
+      "title_zh": "單曲〈Bad〉發行",
+      "category": "release",
+      "era": "bad"
     },
     {
       "date": "1987-09-12",
