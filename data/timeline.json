@@ -236,7 +236,7 @@
     {
       "date": "1970-02-24",
       "title": "",
-      "title_zh": "先行單曲〈ABC〉發行，成為告示牌排行第一",
+      "title_zh": "先行單曲〈ABC〉發行",
       "category": "release",
       "era": "jackson5"
     },
@@ -252,14 +252,14 @@
     {
       "date": "1970-05-13",
       "title": "",
-      "title_zh": "單曲〈The Love You Save〉發行，成為告示牌排行第一",
+      "title_zh": "單曲〈The Love You Save〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1970-08-28",
       "title": "",
-      "title_zh": "先行單曲〈I'll Be There〉發行，成為告示牌排行第一",
+      "title_zh": "先行單曲〈I'll Be There〉發行",
       "category": "release",
       "era": "jackson5"
     },
@@ -301,7 +301,7 @@
     {
       "date": "1971-05-05",
       "title": "",
-      "title_zh": "Joe Jackson 在加州購買房產作為家族莊園，命名為 Hayvenhurst",
+      "title_zh": "Joe Jackson 購買房產作為家族莊園，命名為 Hayvenhurst",
       "category": "history",
       "era": "jackson5"
     },
@@ -447,7 +447,7 @@
     {
       "date": "1977-10-21",
       "title": "",
-      "title_zh": "單曲〈Goin’ Places〉發行",
+      "title_zh": "單曲〈Goin' Places〉發行+",
       "category": "release",
       "era": "jacksons"
     },
@@ -503,7 +503,7 @@
     {
       "date": "1978-09",
       "title": "",
-      "title_zh": "錄製〈Working Day and Night〉、〈Don’t Stop Till You Get Enough〉演示歌曲",
+      "title_zh": "錄製〈Working Day and Night〉、〈Don't Stop Till You Get Enough〉演示歌曲",
       "category": "writing/recording",
       "era": "jacksons"
     },
@@ -577,7 +577,7 @@
     {
       "date": "1979-01-11",
       "title": "",
-      "title_zh": "電影單曲〈You Can’t Win〉發行",
+      "title_zh": "電影單曲〈You Can't Win〉發行",
       "category": "release",
       "era": "jacksons"
     },
@@ -612,7 +612,7 @@
     {
       "date": "1979-07",
       "title": "",
-      "title_zh": "拍攝〈Don’t Stop Till You Get Enough〉音樂錄影帶",
+      "title_zh": "拍攝〈Don't Stop Till You Get Enough〉音樂錄影帶",
       "category": "video_film",
       "era": "jacksons"
     },
@@ -643,7 +643,7 @@
     {
       "date": "1979-09",
       "title": "",
-      "title_zh": "拍攝〈Rock with You〉、〈She’s Out of My Life〉兩支音樂錄影帶",
+      "title_zh": "拍攝〈Rock with You〉、〈She's Out of My Life〉兩支音樂錄影帶/",
       "category": "video_film",
       "era": "offthewall"
     },
@@ -687,7 +687,7 @@
     {
       "date": "1980-04-01",
       "title": "",
-      "title_zh": "單曲〈She’s Out of My Life〉發行",
+      "title_zh": "單曲〈She's Out of My Life〉發行",
       "category": "release",
       "era": "offthewall"
     },
