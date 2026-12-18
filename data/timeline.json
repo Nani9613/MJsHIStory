@@ -82,7 +82,7 @@
       "id": "offthewall",
       "name": "Off the Wall Era",
       "name_zh": "Off the Wall 時期",
-      "start": "Fri Aug 10 1979 00:00:00 GMT+0900 (台北夏令時間)",
+      "start": "1979-08-10",
       "end": "1981-12-31",
       "icon": "bowtie"
     },
@@ -385,7 +385,7 @@
       "title": "",
       "title_zh": "Destiny World Tour 於美國檀香山閉幕",
       "category": "tour",
-      "era": "jacksons"
+      "era": "offthewall"
     },
     {
       "date": "1980-02-27",
