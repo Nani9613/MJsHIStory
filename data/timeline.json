@@ -278,7 +278,28 @@
       "era": "jackson5"
     },
     {
-      "date": "1971-05",
+      "date": "1971-01-07",
+      "title": "",
+      "title_zh": "單曲〈Mama's Pearl〉發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1971-03-16",
+      "title": "",
+      "title_zh": "單曲〈Never Can Say Goodbye〉發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1971-04-12",
+      "title": "",
+      "title_zh": "專輯《Maybe Tomorrow》發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1971-05-05",
       "title": "",
       "title_zh": "Joe Jackson 在加州購買房產作為家族莊園，命名為 Hayvenhurst",
       "category": "history",
@@ -296,16 +317,37 @@
     {
       "date": "1972-01-24",
       "title": "Got to Be There released (solo debut album)",
-      "title_zh": "首張個人專輯《Got to Be There》發行",
+      "title_zh": "首張個人專輯《Got to Be There》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Got_to_Be_There_(album)"
     },
     {
+      "date": "1972-02",
+      "title": "",
+      "title_zh": "單曲〈Rockin Robin〉發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1972-05-02",
+      "title": "",
+      "title_zh": "單曲〈I Wanna Be Where You Are〉發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1972-05-22",
+      "title": "",
+      "title_zh": "專輯《Lookin' Through The Windows》發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1972-08-04",
       "title": "Ben released",
-      "title_zh": "專輯《Ben》發行",
+      "title_zh": "個人專輯《Ben》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
       "source": "Wikipedia",
@@ -321,18 +363,46 @@
       "source_url": "https://en.wikipedia.org/wiki/Ben_(song)"
     },
     {
+      "date": "1973-03-29",
+      "title": "",
+      "title_zh": "專輯《Skywriter》發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1973-04-13",
       "title": "Music & Me released",
-      "title_zh": "專輯《Music & Me》發行",
+      "title_zh": "個人專輯《Music & Me》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Music_%26_Me"
     },
     {
+      "date": "1974-01-19",
+      "title": "",
+      "title_zh": "the Jackson 5 首次表演〈Dancing Machine〉",
+      "category": "performance",
+      "era": "jackson5"
+    },
+    {
+      "date": "1974-02-19",
+      "title": "",
+      "title_zh": "單曲〈Dancing Machine〉發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1974-09-05",
+      "title": "",
+      "title_zh": "專輯《Dancing Machine》發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1975-01-16",
       "title": "Forever, Michael released (last Motown solo album)",
-      "title_zh": "專輯《Forever, Michael》發行（Motown 最後一張個人專輯）",
+      "title_zh": "個人專輯《Forever, Michael》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
       "source": "Wikipedia",
@@ -375,6 +445,34 @@
       "source_url": "https://en.wikipedia.org/wiki/Goin%27_Places"
     },
     {
+      "date": "1977-10-21",
+      "title": "",
+      "title_zh": "單曲〈Goin’ Places〉發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
+      "date": "1977-10-24",
+      "title": "",
+      "title_zh": "與兄弟們前往紐約 Studio 54",
+      "category": "appearance",
+      "era": "jacksons"
+    },
+    {
+      "date": "1977-11-14",
+      "title": "",
+      "title_zh": "與 Studio 54 創辦人 Steve Rubell 一同出席 Studio 54 派對",
+      "category": "appearance",
+      "era": "jacksons"
+    },
+    {
+      "date": "1977-12-31",
+      "title": "",
+      "title_zh": "與演員 Liza Minnelli 在 Studio 54 跨年",
+      "category": "appearance",
+      "era": "jacksons"
+    },
+    {
       "date": "1978",
       "title": "",
       "title_zh": "創作歌曲〈Little Susie〉",
@@ -382,13 +480,90 @@
       "era": "jacksons"
     },
     {
+      "date": "1978-08",
+      "title": "",
+      "title_zh": "the Jacksons 拍攝首支音樂錄影帶〈Blame It On The Boogie〉",
+      "category": "video_film",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-08-23",
+      "title": "",
+      "title_zh": "先行單曲〈Blame It On The Boogie〉發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-08-29",
+      "title": "",
+      "title_zh": "購買第一部勞斯萊斯汽車",
+      "category": "history",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-09",
+      "title": "",
+      "title_zh": "錄製〈Working Day and Night〉、〈Don’t Stop Till You Get Enough〉演示歌曲",
+      "category": "writing/recording",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-09-18",
+      "title": "",
+      "title_zh": "電影原聲帶《The Wiz》發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-09-21",
+      "title": "",
+      "title_zh": "電影單曲〈Ease On Down The Road〉發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
       "date": "1978-10-24",
       "title": "The Wiz premieres",
-      "title_zh": "電影《The Wiz》上映（飾演稻草人）",
+      "title_zh": "電影《The Wiz》首映，麥可飾演稻草人",
       "category": "video_film",
       "era": "jacksons",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/The_Wiz_(film)"
+    },
+    {
+      "date": "1978-10-24",
+      "title": "",
+      "title_zh": "錄製《Sesame Street》特別節目",
+      "category": "tv",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-11-1",
+      "title": "",
+      "title_zh": "與製作人 Quincy Jones 簽訂專輯合約",
+      "category": "history",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-12-04",
+      "title": "",
+      "title_zh": "開始為個人全新專輯錄製歌曲",
+      "category": "history",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-12-08",
+      "title": "",
+      "title_zh": "錄製歌曲〈Rock with You〉",
+      "category": "writing/recording",
+      "era": "jacksons"
+    },
+    {
+      "date": "1978-12-08",
+      "title": "",
+      "title_zh": "《Sesame Street》特別節目播出",
+      "category": "tv",
+      "era": "jacksons"
     },
     {
       "date": "1978-12-17",
@@ -400,10 +575,45 @@
       "source_url": "https://en.wikipedia.org/wiki/Destiny_(The_Jacksons_album)"
     },
     {
+      "date": "1979-01-11",
+      "title": "",
+      "title_zh": "電影單曲〈You Can’t Win〉發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
+      "date": "1979-01-18",
+      "title": "",
+      "title_zh": "單曲〈Shake Your Body〉發行",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
+      "date": "1979-01-16",
+      "title": "",
+      "title_zh": "專輯《Boogie》發行，由 Motown 唱片推出，收錄大量未發行歌曲",
+      "category": "release",
+      "era": "jacksons"
+    },
+    {
       "date": "1979-01-22",
       "title": "",
       "title_zh": "Destiny World Tour 於德國不來梅開幕",
       "category": "tour",
+      "era": "jacksons"
+    },
+    {
+      "date": "1979-06-03",
+      "title": "",
+      "title_zh": "完成錄製工作，開始為個人新專輯選曲",
+      "category": "history",
+      "era": "jacksons"
+    },
+    {
+      "date": "1979-07",
+      "title": "",
+      "title_zh": "拍攝〈Don’t Stop Till You Get Enough〉音樂錄影帶",
+      "category": "video_film",
       "era": "jacksons"
     },
     {
@@ -424,6 +634,41 @@
       "source_url": "https://en.wikipedia.org/wiki/Off_the_Wall"
     },
     {
+      "date": "1979-08-29",
+      "title": "",
+      "title_zh": "與父親 Joe Jackson 的個人合約到期",
+      "category": "history",
+      "era": "offthewall"
+    },
+    {
+      "date": "1979-09",
+      "title": "",
+      "title_zh": "拍攝〈Rock with You〉、〈She’s Out of My Life〉兩支音樂錄影帶",
+      "category": "video_film",
+      "era": "offthewall"
+    },
+    {
+      "date": "1979-10",
+      "title": "",
+      "title_zh": "音樂錄影帶〈Don’t Stop Till You Get Enough〉推出",
+      "category": "video_film",
+      "era": "offthewall"
+    },
+    {
+      "date": "1979-10",
+      "title": "",
+      "title_zh": "單曲〈Rock with You〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
+      "date": "1979-11-16",
+      "title": "",
+      "title_zh": "單曲〈Off the Wall〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
       "date": "1980-01-13",
       "title": "",
       "title_zh": "Destiny World Tour 於美國檀香山閉幕",
@@ -438,6 +683,20 @@
       "era": "offthewall",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/22nd_Annual_Grammy_Awards"
+    },
+    {
+      "date": "1980-04-01",
+      "title": "",
+      "title_zh": "單曲〈She’s Out of My Life〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
+      "date": "1980-07-04",
+      "title": "",
+      "title_zh": "單曲〈Girlfriend〉在英國發行",
+      "category": "release",
+      "era": "offthewall"
     },
     {
       "date": "1980-09-26",
@@ -1189,7 +1448,7 @@
       "title": "Documentary Living with Michael Jackson airs in the UK",
       "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
       "category": "tv",
-      "era": "invincible",
+      "era": "later",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
     },
@@ -1198,7 +1457,7 @@
       "title": "Number Ones released",
       "title_zh": "精選輯《Number Ones》發行",
       "category": "release",
-      "era": "invincible",
+      "era": "later",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
     },
@@ -1241,7 +1500,7 @@
     {
       "date": "2009-06-25",
       "title": "Death of Michael Jackson",
-      "title_zh": "逝世",
+      "title_zh": "逝世於美國加州洛杉磯",
       "category": "history",
       "era": "later",
       "source": "Wikipedia",
