@@ -282,9 +282,9 @@
       "source_url": "https://en.wikipedia.org/wiki/Ben_(album)"
     },
     {
-      "date": "1973-03",
+      "date": "1973-03-27",
       "title": "Performs \"Ben\" at the Academy Awards",
-      "title_zh": "參加奧斯卡頒獎典禮，演唱〈Ben〉",
+      "title_zh": "參加第 45 屆奧斯卡頒獎典禮，演唱〈Ben〉",
       "category": "performance",
       "era": "jackson5",
       "source": "Wikipedia",
@@ -398,9 +398,9 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_(The_Jacksons_album)"
     },
     {
-      "date": "1981-07",
+      "date": "1981-07-09",
       "title": "Triumph Tour begins",
-      "title_zh": "Triumph Tour 開跑",
+      "title_zh": "Triumph Tour 於美國田納西州開幕",
       "category": "tour",
       "era": "offthewall",
       "source": "Wikipedia",
@@ -409,7 +409,7 @@
     {
       "date": "1981-09",
       "title": "Triumph Tour ends",
-      "title_zh": "Triumph Tour 結束",
+      "title_zh": "Triumph Tour 於美國加州閉幕",
       "category": "tour",
       "era": "offthewall",
       "source": "Wikipedia",
@@ -418,7 +418,7 @@
     {
       "date": "1982-11-15",
       "title": "E.T. the Extra-Terrestrial storybook album released",
-      "title_zh": "《E.T. 外星人》有聲故事專輯發行（擔任旁白與演唱）",
+      "title_zh": "有聲書《E.T. 外星人》發行，擔任說書人和演唱",
       "category": "release",
       "era": "thriller",
       "source": "Wikipedia",
@@ -675,6 +675,13 @@
       "era": "dangerous",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1991-03-25",
+      "title": "",
+      "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
+      "category": "",
+      "era": ""
     },
     {
       "date": "1991-11-14",
