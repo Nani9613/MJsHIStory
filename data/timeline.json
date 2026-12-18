@@ -144,28 +144,6 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
-      "date": "1960-06-25",
-      "title": "testing123",
-      "title_zh": "測試資料123",
-      "category": "writing/recording",
-      "era": "jackson5",
-      "tags": [
-        "taiwan"
-      ],
-      "summary": "第一行 abc is easy as 123 or simple as do re mi abc 123 baby you and me girl\n第二行 hee hee",
-      "youtube": "https://www.youtube.com/watch?v=VZhjAChtSA0&pp=ygUVbWljaGFlbCBqYWNrc29uIGZ1bm55",
-      "source": "這是來源",
-      "source_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&pp=ygUXbmV2ZXIgZ29ubmEgZ2l2ZSB5b3UgdXA%3D"
-    },
-    {
-      "date": "1961-07-31",
-      "title": "testing321",
-      "title_zh": "測試資料321",
-      "category": "charity",
-      "era": "jackson5",
-      "summary": "shamone"
-    },
-    {
       "date": "1964",
       "title": "The Jackson 5 formed",
       "title_zh": "Jackson 5 成軍",
