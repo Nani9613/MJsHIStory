@@ -137,7 +137,7 @@
     {
       "date": "1958-08-29",
       "title": "Michael Jackson born in Gary, Indiana",
-      "title_zh": "麥可傑克森 出生於美國印第安納州蓋瑞市",
+      "title_zh": "出生於美國印第安納州蓋瑞市",
       "category": "history",
       "era": "jackson5",
       "source": "Wikipedia",
@@ -370,6 +370,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Destiny_(The_Jacksons_album)"
     },
     {
+      "date": "1979-01-22",
+      "title": "",
+      "title_zh": "Destiny World Tour 於德國不來梅開幕",
+      "category": "tour",
+      "era": "jacksons"
+    },
+    {
       "date": "1979-08-10",
       "title": "Off the Wall released",
       "title_zh": "專輯《Off the Wall》發行",
@@ -378,6 +385,13 @@
       "summary": "與製作人昆西瓊斯（Quincy Jones）首次合作的個人專輯。",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Off_the_Wall"
+    },
+    {
+      "date": "1980-01-13",
+      "title": "",
+      "title_zh": "Destiny World Tour 於美國檀香山閉幕",
+      "category": "tour",
+      "era": "jacksons"
     },
     {
       "date": "1980-02-27",
@@ -398,7 +412,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_(The_Jacksons_album)"
     },
     {
-      "date": "1981-07-09",
+      "date": "1981-07-08",
       "title": "Triumph Tour begins",
       "title_zh": "Triumph Tour 於美國田納西州開幕",
       "category": "tour",
@@ -407,7 +421,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
     {
-      "date": "1981-09",
+      "date": "1981-09-26",
       "title": "Triumph Tour ends",
       "title_zh": "Triumph Tour 於美國加州閉幕",
       "category": "tour",
@@ -520,7 +534,7 @@
     {
       "date": "1984-12-09",
       "title": "Victory Tour final show, Dodger Stadium",
-      "title_zh": "Victory Tour 於洛杉磯道奇球場落幕",
+      "title_zh": "Victory Tour 於洛杉磯道奇球場閉幕",
       "category": "tour",
       "era": "thriller",
       "source": "Wikipedia",
@@ -638,7 +652,7 @@
     {
       "date": "1989-01-27",
       "title": "Bad World Tour final show, Los Angeles",
-      "title_zh": "Bad World Tour 於美國洛杉磯落幕",
+      "title_zh": "Bad World Tour 於美國洛杉磯閉幕",
       "category": "tour",
       "era": "bad",
       "source": "Wikipedia",
@@ -668,7 +682,7 @@
       "era": "bad"
     },
     {
-      "date": "1991-03",
+      "date": "1991-03-21",
       "title": "Signs record contract with Sony Music",
       "title_zh": "與 Sony Music 簽下唱片合約",
       "category": "history",
@@ -680,8 +694,8 @@
       "date": "1991-03-25",
       "title": "",
       "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
-      "category": "",
-      "era": ""
+      "category": "appearance",
+      "era": "dangerous"
     },
     {
       "date": "1991-11-14",
@@ -819,7 +833,7 @@
     {
       "date": "1993-11-11",
       "title": "Dangerous World Tour final show, Mexico City (tour ends early)",
-      "title_zh": "Dangerous World Tour 於墨西哥城落幕，巡迴提前結束",
+      "title_zh": "Dangerous World Tour 於墨西哥城閉幕，巡迴提前結束",
       "category": "tour",
       "era": "dangerous",
       "source": "Wikipedia",
@@ -1017,20 +1031,27 @@
     {
       "date": "1997-10-15",
       "title": "HIStory World Tour ends in Durban, South Africa",
-      "title_zh": "HIStory World Tour 於南非德班落幕",
+      "title_zh": "HIStory World Tour 於南非德班閉幕",
       "category": "tour",
       "era": "history",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
-      "date": "1999-06",
+      "date": "1999-06-25",
       "title": "Michael Jackson & Friends benefit concerts (Seoul and Munich)",
-      "title_zh": "「Michael Jackson & Friends」慈善演唱會（首爾、慕尼黑）",
+      "title_zh": "MJ & Friends 慈善演唱會於韓國首爾舉行",
       "category": "charity",
       "era": "history",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1999-06-27",
+      "title": "",
+      "title_zh": "MJ & Friends 慈善演唱會於德國慕尼黑舉行",
+      "category": "charity",
+      "era": "history"
     },
     {
       "date": "2001-03",
