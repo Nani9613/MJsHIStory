@@ -38,6 +38,57 @@ function dateLabel(d) {
   return `${p.y} 年`;
 }
 
+/* ---------- 時期（eras）的日期定義 ----------
+   每個時期在 JSON 裡用 start／end 定義精確的日期範圍（格式同事件："1979" / "1979-08" / "1979-08-10"）。
+   - start：時期開始日（含）。只寫年份 = 該年 1/1；只寫年月 = 該月 1 日。
+   - end：時期結束日（含）。只寫年份 = 該年 12/31；只寫年月 = 該月最後一天。不寫（或 "present"）= 持續到現在。
+   畫面上只顯示年份（例如「1979–1984」、「1996–今」）；有 start 的時期，舊的 years 文字欄位就不再使用。
+   事件可以不寫 era，程式會依事件日期自動歸到對應的時期；有寫 era 時以 era 為準（例如逝世後的紀念事件要歸在最後一個時期）。
+   事件如果只寫年份或年月，歸屬時以該年／該月的第一天計算。 */
+function eraBound(d, isEnd) {
+  if (d === undefined || d === null || d === "" || d === "present" || d === "now") return isEnd ? Infinity : -Infinity;
+  const p = dateParts(d);
+  return p.y * 10000 + (p.m || (isEnd ? 12 : 1)) * 100 + (p.d || (isEnd ? 31 : 1));
+}
+function eraYearsLabel(era) {
+  const y1 = dateParts(era.start).y;
+  const open = era.end === undefined || era.end === null || era.end === "" || era.end === "present" || era.end === "now";
+  if (open) return `${y1}–今`;
+  const y2 = dateParts(era.end).y;
+  return y1 === y2 ? `${y1}` : `${y1}–${y2}`;
+}
+function normalizeEras() {
+  const eras = DATA.eras || [];
+  for (const era of eras) {
+    if (era.start === undefined) continue; // 沒有 start 的舊格式：照舊使用 years 文字，不做日期判斷
+    era._lo = eraBound(era.start, false);
+    era._hi = eraBound(era.end, true);
+    era.years = eraYearsLabel(era);
+    if (era._lo > era._hi) console.warn(`[時期] ${era.id} 的 start 晚於 end`);
+  }
+  // 依 start 由早到晚排好，JSON 裡 eras 的順序不用管（沒有 start 的維持原位）
+  if (eras.every((e) => e.start !== undefined)) eras.sort((a, b) => a._lo - b._lo);
+  // 檢查：時期之間不該重疊
+  for (let i = 0; i < eras.length; i++) for (let k = i + 1; k < eras.length; k++) {
+    const a = eras[i], b = eras[k];
+    if (a._lo !== undefined && b._lo !== undefined && a._lo <= b._hi && b._lo <= a._hi) console.warn(`[時期] ${a.id} 與 ${b.id} 的日期範圍重疊`);
+  }
+  const byId = Object.fromEntries(eras.map((e) => [e.id, e]));
+  for (const ev of DATA.events || []) {
+    const key = eraBound(ev.date, false);
+    if (ev.era) {
+      ev._era = ev.era;
+      const e = byId[ev.era];
+      if (!e) console.warn(`[事件] ${ev.id || ev.title_zh || ev.date} 的 era「${ev.era}」不存在`);
+      else if (e._lo !== undefined && (key < e._lo || key > e._hi)) console.warn(`[事件] ${ev.id || ev.title_zh || ev.date}（${ev.date}）不在時期 ${ev.era} 的日期範圍內`);
+    } else {
+      const e = eras.find((x) => x._lo !== undefined && key >= x._lo && key <= x._hi);
+      ev._era = e ? e.id : null;
+      if (!e) console.warn(`[事件] ${ev.id || ev.title_zh || ev.date}（${ev.date}）沒有對應的時期`);
+    }
+  }
+}
+
 function tagInfo(key) {
   return (DATA.tags && DATA.tags[key]) || { name_zh: key, color: "#999" };
 }
@@ -343,7 +394,7 @@ function render() {
   let prevYear = null;
   for (const era of DATA.eras) {
     const list = DATA.events
-      .filter((e) => e.era === era.id && matches(e))
+      .filter((e) => e._era === era.id && matches(e))
       .sort((a, b) => dateKey(a.date) - dateKey(b.date));
     navLinks[era.id].classList.toggle("off", !list.length);
     if (!list.length) continue;
@@ -1233,6 +1284,7 @@ async function init() {
     dataDone();
     return;
   }
+  normalizeEras();
   applySite();
   setupYearPhotos();
   buildControls();
