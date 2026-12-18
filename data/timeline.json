@@ -121,7 +121,7 @@
     {
       "id": "blood",
       "name": "Blood On the Dance Floor Era",
-      "name_zh": "Blood On the Dance Floor 時期",
+      "name_zh": "BOTDF 時期",
       "start": "1997-03-21",
       "end": "2001-08-21"
     },
@@ -378,6 +378,13 @@
       "era": "jacksons"
     },
     {
+      "date": "1979-07-10",
+      "title": "",
+      "title_zh": "先行單曲〈Don't Stop 'Til You Get Enough〉發行",
+      "category": "release",
+      "era": "offthewall"
+    },
+    {
       "date": "1979-08-10",
       "title": "Off the Wall released",
       "title_zh": "專輯《Off the Wall》發行",
@@ -440,7 +447,7 @@
     {
       "date": "1982-10-18",
       "title": "",
-      "title_zh": "The Girl Is Mine",
+      "title_zh": "先行單曲〈The Girl Is Mine〉發行",
       "category": "release",
       "era": "thriller"
     },
@@ -606,7 +613,7 @@
     {
       "date": "1987-07-20",
       "title": "",
-      "title_zh": "I Just Can't Stop Loving You",
+      "title_zh": "先行單曲〈I Just Can't Stop Loving You〉發行",
       "category": "release",
       "era": "bad"
     },
@@ -722,7 +729,7 @@
     {
       "date": "1991-11-04",
       "title": "",
-      "title_zh": "Black or White",
+      "title_zh": "先行單曲〈Black or White〉發行",
       "category": "release",
       "era": "dangerous"
     },
@@ -880,8 +887,8 @@
     {
       "date": "1995-05-29",
       "title": "",
-      "title_zh": "Scream／Childhood",
-      "category": "",
+      "title_zh": "先行單曲〈Scream／Childhood〉發行",
+      "category": "release",
       "era": "history"
     },
     {
@@ -1039,7 +1046,7 @@
     {
       "date": "1997-03-21",
       "title": "",
-      "title_zh": "單曲〈Blood on the Dance Floor〉搶先發行",
+      "title_zh": "先行單曲〈Blood on the Dance Floor〉發行",
       "category": "release",
       "era": "blood"
     },
@@ -1108,7 +1115,7 @@
     {
       "date": "2001-08-22",
       "title": "",
-      "title_zh": "單曲〈You Rock My World〉搶先發行",
+      "title_zh": "先行單曲〈You Rock My World〉發行",
       "category": "release",
       "era": "invincible"
     },
