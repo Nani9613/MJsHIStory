@@ -1039,6 +1039,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Captain_EO"
     },
     {
+      "date": "1986-10-26",
+      "title": "",
+      "title_zh": "錄製歌曲〈Come Together〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
       "date": "1987-07-20",
       "title": "",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉發行",
@@ -1303,6 +1310,13 @@
       "era": "dangerous"
     },
     {
+      "date": "1992-11-09",
+      "title": "",
+      "title_zh": "單曲〈Heal the World〉發行",
+      "category": "release",
+      "era": "dangerous"
+    },
+    {
       "date": "1992-12-30",
       "title": "",
       "title_zh": "Dangerous World Tour 於日本東京舉行，嘉賓 Slash",
@@ -1318,6 +1332,13 @@
       "image": "images/1993-super-bowl.png",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII"
+    },
+    {
+      "date": "1993-02-15",
+      "title": "",
+      "title_zh": "單曲〈Give In to Me〉發行",
+      "category": "release",
+      "era": "dangerous"
     },
     {
       "date": "1993-02-24",
@@ -1336,6 +1357,13 @@
       "era": "dangerous",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "1993-06-28",
+      "title": "",
+      "title_zh": "單曲〈Will You Be There〉發行",
+      "category": "release",
+      "era": "dangerous"
     },
     {
       "date": "1993-09-03",
@@ -1409,6 +1437,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
     {
+      "date": "1993-12-01",
+      "title": "",
+      "title_zh": "單曲〈Gone Too Soon〉發行",
+      "category": "release",
+      "era": "dangerous"
+    },
+    {
       "date": "1994-05-26",
       "title": "Marries Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 結婚",
@@ -1443,6 +1478,13 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
     {
+      "date": "1995-08-15",
+      "title": "",
+      "title_zh": "單曲〈You Are Not Alone〉發行",
+      "category": "release",
+      "era": "history"
+    },
+    {
       "date": "1995-09-07",
       "title": "MTV Video Music Awards performance",
       "title_zh": "MTV 音樂錄影帶大獎表演",
@@ -1450,6 +1492,13 @@
       "era": "history",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/1995_MTV_Video_Music_Awards"
+    },
+    {
+      "date": "1995-11-13",
+      "title": "",
+      "title_zh": "單曲〈Earth Song〉發行",
+      "category": "release",
+      "era": "history"
     },
     {
       "date": "1996-02-19",
@@ -1461,6 +1510,13 @@
       "source_url": "https://en.wikipedia.org/wiki/1996_Brit_Awards"
     },
     {
+      "date": "1996-04-08",
+      "title": "",
+      "title_zh": "單曲〈They Don't Care About Us〉發行",
+      "category": "release",
+      "era": "history"
+    },
+    {
       "date": "1996-05-29",
       "title": "HIStory World Tour announced",
       "title_zh": "HIStory World Tour 宣布展開",
@@ -1468,6 +1524,13 @@
       "era": "history",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1996-09-09",
+      "title": "",
+      "title_zh": "單曲〈Stranger In Moscow〉發行",
+      "category": "release",
+      "era": "history"
     },
     {
       "date": "1996-09-07",
@@ -1612,6 +1675,13 @@
       ]
     },
     {
+      "date": "1997-07-30",
+      "title": "",
+      "title_zh": "單曲〈HIStory / Ghosts〉發行",
+      "category": "release",
+      "era": "blood"
+    },
+    {
       "date": "1997-10-15",
       "title": "HIStory World Tour ends in Durban, South Africa",
       "title_zh": "HIStory World Tour 於南非德班閉幕",
@@ -1689,6 +1759,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)"
     },
     {
+      "date": "2001-12-05",
+      "title": "",
+      "title_zh": "單曲〈Cry〉發行",
+      "category": "release",
+      "era": "invincible"
+    },
+    {
       "date": "2003-02-03",
       "title": "Documentary Living with Michael Jackson airs in the UK",
       "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
@@ -1705,6 +1782,13 @@
       "era": "later",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
+    },
+    {
+      "date": "2003-11-22",
+      "title": "",
+      "title_zh": "單曲〈One More Chance〉發行",
+      "category": "release",
+      "era": "later"
     },
     {
       "date": "2005-06-13",
