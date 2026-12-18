@@ -177,7 +177,7 @@
       "era": "jackson5"
     },
     {
-      "date": "1968-1-31",
+      "date": "1968-1-30",
       "title": "",
       "title_zh": "單曲〈Big Boy〉推出，由 Steeltown 唱片發行",
       "category": "release",
@@ -234,6 +234,13 @@
       "source_url": "https://en.wikipedia.org/wiki/I_Want_You_Back_(Jackson_5_song)"
     },
     {
+      "date": "1970-02-24",
+      "title": "",
+      "title_zh": "先行單曲〈ABC〉發行，成為告示牌排行第一",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1970-05-08",
       "title": "ABC released",
       "title_zh": "專輯《ABC》發行",
@@ -243,9 +250,30 @@
       "source_url": "https://en.wikipedia.org/wiki/ABC_(Jackson_5_album)"
     },
     {
+      "date": "1970-05-13",
+      "title": "",
+      "title_zh": "單曲〈The Love You Save〉發行，成為告示牌排行第一",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1970-08-28",
+      "title": "",
+      "title_zh": "先行單曲〈I'll Be There〉發行，成為告示牌排行第一",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1970-09-08",
       "title": "",
       "title_zh": "專輯《Third Album》發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
+      "date": "1970-10-15",
+      "title": "",
+      "title_zh": "聖誕專輯《Christmas Album》發行",
       "category": "release",
       "era": "jackson5"
     },
