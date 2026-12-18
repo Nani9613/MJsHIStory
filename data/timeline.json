@@ -1071,10 +1071,24 @@
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
     },
     {
+      "date": "1987-11-09",
+      "title": "",
+      "title_zh": "單曲〈The Way You Make Me Feel〉發行",
+      "category": "release",
+      "era": "bad"
+    },
+    {
       "date": "1987-11-28",
       "title": "",
       "title_zh": "Bad World Tour 於澳洲布里斯本舉行，嘉賓 Stevie Wonder",
       "category": "tour",
+      "era": "bad"
+    },
+    {
+      "date": "1988-01-16",
+      "title": "",
+      "title_zh": "單曲〈Man in the Mirror〉發行",
+      "category": "release",
       "era": "bad"
     },
     {
@@ -1096,13 +1110,18 @@
       "source_url": "https://en.wikipedia.org/wiki/Neverland_Ranch"
     },
     {
-      "date": "1988-10-29",
-      "title": "Moonwalker released",
-      "title_zh": "電影《Moonwalker》發行",
-      "category": "video_film",
-      "era": "bad",
-      "source": "Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Moonwalker"
+      "date": "1988-04-18",
+      "title": "",
+      "title_zh": "單曲〈Dirty Diana〉發行",
+      "category": "release",
+      "era": "bad"
+    },
+    {
+      "date": "1988-07-11",
+      "title": "",
+      "title_zh": "單曲〈Another Part of Me〉發行",
+      "category": "release",
+      "era": "bad"
     },
     {
       "date": "1988-07-16",
@@ -1114,6 +1133,22 @@
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
     },
     {
+      "date": "1988-10-29",
+      "title": "Moonwalker released",
+      "title_zh": "電影《Moonwalker》發行",
+      "category": "video_film",
+      "era": "bad",
+      "source": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Moonwalker"
+    },
+    {
+      "date": "1988-11-14",
+      "title": "",
+      "title_zh": "單曲〈Smooth Criminal〉發行",
+      "category": "release",
+      "era": "bad"
+    },
+    {
       "date": "1989-01-27",
       "title": "Bad World Tour final show, Los Angeles",
       "title_zh": "Bad World Tour 於美國洛杉磯閉幕",
@@ -1121,6 +1156,13 @@
       "era": "bad",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
+    },
+    {
+      "date": "1989-02-13",
+      "title": "",
+      "title_zh": "單曲〈Leave Me Alone〉發行",
+      "category": "release",
+      "era": "bad"
     },
     {
       "date": "1989-04-16",
@@ -1133,6 +1175,13 @@
       "date": "1989-05-23",
       "title": "",
       "title_zh": "the Jacksons 專輯《2300 Jackson Street》發行（麥可僅參與一首歌曲）",
+      "category": "release",
+      "era": "bad"
+    },
+    {
+      "date": "1989-07-03",
+      "title": "",
+      "title_zh": "單曲〈Liberian Girl〉發行",
       "category": "release",
       "era": "bad"
     },
@@ -1173,6 +1222,13 @@
       "title": "",
       "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
       "category": "appearance",
+      "era": "bad"
+    },
+    {
+      "date": "1991-09",
+      "title": "",
+      "title_zh": "拍攝音樂短片〈Black or White〉",
+      "category": "video_film",
       "era": "bad"
     },
     {
