@@ -737,7 +737,7 @@
     {
       "date": "1980-07",
       "title": "",
-      "title_zh": "歌手 Paul Anka 合作邀請創作三首歌曲，包含〈Love Never Felt So Good〉、〈I Never Heard〉和〈It Don't Matter To Me〉",
+      "title_zh": "與歌手 Paul Anka 合作創作三首歌曲，包含〈Love Never Felt So Good〉、〈I Never Heard〉和〈It Don't Matter To Me〉",
       "category": "writing/recording",
       "era": "offthewall"
     },
@@ -1135,7 +1135,8 @@
       "title": "",
       "title_zh": "單曲〈Another Part of Me〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1988-bad-apom.webp"
     },
     {
       "date": "1988-07-16",
@@ -1199,7 +1200,8 @@
       "title": "",
       "title_zh": "單曲〈Liberian Girl〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1989-bad-lg.webp"
     },
     {
       "date": "1989-09-17",
@@ -1252,7 +1254,8 @@
       "title": "",
       "title_zh": "先行單曲〈Black or White〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1991-Dangerous-Black or White.webp"
     },
     {
       "date": "1991-11-14",
@@ -1294,14 +1297,16 @@
       "title": "",
       "title_zh": "單曲〈In the Closet〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1992-Dangerous-In the Closet.webp"
     },
     {
       "date": "1991-06-19",
       "title": "",
       "title_zh": "單曲〈Jam〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1992-Dangerous-Jam.webp"
     },
     {
       "date": "1992-06-27",
@@ -1317,14 +1322,16 @@
       "title": "",
       "title_zh": "單曲〈Who Is It〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1992-Dangerous-Who Is It.webp"
     },
     {
       "date": "1992-11-09",
       "title": "",
       "title_zh": "單曲〈Heal the World〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1992-Dangerous-Heal the World.webp"
     },
     {
       "date": "1992-12-30",
@@ -1373,7 +1380,8 @@
       "title": "",
       "title_zh": "單曲〈Will You Be There〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1993-Dangerous-Will You Be There.webp"
     },
     {
       "date": "1993-09-03",
@@ -1451,7 +1459,8 @@
       "title": "",
       "title_zh": "單曲〈Gone Too Soon〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1993-Dangerous-Gone Too Soon.webp"
     },
     {
       "date": "1994-05-26",
