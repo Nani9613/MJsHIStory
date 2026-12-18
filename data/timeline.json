@@ -840,7 +840,7 @@
       "category": "release",
       "era": "thriller",
       "summary": "麥可傑克森的第六張個人錄音室專輯，製作人為昆西瓊斯（Quincy Jones）。",
-      "image": "images/1982-thriller-album.png",
+      "image": "images/1982-thriller-album.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
     },
@@ -1051,7 +1051,8 @@
       "title": "",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1987-Bad-I Just Can’t Stop Loving You.webp"
     },
     {
       "date": "1987-08-31",
@@ -1068,7 +1069,8 @@
       "title": "",
       "title_zh": "單曲〈Bad〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1987-Bad-BAD.webp"
     },
     {
       "date": "1987-09-12",
@@ -1084,7 +1086,8 @@
       "title": "",
       "title_zh": "單曲〈The Way You Make Me Feel〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1987-Bad-The Way You Make Me Feel.webp"
     },
     {
       "date": "1987-11-28",
@@ -1098,7 +1101,8 @@
       "title": "",
       "title_zh": "單曲〈Man in the Mirror〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1988-Bad-Man in the Mirror.webp"
     },
     {
       "date": "1988-02-01",
@@ -1123,7 +1127,8 @@
       "title": "",
       "title_zh": "單曲〈Dirty Diana〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1988-Bad-Dirty Diana.webp"
     },
     {
       "date": "1988-07-11",
@@ -1155,7 +1160,8 @@
       "title": "",
       "title_zh": "單曲〈Smooth Criminal〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1988-Bad-Smooth Criminal.webp"
     },
     {
       "date": "1989-01-27",
@@ -1171,7 +1177,8 @@
       "title": "",
       "title_zh": "單曲〈Leave Me Alone〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "image": "images/1989-Bad-Leave Me Alone.webp"
     },
     {
       "date": "1989-04-16",
@@ -1262,6 +1269,7 @@
       "title_zh": "專輯《Dangerous》發行",
       "category": "release",
       "era": "dangerous",
+      "image": "images/1991-dangerouscover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_(Michael_Jackson_album)"
     },
@@ -1664,6 +1672,7 @@
       "title_zh": "混音專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
       "category": "release",
       "era": "blood",
+      "image": "images/1997-botdfcover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
     },
@@ -1806,7 +1815,8 @@
       "title": "",
       "title_zh": "精選套裝《The Ultimate Collection》發行",
       "category": "release",
-      "era": "later"
+      "era": "later",
+      "image": "images/2004-UCcover.webp"
     },
     {
       "date": "2005-06-13",
@@ -2016,7 +2026,8 @@
       "title": "",
       "title_zh": "紀念專輯《Thriller 40》發行",
       "category": "release",
-      "era": "posthumous"
+      "era": "posthumous",
+      "image": "images/2022-thriller40cover.webp"
     },
     {
       "date": "2022-11-18",
