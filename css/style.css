@@ -347,15 +347,17 @@ footer p{margin:2px 0}
 
 
 /* 歷史上的今天：標題列沿用時期名稱的樣式（金色粗體＋筆數＋箭頭，可收合），每個事件是一條一條的區塊，選到時變金色 */
-.today{margin:0 0 22px}
+.main-top{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px 14px;margin:0 0 16px}
+.main-top .home-btn{margin:0}
+.today{display:contents} /* 標題列排在返回首頁按鈕旁邊，清單在下一列 */
 .today[hidden]{display:none}
-.today-head{all:unset;box-sizing:border-box;position:relative;display:flex;align-items:baseline;justify-content:center;gap:.7em;width:100%;padding:2px 28px 10px;font-size:.95rem;font-weight:700;color:var(--gold);cursor:pointer}
+.today-head{all:unset;box-sizing:border-box;position:relative;display:flex;align-items:baseline;justify-content:center;gap:.7em;width:100%;padding:0 28px;font-size:1.2rem;font-weight:700;color:var(--gold);cursor:pointer}
 .today-head:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
-.today-date{font:500 .85rem var(--sans);letter-spacing:.04em;color:var(--mute)}
-.today-count{font:500 .75rem var(--sans);color:var(--mute)}
-.today-head .era-chev{position:absolute;right:4px;top:3px;margin:0}
+.today-date{font:700 1.3rem var(--sans);letter-spacing:.04em;color:var(--ink);padding-bottom:1px;border-bottom:2px solid var(--gold-b)}
+.today-count{font:500 .8rem var(--sans);color:var(--mute)}
+.today-head .era-chev{position:absolute;right:4px;top:50%;margin:-.5em 0 0}
 .today.collapsed .era-chev{transform:rotate(-90deg)}
-.today-body{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
+.today-body{grid-column:1/-1;display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
 .today.collapsed .today-body{grid-template-rows:0fr}
 .today-inner{min-height:0;overflow:hidden}
 .today.collapsed .today-inner{visibility:hidden;transition:visibility 0s .3s}
@@ -378,4 +380,4 @@ html[data-theme=dark] .today-item.sel .tt,html[data-theme=dark] .today-item.sel 
 /* 從「歷史上的今天」跳過去時，目標事件閃一下金色底 */
 .ev.flash{animation:evFlash 2.2s ease}
 @keyframes evFlash{0%,35%{background:rgba(212,175,55,.28)}100%{background:rgba(212,175,55,0)}}
-@media(max-width:639px){.today-list li{grid-template-columns:3.6em 1fr;gap:0 8px}.today-item{grid-template-columns:2.9em 1fr;gap:0 8px;padding:9px 14px;border-radius:14px}}
+@media(max-width:639px){.today-head{font-size:1rem;gap:.5em;padding:0 22px 0 0}.today-date{font-size:1.1rem}.today-count{display:none}.today-list li{grid-template-columns:3.6em 1fr;gap:0 8px}.today-item{grid-template-columns:2.9em 1fr;gap:0 8px;padding:9px 14px;border-radius:14px}}
