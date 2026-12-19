@@ -2212,6 +2212,14 @@
       "image": "images/2005-The Essential Michael Jackson.webp"
     },
     {
+      "date": "2005-07-25",
+      "title": "",
+      "title_zh": "演唱會實況《Live in Bucharest: The Dangerous Tour 》以 DVD 格式單獨發行",
+      "category": "release",
+      "era": "later",
+      "image": "images/2005-dangerous dvd.webp"
+    },
+    {
       "date": "2006-11-15",
       "title": "World Music Awards Diamond Award, London",
       "title_zh": "世界音樂獎「鑽石獎」（倫敦）",
@@ -2287,11 +2295,20 @@
       "era": "posthumous"
     },
     {
+      "date": "2010-11-15",
+      "title": "",
+      "title_zh": "先行單曲〈Hold My Hand〉發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2010-HMJ.webp"
+    },
+    {
       "date": "2010-11-22",
       "title": "",
       "title_zh": "短片全紀錄套裝《Michael Jackson's Vision》發行",
       "category": "release",
-      "era": "posthumous"
+      "era": "posthumous",
+      "image": "images/2010-vision.webp"
     },
     {
       "date": "2010-12-14",
@@ -2300,8 +2317,25 @@
       "category": "release",
       "era": "posthumous",
       "youtube": "https://www.youtube.com/watch?v=_4Bcut-sMMU",
+      "image": "images/2010-Michael .webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_(Michael_Jackson_album)"
+    },
+    {
+      "date": "2011-02-11",
+      "title": "",
+      "title_zh": "單曲〈Hollywood Tonight〉發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2010-HT.webp"
+    },
+    {
+      "date": "2011-02-21",
+      "title": "",
+      "title_zh": "單曲〈Behind the Mask〉發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2010-BTM.webp"
     },
     {
       "date": "2011-10-02",
@@ -2320,6 +2354,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Forever:_The_Tribute_Concert"
     },
     {
+      "date": "2011-11-01",
+      "title": "",
+      "title_zh": "先行單曲〈Immortal Megamix〉發行",
+      "category": "release",
+      "era": "posthumous"
+    },
+    {
       "date": "2011-11-07",
       "title": "Conrad Murray found guilty of involuntary manslaughter",
       "title_zh": "Conrad Murray 醫師過失致死罪名成立",
@@ -2333,7 +2374,24 @@
       "title": "",
       "title_zh": "太陽劇團致敬秀原聲帶《Immortal》發行",
       "category": "release",
-      "era": "posthumous"
+      "era": "posthumous",
+      "image": "images/2011-immortal.webp"
+    },
+    {
+      "date": "2012-06-01",
+      "title": "",
+      "title_zh": "先行單曲〈I Just Can't Stop Loving You〉復刻發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2012-Bad-I Just Can’t Stop Loving You.webp"
+    },
+    {
+      "date": "2012-08-14",
+      "title": "",
+      "title_zh": "先行混音單曲〈Bad (Afrojack Remix) [DJ Buddha Edit]〉發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2012-bad.webp"
     },
     {
       "date": "2012-09-18",
@@ -2373,14 +2431,31 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_One"
     },
     {
+      "date": "2014-05-02",
+      "title": "",
+      "title_zh": "先行單曲〈Love Never Felt So Good〉發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2014-LNFSG.webp"
+    },
+    {
       "date": "2014-05-13",
       "title": "Xscape released",
       "title_zh": "專輯《Xscape》發行",
       "category": "release",
       "era": "posthumous",
       "youtube": "https://www.youtube.com/watch?v=edXazy9dQ1w",
+      "image": "images/2014-xscape.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Xscape_(album)"
+    },
+    {
+      "date": "2014-08-12",
+      "title": "",
+      "title_zh": "單曲〈A Place with No Name〉發行",
+      "category": "release",
+      "era": "posthumous",
+      "image": "images/2014-APWNN.webp"
     },
     {
       "date": "2017-09-29",
