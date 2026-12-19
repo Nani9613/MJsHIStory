@@ -344,3 +344,30 @@ footer p{margin:2px 0}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:var(--bg)}html[data-theme=dark]{--glass:#181818}}
 @media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+
+
+/* 歷史上的今天 */
+.today{margin:0 0 20px;padding:14px 16px 12px;border:1px solid var(--line);border-left:3px solid var(--gold-b);border-radius:4px;background:var(--paper)}
+.today[hidden]{display:none}
+.today-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-bottom:8px}
+.today-ttl{font-weight:700;font-size:1.05rem;letter-spacing:.06em}
+.today-en{font-family:var(--disp);font-size:.7rem;letter-spacing:.22em;color:var(--mute)}
+.today-date{margin-left:auto;font-family:var(--disp);font-size:1.05rem;letter-spacing:.06em;color:var(--gold)}
+.today-note{margin:0 0 8px;font-size:.82rem;color:var(--mute)}
+.today-list{list-style:none;margin:0;padding:0}
+.today-list li+li{border-top:1px solid var(--line)}
+.today-more-item{display:none}
+.today.all .today-more-item{display:block}
+.today-item{display:grid;grid-template-columns:10px 3.4em 1fr auto;align-items:baseline;gap:0 10px;width:100%;padding:8px 2px;border:0;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:background .2s,padding .2s}
+.today-item .td{width:8px;height:8px;border-radius:50%;background:var(--c-l,#999);align-self:center}
+html[data-theme=dark] .today-item .td{background:var(--c-d,var(--c-l,#999))}
+.today-item .ty{font-family:var(--disp);font-size:1rem;letter-spacing:.04em;color:var(--gold)}
+.today-item .tt{font-weight:500;line-height:1.45}
+.today-item .tn{font-size:.78rem;color:var(--mute);white-space:nowrap}
+.today-item:hover{background:rgba(127,127,127,.1);padding-left:8px}
+.today-toggle{margin-top:8px;padding:4px 0;border:0;background:transparent;color:var(--gold);font:inherit;font-size:.85rem;letter-spacing:.06em;cursor:pointer}
+.today-toggle:hover{text-decoration:underline}
+/* 從「歷史上的今天」跳過去時，目標事件閃一下金色底 */
+.ev.flash{animation:evFlash 2.2s ease}
+@keyframes evFlash{0%,35%{background:rgba(212,175,55,.28)}100%{background:rgba(212,175,55,0)}}
+@media(max-width:639px){.today{padding:12px 12px 10px}.today-item{grid-template-columns:10px 3em 1fr;}.today-item .tn{display:none}}
