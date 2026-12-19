@@ -734,8 +734,21 @@ function buildToday() {
   box.replaceChildren();
   if (!list.length) { box.hidden = true; return; }
 
-  const head = el("h2", "today-head");
-  head.append(el("span", "today-ttl", "歷史上的今天"), el("time", "today-date", `${tm}月${td}日`));
+  // 標題列：跟時間軸上的時期名稱同一種樣式（金色粗體、筆數、箭頭），點一下可收合／展開，並記住選擇
+  let collapsed = false;
+  try { collapsed = localStorage.getItem("mj-today-collapsed") === "1"; } catch (e) {}
+  const head = el("button", "today-head");
+  head.type = "button";
+  head.append(el("span", "today-ttl", "歷史上的今天"), el("time", "today-date", `${tm}月${td}日`), el("span", "today-count", `${list.length} 筆`), el("span", "era-chev", "▾"));
+  head.setAttribute("aria-expanded", String(!collapsed));
+  box.classList.toggle("collapsed", collapsed);
+  head.addEventListener("click", () => {
+    const on = box.classList.toggle("collapsed");
+    head.setAttribute("aria-expanded", String(!on));
+    try { localStorage.setItem("mj-today-collapsed", on ? "1" : "0"); } catch (e) {}
+    setTimeout(scrubInvalidate, 350);
+  });
+
   const ul = el("ul", "today-list");
   const LIMIT = 5;
   list.forEach((ev, i) => {
@@ -744,11 +757,16 @@ function buildToday() {
     b.type = "button";
     const y = dateParts(ev.date).y, ago = cy - y;
     b.append(el("span", "tn", ago > 0 ? `${ago} 年前` : "今年"), el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title));
-    b.addEventListener("click", () => jumpToEvent(ev._i));
+    b.addEventListener("click", () => {
+      box.querySelectorAll(".today-item.sel").forEach((x) => { x.classList.remove("sel"); x.removeAttribute("aria-current"); });
+      b.classList.add("sel"); b.setAttribute("aria-current", "true"); // 選到的那一條改變顏色
+      jumpToEvent(ev._i);
+    });
     li.append(b);
     ul.append(li);
   });
-  box.append(head, ul);
+  const inner = el("div", "today-inner");
+  inner.append(ul);
   if (list.length > LIMIT) {
     const more = el("button", "today-toggle", `顯示全部 ${list.length} 筆`);
     more.type = "button";
@@ -759,8 +777,11 @@ function buildToday() {
       more.textContent = on ? "收起" : `顯示全部 ${list.length} 筆`;
       scrubInvalidate();
     });
-    box.append(more);
+    inner.append(more);
   }
+  const body = el("div", "today-body");
+  body.append(inner);
+  box.append(head, body);
   box.hidden = false;
 }
 
