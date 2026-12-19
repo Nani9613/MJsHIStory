@@ -721,57 +721,37 @@ function buildControls() {
 
 /* ---------- 歷史上的今天 ----------
    以使用者裝置的日期（月／日）比對所有「有完整月日」的事件，列出歷年同一天發生的事。
-   今天沒有任何事件時，改顯示「最近的一個紀念日」，區塊才不會常常是空的。
+   今天沒有任何事件時，整個區塊不顯示。
    點事件會跳到時間軸上該事件並展開；事件被篩選掉就先清除篩選；所屬時期被收合就先展開。 */
 function buildToday() {
   const box = $("today");
   if (!box) return;
   const now = new Date();
   const cy = now.getFullYear(), tm = now.getMonth() + 1, td = now.getDate();
-  const ref = (m, d) => Date.UTC(2001, m - 1, d) / 86400000; // 用沒有閏年的 2001 年換算天數，2/29 會算成 3/1
-  const today = ref(tm, td);
-  const byDay = new Map(); // "月-日" → 事件陣列
-  for (const ev of DATA.events || []) {
-    const p = dateParts(ev.date);
-    if (!p.m || !p.d) continue;
-    const k = p.m + "-" + p.d;
-    if (!byDay.has(k)) byDay.set(k, []);
-    byDay.get(k).push(ev);
-  }
-  if (!byDay.size) { box.hidden = true; return; }
-  let key = tm + "-" + td, exact = byDay.has(key);
-  if (!exact) { // 往後找最近的一天（跨年也算）
-    let best = Infinity;
-    for (const k of byDay.keys()) {
-      const [m, d] = k.split("-").map(Number);
-      const dist = (ref(m, d) - today + 365) % 365;
-      if (dist < best) { best = dist; key = k; }
-    }
-  }
-  const [m, d] = key.split("-").map(Number);
-  const list = byDay.get(key).slice().sort((a, b) => dateParts(a.date).y - dateParts(b.date).y);
-
+  const list = (DATA.events || [])
+    .filter((ev) => { const p = dateParts(ev.date); return p.m === tm && p.d === td; })
+    .sort((a, b) => dateParts(a.date).y - dateParts(b.date).y);
   box.replaceChildren();
-  const head = el("div", "today-head");
-  head.append(el("span", "today-ttl", exact ? "歷史上的今天" : "最近的紀念日"), el("span", "today-en", "ON THIS DAY"), el("time", "today-date", `${m}月${d}日`));
-  box.append(head);
-  if (!exact) box.append(el("p", "today-note", `今天（${tm}月${td}日）沒有紀錄的事件，先看看接下來最近的一天。`));
+  if (!list.length) { box.hidden = true; return; }
+
+  const side = el("div", "today-side");
+  side.append(el("span", "today-label", "歷史上的今天"), el("time", "today-date", `${tm}月${td}日`), el("span", "today-count", `共 ${list.length} 筆`));
   const ul = el("ul", "today-list");
   const LIMIT = 5;
   list.forEach((ev, i) => {
     const cat = DATA.categories[ev.category] || { name_zh: ev.category, color: "#999" };
     const li = el("li", i >= LIMIT ? "today-more-item" : "");
+    setColor(li, cat);
     const b = el("button", "today-item");
     b.type = "button";
-    setColor(b, cat);
     const y = dateParts(ev.date).y, ago = cy - y;
-    b.append(el("span", "td"), el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title),
-             el("span", "tn", ago > 0 ? `${ago} 年前` : ago === 0 ? "今年" : ""));
+    b.append(el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title), el("span", "tn", ago > 0 ? `${ago} 年前` : ago === 0 ? "今年" : ""));
     b.addEventListener("click", () => jumpToEvent(ev._i));
     li.append(b);
     ul.append(li);
   });
-  box.append(ul);
+  const main = el("div", "today-main");
+  main.append(ul);
   if (list.length > LIMIT) {
     const more = el("button", "today-toggle", `顯示全部 ${list.length} 筆`);
     more.type = "button";
@@ -782,8 +762,9 @@ function buildToday() {
       more.textContent = on ? "收起" : `顯示全部 ${list.length} 筆`;
       scrubInvalidate();
     });
-    box.append(more);
+    main.append(more);
   }
+  box.append(side, main);
   box.hidden = false;
 }
 
