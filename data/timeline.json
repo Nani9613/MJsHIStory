@@ -1015,7 +1015,8 @@
       "title": "",
       "title_zh": "慈善單曲〈We Are the World〉發行",
       "category": "charity",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=s3wNuru4U0I"
     },
     {
       "date": "1985-08-10",
@@ -1070,6 +1071,7 @@
       "title_zh": "專輯《Bad》發行",
       "category": "release",
       "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=ISkELGWxGm4",
       "image": "images/1987-badcover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_(Michael_Jackson_album)"
@@ -1104,7 +1106,8 @@
       "title": "",
       "title_zh": "Bad World Tour 於澳洲布里斯本舉行，嘉賓 Stevie Wonder",
       "category": "tour",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=qaJFOb5TxIU"
     },
     {
       "date": "1988-01-16",
@@ -1154,6 +1157,7 @@
       "title_zh": "Bad World Tour 於英國溫布利舉行（查爾斯王子與黛安娜王妃出席）",
       "category": "tour",
       "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=1kIB3kwEgwc",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
     },
@@ -1407,6 +1411,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=8QEHPwZF51M",
       "source": "Taipei Times",
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
@@ -1434,6 +1439,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=tbYKCGR-3Uc",
       "source": "Taipei Times",
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
@@ -1627,6 +1633,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=uUxhGZP56EY&t=108s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
@@ -1638,7 +1645,8 @@
       "era": "history",
       "tags": [
         "taiwan"
-      ]
+      ],
+      "youtube": "https://www.youtube.com/watch?v=pMVFJ9Vnr_M"
     },
     {
       "date": "1996-10-20",
@@ -1649,6 +1657,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=96aUEBAzFGg&t=564s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Chungcheng_Stadium"
     },
@@ -1671,6 +1680,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=Z-ygq54y-og",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
@@ -1840,7 +1850,8 @@
       "title": "",
       "title_zh": "單曲〈One More Chance〉發行",
       "category": "release",
-      "era": "later"
+      "era": "later",
+      "youtube": "https://www.youtube.com/watch?v=-owpIWQMd80"
     },
     {
       "date": "2004-09-14",
@@ -1960,6 +1971,7 @@
       "title_zh": "專輯《MICHAEL》發行",
       "category": "release",
       "era": "posthumous",
+      "youtube": "https://www.youtube.com/watch?v=_4Bcut-sMMU",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_(Michael_Jackson_album)"
     },
@@ -2001,6 +2013,7 @@
       "title_zh": "紀念專輯《Bad 25》發行",
       "category": "release",
       "era": "posthumous",
+      "youtube": "https://www.youtube.com/watch?v=32VkQ85uEQ4",
       "image": "images/2012-bad25cover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_25"
