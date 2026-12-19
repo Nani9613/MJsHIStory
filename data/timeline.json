@@ -662,7 +662,8 @@
       "title": "",
       "title_zh": "先行單曲〈Don't Stop 'Til You Get Enough〉發行",
       "category": "release",
-      "era": "offthewall"
+      "era": "offthewall",
+      "image": "images/1979-Don’t stop.webp"
     },
     {
       "date": "1979-08-10",
@@ -701,14 +702,16 @@
       "title": "",
       "title_zh": "單曲〈Rock with You〉發行",
       "category": "release",
-      "era": "offthewall"
+      "era": "offthewall",
+      "image": "images/1979-Off the wall rock with you.webp"
     },
     {
       "date": "1979-11-16",
       "title": "",
       "title_zh": "單曲〈Off the Wall〉發行",
       "category": "release",
-      "era": "offthewall"
+      "era": "offthewall",
+      "image": "images/1979-Off the wall single.webp"
     },
     {
       "date": "1980-01-13",
@@ -739,7 +742,8 @@
       "title": "",
       "title_zh": "單曲〈She's Out of My Life〉發行",
       "category": "release",
-      "era": "offthewall"
+      "era": "offthewall",
+      "image": "images/1979-Off the Wall-She’s Out of My Life.webp"
     },
     {
       "date": "1980-07",
@@ -871,7 +875,8 @@
       "title": "",
       "title_zh": "先行單曲〈The Girl Is Mine〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "image": "images/1982-Thriller-The Girl Is Mine.webp"
     },
     {
       "date": "1982-11-08",
@@ -912,7 +917,8 @@
       "title": "",
       "title_zh": "單曲〈Billie Jean〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "image": "images/1983-Thriller-Billie Jean.webp"
     },
     {
       "date": "1983-01-31",
@@ -963,7 +969,8 @@
       "title": "",
       "title_zh": "單曲〈Wanna Be Startin' Somethin'〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "image": "images/1983-Wanna Be Startin' Somethin'.webp"
     },
     {
       "date": "1983-05-16",
@@ -987,7 +994,8 @@
       "title": "",
       "title_zh": "單曲〈Human Nature〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "image": "images/1983-Thriller-Human Nature1.webp"
     },
     {
       "date": "1983-08-14",
@@ -1015,7 +1023,8 @@
       "title": "",
       "title_zh": "單曲〈P.T.Y. (Pretty Young Thing)〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "image": "images/1983-PYT Single1.webp"
     },
     {
       "date": "1983-10-03",
@@ -1064,7 +1073,8 @@
       "title": "",
       "title_zh": "單曲〈Thriller〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "image": "images/1983-Thriller-Thriller.webp"
     },
     {
       "date": "1983-11-11",
@@ -1601,7 +1611,8 @@
       "title": "",
       "title_zh": "單曲〈Remember the Time〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1992-RTT.webp"
     },
     {
       "date": "1992-02-05",
@@ -1676,7 +1687,8 @@
       "title": "",
       "title_zh": "單曲〈Give In to Me〉發行",
       "category": "release",
-      "era": "dangerous"
+      "era": "dangerous",
+      "image": "images/1993-GITM.webp"
     },
     {
       "date": "1993-02-24",
@@ -1803,7 +1815,8 @@
       "title": "",
       "title_zh": "先行單曲〈Scream／Childhood〉發行",
       "category": "release",
-      "era": "history"
+      "era": "history",
+      "image": "images/1995-HIStory-Scream.webp"
     },
     {
       "date": "1995-06-14",
@@ -1831,7 +1844,8 @@
       "title": "",
       "title_zh": "單曲〈You Are Not Alone〉發行",
       "category": "release",
-      "era": "history"
+      "era": "history",
+      "image": "images/1996-You are not alone.webp"
     },
     {
       "date": "1995-09-07",
@@ -1848,7 +1862,8 @@
       "title": "",
       "title_zh": "單曲〈Earth Song〉發行",
       "category": "release",
-      "era": "history"
+      "era": "history",
+      "image": "images/1996-HIStory-Earth Song.webp"
     },
     {
       "date": "1996-02-19",
@@ -1865,7 +1880,8 @@
       "title": "",
       "title_zh": "單曲〈They Don't Care About Us〉發行",
       "category": "release",
-      "era": "history"
+      "era": "history",
+      "image": "images/1996-they don’t.webp"
     },
     {
       "date": "1996-05-29",
@@ -1881,7 +1897,8 @@
       "title": "",
       "title_zh": "單曲〈Stranger In Moscow〉發行",
       "category": "release",
-      "era": "history"
+      "era": "history",
+      "image": "images/1996-Stranger In Moscow.webp"
     },
     {
       "date": "1996-09-07",
@@ -2002,7 +2019,8 @@
       "title": "",
       "title_zh": "先行單曲〈Blood on the Dance Floor〉發行",
       "category": "release",
-      "era": "blood"
+      "era": "blood",
+      "image": "images/1997-botdf.webp"
     },
     {
       "date": "1997-05-06",
@@ -2039,7 +2057,8 @@
       "title": "",
       "title_zh": "單曲〈HIStory / Ghosts〉發行",
       "category": "release",
-      "era": "blood"
+      "era": "blood",
+      "image": "images/1997-history:ghosts.webp"
     },
     {
       "date": "1997-10-15",
@@ -2128,7 +2147,8 @@
       "title": "",
       "title_zh": "單曲〈Cry〉發行",
       "category": "release",
-      "era": "invincible"
+      "era": "invincible",
+      "image": "images/2001-Invincible-Cry.webp"
     },
     {
       "date": "2003-02-03",
@@ -2145,6 +2165,7 @@
       "title_zh": "精選輯《Number Ones》發行",
       "category": "release",
       "era": "later",
+      "image": "images/2003-number ones.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
     },
@@ -2154,7 +2175,8 @@
       "title_zh": "單曲〈One More Chance〉發行",
       "category": "release",
       "era": "later",
-      "youtube": "https://www.youtube.com/watch?v=-owpIWQMd80"
+      "youtube": "https://www.youtube.com/watch?v=-owpIWQMd80",
+      "image": "images/2003-one more chance.webp"
     },
     {
       "date": "2004-09-14",
@@ -2185,7 +2207,8 @@
       "title": "",
       "title_zh": "精選輯《The Essential Michael Jackson》發行",
       "category": "release",
-      "era": "later"
+      "era": "later",
+      "image": "images/2005-The Essential Michael Jackson.webp"
     },
     {
       "date": "2006-11-15",
@@ -2242,6 +2265,7 @@
       "title_zh": "電影原聲帶《This Is It》發行",
       "category": "release",
       "era": "posthumous",
+      "image": "images/2009-this is it.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
     },
