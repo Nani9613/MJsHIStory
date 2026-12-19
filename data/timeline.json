@@ -802,6 +802,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
     {
+      "date": "1981-08-18",
+      "title": "",
+      "title_zh": "Triumph Tour 在美國紐約舉行，藝術家 Andy Warhol 和演員 Katherine Hepburn 參加",
+      "category": "tour",
+      "era": "offthewall"
+    },
+    {
       "date": "1981-09-26",
       "title": "Triumph Tour ends",
       "title_zh": "Triumph Tour 於美國加州閉幕",
@@ -811,6 +818,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
     {
+      "date": "1981-11",
+      "title": "",
+      "title_zh": "在家中創作〈Billie Jean〉、〈The Girl Is Mine〉、〈Wanna Be Startin' Somethin'〉等歌曲",
+      "category": "writing/recording",
+      "era": "offthewall"
+    },
+    {
       "date": "1981-11-11",
       "title": "",
       "title_zh": "the Jacksons 演唱會專輯《The Jacksons Live!》發行",
@@ -818,10 +832,38 @@
       "era": "offthewall"
     },
     {
+      "date": "1982-04-14",
+      "title": "",
+      "title_zh": "與 Paul McCartney 錄製〈The Girl Is Mine〉",
+      "category": "writing/recording",
+      "era": "offthewall"
+    },
+    {
+      "date": "1982-07-22",
+      "title": "",
+      "title_zh": "拍攝《Thriller》專輯封面，由攝影師 Dick Zimmerman 操刀",
+      "category": "history",
+      "era": "offthewall"
+    },
+    {
       "date": "1982-10-18",
       "title": "",
       "title_zh": "先行單曲〈The Girl Is Mine〉發行",
       "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1982-11-08",
+      "title": "",
+      "title_zh": "完成《Thriller》專輯混音",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1982-11-12",
+      "title": "",
+      "title_zh": "母親 Katherine Jackson 二度申請離婚",
+      "category": "history",
       "era": "thriller"
     },
     {
@@ -852,10 +894,31 @@
       "era": "thriller"
     },
     {
+      "date": "1983-01-31",
+      "title": "",
+      "title_zh": "拍攝〈Billie Jean〉音樂短片",
+      "category": "video_film",
+      "era": "thriller"
+    },
+    {
       "date": "1983-02-21",
       "title": "",
       "title_zh": "單曲〈Beat It〉發行",
       "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-03-09",
+      "title": "",
+      "title_zh": "拍攝〈Beat It〉音樂短片",
+      "category": "video_film",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-03-10",
+      "title": "",
+      "title_zh": "音樂短片〈Billie Jean〉首映",
+      "category": "video_film",
       "era": "thriller"
     },
     {
@@ -866,6 +929,13 @@
       "era": "thriller",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
+    },
+    {
+      "date": "1983-03-10",
+      "title": "",
+      "title_zh": "音樂短片〈Beat It〉首映",
+      "category": "video_film",
+      "era": "thriller"
     },
     {
       "date": "1983-05-09",
@@ -885,6 +955,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
     },
     {
+      "date": "1983-05-17",
+      "title": "",
+      "title_zh": "Fred Astaire 打電話向麥可道賀，祝賀他憑藉〈Billie Jean〉的精彩演出，締造史無前例的成功",
+      "category": "history",
+      "era": "thriller"
+    },
+    {
       "date": "1983-07-04",
       "title": "",
       "title_zh": "單曲〈Human Nature〉發行",
@@ -892,10 +969,66 @@
       "era": "thriller"
     },
     {
+      "date": "1983-08-14",
+      "title": "",
+      "title_zh": "參加 David Bowie 演唱會",
+      "category": "history",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-08-20",
+      "title": "",
+      "title_zh": "與導演 John Landis 討論拍攝音樂短片〈Thriller〉",
+      "category": "video_film",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-08-20",
+      "title": "",
+      "title_zh": "參加 James Brown 演唱會",
+      "category": "history",
+      "era": "thriller"
+    },
+    {
       "date": "1983-09-19",
       "title": "",
       "title_zh": "單曲〈P.T.Y. (Pretty Young Thing)〉發行",
       "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-10-03",
+      "title": "",
+      "title_zh": "單曲〈Say Say Say〉發行，與 Paul McCartney 合唱",
+      "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-10-04",
+      "title": "",
+      "title_zh": "拍攝〈Say Say Say〉音樂短片",
+      "category": "video_film",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-10-11",
+      "title": "",
+      "title_zh": "音樂短片〈Thriller〉在美國洛杉磯開拍",
+      "category": "video_film",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-10-12",
+      "title": "",
+      "title_zh": "與美國前總統夫人 Jacqueline Kennedy 一同去迪士尼樂園",
+      "category": "history",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-10-20",
+      "title": "",
+      "title_zh": "音樂短片〈Thriller〉拍攝殺青",
+      "category": "video_film",
       "era": "thriller"
     },
     {
@@ -910,6 +1043,13 @@
       "title": "",
       "title_zh": "單曲〈Thriller〉發行",
       "category": "release",
+      "era": "thriller"
+    },
+    {
+      "date": "1983-11-11",
+      "title": "",
+      "title_zh": "與百事可樂簽訂代言合約，百事可樂亦擔任巡演贊助商",
+      "category": "history",
       "era": "thriller"
     },
     {
