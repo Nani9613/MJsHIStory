@@ -189,6 +189,7 @@
       "title_zh": "Jackson 5 在底特律參加 Motown 唱片試唱",
       "category": "history",
       "era": "jackson5",
+      "youtube": "https://www.youtube.com/watch?v=BWl72SRGA9w",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
@@ -221,6 +222,7 @@
       "title_zh": "Jackson 5 登上《The Ed Sullivan Show》節目",
       "category": "tv",
       "era": "jackson5",
+      "youtube": "https://www.youtube.com/watch?v=y2bVIBwpCTA",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
@@ -547,7 +549,8 @@
       "title": "",
       "title_zh": "電影單曲〈Ease On Down The Road〉發行",
       "category": "release",
-      "era": "jacksons"
+      "era": "jacksons",
+      "youtube": "https://www.youtube.com/watch?v=uNKmKOjGUbw"
     },
     {
       "date": "1978-10-24",
@@ -614,7 +617,8 @@
       "title": "",
       "title_zh": "電影單曲〈You Can't Win〉發行",
       "category": "release",
-      "era": "jacksons"
+      "era": "jacksons",
+      "youtube": "https://www.youtube.com/watch?v=QETufw9amdk"
     },
     {
       "date": "1979-01-16",
@@ -716,7 +720,8 @@
       "title": "",
       "title_zh": "第 7 屆全美音樂獎，專輯《Off the Wall》抱回三座獎項",
       "category": "award",
-      "era": "offthewall"
+      "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=1KAsAJMyGVk"
     },
     {
       "date": "1980-02-27",
@@ -880,6 +885,7 @@
       "title_zh": "《Motown 25》特別節目在 NBC 首播",
       "category": "tv",
       "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=nlnqu2W7S18",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
     },
@@ -929,6 +935,7 @@
       "title_zh": "拍攝百事可樂廣告時髮絲著火意外",
       "category": "history",
       "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=2t_-exuK8Dw",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -938,6 +945,7 @@
       "title_zh": "第 26 屆葛萊美獎：單屆獲得 8 座獎項",
       "category": "award",
       "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=RaR5dcf4I4s&t=63s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/26th_Annual_Grammy_Awards"
     },
@@ -947,6 +955,7 @@
       "title_zh": "在白宮獲雷根總統表揚（支持反酒駕公益）",
       "category": "charity",
       "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=6CvGJQhweiI",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -980,7 +989,8 @@
       "title": "",
       "title_zh": "the Jacksons 單曲〈Torture〉發行",
       "category": "release",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=DxSfQeCoFUM"
     },
     {
       "date": "1984-12-09",
@@ -1186,7 +1196,8 @@
       "title": "",
       "title_zh": "the Jacksons 先行單曲〈2300 Jackson Street〉發行",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=n6dsIUvxgUg"
     },
     {
       "date": "1989-05-23",
@@ -1247,7 +1258,8 @@
       "title": "",
       "title_zh": "拍攝音樂短片〈Black or White〉",
       "category": "video_film",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=kpOblKVixEY&t=27s"
     },
     {
       "date": "1991-11-04",
@@ -1263,6 +1275,7 @@
       "title_zh": "〈Black or White〉短片全球首播",
       "category": "video_film",
       "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=pTFE8cirkdQ",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Black_or_White"
     },
@@ -1314,6 +1327,7 @@
       "title_zh": "Dangerous World Tour 於德國慕尼黑開幕",
       "category": "tour",
       "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=dHIzAXvMdLM",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
@@ -1346,7 +1360,7 @@
       "title_zh": "第 27 屆超級盃中場表演",
       "category": "performance",
       "era": "dangerous",
-      "image": "images/1993-super-bowl.png",
+      "youtube": "https://www.youtube.com/watch?v=xjG1jEWeHbI",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII"
     },
@@ -1363,6 +1377,7 @@
       "title_zh": "獲頒葛萊美傳奇獎",
       "category": "award",
       "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=T1tdTA60gT8",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/35th_Annual_Grammy_Awards"
     },
@@ -1405,6 +1420,7 @@
         "taiwan"
       ],
       "summary": "麥可傑克森首度來台演出的第一場，地點在台北市立體育場。",
+      "youtube": "https://www.youtube.com/watch?v=npNCSskiwyo",
       "image": "images/1993-taipei-show.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
@@ -1430,6 +1446,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=mzbnBb1QWeg",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
@@ -1442,6 +1459,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=KyQbJhEzpLY",
       "source": "Taipei Times",
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
@@ -1484,6 +1502,7 @@
       "title_zh": "與 Lisa Marie Presley 接受黛安·索耶專訪",
       "category": "tv",
       "era": "history",
+      "youtube": "https://www.youtube.com/watch?v=tnFX4PgWNqw&t=326s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1493,6 +1512,7 @@
       "title_zh": "專輯《HIStory》發行",
       "category": "release",
       "era": "history",
+      "youtube": "https://www.youtube.com/watch?v=YgNTR3vhYck&t=89s",
       "image": "images/1995-historycover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory"
@@ -1510,6 +1530,7 @@
       "title_zh": "MTV 音樂錄影帶大獎表演",
       "category": "performance",
       "era": "history",
+      "youtube": "https://www.youtube.com/watch?v=TwsRaUh4N3c",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/1995_MTV_Video_Music_Awards"
     },
@@ -1526,6 +1547,7 @@
       "title_zh": "全英音樂獎：演唱〈Earth Song〉，獲頒「世代藝人」獎",
       "category": "performance",
       "era": "history",
+      "youtube": "https://www.youtube.com/watch?v=oJj3iupbnyk",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/1996_Brit_Awards"
     },
@@ -1570,6 +1592,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=gardbqxawS0",
       "source": "NOWnews",
       "source_url": "https://www.nownews.com/news/6836033"
     },
@@ -1581,7 +1604,8 @@
       "era": "history",
       "tags": [
         "taiwan"
-      ]
+      ],
+      "youtube": "https://www.youtube.com/watch?v=Utfhh1CvzEI"
     },
     {
       "date": "1996-10-17",
@@ -1591,7 +1615,8 @@
       "era": "history",
       "tags": [
         "taiwan"
-      ]
+      ],
+      "youtube": "https://www.youtube.com/watch?v=yNs41fcRPqg"
     },
     {
       "date": "1996-10-18",
@@ -1672,6 +1697,7 @@
       "title_zh": "Jackson 5 入選搖滾名人堂",
       "category": "award",
       "era": "blood",
+      "youtube": "https://www.youtube.com/watch?v=dS6lw2DbcVI",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
     },
@@ -1733,6 +1759,7 @@
       "title_zh": "以個人身分入選搖滾名人堂",
       "category": "award",
       "era": "blood",
+      "youtube": "https://www.youtube.com/watch?v=ioDMXbeT8UE",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
     },
@@ -1749,6 +1776,7 @@
       "title_zh": "出道 30 週年紀念演唱會（麥迪遜廣場花園，第一場）",
       "category": "performance",
       "era": "invincible",
+      "youtube": "https://www.youtube.com/watch?v=xgOxCyZizMo&t=8339s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1758,6 +1786,7 @@
       "title_zh": "出道 30 週年紀念演唱會（麥迪遜廣場花園，第二場）",
       "category": "performance",
       "era": "invincible",
+      "youtube": "https://www.youtube.com/watch?v=zHdhzJWYs04&t=7465s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1767,6 +1796,7 @@
       "title_zh": "「United We Stand: What More Can I Give」義演（華盛頓特區）",
       "category": "charity",
       "era": "invincible",
+      "youtube": "https://www.youtube.com/watch?v=hydljtnt7B8",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1849,6 +1879,7 @@
       "title_zh": "世界音樂獎「鑽石獎」（倫敦）",
       "category": "award",
       "era": "later",
+      "youtube": "https://www.youtube.com/watch?v=WviiygVo3Oc",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
     },
@@ -1868,6 +1899,7 @@
       "title_zh": "在倫敦 O2 宣布《THIS IS IT!》演唱會",
       "category": "appearance",
       "era": "later",
+      "youtube": "https://www.youtube.com/watch?v=1XPyoq9s-kA",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1886,6 +1918,7 @@
       "title_zh": "追思會舉行，全球同步直播",
       "category": "history",
       "era": "posthumous",
+      "youtube": "https://www.youtube.com/watch?v=nv9KG_F65P4",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
     },
@@ -2004,6 +2037,7 @@
       "title_zh": "專輯《Xscape》發行",
       "category": "release",
       "era": "posthumous",
+      "youtube": "https://www.youtube.com/watch?v=edXazy9dQ1w",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Xscape_(album)"
     },
@@ -2012,7 +2046,8 @@
       "title": "",
       "title_zh": "精選輯《Scream》發行",
       "category": "release",
-      "era": "posthumous"
+      "era": "posthumous",
+      "youtube": "https://www.youtube.com/watch?v=hOioDMqoltY"
     },
     {
       "date": "2017-10-27",
@@ -2057,6 +2092,7 @@
       "tags": [
         "taiwan"
       ],
+      "youtube": "https://www.youtube.com/watch?v=4hePeL3comE",
       "source": "自由時報",
       "source_url": "https://ent.ltn.com.tw/news/breakingnews/5400613"
     },
