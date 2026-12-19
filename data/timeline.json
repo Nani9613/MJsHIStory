@@ -2234,17 +2234,6 @@
       ]
     },
     {
-      "date": "1996-12-19",
-      "title": "heeeeheeeee\nshamone",
-      "title_zh": "測試資料 據媒體報導，麥可今天heehee了",
-      "category": "history",
-      "era": "history",
-      "tags": [
-        "taiwan"
-      ],
-      "source": "這是來源"
-    },
-    {
       "date": "1997-03-21",
       "title": "",
       "title_zh": "先行單曲〈Blood on the Dance Floor〉發行",
@@ -2458,6 +2447,17 @@
       "youtube": "https://www.youtube.com/watch?v=WviiygVo3Oc",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
+    },
+    {
+      "date": "2007-12-19",
+      "title": "heeeeheeeee\nshamone",
+      "title_zh": "測試資料 據媒體報導，麥可今天heehee了",
+      "category": "history",
+      "era": "later",
+      "tags": [
+        "taiwan"
+      ],
+      "source": "這是來源"
     },
     {
       "date": "2008-02-11",
