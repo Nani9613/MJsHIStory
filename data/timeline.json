@@ -376,6 +376,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Music_%26_Me"
     },
     {
+      "date": "1973-09-12",
+      "title": "",
+      "title_zh": "專輯《Get It Together》發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1974-01-19",
       "title": "",
       "title_zh": "the Jackson 5 首次表演〈Dancing Machine〉",
@@ -555,6 +562,13 @@
       "title_zh": "錄製《Sesame Street》特別節目",
       "category": "tv",
       "era": "jacksons"
+    },
+    {
+      "date": "1978-11",
+      "title": "",
+      "title_zh": "錄製〈Wanna Be Startin' Somethin'〉",
+      "category": "",
+      "era": ""
     },
     {
       "date": "1978-11-1",
@@ -827,6 +841,13 @@
     {
       "date": "1982-04-14",
       "title": "",
+      "title_zh": "錄製〈Baby Be Mine〉",
+      "category": "writing/recording",
+      "era": "offthewall"
+    },
+    {
+      "date": "1982-04-15",
+      "title": "",
       "title_zh": "與 Paul McCartney 錄製〈The Girl Is Mine〉",
       "category": "writing/recording",
       "era": "offthewall"
@@ -836,6 +857,13 @@
       "title": "",
       "title_zh": "拍攝《Thriller》專輯封面，由攝影師 Dick Zimmerman 操刀",
       "category": "history",
+      "era": "offthewall"
+    },
+    {
+      "date": "1982-10",
+      "title": "",
+      "title_zh": "錄製〈Beat It〉",
+      "category": "writing/recording",
       "era": "offthewall"
     },
     {
@@ -894,7 +922,7 @@
       "era": "thriller"
     },
     {
-      "date": "1983-02-21",
+      "date": "1983-02-14",
       "title": "",
       "title_zh": "單曲〈Beat It〉發行",
       "category": "release",
@@ -1058,6 +1086,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Thriller_(music_video)"
     },
     {
+      "date": "1983-12-21",
+      "title": "",
+      "title_zh": "創作〈Liberian Girl〉",
+      "category": "",
+      "era": ""
+    },
+    {
       "date": "1984-01-27",
       "title": "Pepsi commercial filming accident",
       "title_zh": "拍攝百事可樂廣告時髮絲著火意外",
@@ -1158,7 +1193,35 @@
     {
       "date": "1985-10-02",
       "title": "",
-      "title_zh": "創作歌曲〈The Way You Make Me Feel〉",
+      "title_zh": "創作〈The Way You Make Me Feel〉＊原曲名Hot Fever",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-01-28",
+      "title": "",
+      "title_zh": "錄製〈Liberian Girl〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-02-22",
+      "title": "",
+      "title_zh": "錄製〈The Way You Make Me Feel〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-05-19",
+      "title": "",
+      "title_zh": "創作〈Speed Demon〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-07-15",
+      "title": "",
+      "title_zh": "錄製〈Smooth Criminal〉",
       "category": "writing/recording",
       "era": "thriller"
     },
@@ -1166,6 +1229,13 @@
       "date": "1986-07-18",
       "title": "",
       "title_zh": "創作歌曲〈I Just Can't Stop Loving You〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-08-04",
+      "title": "",
+      "title_zh": "錄製〈Dirty Diana〉",
       "category": "writing/recording",
       "era": "thriller"
     },
@@ -1179,9 +1249,114 @@
       "source_url": "https://en.wikipedia.org/wiki/Captain_EO"
     },
     {
+      "date": "1986-10-03",
+      "title": "",
+      "title_zh": "創作〈Bad〉、〈Leave Me Alone〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-10-17",
+      "title": "",
+      "title_zh": "錄製〈I Just Can't Stop Loving You〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
       "date": "1986-10-26",
       "title": "",
-      "title_zh": "錄製歌曲〈Come Together〉",
+      "title_zh": "錄製〈Come Together〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-12-12",
+      "title": "",
+      "title_zh": "錄製〈Speed Demon〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1986-12-28",
+      "title": "",
+      "title_zh": "錄製〈Leave Me Alone〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-02",
+      "title": "",
+      "title_zh": "錄製〈Man in the Mirror〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-04-17",
+      "title": "",
+      "title_zh": "錄製〈Speed Demon〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-05-05",
+      "title": "",
+      "title_zh": "創作〈Just Good Friends〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-06",
+      "title": "",
+      "title_zh": "完成〈Bad〉、〈Just Good Friends〉、〈Man in the Mirror〉、",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-06-06",
+      "title": "",
+      "title_zh": "完成〈I Just Can't Stop Loving You〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-06-23",
+      "title": "",
+      "title_zh": "完成〈Speed Demon〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-06-25",
+      "title": "",
+      "title_zh": "完成〈Smooth Criminal〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-06-27",
+      "title": "",
+      "title_zh": "完成〈Dirty Diana〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-07-07",
+      "title": "",
+      "title_zh": "完成〈Liberian Girl〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-07-06",
+      "title": "",
+      "title_zh": "完成〈The Way You Make Me Feel〉",
+      "category": "writing/recording",
+      "era": "thriller"
+    },
+    {
+      "date": "1987-07-09",
+      "title": "",
+      "title_zh": "完成〈Leave Me Alone〉",
       "category": "writing/recording",
       "era": "thriller"
     },
@@ -1744,7 +1919,7 @@
     {
       "date": "1996-10-17",
       "title": "",
-      "title_zh": "前往湯城園區購物，回酒店為億碩（Esonic）產品拍攝照片",
+      "title_zh": "前往湯城園區購物，回晶華酒店為億碩（Esonic）產品拍攝照片",
       "category": "appearance",
       "era": "history",
       "tags": [
