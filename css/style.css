@@ -346,36 +346,22 @@ footer p{margin:2px 0}
 @media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
 
 
-/* 歷史上的今天：左邊是日期，右邊是一條小時間線，字體與全站一致（Noto Sans TC） */
-.today{display:grid;grid-template-columns:auto 1fr;gap:0 28px;margin:0 0 22px;padding:18px 22px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+/* 歷史上的今天：沒有卡片、沒有額外顏色，只用全站原有的字體與顏色，一條一條列出 */
+.today{margin:0 0 22px}
 .today[hidden]{display:none}
-.today-side{display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:7.5em;padding-right:28px;border-right:1px solid var(--line)}
-.today-label{font-size:.78rem;font-weight:500;letter-spacing:.2em;color:var(--gold)}
-.today-date{font-size:1.7rem;font-weight:700;letter-spacing:.02em;line-height:1.25}
-.today-count{font-size:.8rem;color:var(--mute)}
-.today-main{min-width:0}
-.today-list{position:relative;list-style:none;margin:0;padding:0}
-.today-list::before{content:"";position:absolute;left:4px;top:14px;bottom:14px;width:1px;background:var(--line)}
-.today-list li{position:relative}
-.today-list li::before{content:"";position:absolute;left:0;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--c-l,var(--gold-b));box-shadow:0 0 0 3px var(--paper)}
-html[data-theme=dark] .today-list li::before{background:var(--c-d,var(--c-l,var(--gold-b)))}
+.today-head{display:flex;align-items:baseline;gap:12px;margin:0;padding:0 0 6px;border-bottom:1px solid var(--ink);font-size:.95rem;font-weight:700;letter-spacing:.08em}
+.today-date{font-weight:500;color:var(--mute)}
+.today-list{list-style:none;margin:0;padding:0}
+.today-list li{border-bottom:1px solid var(--line)}
 .today-more-item{display:none}
 .today.all .today-more-item{display:block}
-.today-item{display:grid;grid-template-columns:3.6em 1fr auto;align-items:baseline;gap:0 12px;width:100%;padding:8px 8px 8px 26px;border:0;border-radius:6px;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:background .2s}
-.today-item .ty{font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums}
-.today-item .tt{font-weight:500;line-height:1.5}
-.today-item .tn{font-size:.8rem;color:var(--mute);white-space:nowrap}
-.today-item:hover{background:rgba(127,127,127,.1)}
-.today-toggle{margin:6px 0 0 26px;padding:4px 0;border:0;background:transparent;color:var(--gold);font:inherit;font-size:.85rem;cursor:pointer}
-.today-toggle:hover{text-decoration:underline}
+.today-item{display:grid;grid-template-columns:4.6em 3.4em 1fr;align-items:baseline;gap:0 10px;width:100%;padding:9px 0;border:0;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.today-item .tn,.today-item .ty{font-size:.85rem;color:var(--mute);font-variant-numeric:tabular-nums}
+.today-item .tt{font-weight:500;line-height:1.5;transition:color .2s}
+.today-item:hover .tt{color:var(--gold)}
+.today-toggle{margin:6px 0 0;padding:4px 0;border:0;background:transparent;color:var(--mute);font:inherit;font-size:.82rem;cursor:pointer}
+.today-toggle:hover{color:var(--gold)}
 /* 從「歷史上的今天」跳過去時，目標事件閃一下金色底 */
 .ev.flash{animation:evFlash 2.2s ease}
 @keyframes evFlash{0%,35%{background:rgba(212,175,55,.28)}100%{background:rgba(212,175,55,0)}}
-@media(max-width:639px){
-  .today{grid-template-columns:1fr;gap:10px 0;padding:14px 14px 10px}
-  .today-side{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 10px;min-width:0;padding:0 0 10px;border-right:0;border-bottom:1px solid var(--line)}
-  .today-date{font-size:1.35rem}
-  .today-count{margin-left:auto}
-  .today-item{grid-template-columns:3.2em 1fr;padding-left:24px}
-  .today-item .tn{display:none}
-}
+@media(max-width:639px){.today-item{grid-template-columns:4.2em 3em 1fr;gap:0 8px}}
