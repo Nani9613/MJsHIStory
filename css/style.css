@@ -346,22 +346,35 @@ footer p{margin:2px 0}
 @media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
 
 
-/* 歷史上的今天：沒有卡片、沒有額外顏色，只用全站原有的字體與顏色，一條一條列出 */
+/* 歷史上的今天：標題列沿用時期名稱的樣式（金色粗體＋筆數＋箭頭，可收合），每個事件是一條一條的區塊，選到時變金色 */
 .today{margin:0 0 22px}
 .today[hidden]{display:none}
-.today-head{display:flex;align-items:baseline;gap:12px;margin:0;padding:0 0 6px;border-bottom:1px solid var(--ink);font-size:.95rem;font-weight:700;letter-spacing:.08em}
-.today-date{font-weight:500;color:var(--mute)}
+.today-head{all:unset;box-sizing:border-box;display:flex;align-items:baseline;gap:.7em;width:100%;padding:2px 0 8px;font-size:.95rem;font-weight:700;color:var(--gold);cursor:pointer}
+.today-head:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
+.today-date{font:500 .85rem var(--sans);letter-spacing:.04em;color:var(--mute)}
+.today-count{font:500 .75rem var(--sans);color:var(--mute)}
+.today-head .era-chev{margin-left:auto}
+.today.collapsed .era-chev{transform:rotate(-90deg)}
+.today-body{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
+.today.collapsed .today-body{grid-template-rows:0fr}
+.today-inner{min-height:0;overflow:hidden}
+.today.collapsed .today-inner{visibility:hidden;transition:visibility 0s .3s}
 .today-list{list-style:none;margin:0;padding:0}
-.today-list li{border-bottom:1px solid var(--line)}
+.today-list li+li{margin-top:6px}
 .today-more-item{display:none}
 .today.all .today-more-item{display:block}
-.today-item{display:grid;grid-template-columns:4.6em 3.4em 1fr;align-items:baseline;gap:0 10px;width:100%;padding:9px 0;border:0;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
-.today-item .tn,.today-item .ty{font-size:.85rem;color:var(--mute);font-variant-numeric:tabular-nums}
-.today-item .tt{font-weight:500;line-height:1.5;transition:color .2s}
-.today-item:hover .tt{color:var(--gold)}
+.today-item{display:grid;grid-template-columns:4.6em 3.2em 1fr;align-items:baseline;gap:0 10px;width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid var(--line);border-left-width:3px;border-radius:3px;background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.today-item .tn{font-size:.8rem;color:var(--mute)}
+.today-item .ty{font-weight:700;font-variant-numeric:tabular-nums}
+.today-item .tt{font-weight:500;line-height:1.5}
+.today-item:hover{background:rgba(212,175,55,.1);border-color:var(--gold-b)}
+.today-item.sel{background:rgba(212,175,55,.2);border-color:var(--gold-b)}
+.today-item.sel .tt,.today-item.sel .ty{color:var(--gold)}
+html[data-theme=dark] .today-item.sel .tt,html[data-theme=dark] .today-item.sel .ty{color:var(--gold-b)}
+.today-item:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
 .today-toggle{margin:6px 0 0;padding:4px 0;border:0;background:transparent;color:var(--mute);font:inherit;font-size:.82rem;cursor:pointer}
 .today-toggle:hover{color:var(--gold)}
 /* 從「歷史上的今天」跳過去時，目標事件閃一下金色底 */
 .ev.flash{animation:evFlash 2.2s ease}
 @keyframes evFlash{0%,35%{background:rgba(212,175,55,.28)}100%{background:rgba(212,175,55,0)}}
-@media(max-width:639px){.today-item{grid-template-columns:4.2em 3em 1fr;gap:0 8px}}
+@media(max-width:639px){.today-item{grid-template-columns:3.8em 2.9em 1fr;gap:0 8px;padding:9px 10px}}
