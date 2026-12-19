@@ -758,8 +758,7 @@ function buildToday() {
     const y = dateParts(ev.date).y, ago = cy - y;
     b.append(el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title));
     b.addEventListener("click", () => {
-      box.querySelectorAll(".today-item.sel").forEach((x) => { x.classList.remove("sel"); x.removeAttribute("aria-current"); });
-      b.classList.add("sel"); b.setAttribute("aria-current", "true"); // 選到的那一條改變顏色
+      b.blur(); // 點完就取消焦點，區塊顏色立刻恢復（手機也不會卡在按下的顏色）
       jumpToEvent(ev._i);
     });
     li.append(el("span", "tn", ago > 0 ? `${ago} 年前` : "今年"), b); // 「N 年前」放在區塊外面的左邊
