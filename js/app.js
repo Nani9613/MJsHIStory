@@ -734,24 +734,21 @@ function buildToday() {
   box.replaceChildren();
   if (!list.length) { box.hidden = true; return; }
 
-  const side = el("div", "today-side");
-  side.append(el("span", "today-label", "歷史上的今天"), el("time", "today-date", `${tm}月${td}日`), el("span", "today-count", `共 ${list.length} 筆`));
+  const head = el("h2", "today-head");
+  head.append(el("span", "today-ttl", "歷史上的今天"), el("time", "today-date", `${tm}月${td}日`));
   const ul = el("ul", "today-list");
   const LIMIT = 5;
   list.forEach((ev, i) => {
-    const cat = DATA.categories[ev.category] || { name_zh: ev.category, color: "#999" };
     const li = el("li", i >= LIMIT ? "today-more-item" : "");
-    setColor(li, cat);
     const b = el("button", "today-item");
     b.type = "button";
     const y = dateParts(ev.date).y, ago = cy - y;
-    b.append(el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title), el("span", "tn", ago > 0 ? `${ago} 年前` : ago === 0 ? "今年" : ""));
+    b.append(el("span", "tn", ago > 0 ? `${ago} 年前` : "今年"), el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title));
     b.addEventListener("click", () => jumpToEvent(ev._i));
     li.append(b);
     ul.append(li);
   });
-  const main = el("div", "today-main");
-  main.append(ul);
+  box.append(head, ul);
   if (list.length > LIMIT) {
     const more = el("button", "today-toggle", `顯示全部 ${list.length} 筆`);
     more.type = "button";
@@ -762,9 +759,8 @@ function buildToday() {
       more.textContent = on ? "收起" : `顯示全部 ${list.length} 筆`;
       scrubInvalidate();
     });
-    main.append(more);
+    box.append(more);
   }
-  box.append(side, main);
   box.hidden = false;
 }
 
