@@ -1,10 +1,5 @@
 {
-  "site": {
-    "updated": "2026-12-14",
-    "update_note": "年度照片改放在各年時間線的右邊、頁首連結按鈕上色",
-    "banner_image": "images/banner.webp",
-    "banner_position": "center"
-  },
+  "site": {},
   "categories": {
     "release": {
       "name_zh": "官方發行",
