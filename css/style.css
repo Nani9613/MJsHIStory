@@ -347,18 +347,18 @@ footer p{margin:2px 0}
 
 
 /* 歷史上的今天：標題列沿用時期名稱的樣式（金色粗體＋筆數＋箭頭，可收合），每個事件是一條一條的區塊，選到時變金色 */
-.main-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px 14px;margin:0 0 16px}
-.main-top .home-btn{margin:0;grid-column:1;grid-row:1;justify-self:start}
-.main-top .today-head{grid-column:2;grid-row:1}
-.today{display:contents} /* 標題列排在返回首頁按鈕旁邊，清單在下一列 */
+.top-bar{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.top-bar .home-btn{margin:0;flex:none}
+.top-bar .hint{margin:0;font-size:.72rem;line-height:1.5}
+.today{margin:0 0 22px}
 .today[hidden]{display:none}
-.today-head{all:unset;box-sizing:border-box;position:relative;display:flex;align-items:baseline;justify-content:center;gap:.7em;width:auto;padding:0 28px;font-size:1.2rem;font-weight:700;color:var(--gold);cursor:pointer}
+.today-head{all:unset;box-sizing:border-box;position:relative;display:flex;align-items:baseline;justify-content:center;gap:.7em;width:100%;padding:0 28px 10px;font-size:1.2rem;font-weight:700;color:var(--gold);cursor:pointer}
 .today-head:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
 .today-date{font:700 1.3rem var(--sans);letter-spacing:.04em;color:var(--ink);}
 .today-count{font:500 .8rem var(--sans);color:var(--mute)}
-.today-head .era-chev{position:absolute;right:4px;top:50%;margin:-.5em 0 0}
+.today-head .era-chev{position:absolute;right:4px;top:3px;margin:0}
 .today.collapsed .era-chev{transform:rotate(-90deg)}
-.today-body{grid-column:1/-1;grid-row:2;display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
+.today-body{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
 .today.collapsed .today-body{grid-template-rows:0fr}
 .today-inner{min-height:0;overflow:hidden}
 .today.collapsed .today-inner{visibility:hidden;transition:visibility 0s .3s}
@@ -379,4 +379,4 @@ footer p{margin:2px 0}
 /* 從「歷史上的今天」跳過去時，目標事件閃一下金色底 */
 .ev.flash{animation:evFlash 2.2s ease}
 @keyframes evFlash{0%,35%{background:rgba(212,175,55,.28)}100%{background:rgba(212,175,55,0)}}
-@media(max-width:639px){.main-top{grid-template-columns:1fr;gap:10px 0}.main-top .today-head{grid-column:1;grid-row:2;justify-self:center}.today-body{grid-row:3}.today-head{font-size:1rem;gap:.5em;padding:0 24px}.today-date{font-size:1.1rem}.today-count{display:none}.today-list li{grid-template-columns:3.6em 1fr;gap:0 8px}.today-item{grid-template-columns:2.9em 1fr;gap:0 8px;padding:9px 14px;border-radius:14px}}
+@media(max-width:639px){.top-bar{gap:10px}.top-bar .hint{font-size:.68rem}.today-head{font-size:1rem;gap:.5em;padding:0 24px}.today-date{font-size:1.1rem}.today-count{display:none}.today-list li{grid-template-columns:3.6em 1fr;gap:0 8px}.today-item{grid-template-columns:2.9em 1fr;gap:0 8px;padding:9px 14px;border-radius:14px}}
