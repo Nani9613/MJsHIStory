@@ -51,6 +51,27 @@
     }
   },
   "year_images": {
+    "1958": "images/years/1958.webp",
+    "1959": "images/years/1959.webp",
+    "1960": "images/years/1960.webp",
+    "1961": "images/years/1961.webp",
+    "1962": "images/years/1962.webp",
+    "1963": "images/years/1963.webp",
+    "1964": "images/years/1964.webp",
+    "1965": "images/years/1965.webp",
+    "1966": "images/years/1966.webp",
+    "1967": "images/years/1967.webp",
+    "1968": "images/years/1968.webp",
+    "1969": "images/years/1969.webp",
+    "1970": "images/years/1970.webp",
+    "1971": "images/years/1971.webp",
+    "1972": "images/years/1972.webp",
+    "1973": "images/years/1973.webp",
+    "1974": "images/years/1974.webp",
+    "1975": "images/years/1975.webp",
+    "1976": "images/years/1976.webp",
+    "1977": "images/years/1977.webp",
+    "1978": "images/years/1978.webp",
     "1979": "images/years/1979.webp",
     "1980": "images/years/1980.webp",
     "1981": "images/years/1981.webp",
@@ -213,13 +234,6 @@
       "title": "",
       "title_zh": "錄製 〈Big Boy〉",
       "category": "writing/recording",
-      "era": "jackson5"
-    },
-    {
-      "date": "1967-12-19",
-      "title": "",
-      "title_zh": "歷史上的今天，測試資料",
-      "category": "tour",
       "era": "jackson5"
     },
     {
@@ -452,13 +466,6 @@
       "title": "",
       "title_zh": "專輯《Dancing Machine》發行",
       "category": "release",
-      "era": "jackson5"
-    },
-    {
-      "date": "1974-12-19",
-      "title": "",
-      "title_zh": "歷史上的今天，測試資料",
-      "category": "",
       "era": "jackson5"
     },
     {
@@ -2449,7 +2456,7 @@
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
     },
     {
-      "date": "2007-12-19",
+      "date": "2007-12-20",
       "title": "heeeeheeeee\nshamone",
       "title_zh": "測試資料 據媒體報導，麥可今天heehee了",
       "category": "history",
