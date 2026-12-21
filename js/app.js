@@ -652,7 +652,7 @@ function setupScrubber() {
   window.addEventListener("resize", scrubInvalidate);
   window.addEventListener("load", scrubInvalidate);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(scrubInvalidate);
-  if (window.ResizeObserver) { // 事件展開／收合、語錄與歷史上的今天展開、篩選後，版面高度會改變：同一幀內立刻重算滑塊位置，滑塊才不會停在舊位置
+  if (window.ResizeObserver) { // 事件展開／收合、歷史上的今天展開、篩選後，版面高度會改變：同一幀內立刻重算滑塊位置，滑塊才不會停在舊位置
     const ro = new ResizeObserver(scrubNow);
     ro.observe($("timeline")); ro.observe(document.querySelector("main"));
   }
@@ -744,50 +744,21 @@ function buildQuote() {
   const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000); // 以使用者本地日期為準
   const cycle = Math.floor(day / list.length);
   const q = list[seededShuffle(list.length, cycle)[day % list.length]];
-  // 預設只顯示中文的第一行；超過一行或有英文原文時，可以展開看全文與英文。下面一排：左邊是展開鈕，右邊是出處（固定顯示）。
+  // 中文與英文原文一律完整顯示，下面一排是出處。
   const zh = q.text_zh, en = q.text;
   const bq = el("blockquote");
   const txt = el("p", "q-text", zh ? `「${zh}」` : `“${en}”`);
   bq.append(txt);
-  let more = null;
-  if (zh && en) {
-    more = el("div", "q-more");
-    const moreIn = el("div", "q-more-in");
-    moreIn.append(el("p", "q-en", `“${en}”`));
-    more.append(moreIn);
-    bq.append(more);
-  }
+  if (zh && en) bq.append(el("p", "q-en", `“${en}”`));
   const foot = el("div", "q-foot");
-  const toggle = el("button", "q-toggle");
-  toggle.type = "button";
-  toggle.setAttribute("aria-expanded", "false");
-  const tLabel = el("span", "", "展開"), tChev = el("span", "era-chev", "▾");
-  toggle.append(tLabel, tChev);
   const by = [q.by || "麥可傑克森", q.source].filter(Boolean).join("｜");
   const src = el("p", "q-by");
   if (q.source_url) { const a = el("a", "", by); a.href = q.source_url; a.target = "_blank"; a.rel = "noopener"; src.append("— ", a); }
   else src.textContent = "— " + by;
-  foot.append(toggle, src);
+  foot.append(src);
   bq.append(foot);
   box.append(bq);
   box.hidden = false;
-  // 只有「被截斷」或「有英文」時才顯示展開鈕
-  const check = () => {
-    if (box.classList.contains("open")) return;
-    box.classList.toggle("expandable", txt.scrollHeight > txt.clientHeight + 1 || !!more);
-  };
-  const flip = () => {
-    if (!box.classList.contains("expandable")) return;
-    const on = box.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(on));
-    tLabel.textContent = on ? "收起" : "展開";
-    setTimeout(scrubInvalidate, 350);
-  };
-  toggle.addEventListener("click", flip);
-  txt.addEventListener("click", flip); // 點語錄本身也可以展開／收起
-  requestAnimationFrame(check);
-  window.addEventListener("resize", () => { clearTimeout(box._t); box._t = setTimeout(check, 150); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(check);
 }
 
 /* ---------- 歷史上的今天 ----------
