@@ -93,6 +93,7 @@ html.intro-open{scrollbar-gutter:auto}
 .links svg{width:1.15em;height:1.15em;flex:none}
 .links .th{background:#fff;color:#000}
 .links .ig{background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);color:#fff}
+.links .fb{background:#1877f2;color:#fff}
 .links a:hover{filter:brightness(1.1)}
 .foot-links{justify-content:flex-start;flex-wrap:wrap;margin-top:10px}
 .foot-links a{font-size:.74rem;padding:4px 12px 4px 9px}
@@ -357,14 +358,14 @@ footer{color:var(--mute);font-size:.82rem;padding:0 20px 120px}
 
 
 /* 今日語錄：像書上的引文。襯線字體（Noto Serif TC）、偏暖的深色字。
-   中文與英文原文一律完整顯示，下面一排是靠右的出處。 */
+   中文與英文原文一律完整顯示，下面是出處，全部置中。 */
 .quote{margin:6px 0 28px}
 .quote[hidden]{display:none}
-.quote blockquote{margin:0;padding:2px 0;font-family:"Noto Serif TC","Noto Sans TC",serif}
+.quote blockquote{margin:0;padding:2px 0;text-align:center;font-family:"Noto Serif TC","Noto Sans TC",serif}
 .q-text{margin:0;font-size:1.22rem;font-weight:500;line-height:1.9;letter-spacing:.05em;color:color-mix(in srgb,var(--ink) 80%,var(--gold))}
 .q-en{margin:4px 0 2px;font-family:var(--sans);font-size:.9rem;font-style:italic;line-height:1.65;color:var(--mute)}
-.q-foot{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-top:6px;font-family:var(--sans);font-size:.82rem}
-.q-by{margin:0 0 0 auto;letter-spacing:.04em;color:var(--mute);text-align:right}
+.q-foot{display:flex;align-items:baseline;justify-content:center;gap:14px;margin-top:6px;font-family:var(--sans);font-size:.82rem}
+.q-by{margin:0;letter-spacing:.04em;color:var(--mute)}
 .q-by a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
 .q-by a:hover{color:var(--gold);border-color:var(--gold)}
 @media(max-width:639px){.quote{margin:4px 0 22px}.q-text{font-size:1.06rem;line-height:1.85}.q-en{font-size:.84rem}.q-foot{font-size:.78rem}}
