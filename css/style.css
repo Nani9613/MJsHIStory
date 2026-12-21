@@ -346,24 +346,29 @@ footer p{margin:2px 0}
 @media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.intro *,.links a{animation:none!important}.intro.leaving{animation:none;opacity:0;transition:opacity .25s}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
 
 
-/* 今日語錄：靠左、沒有外框，只用全站的字體與顏色。預設只顯示中文，點一下展開英文原文與出處 */
+/* 今日語錄：沒有外框與裝飾線，用襯線字體（Noto Serif TC）、偏暖的深色字，像書上的引文。
+   預設只顯示中文的第一行，超過一行或有英文原文時點一下展開；出處固定顯示在下面一行。 */
 .quote{margin:0 0 24px}
 .quote[hidden]{display:none}
-.quote::before{content:"";display:block;width:28px;height:2px;margin:0 0 12px;background:var(--gold-b)}
-.quote blockquote{margin:0;padding:0}
-.q-main{all:unset;box-sizing:border-box;display:block;width:100%;font-size:1.15rem;font-weight:500;line-height:1.75;cursor:pointer}
+.quote blockquote{margin:0;padding:0;font-family:"Noto Serif TC","Noto Sans TC",serif}
+.q-main{all:unset;box-sizing:border-box;display:flex;align-items:flex-start;gap:.6em;width:100%;font-size:1.2rem;font-weight:500;line-height:1.85;letter-spacing:.05em;color:color-mix(in srgb,var(--ink) 80%,var(--gold))}
+.q-main:disabled{cursor:default}
+.quote.expandable .q-main{cursor:pointer}
 .q-main:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
-.q-main .era-chev{display:inline-block;margin-left:.5em;font-size:.75em;color:var(--mute);vertical-align:.1em}
+.q-text{flex:1;min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
+.quote.open .q-text{-webkit-line-clamp:unset;display:block;overflow:visible}
+.q-main .era-chev{display:none;flex:none;margin-top:.5em;font-size:.65em;color:var(--mute)}
+.quote.expandable .q-main .era-chev{display:inline-block}
 .quote.open .q-main .era-chev{transform:rotate(180deg)}
 .q-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
 .quote.open .q-more{grid-template-rows:1fr}
 .q-more-in{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .3s}
 .quote.open .q-more-in{visibility:visible;transition:visibility 0s}
-.q-en{margin:6px 0 0;font-size:.9rem;font-style:italic;color:var(--mute);line-height:1.6}
-.q-by{margin:6px 0 0;font-size:.8rem;letter-spacing:.04em;color:var(--mute)}
+.q-en{margin:2px 0 4px;font-family:var(--sans);font-size:.9rem;font-style:italic;line-height:1.65;color:var(--mute)}
+.q-by{margin:4px 0 0;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;color:var(--mute)}
 .q-by a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
 .q-by a:hover{color:var(--gold);border-color:var(--gold)}
-@media(max-width:639px){.q-main{font-size:1.02rem}.q-en{font-size:.84rem}}
+@media(max-width:639px){.q-main{font-size:1.05rem;line-height:1.8}.q-en{font-size:.84rem}}
 
 /* 歷史上的今天：標題列沿用時期名稱的樣式（金色粗體＋筆數＋箭頭，可收合），每個事件是一條一條的區塊，選到時變金色 */
 .top-bar{display:flex;align-items:center;gap:12px;margin:0 0 14px}
