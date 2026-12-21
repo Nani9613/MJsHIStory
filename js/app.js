@@ -167,7 +167,15 @@ function buildShot(src, alt, extra) {
   const fig = el("div", "shot " + (extra || ""));
   const img = el("img");
   img.src = src; img.alt = alt; img.loading = "lazy"; img.decoding = "async";
-  img.onerror = () => fig.remove(); // 圖片讀不到就隱藏，不顯示破圖
+  // 寬螢幕的年度照片：照片讀得到才顯示年份文字
+  img.onload = () => { const box = fig.closest(".yg-photo"); if (box) box.classList.add("ok"); };
+  // 圖片讀不到就隱藏，不顯示破圖；年度照片要連同年份文字一起拿掉
+  img.onerror = () => {
+    const box = fig.closest(".yg-photo");
+    if (!box) { fig.remove(); return; }
+    box.parentElement.classList.remove("has-photo");
+    box.remove();
+  };
   fig.append(img);
   fig.tabIndex = 0;
   fig.setAttribute("role", "button");
