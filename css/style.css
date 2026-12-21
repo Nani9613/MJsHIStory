@@ -424,3 +424,6 @@ END：游標（已停用） ▲▲▲ */
 .foot-links a.th{border-color:currentColor}
 .foot-links a.fb{border-color:#1877f2}
 .foot-links a.ig{border-color:transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888) border-box}
+.quote.one-line blockquote,.quote.one-line .q-by{text-align:center}
+.quote.one-line .q-text{text-indent:0}
+.quote.one-line .q-foot{justify-content:center}
