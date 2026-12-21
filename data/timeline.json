@@ -40,7 +40,8 @@
     },
     "writing/recording": {
       "name_zh": "創作／錄製",
-      "color": "#79FF79"
+      "color": "#79FF79",
+      "color_dark": "#3CB371"
     }
   },
   "tags": {
@@ -2482,17 +2483,6 @@
       "youtube": "https://www.youtube.com/watch?v=WviiygVo3Oc",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
-    },
-    {
-      "date": "2007-12-20",
-      "title": "heeeeheeeee\nshamone",
-      "title_zh": "測試資料 據媒體報導，麥可今天heehee了",
-      "category": "history",
-      "era": "later",
-      "tags": [
-        "taiwan"
-      ],
-      "source": "這是來源"
     },
     {
       "date": "2008-02-11",
