@@ -757,7 +757,7 @@ function buildQuote() {
     more.append(moreIn);
     bq.append(more);
   }
-  const by = [q.by || "Michael Jackson", q.source].filter(Boolean).join("｜");
+  const by = [q.by || "麥可傑克森", q.source].filter(Boolean).join("｜");
   const foot = el("p", "q-by");
   if (q.source_url) { const a = el("a", "", by); a.href = q.source_url; a.target = "_blank"; a.rel = "noopener"; foot.append("— ", a); }
   else foot.textContent = "— " + by;
