@@ -95,8 +95,8 @@ html.intro-open{scrollbar-gutter:auto}
 .links .ig{background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);color:#fff}
 .links .fb{background:#1877f2;color:#fff}
 .links a:hover{filter:brightness(1.1)}
-.foot-links{justify-content:flex-start;flex-wrap:wrap;margin-top:10px}
-.foot-links a{font-size:.74rem;padding:4px 12px 4px 9px}
+.foot-links{margin:0;gap:6px}
+.foot-links a{width:24px;height:24px;padding:0;justify-content:center;border-radius:50%;font-size:.72rem}
 @keyframes lineUp{from{transform:translateY(105%)}to{transform:none}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media(max-width:639px){
@@ -193,7 +193,8 @@ main{min-width:0;padding-top:28px}
 .yg-photo{display:none;margin:0;padding-top:18px;align-self:start;position:sticky;top:20px}
 .yg-photo .shot{width:100%;margin:0}
 .yg-photo .shot img{width:100%;max-height:440px;object-fit:contain;object-position:left top}
-.yg-cap{margin:10px 0 0;font:600 1.1rem/1 var(--num);letter-spacing:.06em;color:var(--mute)}
+.yg-cap{visibility:hidden;margin:10px 0 0;font:600 1.1rem/1 var(--num);letter-spacing:.06em;color:var(--mute)}
+.yg-photo.ok .yg-cap{visibility:visible}
 .year-mark .ym-shot{grid-column:2;width:min(100%,300px);margin:0 0 8px .4rem;align-self:start}
 .year-mark .ym-shot img{width:100%;max-height:260px;object-fit:contain;object-position:left top}
 @media(min-width:1200px){
@@ -274,19 +275,16 @@ main{min-width:0;padding-top:28px}
 
 .empty{color:var(--mute);text-align:center;padding:40px 0}
 .err{border:1px solid #c0583f;padding:16px;color:#d9705a}
-/* 頁尾：像展覽手冊最後一頁的版權頁。上方站名、中間製作名單、下方聲明與更新日期 */
-footer{color:var(--mute);font-size:.82rem;padding:0 20px 120px}
-.foot{max-width:640px;margin:0 auto;border-top:3px double var(--gold-b);padding-top:28px}
-.foot p,.foot dl,.foot dd{margin:0}
-.foot-title{font-family:"Bodoni Moda","Noto Serif TC",serif;font-size:1.35rem;font-weight:700;color:var(--ink);text-align:center}
-.foot-title small{display:block;margin-top:4px;font-family:"Noto Serif TC",serif;font-size:.78rem;font-weight:500;letter-spacing:.3em;color:var(--gold)}
-.foot-credits{margin-top:22px!important}
-.foot-credits>div{display:grid;grid-template-columns:3em 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
-.foot-credits b{display:block;font-size:.92rem;color:var(--ink)}
-.foot-credits span{display:block}
-.foot-links .th{box-shadow:inset 0 0 0 1px var(--line)}
-.foot-note{border-top:1px solid var(--line);padding-top:16px;font-size:.74rem;line-height:1.8;text-align:center}
-.updated{margin-top:6px!important;color:var(--gold)}
+/* 頁尾：低調的小字製作名單，社群按鈕只放小圖示 */
+footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center}
+.foot{max-width:640px;margin:0 auto;border-top:1px solid var(--line);padding-top:18px}
+.foot p{margin:0}
+.foot-label{letter-spacing:.3em;margin-bottom:4px!important}
+.foot-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;padding:4px 0}
+.foot-row b{font-weight:500;color:var(--ink)}
+.foot-row span{margin-left:4px}
+.foot-note{margin-top:12px!important;font-size:.7rem;line-height:1.7}
+.updated{margin-top:4px!important;font-size:.7rem}
 
 /* 平板與手機：時期按鈕列固定在上方，搜尋與篩選收進「搜尋／篩選」面板 */
 @media(max-width:899px){
@@ -358,17 +356,17 @@ footer{color:var(--mute);font-size:.82rem;padding:0 20px 120px}
 
 
 /* 今日語錄：像書上的引文。襯線字體（Noto Serif TC）、偏暖的深色字。
-   中文與英文原文一律完整顯示，下面是出處，全部置中。 */
+   中文與英文原文一律完整顯示，中文與英文靠左並稍微內縮，出處靠右。 */
 .quote{margin:6px 0 28px}
 .quote[hidden]{display:none}
-.quote blockquote{margin:0;padding:2px 0;text-align:center;font-family:"Noto Serif TC","Noto Sans TC",serif}
+.quote blockquote{margin:0;padding:2px 40px;text-align:left;font-family:"Noto Serif TC","Noto Sans TC",serif}
 .q-text{margin:0;font-size:1.22rem;font-weight:500;line-height:1.9;letter-spacing:.05em;color:color-mix(in srgb,var(--ink) 80%,var(--gold))}
 .q-en{margin:4px 0 2px;font-family:var(--sans);font-size:.9rem;font-style:italic;line-height:1.65;color:var(--mute)}
-.q-foot{display:flex;align-items:baseline;justify-content:center;gap:14px;margin-top:6px;font-family:var(--sans);font-size:.82rem}
-.q-by{margin:0;letter-spacing:.04em;color:var(--mute)}
+.q-foot{display:flex;align-items:baseline;justify-content:flex-end;gap:14px;margin-top:6px;font-family:var(--sans);font-size:.82rem}
+.q-by{margin:0;letter-spacing:.04em;color:var(--mute);text-align:right}
 .q-by a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
 .q-by a:hover{color:var(--gold);border-color:var(--gold)}
-@media(max-width:639px){.quote{margin:4px 0 22px}.q-text{font-size:1.06rem;line-height:1.85}.q-en{font-size:.84rem}.q-foot{font-size:.78rem}}
+@media(max-width:639px){.quote{margin:4px 0 22px}.quote blockquote{padding:2px 28px}.q-text{font-size:1.06rem;line-height:1.85}.q-en{font-size:.84rem}.q-foot{font-size:.78rem}}
 
 /* 歷史上的今天：標題列沿用時期名稱的樣式（金色粗體＋筆數＋箭頭，可收合），每個事件是一條一條的區塊，選到時變金色 */
 .today{margin:0 0 22px}
