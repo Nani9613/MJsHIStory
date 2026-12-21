@@ -347,25 +347,13 @@ footer p{margin:2px 0}
 
 
 /* 今日語錄：像書上的引文。左邊一條金色細線、襯線字體（Noto Serif TC）、偏暖的深色字。
-   預設只顯示中文的第一行，超過一行或有英文原文時可以展開；下面一排左邊是展開鈕、右邊是出處（固定顯示）。 */
+   中文與英文原文一律完整顯示，下面一排是靠右的出處。 */
 .quote{margin:6px 0 28px}
 .quote[hidden]{display:none}
 .quote blockquote{margin:0;padding:2px 0 2px 18px;border-left:3px solid var(--gold-b);font-family:"Noto Serif TC","Noto Sans TC",serif}
-.q-text{margin:0;font-size:1.22rem;font-weight:500;line-height:1.9;letter-spacing:.05em;color:color-mix(in srgb,var(--ink) 80%,var(--gold));display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
-.quote.expandable .q-text{cursor:pointer}
-.quote.open .q-text{-webkit-line-clamp:unset;display:block;overflow:visible}
-.q-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
-.quote.open .q-more{grid-template-rows:1fr}
-.q-more-in{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .3s}
-.quote.open .q-more-in{visibility:visible;transition:visibility 0s}
+.q-text{margin:0;font-size:1.22rem;font-weight:500;line-height:1.9;letter-spacing:.05em;color:color-mix(in srgb,var(--ink) 80%,var(--gold))}
 .q-en{margin:4px 0 2px;font-family:var(--sans);font-size:.9rem;font-style:italic;line-height:1.65;color:var(--mute)}
 .q-foot{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-top:6px;font-family:var(--sans);font-size:.82rem}
-.q-toggle{all:unset;display:none;cursor:pointer;color:var(--mute);letter-spacing:.06em}
-.q-toggle:hover{color:var(--gold)}
-.q-toggle:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
-.q-toggle .era-chev{display:inline-block;margin-left:.4em;font-size:.8em}
-.quote.open .q-toggle .era-chev{transform:rotate(180deg)}
-.quote.expandable .q-toggle{display:inline-block}
 .q-by{margin:0 0 0 auto;letter-spacing:.04em;color:var(--mute);text-align:right}
 .q-by a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
 .q-by a:hover{color:var(--gold);border-color:var(--gold)}
