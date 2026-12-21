@@ -760,6 +760,15 @@ function seededShuffle(n, seed) { // mulberry32 亂數 + Fisher–Yates 洗牌�
   for (let i = n - 1; i > 0; i--) { const k = Math.floor(rnd() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; }
   return a;
 }
+// 名言只有一行時置中，超過一行維持原本排版（寬度或字型改變時重新判斷）
+function centerShortQuote(box, txt) {
+  const check = () => {
+    box.classList.add("one-line"); // 先套用置中再量，確保置中後真的還是一行
+    if (txt.offsetHeight > parseFloat(getComputedStyle(txt).lineHeight) * 1.5) box.classList.remove("one-line");
+  };
+  check();
+  if (window.ResizeObserver) new ResizeObserver(check).observe(txt);
+}
 function buildQuote() {
   const box = $("quote");
   if (!box) return;
@@ -785,6 +794,7 @@ function buildQuote() {
   bq.append(foot);
   box.append(bq);
   box.hidden = false;
+  centerShortQuote(box, txt);
 }
 
 /* ---------- 歷史上的今天 ----------
