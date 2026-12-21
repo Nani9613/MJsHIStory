@@ -529,7 +529,7 @@ function setBarHeight() {
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
    只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸左邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
-const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "" };
+const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0 };
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
 // 量測：會觸發版面計算，所以只在版面改變時做一次（視窗大小、時間軸高度、篩選、展開收合）。
@@ -559,22 +559,33 @@ function scrubUpdate() {
   const body = document.body;
   if (body.classList.contains("intro-open")) { SC.box.hidden = true; return; }
   if (body.classList.contains("entering")) { SC.box.hidden = true; SC.dirty = true; setTimeout(scrubSchedule, 250); return; } // 進場動畫期間先不顯示
-  if (SC.dirty || !SC.m) scrubMeasure();
+  if ((SC.dirty && !SC.drag) || !SC.m) scrubMeasure(); // 拖曳中不重新量，手指和滑塊的對應才不會中途改變
   const m = SC.m;
   if (!m) { SC.box.hidden = true; return; }
   SC.box.hidden = !m.ok;
   if (!m.ok) return;
-  const span = m.endY - m.startY, th = m.th;
-  if (SC.py !== null) { // 拖曳：每一幀只處理最新的手指位置（合併多餘的 pointermove）
-    SC.p = clamp01((SC.py - SC.grab - m.boxTop - th / 2) / Math.max(1, m.railH - th));
-    SC.py = null;
-    window.scrollTo(0, m.startY + SC.p * span);
+  const span = m.endY - m.startY, th = m.th, track = Math.max(1, m.railH - th);
+  let y;
+  if (SC.drag) { // 拖曳：滑塊直接跟著手指走，再由滑塊位置換算要捲到哪裡
+    y = SC.y;
+    if (SC.py !== null) { // 每一幀只處理最新的手指位置（合併多餘的 pointermove）
+      const lo = Math.min(SC.y0, 0), hi = Math.max(SC.y0, track);
+      y = Math.min(hi, Math.max(lo, SC.py - SC.grab));
+      SC.py = null;
+      const top = SC.s0 > m.startY ? m.startY : 0;
+      let to = SC.s0; // 以按下去的位置為基準，往上、往下各自換算，按下時頁面不會跳動
+      if (y > SC.y0) to += (y - SC.y0) / Math.max(hi - SC.y0, track / 2) * (m.endY - SC.s0);
+      else if (y < SC.y0) to -= (SC.y0 - y) / Math.max(SC.y0 - lo, track / 2) * (SC.s0 - top);
+      window.scrollTo(0, to);
+    }
   }
   const sy = window.scrollY;
-  const p = SC.drag ? SC.p : (span > 0 ? clamp01((sy - m.startY) / span) : 0);
-  // 滑塊只能待在時間軸線的範圍內（滑塊本體上下各有 12px 的透明邊，金色條才是看得到的部分）
-  const minY = m.ulTop - sy - m.boxTop - 12, maxY = m.ulBottom - sy - m.boxTop - th + 12;
-  const y = Math.min(Math.max(p * (m.railH - th), minY), Math.max(minY, maxY));
+  if (!SC.drag) { // 平常：滑塊反映捲動進度，並限制在時間軸線的範圍內
+    const p = span > 0 ? clamp01((sy - m.startY) / span) : 0;
+    const minY = m.ulTop - sy - m.boxTop - 12, maxY = m.ulBottom - sy - m.boxTop - th + 12;
+    y = Math.min(Math.max(p * track, minY), Math.max(minY, maxY));
+  }
+  SC.y = y;
   SC.thumb.style.transform = `translate3d(0,${y.toFixed(1)}px,0)`;
   if (SC.box.classList.contains("active")) { // 年份：滑塊中心對到的那一年
     const ref = sy + m.boxTop + y + th / 2;
@@ -622,10 +633,10 @@ function setupScrubber() {
     if (e.button > 0) return;
     scrubMeasure(); // 按下去時重新量一次，確保快取是最新的
     const m0 = SC.m; if (!m0 || !m0.ok) return;
-    const span0 = m0.endY - m0.startY;
-    SC.p = span0 > 0 ? clamp01((window.scrollY - m0.startY) / span0) : 0;
-    // 用「實際捲動進度」算出的位置當基準（滑塊畫面位置可能被限制在軸線內），按下去時頁面才不會跳動
-    SC.grab = e.clientY - (m0.boxTop + SC.p * Math.max(1, m0.railH - m0.th) + m0.th / 2);
+    scrubUpdate(); // 先把滑塊更新到目前位置
+    // 記住按下去時手指、滑塊、頁面三者的位置
+    SC.y0 = SC.y; SC.s0 = window.scrollY; SC.py = null;
+    SC.grab = e.clientY - SC.y;
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
@@ -639,7 +650,9 @@ function setupScrubber() {
     if (!SC.pend || (e && e.pointerId !== SC.pend.id)) return;
     SC.pend = null;
     if (SC.drag) {
+      if (SC.py !== null) scrubUpdate(); // 放開前最後一次移動也要套用
       SC.drag = false;
+      thumb.blur();
       box.classList.remove("drag");
       document.documentElement.classList.remove("scrubbing");
       document.body.classList.remove("scrubbing");
@@ -650,6 +663,11 @@ function setupScrubber() {
   thumb.addEventListener("pointerup", end);
   thumb.addEventListener("pointercancel", end);
   thumb.addEventListener("lostpointercapture", end);
+  // 保險：手勢被系統打斷、切換 App 時也要結束拖曳，滑塊才不會卡在實心狀態
+  window.addEventListener("pointerup", end);
+  window.addEventListener("pointercancel", end);
+  window.addEventListener("blur", () => end());
+  document.addEventListener("visibilitychange", () => end());
 
   SC.lastY = window.scrollY;
   window.addEventListener("scroll", () => {
