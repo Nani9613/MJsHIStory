@@ -740,15 +740,11 @@ function buildQuote() {
   const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000); // 以使用者本地日期為準
   const cycle = Math.floor(day / list.length);
   const q = list[seededShuffle(list.length, cycle)[day % list.length]];
-  // 預設只顯示中文的第一行；超過一行或有英文原文時，點一下展開全文與英文。出處固定顯示在最下面一行。
+  // 預設只顯示中文的第一行；超過一行或有英文原文時，可以展開看全文與英文。下面一排：左邊是展開鈕，右邊是出處（固定顯示）。
   const zh = q.text_zh, en = q.text;
   const bq = el("blockquote");
-  const main = el("button", "q-main");
-  main.type = "button";
-  main.setAttribute("aria-expanded", "false");
-  const txt = el("span", "q-text", zh ? `「${zh}」` : `“${en}”`);
-  main.append(txt, el("span", "era-chev", "▾"));
-  bq.append(main);
+  const txt = el("p", "q-text", zh ? `「${zh}」` : `“${en}”`);
+  bq.append(txt);
   let more = null;
   if (zh && en) {
     more = el("div", "q-more");
@@ -757,25 +753,34 @@ function buildQuote() {
     more.append(moreIn);
     bq.append(more);
   }
+  const foot = el("div", "q-foot");
+  const toggle = el("button", "q-toggle");
+  toggle.type = "button";
+  toggle.setAttribute("aria-expanded", "false");
+  const tLabel = el("span", "", "展開"), tChev = el("span", "era-chev", "▾");
+  toggle.append(tLabel, tChev);
   const by = [q.by || "麥可傑克森", q.source].filter(Boolean).join("｜");
-  const foot = el("p", "q-by");
-  if (q.source_url) { const a = el("a", "", by); a.href = q.source_url; a.target = "_blank"; a.rel = "noopener"; foot.append("— ", a); }
-  else foot.textContent = "— " + by;
+  const src = el("p", "q-by");
+  if (q.source_url) { const a = el("a", "", by); a.href = q.source_url; a.target = "_blank"; a.rel = "noopener"; src.append("— ", a); }
+  else src.textContent = "— " + by;
+  foot.append(toggle, src);
   bq.append(foot);
   box.append(bq);
   box.hidden = false;
-  // 只有「被截斷」或「有英文」時才可以展開（顯示箭頭、可點）
+  // 只有「被截斷」或「有英文」時才顯示展開鈕
   const check = () => {
     if (box.classList.contains("open")) return;
-    const cut = txt.scrollHeight > txt.clientHeight + 1;
-    box.classList.toggle("expandable", cut || !!more);
-    main.disabled = !(cut || !!more);
+    box.classList.toggle("expandable", txt.scrollHeight > txt.clientHeight + 1 || !!more);
   };
-  main.addEventListener("click", () => {
+  const flip = () => {
+    if (!box.classList.contains("expandable")) return;
     const on = box.classList.toggle("open");
-    main.setAttribute("aria-expanded", String(on));
+    toggle.setAttribute("aria-expanded", String(on));
+    tLabel.textContent = on ? "收起" : "展開";
     setTimeout(scrubInvalidate, 350);
-  });
+  };
+  toggle.addEventListener("click", flip);
+  txt.addEventListener("click", flip); // 點語錄本身也可以展開／收起
   requestAnimationFrame(check);
   window.addEventListener("resize", () => { clearTimeout(box._t); box._t = setTimeout(check, 150); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(check);
