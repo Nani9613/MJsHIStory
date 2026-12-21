@@ -719,6 +719,40 @@ function buildControls() {
   window.addEventListener("resize", setBarHeight);
 }
 
+/* ---------- 今日語錄 ----------
+   語錄放在 timeline.json 的 "quotes" 陣列。每天自動挑一句，同一天所有人、重新整理都是同一句，隔天換下一句。
+   做法：把「自 1970 年起的第幾天」當成順序，所有語錄輪完一圈才會重複；每一圈的順序用該圈的編號洗牌，所以不會永遠照陣列順序。
+   沒有 quotes 或陣列是空的，整個區塊不顯示。 */
+function seededShuffle(n, seed) { // mulberry32 亂數 + Fisher–Yates 洗牌（同一個 seed 永遠得到同一個順序）
+  let s = (seed + 0x6D2B79F5) >>> 0;
+  const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const a = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) { const k = Math.floor(rnd() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; }
+  return a;
+}
+function buildQuote() {
+  const box = $("quote");
+  if (!box) return;
+  const list = (DATA.quotes || []).filter((q) => q && (q.text_zh || q.text));
+  box.replaceChildren();
+  if (!list.length) { box.hidden = true; return; }
+  const now = new Date();
+  const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000); // 以使用者本地日期為準
+  const cycle = Math.floor(day / list.length);
+  const q = list[seededShuffle(list.length, cycle)[day % list.length]];
+  const bq = el("blockquote");
+  const zh = q.text_zh, en = q.text;
+  bq.append(el("p", "q-main", zh ? `「${zh}」` : `“${en}”`));
+  if (zh && en) bq.append(el("p", "q-en", `“${en}”`));
+  const by = [q.by || "Michael Jackson", q.source].filter(Boolean).join("｜");
+  const foot = el("p", "q-by");
+  if (q.source_url) { const a = el("a", "", by); a.href = q.source_url; a.target = "_blank"; a.rel = "noopener"; foot.append("— ", a); }
+  else foot.textContent = "— " + by;
+  bq.append(foot);
+  box.append(bq);
+  box.hidden = false;
+}
+
 /* ---------- 歷史上的今天 ----------
    以使用者裝置的日期（月／日）比對所有「有完整月日」的事件，列出歷年同一天發生的事。
    今天沒有任何事件時，整個區塊不顯示。
@@ -1371,6 +1405,7 @@ async function init() {
   }
   normalizeEras();
   applySite();
+  buildQuote();
   buildToday();
   setupYearPhotos();
   buildControls();
