@@ -124,7 +124,8 @@ html.theme-anim,html.theme-anim *{transition:background-color .7s ease,color .7s
 .scrub[hidden],body.intro-open .scrub{display:none}
 .scrub-thumb{position:absolute;left:0;right:0;top:0;height:64px;will-change:transform;pointer-events:auto;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 .scrub-bar{position:absolute;left:50%;top:12px;bottom:12px;width:6px;margin-left:-3px;border-radius:3px;background:var(--gold-b);opacity:.5;transition:width .2s,margin .2s,opacity .2s,box-shadow .2s}
-.scrub-thumb:hover .scrub-bar,.scrub.drag .scrub-bar{opacity:1;width:10px;margin-left:-5px}
+.scrub.drag .scrub-bar{opacity:1;width:10px;margin-left:-5px}
+@media(hover:hover) and (pointer:fine){.scrub-thumb:hover .scrub-bar{opacity:1;width:10px;margin-left:-5px}} /* 只有滑鼠才有 hover，觸控放開後不會殘留 */
 .scrub.drag .scrub-thumb{cursor:grabbing}
 .scrub.drag .scrub-bar{box-shadow:0 0 0 4px rgba(212,175,55,.25)}
 /* 年份：只有字，沒有底色；用同底色的柔和外光暈讓字壓在內容上也看得清楚 */
@@ -419,3 +420,7 @@ END：游標（已停用） ▲▲▲ */
 .home-btn{position:fixed;right:14px;bottom:14px;z-index:50;margin:0;padding:7px 14px;font-size:.8rem;background:var(--bg);box-shadow:0 4px 14px rgba(0,0,0,.18)}
 @media(max-width:639px){.home-btn{right:10px;bottom:10px;padding:6px 12px;font-size:.75rem}}
 @media(max-width:639px){footer{padding-left:10px;padding-right:10px}.foot-authors{column-gap:8px}.foot-links{gap:4px}.foot-links a{gap:3px;padding:3px 6px 3px 5px;font-size:.68rem;letter-spacing:0}}
+.foot-links a.th,.foot-links a.ig,.foot-links a.fb{background:transparent;color:inherit;border:1px solid}
+.foot-links a.th{border-color:currentColor}
+.foot-links a.fb{border-color:#1877f2}
+.foot-links a.ig{border-color:transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888) border-box}
