@@ -2767,10 +2767,25 @@
       "source_url": "https://www.youtube.com/watch?v=7jTq2FXKr0g"
     },
     {
-      "text_zh": "在一個充滿仇恨的世界裡，我們仍必須敢於抱持希望；在一個充滿憤怒的世界裡，我們仍必須敢於給予撫慰；在一個充滿絕望的世界裡，我們仍必須敢於作夢；而在一個充滿猜疑的世界裡，我們仍必須敢於相信。",
-      "text": "In a world filled with hate, we must still dare to hope. In a world filled with anger, we must still dare to comfort. In a world filled with despair, we must still dare to dream. And in a world filled with distrust, we must still dare to believe.",
+      "text_zh": "在一個充滿仇恨的世界裡，我們仍必須敢於抱持希望。",
+      "text": "In a world filled with hate, we must still dare to hope.",
       "source": "2001 speech at Oxford Union",
       "source_url": "https://www.youtube.com/watch?v=XzIQlVSH8GU"
+    },
+    {
+      "text_zh": "在一個充滿憤怒的世界裡，我們仍必須敢於給予撫慰。",
+      "text": "In a world filled with anger, we must still dare to comfort.",
+      "source": "2001 speech at Oxford Union"
+    },
+    {
+      "text_zh": "在一個充滿絕望的世界裡，我們仍必須敢於作夢。",
+      "text": "In a world filled with despair, we must still dare to dream.",
+      "source": "2001 speech at Oxford Union"
+    },
+    {
+      "text_zh": "在一個充滿猜疑的世界裡，我們仍必須敢於相信。",
+      "text": "In a world filled with distrust, we must still dare to believe.",
+      "source": "2001 speech at Oxford Union"
     }
   ]
 }
