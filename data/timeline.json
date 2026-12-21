@@ -40,7 +40,7 @@
     },
     "writing/recording": {
       "name_zh": "創作／錄製",
-      "color": "#6F00D2"
+      "color": "#79FF79"
     }
   },
   "tags": {
@@ -2789,16 +2789,16 @@
   ],
   "quotes": [
     {
-      "text_zh": "蛋捲肉絲。",
-      "text": "Dangerous.",
-      "source": "歌曲〈Dangerous〉",
-      "source_url": "https://www.youtube.com/watch?v=7jTq2FXKr0g"
-    },
-    {
       "text_zh": "在一個充滿仇恨的世界裡，我們仍必須敢於抱持希望。",
       "text": "In a world filled with hate, we must still dare to hope.",
       "source": "2001 年 3 月 6 日 英國牛津大學演講",
       "source_url": "https://www.youtube.com/watch?v=XzIQlVSH8GU"
+    },
+    {
+      "text_zh": "蛋捲肉絲。",
+      "text": "Dangerous.",
+      "source": "歌曲〈Dangerous〉",
+      "source_url": "https://www.youtube.com/watch?v=7jTq2FXKr0g"
     },
     {
       "text_zh": "在一個充滿憤怒的世界裡，我們仍必須敢於給予撫慰。",
