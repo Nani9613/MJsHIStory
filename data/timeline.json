@@ -2761,15 +2761,15 @@
   ],
   "quotes": [
     {
+      "text_zh": "嘻嘻",
+      "text": "Heee Heee Shamone",
+      "source": "某一首歌"
+    },
+    {
       "text_zh": "蛋捲肉絲",
       "text": "Dangerous",
       "source": "歌曲〈Dangerous〉",
       "source_url": "https://www.youtube.com/watch?v=7jTq2FXKr0g"
-    },
-    {
-      "text_zh": "嘻嘻",
-      "text": "Heee Heee Shamone",
-      "source": "某一首歌"
     }
   ]
 }
