@@ -740,15 +740,28 @@ function buildQuote() {
   const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000); // 以使用者本地日期為準
   const cycle = Math.floor(day / list.length);
   const q = list[seededShuffle(list.length, cycle)[day % list.length]];
+  // 預設只顯示中文語錄；點一下才展開英文原文與出處
   const bq = el("blockquote");
   const zh = q.text_zh, en = q.text;
-  bq.append(el("p", "q-main", zh ? `「${zh}」` : `“${en}”`));
-  if (zh && en) bq.append(el("p", "q-en", `“${en}”`));
+  const main = el("button", "q-main");
+  main.type = "button";
+  main.setAttribute("aria-expanded", "false");
+  main.append(zh ? `「${zh}」` : `“${en}”`, el("span", "era-chev", "▾"));
+  const inner = el("div", "q-more-in");
+  if (zh && en) inner.append(el("p", "q-en", `“${en}”`));
   const by = [q.by || "Michael Jackson", q.source].filter(Boolean).join("｜");
   const foot = el("p", "q-by");
   if (q.source_url) { const a = el("a", "", by); a.href = q.source_url; a.target = "_blank"; a.rel = "noopener"; foot.append("— ", a); }
   else foot.textContent = "— " + by;
-  bq.append(foot);
+  inner.append(foot);
+  const more = el("div", "q-more");
+  more.append(inner);
+  main.addEventListener("click", () => {
+    const on = box.classList.toggle("open");
+    main.setAttribute("aria-expanded", String(on));
+    setTimeout(scrubInvalidate, 350);
+  });
+  bq.append(main, more);
   box.append(bq);
   box.hidden = false;
 }
