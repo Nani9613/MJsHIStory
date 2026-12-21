@@ -40,8 +40,8 @@
     },
     "writing/recording": {
       "name_zh": "創作／錄製",
-      "color": "#79FF79",
-      "color_dark": "#3CB371"
+      "color": "#3CB371",
+      "color_dark": "#79FF79"
     }
   },
   "tags": {
