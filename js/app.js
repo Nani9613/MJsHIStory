@@ -579,6 +579,7 @@ function scrubUpdate() {
 }
 function scrubSchedule() { if (!SC.raf) SC.raf = requestAnimationFrame(scrubUpdate); }
 function scrubInvalidate() { SC.dirty = true; scrubSchedule(); }
+function scrubNow() { SC.dirty = true; if (SC.raf) { cancelAnimationFrame(SC.raf); SC.raf = 0; } scrubUpdate(); } // 版面一變就同步更新（不等下一幀）
 function scrubPoke() { // 顯示年份，停止移動 0.9 秒後淡出（拖曳中不淡出）
   SC.box.classList.add("active");
   clearTimeout(SC.hideT);
@@ -651,7 +652,10 @@ function setupScrubber() {
   window.addEventListener("resize", scrubInvalidate);
   window.addEventListener("load", scrubInvalidate);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(scrubInvalidate);
-  if (window.ResizeObserver) new ResizeObserver(scrubInvalidate).observe($("timeline")); // 事件展開／收合、篩選後，總長度改變
+  if (window.ResizeObserver) { // 事件展開／收合、語錄與歷史上的今天展開、篩選後，版面高度會改變：同一幀內立刻重算滑塊位置，滑塊才不會停在舊位置
+    const ro = new ResizeObserver(scrubNow);
+    ro.observe($("timeline")); ro.observe(document.querySelector("main"));
+  }
   scrubSchedule();
 }
 
@@ -1061,7 +1065,7 @@ function warpStart() {
   WP.enterAt = 0; WP.mult = 1; WP.slow = 0; // 返回首頁時會重新啟動，要把進入時的狀態清掉
   warpResize();
   WP.mobile = WP.W < 640;
-  const nStars = WP.mobile ? 260 : 520, nCards = WP.mobile ? 8 : 12;
+  const nStars = WP.mobile ? 260 : 520, nCards = WP.mobile ? 11 : 16; // 首頁同時飛過的照片張數
   const nExS = WP.mobile ? 220 : 460, nExC = WP.mobile ? 8 : 14; // 進入時額外加入的星點與照片
   WP.seg = Array.from({ length: 8 }, () => new Float32Array((nStars + nExS) * 4));
   WP.stars = Array.from({ length: nStars }, (_, i) => {
