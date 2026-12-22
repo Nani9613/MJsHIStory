@@ -1693,15 +1693,50 @@
     {
       "date": "1990-03-20",
       "title": "",
-      "title_zh": "錄製Men in Black",
+      "title_zh": "錄製〈Men in Black〉",
       "category": "writing/recording",
       "era": "bad"
     },
     {
-      "date": "1990-06-25",
+      "date": "1990-04-11",
+      "title": "",
+      "title_zh": "出席 Ryan White 葬禮",
+      "category": "history",
+      "era": "bad"
+    },
+    {
+      "date": "1990-05-18",
+      "title": "",
+      "title_zh": "出席 Sammy Davis Jr 葬禮",
+      "category": "history",
+      "era": "bad"
+    },
+    {
+      "date": "1990-07-24",
+      "title": "",
+      "title_zh": "SEGA 推出《Michael Jackson's Moonwalker》遊戲",
+      "category": "release",
+      "era": "bad"
+    },
+    {
+      "date": "1990-12",
       "title": "",
       "title_zh": "取消精選輯《Decade》計劃，改製作一張全新專輯",
       "category": "writing/recording",
+      "era": "bad"
+    },
+    {
+      "date": "1991-02-01",
+      "title": "",
+      "title_zh": "錄製〈Dangerous〉",
+      "category": "writing/recording",
+      "era": "bad"
+    },
+    {
+      "date": "1991-03-18",
+      "title": "",
+      "title_zh": "與 Madonna 在洛杉磯 Ivy 餐廳共進晚餐",
+      "category": "history",
       "era": "bad"
     },
     {
@@ -1721,6 +1756,13 @@
       "era": "bad"
     },
     {
+      "date": "1991-03-25",
+      "title": "",
+      "title_zh": "新專輯名稱訂為《Dangerous》",
+      "category": "history",
+      "era": "bad"
+    },
+    {
       "date": "1991-04",
       "title": "",
       "title_zh": "首次把 1981 年寫的歌曲〈The Toy〉改成〈Best of Joy〉",
@@ -1728,12 +1770,89 @@
       "era": "bad"
     },
     {
-      "date": "1991-09",
+      "date": "1991-04-09",
       "title": "",
-      "title_zh": "拍攝〈Black or White〉音樂短片",
+      "title_zh": "與 Madonna 在洛杉磯 Spago 餐廳",
+      "category": "history",
+      "era": "bad"
+    },
+    {
+      "date": "1991-04-09",
+      "title": "",
+      "title_zh": "與 Madonna 合唱計劃破局",
+      "category": "history",
+      "era": "bad"
+    },
+    {
+      "date": "1991-07-25",
+      "title": "",
+      "title_zh": "錄製〈Jam〉",
+      "category": "writing/recording",
+      "era": "bad"
+    },
+    {
+      "date": "1991-08-18",
+      "title": "",
+      "title_zh": "錄製〈Someone Put Your Hand Out〉",
+      "category": "writing/recording",
+      "era": "bad"
+    },
+    {
+      "date": "1991-08-22",
+      "title": "",
+      "title_zh": "錄製〈Will You Be There〉",
+      "category": "writing/recording",
+      "era": "bad"
+    },
+    {
+      "date": "1991-09-02",
+      "title": "",
+      "title_zh": "拍攝〈Black or White〉音樂短片，為期兩週",
       "category": "video_film",
       "era": "bad",
       "youtube": "https://www.youtube.com/watch?v=kpOblKVixEY&t=27s"
+    },
+    {
+      "date": "1991-10-03",
+      "title": "",
+      "title_zh": "補拍〈Black or White〉音樂短片",
+      "category": "video_film",
+      "era": "bad"
+    },
+    {
+      "date": "1991-10-07",
+      "title": "",
+      "title_zh": "ET 在 Neverland 舉辦婚禮",
+      "category": "history",
+      "era": "bad"
+    },
+    {
+      "date": "1991-10-18",
+      "title": "",
+      "title_zh": "拍攝〈Black or White〉音樂短片的額外場景",
+      "category": "video_film",
+      "era": "bad"
+    },
+    {
+      "date": "1991-10-29",
+      "title": "",
+      "title_zh": "完成新專輯《Dangerous》混音",
+      "category": "writing/recording",
+      "era": "bad"
+    },
+    {
+      "date": "1991-10-30",
+      "title": "",
+      "title_zh": "補拍〈Black or White〉音樂短片，為期兩天",
+      "category": "video_film",
+      "era": "bad"
+    },
+    {
+      "date": "1991-11-02",
+      "title": "",
+      "title_zh": "補拍〈Black or White〉音樂短片",
+      "category": "video_film",
+      "era": "bad"
     },
     {
       "date": "1991-11-04",
@@ -1757,6 +1876,13 @@
       "date": "1991-11-15",
       "title": "",
       "title_zh": "拍攝 MTV 10 週年紀念特別節目，表演〈Black or White〉（與 Guns N' Roses 吉他手 Slash 同台）、〈Will You Be There〉",
+      "category": "history",
+      "era": "dangerous"
+    },
+    {
+      "date": "1991-11-18",
+      "title": "",
+      "title_zh": "與 Brooke Schields 在洛杉磯 Inn Of The Seventh Ray 餐廳共進晚餐",
       "category": "history",
       "era": "dangerous"
     },
@@ -1809,7 +1935,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Heal_the_World_Foundation"
     },
     {
-      "date": "1992-03",
+      "date": "1992-03-29",
       "title": "",
       "title_zh": "拍攝〈In the Closet〉音樂短片",
       "category": "video_film",
@@ -1842,6 +1968,13 @@
       "title": "",
       "title_zh": "音樂短片〈In the Closet〉首播",
       "category": "video_film",
+      "era": "dangerous"
+    },
+    {
+      "date": "1992-06-18",
+      "title": "",
+      "title_zh": "詩集、散文《Dancing the Dream》發行",
+      "category": "release",
       "era": "dangerous"
     },
     {
@@ -1883,6 +2016,13 @@
       "category": "release",
       "era": "dangerous",
       "image": "images/1992-Dangerous-Who Is It.webp"
+    },
+    {
+      "date": "1992-08-25",
+      "title": "",
+      "title_zh": "登記註冊「反重力裝置鞋」專利",
+      "category": "history",
+      "era": "dangerous"
     },
     {
       "date": "1992-11-09",
@@ -1952,6 +2092,30 @@
       "image": "images/1993-Dangerous-Will You Be There.webp"
     },
     {
+      "date": "1993-08-10",
+      "title": "",
+      "title_zh": "拍攝《Is This Scary?》音樂短片",
+      "category": "video_film",
+      "era": "dangerous"
+    },
+    {
+      "date": "1993-08-21",
+      "title": "",
+      "title_zh": "抵達臺灣後，轉機飛往泰國",
+      "category": "history",
+      "era": "dangerous",
+      "tags": [
+        "taiwan"
+      ]
+    },
+    {
+      "date": "1993-08-21",
+      "title": "",
+      "title_zh": "警方搜查 Neverland",
+      "category": "history",
+      "era": "dangerous"
+    },
+    {
       "date": "1993-09-03",
       "title": "Arrives in Taiwan for the first time with Elizabeth Taylor; stays at the Regent Taipei",
       "title_zh": "首度抵達臺灣（與伊麗莎白泰勒同行），下榻臺北晶華酒店",
@@ -1963,6 +2127,16 @@
       "youtube": "https://www.youtube.com/watch?v=8QEHPwZF51M",
       "source": "Taipei Times",
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
+    },
+    {
+      "date": "1993-09-03",
+      "title": "",
+      "title_zh": "傑克森家族抵達臺灣，支持麥可並試圖幫助他克服用藥問題",
+      "category": "history",
+      "era": "dangerous",
+      "tags": [
+        "taiwan"
+      ]
     },
     {
       "date": "1993-09-04",
@@ -2019,6 +2193,13 @@
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
     {
+      "date": "1993-09-14",
+      "title": "",
+      "title_zh": "在俄羅斯創作〈Stranger In Moscow〉",
+      "category": "writing/recording",
+      "era": "dangerous"
+    },
+    {
       "date": "1993-11-11",
       "title": "Dangerous World Tour final show, Mexico City (tour ends early)",
       "title_zh": "Dangerous World Tour 於墨西哥城閉幕，巡迴提前結束",
@@ -2026,6 +2207,13 @@
       "era": "dangerous",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "date": "1993-11-14",
+      "title": "",
+      "title_zh": "百事可樂宣佈代言合約結束",
+      "category": "history",
+      "era": "dangerous"
     },
     {
       "date": "1993-12-01",
@@ -2811,7 +2999,32 @@
     {
       "text_zh": "生活的意義蘊藏在每一個生命的表現之中。存在於所有造物上的形式與現象都有著永恆的特質，生活的意義在此顯明。",
       "text": "The meaning of life is contained in every single expression of life. It is present in the infinity of forms and phenomena that exist in all of creation.",
-      "source": "1992 年《Dancing the Dream》"
+      "source": "1992 年 6 月 18 日《Dancing the Dream》詩集散文著作"
+    },
+    {
+      "text_zh": "謊言善於衝刺，但真相是一場馬拉松。",
+      "text": "Lies run sprints, but the truth runs marathons.",
+      "source": "2003 年 11 月 21 日 發布的聲明"
+    },
+    {
+      "text_zh": "如果你降臨或離開這個世界時都感到被愛，那麼這生命中發生的所有事情你都能應付得了。",
+      "text": "If you enter this world knowing you are loved and you leave this world knowing the same, then everything that happens in between can be dealt with.",
+      "source": "2001 年 3 月 6 日 英國牛津大學演講"
+    },
+    {
+      "text_zh": "我人生的目標是給予這世界我有福分去得到的東西：透過我的音樂與舞蹈實現天人合一所帶來的狂喜！",
+      "text": "My goal in life is to give to the world what I was lucky to receive: the ecstasy of divine union through my music and my dance.",
+      "source": "1992 年 5 月 《Ebony》雜誌"
+    },
+    {
+      "text_zh": "除非你曾經與對方面對面交談過，否則不要輕易評斷一個人，也不要妄下定論。",
+      "text": "Do not pass judgment on anyone, unless you have talked to them one-on-one.",
+      "source": "1993 年 2 月 10 日 Oprah專訪"
+    },
+    {
+      "text_zh": "世界上最偉大的教育是能看見大師在工作。",
+      "text": "The greatest education in the world is watching the masters at work.",
+      "source": "1988年 2 月 1 日 《Moonwalk》自傳"
     }
   ]
 }
