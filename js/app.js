@@ -987,7 +987,7 @@ function warpFrame(now) {
   }
   if (!WP.W || !WP.H) warpResize(); // 手機第一次載入時版面偶爾還沒量到尺寸
   const entering = !!WP.enterAt;
-  if (entering) { const e = Math.min(1, (now - WP.enterAt) / 2600); WP.mult = 4 + 54 * Math.pow(e, 1.8); } // 加速
+  if (entering) { const e = Math.min(1, (now - WP.enterAt) / 1900); WP.mult = 4 + 54 * Math.pow(e, 1.8); } // 加速
   else if (WP.mult > 1.02) WP.mult = 1 + (WP.mult - 1) * Math.exp(-dt * 2.4); // 返回首頁：從高速慢慢減速回到巡航速度
   const ctx = WP.ctx, W = WP.W, H = WP.H, f = WP.f, cx = W / 2, cy = H / 2;
   const sp = WBASE * WP.mult, dz = sp * dt, L = Math.min(900, sp * 0.03 + 10);
@@ -1338,7 +1338,7 @@ function startParticleText() {
 
 /* ---------- 進站畫面：點任何地方，加速前進進入時間軸 ----------
    時間表（毫秒）：0 開始加速（星點拉成光線、多出一大批星點與照片從兩側飛過）、標題粒子噴開
-   → 2600 速度已經很快，此時切換到時間軸，進站畫面開始淡出（飛行仍繼續，所以是「穿過去」而不是閃一下）
+   → 1900 音效重音、速度最快，此時切換到時間軸，進站畫面開始淡出（飛行仍繼續，所以是「穿過去」而不是閃一下）
    → 3000 移除進站畫面。中間只動 opacity／transform，不用 blur、不做大範圍重排，才不會卡。 */
 function closeIntroNow() {
   introOpen = false; tlReady = true;
@@ -1355,6 +1355,21 @@ function playEnterSound() {
   enterSound.currentTime = 0;
   const p = enterSound.play();
   if (p) p.catch(() => {}); // 檔案不存在或瀏覽器不給播時，照常進入
+}
+const ENTER_HIT = 1.9; // 音效重音出現的秒數：畫面在這一刻切到時間軸（換音效時改這裡）
+// 依音檔實際播放到的位置等重音，手機出聲稍有延遲也對得上；沒有聲音時改用計時
+function waitEnterHit() {
+  const t0 = performance.now();
+  return new Promise((resolve) => {
+    const tick = () => {
+      const waited = (performance.now() - t0) / 1000;
+      const playing = !enterSound.paused && enterSound.currentTime > 0;
+      const hit = playing ? enterSound.currentTime >= ENTER_HIT : waited >= ENTER_HIT;
+      if (hit || waited >= ENTER_HIT + 0.7) resolve();
+      else setTimeout(tick, 16);
+    };
+    tick();
+  });
 }
 function enterSite() {
   if (!introOpen || homeBusy) return;
@@ -1377,7 +1392,7 @@ function enterSite() {
   } else {
     warpBoost();
     ptBurst(PT.W / 2, PT.H / 2);
-    // 加速至少飛 2.6 秒；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
+    // 加速飛到音效重音（1.9 秒）；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
     // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
     const ready = Promise.race([dataReady, new Promise((r) => setTimeout(r, 8000))]);
     let done = false;
@@ -1385,12 +1400,12 @@ function enterSite() {
       if (done) return; done = true;
       intro.classList.add("out");
       try { reveal(); } catch (err) { console.error(err); }
-      setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 400);
+      setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1100);
       setTimeout(() => document.body.classList.remove("entering"), 1250);
     };
-    setTimeout(() => ready.then(finish, finish), 2600);
+    waitEnterHit().then(() => ready.then(finish, finish));
     setTimeout(finish, 9600); // 保險：不論如何最晚這時一定會進入
-    setTimeout(ptStop, 2100); // 標題粒子早已淡出，提前停止繪製，把效能留給星空
+    setTimeout(ptStop, 1800); // 標題粒子早已淡出，提前停止繪製，把效能留給星空
   }
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
