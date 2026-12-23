@@ -1348,6 +1348,14 @@ function closeIntroNow() {
   document.documentElement.classList.remove("intro-open");
 }
 let homeBusy = false;        // 返回首頁的動畫進行中，先不讓使用者再按一次進入
+// 進入時間軸的音效（約 3 秒）。要換音效，換掉 audio/enter.mp3 即可
+const enterSound = new Audio("audio/enter.mp3");
+enterSound.preload = "auto";
+function playEnterSound() {
+  enterSound.currentTime = 0;
+  const p = enterSound.play();
+  if (p) p.catch(() => {}); // 檔案不存在或瀏覽器不給播時，照常進入
+}
 function enterSite() {
   if (!introOpen || homeBusy) return;
   const intro = $("intro");
@@ -1361,6 +1369,7 @@ function enterSite() {
     startReveal();
     updateCurrent();
   };
+  playEnterSound(); // 必須在點擊當下直接呼叫，手機瀏覽器才允許出聲
   intro.classList.add("leaving");
   if (reduce) {
     reveal();
@@ -1394,6 +1403,7 @@ function returnHome() {
   const intro = $("intro");
   if (!intro || introOpen || homeBusy) return;
   homeBusy = true;
+  enterSound.pause(); // 音效還沒播完就返回首頁時，立刻停掉
   introOpen = true;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const lock = () => {
