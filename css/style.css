@@ -433,7 +433,7 @@ END：游標（已停用） ▲▲▲ */
 .ystrip::-webkit-scrollbar{display:none}
 .ystrip.dragging,.ystrip.dragging .ys-item{cursor:grabbing}
 .ys-item{flex:0 0 auto;width:220px;padding:0;background:none;border:0;cursor:pointer;color:var(--mute);text-align:center}
-.ys-item img{display:block;width:100%;height:285px;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:6px}
+.ys-item img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:6px}
 .ys-year{display:block;margin-top:10px;font:600 1.3rem/1 var(--num);letter-spacing:.06em}
 .ys-item:focus-visible{outline:2px solid var(--gold-b);outline-offset:-2px}
 @media(hover:hover){.ys-item:hover img{border-color:var(--gold-b)}.ys-item:hover .ys-year{color:var(--gold-b)}}
@@ -441,7 +441,7 @@ END：游標（已停用） ▲▲▲ */
 @media(max-width:899px){
   .year-mark .ym-shot{display:none}
 }
-@media(max-width:639px){.ystrip{gap:10px;margin-bottom:22px}.ys-item{width:170px}.ys-item img{height:220px}.ys-year{font-size:1.1rem}}
+@media(max-width:639px){.ystrip{gap:10px;margin-bottom:22px}.ys-item{width:170px}.ys-year{font-size:1.1rem}}
 
 /* 返回頂部（疊在深色模式按鈕上方） */
 .to-top{position:fixed;right:14px;bottom:102px;z-index:50;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:inherit;font-size:.8rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
