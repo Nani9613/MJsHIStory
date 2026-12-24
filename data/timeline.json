@@ -103,24 +103,7 @@
     "2006": "images/years/2006.webp",
     "2007": "images/years/2007.webp",
     "2008": "images/years/2008.webp",
-    "2009": "images/years/2009.webp",
-    "2010": "images/years/2010.webp",
-    "2011": "images/years/2011.webp",
-    "2012": "images/years/2012.webp",
-    "2013": "images/years/2013.webp",
-    "2014": "images/years/2014.webp",
-    "2015": "images/years/2015.webp",
-    "2016": "images/years/2016.webp",
-    "2017": "images/years/2017.webp",
-    "2018": "images/years/2018.webp",
-    "2019": "images/years/2019.webp",
-    "2020": "images/years/2020.webp",
-    "2021": "images/years/2021.webp",
-    "2022": "images/years/2022.webp",
-    "2023": "images/years/2023.webp",
-    "2024": "images/years/2024.webp",
-    "2025": "images/years/2025.webp",
-    "2026": "images/years/2026.webp"
+    "2009": "images/years/2009.webp"
   },
   "eras": [
     {
@@ -422,6 +405,7 @@
       "title_zh": "參加第 45 屆奧斯卡頒獎典禮，演唱〈Ben〉",
       "category": "performance",
       "era": "jackson5",
+      "youtube": "https://www.youtube.com/watch?v=Cp6oBRbhpe4",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Ben_(song)"
     },
@@ -453,7 +437,8 @@
       "title": "",
       "title_zh": "the Jackson 5 首次表演〈Dancing Machine〉",
       "category": "performance",
-      "era": "jackson5"
+      "era": "jackson5",
+      "youtube": "https://www.youtube.com/watch?v=7Jb_zyKLsfk"
     },
     {
       "date": "1974-02-19",
@@ -596,7 +581,8 @@
       "title": "",
       "title_zh": "先行單曲〈Blame It on the Boogie〉發行",
       "category": "release",
-      "era": "jacksons"
+      "era": "jacksons",
+      "youtube": "https://www.youtube.com/watch?v=nqxVMLVe62U"
     },
     {
       "date": "1978-09-18",
@@ -761,7 +747,8 @@
       "title": "",
       "title_zh": "音樂錄影帶〈Don't Stop Till You Get Enough〉首播",
       "category": "video_film",
-      "era": "offthewall"
+      "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=yURRmWtbTbo"
     },
     {
       "date": "1979-11-03",
@@ -830,7 +817,8 @@
       "title": "",
       "title_zh": "the Jacksons 獲頒好萊塢星光大道星星",
       "category": "history",
-      "era": "offthewall"
+      "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=EZKKFXKIXl4"
     },
     {
       "date": "1980-09-23",
@@ -875,6 +863,7 @@
       "title_zh": "Triumph Tour 於美國田納西州開幕",
       "category": "tour",
       "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=BnW70KW6Sm0",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
@@ -883,7 +872,8 @@
       "title": "",
       "title_zh": "Triumph Tour 在美國紐約舉行，藝術家 Andy Warhol 和演員 Katherine Hepburn 參加",
       "category": "tour",
-      "era": "offthewall"
+      "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=nQId37sIqwo"
     },
     {
       "date": "1981-09-26",
@@ -891,6 +881,7 @@
       "title_zh": "Triumph Tour 於美國加州閉幕",
       "category": "tour",
       "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=fXbJm8_cQhM",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
@@ -927,7 +918,8 @@
       "title": "",
       "title_zh": "拍攝《Thriller》專輯封面，由攝影師 Dick Zimmerman 操刀",
       "category": "history",
-      "era": "offthewall"
+      "era": "offthewall",
+      "youtube": "https://www.youtube.com/watch?v=pKHmxza9WMc"
     },
     {
       "date": "1982-10",
@@ -974,6 +966,7 @@
       "category": "release",
       "era": "thriller",
       "summary": "麥可傑克森的第六張個人錄音室專輯，製作人為昆西瓊斯（Quincy Jones）。",
+      "youtube": "https://www.youtube.com/watch?v=ZMLMWbn1mpg",
       "image": "images/1982-thriller-album.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
@@ -1012,7 +1005,8 @@
       "title": "",
       "title_zh": "音樂短片〈Billie Jean〉首播",
       "category": "video_film",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y"
     },
     {
       "date": "1983-03-25",
@@ -1028,7 +1022,8 @@
       "title": "",
       "title_zh": "音樂短片〈Beat It〉首播",
       "category": "video_film",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=oRdxUFDoQe0"
     },
     {
       "date": "1983-05-09",
@@ -1053,7 +1048,8 @@
       "title": "",
       "title_zh": "Fred Astaire 打電話向麥可道賀，祝賀他憑藉〈Billie Jean〉的精彩演出，締造史無前例的成功",
       "category": "history",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/shorts/ElTgNtcm1QQ"
     },
     {
       "date": "1983-07-04",
@@ -1082,7 +1078,8 @@
       "title": "",
       "title_zh": "參加 James Brown 演唱會",
       "category": "history",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=zIU8TBJ7SYU"
     },
     {
       "date": "1983-09-19",
@@ -1111,7 +1108,8 @@
       "title": "",
       "title_zh": "音樂短片〈Thriller〉在美國洛杉磯開拍，為期九天",
       "category": "video_film",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=7mO7Nbbr1Lk"
     },
     {
       "date": "1983-10-12",
@@ -1213,6 +1211,7 @@
       "title_zh": "Victory Tour 於美國堪薩斯城開幕",
       "category": "tour",
       "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=qKhzDLSEnR4",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
     },
@@ -1230,6 +1229,7 @@
       "title_zh": "Victory Tour 於美國洛杉磯閉幕",
       "category": "tour",
       "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=-u_L8O-__II",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
     },
@@ -1371,7 +1371,8 @@
       "title": "",
       "title_zh": "音樂短片〈Smooth Criminal〉在美國紐約開拍，為期七週",
       "category": "video_film",
-      "era": "thriller"
+      "era": "thriller",
+      "youtube": "https://www.youtube.com/watch?v=_4swhCc8XAU&t=24s"
     },
     {
       "date": "1987-04-17",
@@ -1474,7 +1475,8 @@
       "title": "",
       "title_zh": "音樂短片〈Bad〉首播",
       "category": "video_film",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=Sd4SJVsTulc"
     },
     {
       "date": "1987-09-07",
@@ -1490,6 +1492,7 @@
       "title_zh": "Bad World Tour 於日本東京開幕",
       "category": "tour",
       "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=o6rLqI8d8og",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
     },
@@ -1499,6 +1502,7 @@
       "title_zh": "音樂短片、單曲〈The Way You Make Me Feel〉發行",
       "category": "release",
       "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=HzZ_urpj4As",
       "image": "images/1987-Bad-The Way You Make Me Feel.webp"
     },
     {
@@ -1530,6 +1534,7 @@
       "title_zh": "自傳《Moonwalk》出版",
       "category": "history",
       "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=BA52qtX_uaE",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -1554,7 +1559,8 @@
       "title": "",
       "title_zh": "音樂短片〈Dirty Diana〉首播",
       "category": "video_film",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=yUi_S6YWjZw"
     },
     {
       "date": "1988-04-18",
@@ -1596,7 +1602,8 @@
       "title": "",
       "title_zh": "音樂短片〈Smooth Criminal〉首播",
       "category": "video_film",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=h_D3VFfhvs4"
     },
     {
       "date": "1988-11-14",
@@ -1611,7 +1618,8 @@
       "title": "",
       "title_zh": "音樂短片〈Leave Me Alone〉首播",
       "category": "video_film",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=crbFmpezO4A"
     },
     {
       "date": "1989-01-27",
@@ -1619,6 +1627,7 @@
       "title_zh": "Bad World Tour 於美國洛杉磯閉幕",
       "category": "tour",
       "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=KHywveHwHmc",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
     },
@@ -1702,7 +1711,8 @@
       "title": "",
       "title_zh": "出席 Ryan White 葬禮",
       "category": "history",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=rvzRjZb4fik"
     },
     {
       "date": "1990-05-18",
@@ -1716,7 +1726,8 @@
       "title": "",
       "title_zh": "SEGA 推出《Michael Jackson's Moonwalker》遊戲",
       "category": "release",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=tMiK42nqfPk"
     },
     {
       "date": "1990-12",
@@ -1753,7 +1764,8 @@
       "title": "",
       "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
       "category": "appearance",
-      "era": "bad"
+      "era": "bad",
+      "youtube": "https://www.youtube.com/watch?v=tMiK42nqfPk"
     },
     {
       "date": "1991-03-25",
@@ -1901,7 +1913,8 @@
       "title": "",
       "title_zh": "MTV 10 週年紀念特別節目首播",
       "category": "history",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=SXghWv20JVQ"
     },
     {
       "date": "1992-01",
@@ -1923,7 +1936,8 @@
       "title": "",
       "title_zh": "音樂短片〈Remember the Time〉首播",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=LeiFF0gvqcc"
     },
     {
       "date": "1992-02-05",
@@ -1939,14 +1953,16 @@
       "title": "",
       "title_zh": "拍攝〈In the Closet〉音樂短片",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=ielPOtSoGyQ"
     },
     {
       "date": "1992-03-29",
       "title": "",
       "title_zh": "拍攝 MTV 特別節目《My Dinner With Michael》",
       "category": "history",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=PeoEvTSQNEs"
     },
     {
       "date": "1992-04-13",
@@ -1961,14 +1977,16 @@
       "title": "",
       "title_zh": "拍攝〈Jam〉音樂短片",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=jTzcn2bZ-yQ"
     },
     {
       "date": "1992-04-23",
       "title": "",
       "title_zh": "音樂短片〈In the Closet〉首播",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=4qLY0vbrT8Q"
     },
     {
       "date": "1992-06-18",
@@ -1982,7 +2000,8 @@
       "title": "",
       "title_zh": "音樂短片〈Jam〉首播",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=JbHI1yI1Ndk"
     },
     {
       "date": "1992-06-19",
@@ -1997,7 +2016,8 @@
       "title": "",
       "title_zh": "拍攝〈Give In to Me〉音樂短片",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=Q0ccRJtlePw"
     },
     {
       "date": "1992-06-27",
@@ -2073,6 +2093,7 @@
       "title_zh": "接受 Oprah 專訪，透過電視向全球觀眾進行現場直播",
       "category": "tv",
       "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=jKlqIh4STt8",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -2081,7 +2102,8 @@
       "title": "",
       "title_zh": "音樂短片〈Give In to Me〉首播",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=LJ7qXHjxj_0"
     },
     {
       "date": "1993-06-28",
@@ -2096,7 +2118,8 @@
       "title": "",
       "title_zh": "拍攝《Is This Scary?》音樂短片",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=4AHwmBGg3kQ"
     },
     {
       "date": "1993-08-21",
@@ -2205,6 +2228,7 @@
       "title_zh": "Dangerous World Tour 於墨西哥城閉幕，巡迴提前結束",
       "category": "tour",
       "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=drOE3QynTA4",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
@@ -2237,14 +2261,16 @@
       "title": "",
       "title_zh": "與 Janet Jackson 共同創作〈Scream〉",
       "category": "writing/recording",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=bEDBA3kPKGo"
     },
     {
       "date": "1995-05-15",
       "title": "",
       "title_zh": "拍攝〈Scream〉音樂短片",
       "category": "video_film",
-      "era": "dangerous"
+      "era": "dangerous",
+      "youtube": "https://www.youtube.com/watch?v=9H-BXQ6XwHg"
     },
     {
       "date": "1995-05-29",
@@ -2259,7 +2285,8 @@
       "title": "",
       "title_zh": "音樂短片〈Scream〉首播",
       "category": "video_film",
-      "era": "history"
+      "era": "history",
+      "youtube": "https://www.youtube.com/watch?v=0P4A1K4lXDo"
     },
     {
       "date": "1995-06-14",
@@ -2509,6 +2536,7 @@
       "title_zh": "HIStory World Tour 於南非德班閉幕",
       "category": "tour",
       "era": "blood",
+      "youtube": "https://www.youtube.com/watch?v=VKdZqoFcjU0",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
@@ -2518,6 +2546,7 @@
       "title_zh": "MJ & Friends 慈善演唱會於韓國首爾舉行",
       "category": "charity",
       "era": "blood",
+      "youtube": "https://www.youtube.com/watch?v=1hHXCIBEnWs",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
@@ -2526,7 +2555,8 @@
       "title": "",
       "title_zh": "MJ & Friends 慈善演唱會於德國慕尼黑舉行",
       "category": "charity",
-      "era": "blood"
+      "era": "blood",
+      "youtube": "https://www.youtube.com/watch?v=WeoFEKFBpQ4&t=924s"
     },
     {
       "date": "2001-03-19",
@@ -2582,6 +2612,7 @@
       "title_zh": "專輯《Invincible》發行",
       "category": "release",
       "era": "invincible",
+      "youtube": "https://www.youtube.com/watch?v=1hHXCIBEnWs",
       "image": "images/2001-invinciblecover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)"
@@ -2643,6 +2674,7 @@
       "title_zh": "2005 年審判宣判：所有罪名不成立",
       "category": "history",
       "era": "later",
+      "youtube": "https://www.youtube.com/watch?v=JFBEDgontj0&t=799s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
