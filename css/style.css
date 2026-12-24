@@ -428,18 +428,23 @@ END：游標（已停用） ▲▲▲ */
 .quote.one-line .q-text{text-indent:0}
 .quote.one-line .q-foot{justify-content:center}
 
-/* 年度照片集（語錄下方橫向移動） */
-.ystrip{position:relative;display:flex;gap:12px;overflow-x:auto;margin:0 0 28px;padding:2px 0 4px;min-width:0;scrollbar-width:none;overscroll-behavior-x:contain}
+/* 年度照片集（語錄下方，左右拖動） */
+.ystrip{position:relative;display:flex;gap:14px;overflow-x:auto;margin:0 0 28px;padding:2px 0 4px;min-width:0;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;user-select:none}
 .ystrip::-webkit-scrollbar{display:none}
-.ystrip.still{scrollbar-width:thin}
-.ystrip.still .ys-clone{display:none}
-.ys-item{flex:0 0 auto;width:140px;padding:0;background:none;border:0;cursor:pointer;color:var(--mute);text-align:center}
-.ys-item img{display:block;width:100%;height:180px;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:6px}
-.ys-year{display:block;margin-top:8px;font:600 1.05rem/1 var(--num);letter-spacing:.06em}
+.ystrip.dragging,.ystrip.dragging .ys-item{cursor:grabbing}
+.ys-item{flex:0 0 auto;width:220px;padding:0;background:none;border:0;cursor:pointer;color:var(--mute);text-align:center}
+.ys-item img{display:block;width:100%;height:285px;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:6px}
+.ys-year{display:block;margin-top:10px;font:600 1.3rem/1 var(--num);letter-spacing:.06em}
 .ys-item:focus-visible{outline:2px solid var(--gold-b);outline-offset:-2px}
 @media(hover:hover){.ys-item:hover img{border-color:var(--gold-b)}.ys-item:hover .ys-year{color:var(--gold-b)}}
 .year-mark{scroll-margin-top:calc(var(--bar-h,46px) + 12px)}
 @media(max-width:899px){
   .year-mark .ym-shot{display:none}
 }
-@media(max-width:639px){.ystrip{gap:8px;margin-bottom:22px}.ys-item{width:104px}.ys-item img{height:134px}.ys-year{font-size:.92rem}}
+@media(max-width:639px){.ystrip{gap:10px;margin-bottom:22px}.ys-item{width:170px}.ys-item img{height:220px}.ys-year{font-size:1.1rem}}
+
+/* 返回頂部（疊在深色模式按鈕上方） */
+.to-top{position:fixed;right:14px;bottom:102px;z-index:50;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:inherit;font-size:.8rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.to-top.show{opacity:1;visibility:visible}
+body.intro-open .to-top{display:none}
+@media(max-width:639px){.to-top{right:10px;bottom:94px;padding:6px 12px;font-size:.75rem}}
