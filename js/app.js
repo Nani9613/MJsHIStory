@@ -937,6 +937,7 @@ function runStrip(wrap, box, bar) {
   if (still) box.classList.add("still");
   let pos = 0, last = 0, hover = false, touching = false, holdUntil = 0;
   let down = false, moved = false, startX = 0, startPos = 0;
+  let glide = null; // 滾輪的緩衝滑行：{ at: 目前位置, to: 目標位置 }
 
   // 一份照片的總寬度；照片太少、不需要循環時回傳 0
   const loopWidth = () => {
@@ -958,7 +959,7 @@ function runStrip(wrap, box, bar) {
   wrap.addEventListener("pointerleave", () => { hover = false; });
 
   // 橫軸
-  bar.addEventListener("input", () => { hold(); moveTo((bar.value / 1000) * Math.max(range() - 1, 0)); });
+  bar.addEventListener("input", () => { glide = null; hold(); moveTo((bar.value / 1000) * Math.max(range() - 1, 0)); });
 
   // 滑鼠滾輪：上下滾動改成左右移動照片
   box.addEventListener("wheel", (e) => {
@@ -970,12 +971,16 @@ function runStrip(wrap, box, bar) {
     if (!r || (!loopWidth() && ((d < 0 && box.scrollLeft <= 0) || (d > 0 && box.scrollLeft >= r - 1)))) return;
     e.preventDefault();
     hold();
-    moveTo(box.scrollLeft + d);
+    if (still) { moveTo(box.scrollLeft + d); return; }
+    if (!glide) glide = { at: box.scrollLeft, to: box.scrollLeft };
+    glide.to += d;
+    if (!loopWidth()) glide.to = Math.min(Math.max(glide.to, 0), r);
   }, { passive: false });
 
   // 手指滑動
   box.addEventListener("touchstart", () => {
     touching = true;
+    glide = null;
     const loop = loopWidth();
     if (loop && box.scrollLeft < 1) box.scrollLeft = loop; // 在開頭也能往回滑
   }, { passive: true });
@@ -986,6 +991,7 @@ function runStrip(wrap, box, bar) {
   // 電腦版按住滑鼠拖動
   box.addEventListener("pointerdown", (e) => {
     moved = false;
+    glide = null;
     if (e.pointerType !== "mouse" || e.button !== 0) return;
     down = true; startX = e.clientX; startPos = box.scrollLeft;
   });
@@ -1008,7 +1014,12 @@ function runStrip(wrap, box, bar) {
     const dt = last ? Math.min(now - last, 50) / 1000 : 0;
     last = now;
     const paused = still || !tlReady || hover || down || touching || now < holdUntil || wrap.querySelector(":focus-visible");
-    if (paused) { // 手指滑動時跟著目前位置
+    if (glide) {
+      glide.at += (glide.to - glide.at) * (1 - Math.exp(-dt * 12));
+      const done = Math.abs(glide.to - glide.at) < 0.5;
+      moveTo(done ? glide.to : glide.at);
+      if (done) glide = null;
+    } else if (paused) { // 手指滑動時跟著目前位置
       const loop = loopWidth();
       pos = loop ? box.scrollLeft % loop : box.scrollLeft;
       syncBar();
@@ -1016,6 +1027,56 @@ function runStrip(wrap, box, bar) {
     requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
+}
+
+/* ---------- 整頁的滑鼠滾輪緩衝捲動 ----------
+   滾一格不再一次跳一段，而是平順地滑過去。手機觸控、觸控板的細微滑動、鍵盤維持瀏覽器原本的行為。 */
+const WHEEL_EASE = 9; // 越小滑得越久（越「絲滑」），越大越跟手
+function setupSmoothWheel() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let cur = 0, to = 0, raf = 0, last = 0, set = 0;
+  const stop = () => { cancelAnimationFrame(raf); raf = 0; };
+  const maxY = () => document.documentElement.scrollHeight - window.innerHeight;
+  // 滑鼠底下有自己能捲動的區塊（側邊欄、選單）時，交給瀏覽器處理
+  const innerScroll = (node, d) => {
+    for (; node && node !== document.body && node !== document.documentElement; node = node.parentElement) {
+      if (node.scrollHeight > node.clientHeight + 1 && /(auto|scroll)/.test(getComputedStyle(node).overflowY) &&
+          (d < 0 ? node.scrollTop > 0 : node.scrollTop + node.clientHeight < node.scrollHeight - 1)) return true;
+    }
+    return false;
+  };
+  const step = (now) => {
+    // 中途被別的方式移動（拖捲軸、點照片跳年份、按返回頂部）就停手
+    if (Math.abs(window.scrollY - set) > 2) { raf = 0; return; }
+    const dt = Math.min(Math.max(now - last, 0), 50) / 1000;
+    last = now;
+    to = Math.min(to, maxY());
+    cur += (to - cur) * (1 - Math.exp(-dt * WHEEL_EASE));
+    const done = Math.abs(to - cur) < 0.5;
+    window.scrollTo({ top: done ? to : cur, behavior: "instant" });
+    set = window.scrollY;
+    raf = done ? 0 : requestAnimationFrame(step);
+  };
+  window.addEventListener("wheel", (e) => {
+    if (e.defaultPrevented || e.ctrlKey || e.shiftKey || introOpen || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    if (!$("lightbox").hidden) return;
+    let d = e.deltaY;
+    if (e.deltaMode === 1) d *= 40;
+    else if (e.deltaMode === 2) d *= window.innerHeight;
+    if (!raf && Math.abs(d) < 40) return; // 觸控板本來就很順
+    if (innerScroll(e.target, d)) return;
+    e.preventDefault();
+    if (!raf || Math.abs(window.scrollY - set) > 2) {
+      stop();
+      cur = to = set = window.scrollY;
+      last = performance.now();
+      raf = requestAnimationFrame(step);
+    }
+    to = Math.min(Math.max(to + d, 0), maxY());
+  }, { passive: false });
+  // 點擊或按鍵時立刻停止滑行，避免和其他捲動打架
+  window.addEventListener("pointerdown", stop, true);
+  window.addEventListener("keydown", stop, true);
 }
 
 // 右下角「返回頂部」：往下捲一段距離後才出現
@@ -1629,6 +1690,7 @@ async function init() {
   setupYearPhotos();
   buildYearStrip();
   setupToTop();
+  setupSmoothWheel();
   buildControls();
   render();
   setBarHeight();
