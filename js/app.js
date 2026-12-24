@@ -879,9 +879,8 @@ function jumpToEvent(i) {
   g ? setTimeout(go, 380) : go();
 }
 
-/* ---------- 年度照片集：語錄下方橫向移動，依年份排序，點一下跳到時間軸的那一年 ----------
-   照片來自 timeline.json 的 "year_images"。自動往左移動；滑鼠停在上面或手指滑動時暫停。 */
-const STRIP_SPEED = 35; // 移動速度（每秒幾像素），想快一點就調大
+/* ---------- 年度照片集：語錄下方橫向排列、可拖動，依年份排序，點一下跳到時間軸的那一年 ----------
+   照片來自 timeline.json 的 "year_images"。照片不會自己移動，用滑鼠拖動或手指滑動瀏覽。 */
 function jumpToYear(y) {
   // 找這一年的年份標記；那一年沒有事件時，跳到下一個有事件的年份
   const find = () => {
@@ -907,47 +906,55 @@ function buildYearStrip() {
   if (!years.length) return;
   const box = el("section", "ystrip");
   box.setAttribute("aria-label", "年度照片集");
-  const item = (y, clone) => {
-    const btn = el("button", "ys-item" + (clone ? " ys-clone" : ""));
+  const item = (y) => {
+    const btn = el("button", "ys-item");
     btn.type = "button";
-    btn.dataset.y = y;
     btn.setAttribute("aria-label", `跳到 ${y} 年`);
-    if (clone) { btn.tabIndex = -1; btn.setAttribute("aria-hidden", "true"); }
     const img = el("img");
     img.src = images[y]; img.alt = ""; img.decoding = "async"; img.draggable = false;
-    img.onerror = () => box.querySelectorAll(`[data-y="${y}"]`).forEach((b) => b.remove()); // 讀不到的照片整格拿掉
+    img.onerror = () => btn.remove(); // 讀不到的照片整格拿掉
     btn.append(img, el("span", "ys-year", String(y)));
     btn.onclick = () => jumpToYear(y);
     return btn;
   };
-  // 接兩份同樣的內容，移到一半時無縫接回開頭
-  box.append(...years.map((y) => item(y, false)), ...years.map((y) => item(y, true)));
+  box.append(...years.map(item));
   $("quote").after(box);
+  dragScroll(box);
+}
 
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { box.classList.add("still"); return; }
-  let pos = 0, last = 0, hover = false, touching = false, holdUntil = 0;
-  box.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") hover = true; });
-  box.addEventListener("pointerleave", () => { hover = false; });
-  box.addEventListener("touchstart", () => { touching = true; }, { passive: true });
-  const release = () => { touching = false; holdUntil = performance.now() + 2000; }; // 放開手指 2 秒後繼續
-  box.addEventListener("touchend", release, { passive: true });
-  box.addEventListener("touchcancel", release, { passive: true });
-  box.addEventListener("wheel", () => { holdUntil = performance.now() + 2000; }, { passive: true });
-  const step = (now) => {
-    const dt = last ? Math.min(now - last, 50) / 1000 : 0;
-    last = now;
-    const first = box.querySelector(".ys-item:not(.ys-clone)"), copy = box.querySelector(".ys-clone");
-    const loop = first && copy ? copy.offsetLeft - first.offsetLeft : 0; // 一份照片的總寬度
-    const paused = !tlReady || hover || touching || now < holdUntil || box.querySelector(":focus-visible");
-    if (paused) pos = box.scrollLeft; // 使用者自己滑動時，跟著他的位置
-    else if (loop > box.clientWidth) {
-      pos += STRIP_SPEED * dt;
-      if (pos >= loop) pos -= loop;
-      box.scrollLeft = pos;
-    }
-    requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
+// 電腦版：按住滑鼠左右拖動（手機本來就能用手指滑）
+function dragScroll(box) {
+  let startX = 0, startLeft = 0, down = false, moved = false;
+  box.addEventListener("pointerdown", (e) => {
+    moved = false;
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    down = true; startX = e.clientX; startLeft = box.scrollLeft;
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (!down) return;
+    const dx = e.clientX - startX;
+    if (Math.abs(dx) > 5) { moved = true; box.classList.add("dragging"); }
+    if (moved) box.scrollLeft = startLeft - dx;
+  });
+  const up = () => { down = false; box.classList.remove("dragging"); };
+  window.addEventListener("pointerup", up);
+  window.addEventListener("pointercancel", up);
+  // 拖完放開時不要當成點擊照片
+  box.addEventListener("click", (e) => {
+    if (moved && e.detail) { e.preventDefault(); e.stopPropagation(); }
+    moved = false;
+  }, true);
+}
+
+// 右下角「返回頂部」：往下捲一段距離後才出現
+function setupToTop() {
+  const btn = el("button", "to-top", "↑ 返回頂部");
+  btn.type = "button";
+  btn.onclick = () => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  document.body.append(btn);
+  const update = () => btn.classList.toggle("show", window.scrollY > 400);
+  window.addEventListener("scroll", update, { passive: true });
+  update();
 }
 
 function setupYearPhotos() {
@@ -1549,6 +1556,7 @@ async function init() {
   buildToday();
   setupYearPhotos();
   buildYearStrip();
+  setupToTop();
   buildControls();
   render();
   setBarHeight();
