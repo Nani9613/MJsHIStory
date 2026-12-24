@@ -464,6 +464,6 @@ body.intro-open .to-top{display:none}
 .theme-toggle,.home-btn,.to-top{background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .home-btn:hover,.theme-toggle:hover,.to-top:hover{background:var(--bg);color:var(--ink);border-color:var(--gold-b)}
 
-/* 背景淡字浮水印：想更淡或更明顯，改 fill-opacity 後面的數字 */
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='240'%3E%3Ctext x='170' y='120' text-anchor='middle' transform='rotate(-24 170 120)' font-family='Georgia,serif' font-style='italic' font-size='26' letter-spacing='2' fill='%23000000' fill-opacity='.05'%3Emjhistory-tw%3C/text%3E%3C/svg%3E") repeat}
-html[data-theme="dark"] body::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='240'%3E%3Ctext x='170' y='120' text-anchor='middle' transform='rotate(-24 170 120)' font-family='Georgia,serif' font-style='italic' font-size='26' letter-spacing='2' fill='%23ffffff' fill-opacity='.05'%3Emjhistory-tw%3C/text%3E%3C/svg%3E")}
+/* 畫面下方中間的小浮水印：想更淡或更明顯，改 opacity */
+body::before{content:"mjhistory-tw";position:fixed;left:50%;bottom:calc(8px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;pointer-events:none;white-space:nowrap;font:italic 500 .72rem/1 Georgia,serif;letter-spacing:.14em;color:var(--mute);opacity:.55}
+body.intro-open::before{display:none}
