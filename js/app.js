@@ -880,7 +880,8 @@ function jumpToEvent(i) {
 }
 
 /* ---------- 年度照片集：語錄下方橫向排列、可拖動，依年份排序，點一下跳到時間軸的那一年 ----------
-   照片來自 timeline.json 的 "year_images"。照片不會自己移動，用滑鼠拖動或手指滑動瀏覽。 */
+   照片來自 timeline.json 的 "year_images"。自動播放；也能用橫軸、滾輪、拖動或手指瀏覽。 */
+const STRIP_SPEED = 35; // 自動播放速度（每秒幾像素），想快一點就調大
 function jumpToYear(y) {
   // 找這一年的年份標記；那一年沒有事件時，跳到下一個有事件的年份
   const find = () => {
@@ -906,37 +907,95 @@ function buildYearStrip() {
   if (!years.length) return;
   const box = el("section", "ystrip");
   box.setAttribute("aria-label", "年度照片集");
-  const item = (y) => {
-    const btn = el("button", "ys-item");
+  const item = (y, clone) => {
+    const btn = el("button", "ys-item" + (clone ? " ys-clone" : ""));
     btn.type = "button";
+    btn.dataset.y = y;
     btn.setAttribute("aria-label", `跳到 ${y} 年`);
+    if (clone) { btn.tabIndex = -1; btn.setAttribute("aria-hidden", "true"); }
     const img = el("img");
     img.src = images[y]; img.alt = ""; img.decoding = "async"; img.draggable = false;
-    img.onerror = () => btn.remove(); // 讀不到的照片整格拿掉
+    img.onerror = () => box.querySelectorAll(`[data-y="${y}"]`).forEach((n) => n.remove()); // 讀不到的照片整格拿掉
     btn.append(img, el("span", "ys-year", String(y)));
     btn.onclick = () => jumpToYear(y);
     return btn;
   };
-  box.append(...years.map(item));
-  $("quote").after(box);
-  dragScroll(box);
+  // 接兩份同樣的內容，移到底時無縫接回開頭
+  box.append(...years.map((y) => item(y, false)), ...years.map((y) => item(y, true)));
+  const bar = el("input", "ys-bar");
+  bar.type = "range"; bar.min = 0; bar.max = 1000; bar.value = 0;
+  bar.setAttribute("aria-label", "移動年度照片");
+  const wrap = el("div", "ystrip-wrap");
+  wrap.append(box, bar);
+  $("quote").after(wrap);
+  runStrip(wrap, box, bar);
 }
 
-// 電腦版：按住滑鼠左右拖動（手機本來就能用手指滑）
-function dragScroll(box) {
-  let startX = 0, startLeft = 0, down = false, moved = false;
+// 自動播放，加上橫軸、滑鼠滾輪、拖動三種手動操作（手機也可以直接用手指滑）
+function runStrip(wrap, box, bar) {
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches; // 減少動態效果：不自動播放
+  if (still) box.classList.add("still");
+  let pos = 0, last = 0, hover = false, touching = false, holdUntil = 0;
+  let down = false, moved = false, startX = 0, startPos = 0;
+
+  // 一份照片的總寬度；照片太少、不需要循環時回傳 0
+  const loopWidth = () => {
+    const first = box.querySelector(".ys-item:not(.ys-clone)"), copy = box.querySelector(".ys-clone");
+    const w = !still && first && copy ? copy.offsetLeft - first.offsetLeft : 0;
+    return w > box.clientWidth ? w : 0;
+  };
+  const range = () => loopWidth() || Math.max(box.scrollWidth - box.clientWidth, 0);
+  const syncBar = () => { const r = range(); bar.value = r ? Math.round((pos / r) * 1000) : 0; };
+  const moveTo = (x) => {
+    const loop = loopWidth();
+    pos = loop ? ((x % loop) + loop) % loop : Math.min(Math.max(x, 0), range());
+    box.scrollLeft = pos;
+    syncBar();
+  };
+  const hold = () => { holdUntil = performance.now() + 2000; }; // 手動操作後 2 秒再繼續播放
+
+  wrap.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") hover = true; });
+  wrap.addEventListener("pointerleave", () => { hover = false; });
+
+  // 橫軸
+  bar.addEventListener("input", () => { hold(); moveTo((bar.value / 1000) * Math.max(range() - 1, 0)); });
+
+  // 滑鼠滾輪：上下滾動改成左右移動照片
+  box.addEventListener("wheel", (e) => {
+    if (e.ctrlKey) return; // 保留瀏覽器縮放
+    let d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if (e.deltaMode === 1) d *= 40;
+    const r = range();
+    // 不循環時，滾到頭尾就讓頁面照常上下捲
+    if (!r || (!loopWidth() && ((d < 0 && box.scrollLeft <= 0) || (d > 0 && box.scrollLeft >= r - 1)))) return;
+    e.preventDefault();
+    hold();
+    moveTo(box.scrollLeft + d);
+  }, { passive: false });
+
+  // 手指滑動
+  box.addEventListener("touchstart", () => {
+    touching = true;
+    const loop = loopWidth();
+    if (loop && box.scrollLeft < 1) box.scrollLeft = loop; // 在開頭也能往回滑
+  }, { passive: true });
+  const release = () => { touching = false; hold(); };
+  box.addEventListener("touchend", release, { passive: true });
+  box.addEventListener("touchcancel", release, { passive: true });
+
+  // 電腦版按住滑鼠拖動
   box.addEventListener("pointerdown", (e) => {
     moved = false;
     if (e.pointerType !== "mouse" || e.button !== 0) return;
-    down = true; startX = e.clientX; startLeft = box.scrollLeft;
+    down = true; startX = e.clientX; startPos = box.scrollLeft;
   });
   window.addEventListener("pointermove", (e) => {
     if (!down) return;
     const dx = e.clientX - startX;
     if (Math.abs(dx) > 5) { moved = true; box.classList.add("dragging"); }
-    if (moved) box.scrollLeft = startLeft - dx;
+    if (moved) moveTo(startPos - dx);
   });
-  const up = () => { down = false; box.classList.remove("dragging"); };
+  const up = () => { if (down && moved) hold(); down = false; box.classList.remove("dragging"); };
   window.addEventListener("pointerup", up);
   window.addEventListener("pointercancel", up);
   // 拖完放開時不要當成點擊照片
@@ -944,6 +1003,19 @@ function dragScroll(box) {
     if (moved && e.detail) { e.preventDefault(); e.stopPropagation(); }
     moved = false;
   }, true);
+
+  const step = (now) => {
+    const dt = last ? Math.min(now - last, 50) / 1000 : 0;
+    last = now;
+    const paused = still || !tlReady || hover || down || touching || now < holdUntil || wrap.querySelector(":focus-visible");
+    if (paused) { // 手指滑動時跟著目前位置
+      const loop = loopWidth();
+      pos = loop ? box.scrollLeft % loop : box.scrollLeft;
+      syncBar();
+    } else if (loopWidth()) moveTo(pos + STRIP_SPEED * dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 
 // 右下角「返回頂部」：往下捲一段距離後才出現
