@@ -467,3 +467,7 @@ body.intro-open .to-top{display:none}
 /* 畫面下方中間的小浮水印：想更淡或更明顯，改 opacity */
 body::before{content:"mjhistory-tw";position:fixed;left:50%;bottom:calc(8px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;pointer-events:none;white-space:nowrap;font:italic 500 .72rem/1 Georgia,serif;letter-spacing:.14em;color:var(--mute);opacity:.55}
 body.intro-open::before{display:none}
+
+/* 頁尾回報按鈕 */
+.feedback-btn{display:inline-block;margin-top:16px;padding:8px 18px;border:1px solid currentColor;border-radius:99px;color:inherit;font-size:.82rem;text-decoration:none}
+.feedback-btn:hover{color:var(--gold-b)}
