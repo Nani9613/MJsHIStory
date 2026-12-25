@@ -1079,7 +1079,7 @@ function setupSmoothWheel() {
 }
 
 // 頁尾「問題回報／意見回饋」按鈕：把 Google 表單網址貼在引號裡，按鈕就會出現
-const FEEDBACK_URL = "";
+const FEEDBACK_URL = "https://forms.gle/q8g7PYJ644DLGxvX8";
 function setupFeedback() {
   if (!FEEDBACK_URL) return;
   const a = el("a", "feedback-btn", "✎ 問題回報／意見回饋");
