@@ -113,7 +113,7 @@ function matches(ev) {
 // 網站設定：頁首照片、最後更新日期（來自 timeline.json 的 "site"）
 function applySite() {
   const s = DATA.site || {};
-  if (typeof warpSetPhotos === "function") warpSetPhotos(collectPhotos());
+  if (typeof warpSetPhotos === "function") collectPhotos().then(warpSetPhotos);
   if (s.updated) {
     let text = "最後更新：" + dateLabel(s.updated);
     if (s.update_note) text += "（" + s.update_note + "）";
@@ -1107,12 +1107,15 @@ const GY = { on: false, got: false, ref: null, ang: -1, nx: 0, ny: 0, sx: 0, sy:
 const GY_SIGN_X = 1, GY_SIGN_Y = 1; // 如果覺得左右或上下方向相反，把對應的 1 改成 -1 就好
 const GY_RANGE = 20;                // 傾斜幾度算「推到底」
 
-function collectPhotos() {
-  const set = new Set(), s = DATA.site || {};
-  if (s.banner_image) set.add(s.banner_image);
-  Object.values(DATA.year_images || {}).forEach((u) => { if (u) set.add(u); });
-  (DATA.events || []).forEach((e) => { if (e.image) set.add(e.image); });
-  const a = [...set];
+// 首頁飛過的照片只讀 images/intro/：照片直接放進去就好，檔名不限
+// 清單 list.json 由 build-list.js 在部署時自動產生
+async function collectPhotos() {
+  let files = [];
+  try {
+    const r = await fetch("images/intro/list.json", { cache: "no-cache" });
+    if (r.ok) files = await r.json();
+  } catch (e) {} // 讀不到清單時只顯示星空
+  const a = files.map((f) => "images/intro/" + encodeURIComponent(f)); // 中文、空格、# 等檔名也能讀
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
 }
@@ -1122,7 +1125,8 @@ function warpLoad(url) {
   WP.loading.add(url);
   const img = new Image();
   img.decoding = "async";
-  img.onload = () => {
+  const fail = () => { WP.loading.delete(url); WP.thumbs.set(url, null); };
+  const makeThumb = () => {
     WP.loading.delete(url);
     try {
       const sc = Math.min(1, 380 / Math.max(img.naturalWidth, img.naturalHeight, 1));
@@ -1133,8 +1137,10 @@ function warpLoad(url) {
       WP.thumbs.set(url, c);
     } catch (e) { WP.thumbs.set(url, null); }
   };
-  img.onerror = () => { WP.loading.delete(url); WP.thumbs.set(url, null); };
   img.src = url;
+  // 先在背景把圖解碼完再縮圖，避免動畫播放中突然頓一下
+  if (img.decode) img.decode().then(makeThumb, fail);
+  else { img.onload = makeThumb; img.onerror = fail; }
 }
 
 function warpNextPhoto() {
