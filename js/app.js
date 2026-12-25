@@ -309,7 +309,6 @@ function buildYear(y) {
   li.dataset.year = String(y);
   li.append(el("div", "ym", String(y)));
   const src = (DATA.year_images || {})[y];
-  if (src) li.append(buildShot(src, `${y} 年代表照片`, "ym-shot"));
   return li;
 }
 
@@ -1079,6 +1078,16 @@ function setupSmoothWheel() {
   window.addEventListener("keydown", stop, true);
 }
 
+// 頁尾「問題回報／意見回饋」按鈕：把 Google 表單網址貼在引號裡，按鈕就會出現
+const FEEDBACK_URL = "";
+function setupFeedback() {
+  if (!FEEDBACK_URL) return;
+  const a = el("a", "feedback-btn", "✎ 問題回報／意見回饋");
+  a.href = FEEDBACK_URL; a.target = "_blank"; a.rel = "noopener";
+  const note = document.querySelector(".foot-note");
+  note.parentNode.insertBefore(a, note);
+}
+
 // 右下角「返回頂部」：往下捲一段距離後才出現
 function setupToTop() {
   const btn = el("button", "to-top", "↑ 返回頂部");
@@ -1088,10 +1097,6 @@ function setupToTop() {
   const update = () => btn.classList.toggle("show", window.scrollY > 400);
   window.addEventListener("scroll", update, { passive: true });
   update();
-}
-
-function setupYearPhotos() {
-  if (Object.keys(DATA.year_images || {}).length) document.querySelector(".layout").classList.add("has-yp");
 }
 
 /* ---------- 進站畫面背景：在虛無中向前飛行 ----------
@@ -1693,9 +1698,9 @@ async function init() {
   applySite();
   buildQuote();
   buildToday();
-  setupYearPhotos();
   buildYearStrip();
   setupToTop();
+  setupFeedback();
   setupSmoothWheel();
   buildControls();
   render();
