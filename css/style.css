@@ -475,3 +475,7 @@ body.intro-open::before{display:none}
 /* 無限輪播的照片定位 */
 .ys-item{position:absolute;left:0;top:2px;-webkit-tap-highlight-color:transparent}
 .ys-item img{-webkit-touch-callout:none;-webkit-user-drag:none;pointer-events:none}
+
+/* ▼▼ 暫時隱藏首頁所有文字（要恢復時，整段刪掉即可） ▼▼ */
+.intro .intro-inner,.intro .intro-inner *,.intro .pt-canvas{visibility:hidden!important}
+/* ▲▲ 暫時隱藏結束 ▲▲ */
