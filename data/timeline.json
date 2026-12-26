@@ -252,8 +252,15 @@
       "era": "jackson5"
     },
     {
+      "date": "1969-10-07",
+      "title": "The single I Want You Back was released.",
+      "title_zh": "先行單曲〈I Want You Back〉發行",
+      "category": "release",
+      "era": "jackson5"
+    },
+    {
       "date": "1969-12-12",
-      "title": "Diana Ross Presents The Jackson 5 released",
+      "title": "The album Diana Ross Presents The Jackson 5 was released.",
       "title_zh": "專輯《Diana Ross Presents The Jackson 5》發行",
       "category": "release",
       "era": "jackson5",
@@ -281,14 +288,14 @@
     },
     {
       "date": "1970-02-24",
-      "title": "",
+      "title": "The single ABC was released.",
       "title_zh": "先行單曲〈ABC〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1970-05-08",
-      "title": "ABC released",
+      "title": "The album ABC was released.",
       "title_zh": "專輯《ABC》發行",
       "category": "release",
       "era": "jackson5",
@@ -297,49 +304,49 @@
     },
     {
       "date": "1970-05-13",
-      "title": "",
+      "title": "The single The Love You Save was released.",
       "title_zh": "單曲〈The Love You Save〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1970-08-28",
-      "title": "",
+      "title": "The single I'll Be There was released.",
       "title_zh": "先行單曲〈I'll Be There〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1970-09-08",
-      "title": "",
+      "title": "The album Third Album was released.",
       "title_zh": "專輯《Third Album》發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1970-10-15",
-      "title": "",
+      "title": "The album Christmas Album was released.",
       "title_zh": "聖誕專輯《Christmas Album》發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1971-01-07",
-      "title": "",
+      "title": "The single Mama's Pearl was released.",
       "title_zh": "單曲〈Mama's Pearl〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1971-03-16",
-      "title": "",
+      "title": "The single Never Can Say Goodbye was released.",
       "title_zh": "單曲〈Never Can Say Goodbye〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1971-04-12",
-      "title": "",
+      "title": "The album Maybe Tomorrow was released.",
       "title_zh": "專輯《Maybe Tomorrow》發行",
       "category": "release",
       "era": "jackson5"
@@ -362,7 +369,7 @@
     },
     {
       "date": "1972-01-24",
-      "title": "Got to Be There released (solo debut album)",
+      "title": "The album Got to Be There, Michael's first solo album on Motown, was released.",
       "title_zh": "首張個人專輯《Got to Be There》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
@@ -371,28 +378,28 @@
     },
     {
       "date": "1972-02",
-      "title": "",
-      "title_zh": "單曲〈Rockin Robin〉發行",
+      "title": "The single Rockin' Robin was released.",
+      "title_zh": "單曲〈Rockin' Robin〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1972-05-02",
-      "title": "",
+      "title": "The single I Wanna Be Where You Are was released.",
       "title_zh": "單曲〈I Wanna Be Where You Are〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1972-05-22",
-      "title": "",
+      "title": "The album Lookin' Through The Windows was released.",
       "title_zh": "專輯《Lookin' Through The Windows》發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1972-08-04",
-      "title": "Ben released",
+      "title": "The album Ben, Michael's solo album on Motown, was released.",
       "title_zh": "個人專輯《Ben》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
@@ -418,7 +425,7 @@
     },
     {
       "date": "1973-04-13",
-      "title": "Music & Me released",
+      "title": "The album Music & Me, Michael's solo album on Motown, was released.",
       "title_zh": "個人專輯《Music & Me》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
@@ -427,7 +434,7 @@
     },
     {
       "date": "1973-09-12",
-      "title": "",
+      "title": "The album Get It Together was released.",
       "title_zh": "專輯《Get It Together》發行",
       "category": "release",
       "era": "jackson5"
@@ -442,21 +449,21 @@
     },
     {
       "date": "1974-02-19",
-      "title": "",
+      "title": "The single Dancing Machine was released.",
       "title_zh": "單曲〈Dancing Machine〉發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1974-09-05",
-      "title": "",
+      "title": "The album Dancing Machine was released.",
       "title_zh": "專輯《Dancing Machine》發行",
       "category": "release",
       "era": "jackson5"
     },
     {
       "date": "1975-01-16",
-      "title": "Forever, Michael released (last Motown solo album)",
+      "title": "The album Forever, Michael, Michael's last solo album on Motown, was released.",
       "title_zh": "個人專輯《Forever, Michael》發行，由 Motown 唱片推出",
       "category": "release",
       "era": "jackson5",
@@ -483,14 +490,14 @@
     },
     {
       "date": "1976-10-22",
-      "title": "",
+      "title": "The single Enjoy Yourself by The Jacksons was released.",
       "title_zh": "先行單曲〈Enjoy Yourself〉發行",
       "category": "release",
       "era": "jacksons"
     },
     {
       "date": "1976-11-05",
-      "title": "The Jacksons (album) released on Epic Records",
+      "title": "The album The Jacksons was released on Epic Records.",
       "title_zh": "專輯《The Jacksons》發行",
       "category": "release",
       "era": "jacksons",
@@ -499,21 +506,21 @@
     },
     {
       "date": "1977-03-07",
-      "title": "",
+      "title": "The single Show You the Way to Go by The Jacksons was released.",
       "title_zh": "單曲〈Show You the Way to Go〉發行",
       "category": "release",
       "era": "jacksons"
     },
     {
       "date": "1977-07-29",
-      "title": "",
+      "title": "The single Dreamer by The Jacksons was released.",
       "title_zh": "單曲〈Dreamer〉發行",
       "category": "release",
       "era": "jacksons"
     },
     {
       "date": "1977-10-18",
-      "title": "Goin' Places released",
+      "title": "The album Goin' Places by The Jacksons was released.",
       "title_zh": "專輯《Goin' Places》發行",
       "category": "release",
       "era": "jacksons",
@@ -522,7 +529,7 @@
     },
     {
       "date": "1977-10-21",
-      "title": "",
+      "title": "The single Goin' Places by The Jacksons was released.",
       "title_zh": "單曲〈Goin' Places〉發行",
       "category": "release",
       "era": "jacksons"
@@ -578,7 +585,7 @@
     },
     {
       "date": "1978-09-08",
-      "title": "",
+      "title": "The single Blame It on the Boogie by The Jacksons was released.",
       "title_zh": "先行單曲〈Blame It on the Boogie〉發行",
       "category": "release",
       "era": "jacksons",
@@ -652,7 +659,7 @@
     },
     {
       "date": "1978-12-17",
-      "title": "Destiny released",
+      "title": "The album Destiny by The Jacksons was released.",
       "title_zh": "專輯《Destiny》發行",
       "category": "release",
       "era": "jacksons",
@@ -661,14 +668,14 @@
     },
     {
       "date": "1978-12-29",
-      "title": "",
+      "title": "The single Destiny by The Jacksons was released.",
       "title_zh": "單曲〈Destiny〉發行",
       "category": "release",
       "era": "jacksons"
     },
     {
       "date": "1979-01-11",
-      "title": "",
+      "title": "The single You Can't Win was released.",
       "title_zh": "電影單曲〈You Can't Win〉發行",
       "category": "release",
       "era": "jacksons",
@@ -690,7 +697,7 @@
     },
     {
       "date": "1979-02-12",
-      "title": "",
+      "title": "The single Shake Your Body by The Jacksons was released.",
       "title_zh": "單曲〈Shake Your Body〉發行",
       "category": "release",
       "era": "jacksons"
@@ -711,7 +718,7 @@
     },
     {
       "date": "1979-07-10",
-      "title": "",
+      "title": "The single Don't Stop 'Til You Get Enough was released.",
       "title_zh": "先行單曲〈Don't Stop 'Til You Get Enough〉發行",
       "category": "release",
       "era": "offthewall",
@@ -719,7 +726,7 @@
     },
     {
       "date": "1979-08-10",
-      "title": "Off the Wall released",
+      "title": "The album Off the Wall was released.",
       "title_zh": "個人專輯《Off the Wall》發行",
       "category": "release",
       "era": "offthewall",
@@ -752,7 +759,7 @@
     },
     {
       "date": "1979-11-03",
-      "title": "",
+      "title": "The single Rock with You was released.",
       "title_zh": "單曲〈Rock with You〉發行",
       "category": "release",
       "era": "offthewall",
@@ -760,7 +767,7 @@
     },
     {
       "date": "1979-11-16",
-      "title": "",
+      "title": "The single Off the Wall was released.",
       "title_zh": "單曲〈Off the Wall〉發行",
       "category": "release",
       "era": "offthewall",
@@ -792,7 +799,7 @@
     },
     {
       "date": "1980-04-01",
-      "title": "",
+      "title": "The single She's Out of My Life was released.",
       "title_zh": "單曲〈She's Out of My Life〉發行",
       "category": "release",
       "era": "offthewall",
@@ -807,7 +814,7 @@
     },
     {
       "date": "1980-07-04",
-      "title": "",
+      "title": "The single Girlfriend was released.",
       "title_zh": "單曲〈Girlfriend〉在英國發行",
       "category": "release",
       "era": "offthewall"
@@ -822,14 +829,14 @@
     },
     {
       "date": "1980-09-23",
-      "title": "",
+      "title": "The single Lovely One by The Jacksons was released.",
       "title_zh": "the Jacksons 先行單曲〈Lovely One〉發行",
       "category": "release",
       "era": "offthewall"
     },
     {
       "date": "1980-09-26",
-      "title": "Triumph (The Jacksons) released",
+      "title": "The album Triumph by The Jacksons was released.",
       "title_zh": "the Jacksons 專輯《Triumph》發行",
       "category": "release",
       "era": "offthewall",
@@ -838,21 +845,21 @@
     },
     {
       "date": "1980-11-05",
-      "title": "",
+      "title": "The single Heartbreak Hotel by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Heartbreak Hotel〉發行",
       "category": "release",
       "era": "offthewall"
     },
     {
       "date": "1981-02-13",
-      "title": "",
+      "title": "The single Can You Feel It by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Can You Feel It〉發行",
       "category": "release",
       "era": "offthewall"
     },
     {
       "date": "1981-06-15",
-      "title": "",
+      "title": "The single Walk Right Now by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Walk Right Now〉發行",
       "category": "release",
       "era": "offthewall"
@@ -894,7 +901,7 @@
     },
     {
       "date": "1981-11-11",
-      "title": "",
+      "title": "The live album The Jacksons Live! by The Jacksons was released.",
       "title_zh": "the Jacksons 演唱會專輯《The Jacksons Live!》發行",
       "category": "release",
       "era": "offthewall"
@@ -930,7 +937,7 @@
     },
     {
       "date": "1982-10-18",
-      "title": "",
+      "title": "The single The Girl Is Mine was released.",
       "title_zh": "先行單曲〈The Girl Is Mine〉發行",
       "category": "release",
       "era": "thriller",
@@ -961,7 +968,7 @@
     },
     {
       "date": "1982-11-29",
-      "title": "Thriller released",
+      "title": "The album Thriller was released.",
       "title_zh": "專輯《Thriller》發行",
       "category": "release",
       "era": "thriller",
@@ -973,7 +980,7 @@
     },
     {
       "date": "1983-01-03",
-      "title": "",
+      "title": "The single Billie Jean was released.",
       "title_zh": "單曲〈Billie Jean〉發行",
       "category": "release",
       "era": "thriller",
@@ -988,7 +995,7 @@
     },
     {
       "date": "1983-02-14",
-      "title": "",
+      "title": "The single Beat It was released.",
       "title_zh": "單曲〈Beat It〉發行",
       "category": "release",
       "era": "thriller"
@@ -1027,7 +1034,7 @@
     },
     {
       "date": "1983-05-09",
-      "title": "",
+      "title": "The single Wanna Be Startin' Somethin' was released.",
       "title_zh": "單曲〈Wanna Be Startin' Somethin'〉發行",
       "category": "release",
       "era": "thriller",
@@ -1053,7 +1060,7 @@
     },
     {
       "date": "1983-07-04",
-      "title": "",
+      "title": "The single Human Nature was released.",
       "title_zh": "單曲〈Human Nature〉發行",
       "category": "release",
       "era": "thriller",
@@ -1083,7 +1090,7 @@
     },
     {
       "date": "1983-09-19",
-      "title": "",
+      "title": "The single P.T.Y. (Pretty Young Thing) was released.",
       "title_zh": "單曲〈P.T.Y. (Pretty Young Thing)〉發行",
       "category": "release",
       "era": "thriller",
@@ -1091,7 +1098,7 @@
     },
     {
       "date": "1983-10-03",
-      "title": "",
+      "title": "The single Say Say Say by Paul McCartney and Michael Jackson was released.",
       "title_zh": "單曲〈Say Say Say〉發行，與 Paul McCartney 合唱",
       "category": "release",
       "era": "thriller"
@@ -1127,7 +1134,7 @@
     },
     {
       "date": "1983-11-11",
-      "title": "",
+      "title": "The single Thriller was released.",
       "title_zh": "單曲〈Thriller〉發行",
       "category": "release",
       "era": "thriller",
@@ -1191,14 +1198,14 @@
     },
     {
       "date": "1984-06-18",
-      "title": "",
+      "title": "The single State of Shock by The Jacksons was released.",
       "title_zh": "the Jacksons 先行單曲〈State of Shock〉發行",
       "category": "release",
       "era": "thriller"
     },
     {
       "date": "1984-07-02",
-      "title": "Victory (The Jacksons) released",
+      "title": "The album Victory by The Jacksons was released.",
       "title_zh": "the Jacksons 專輯《Victory》發行",
       "category": "release",
       "era": "thriller",
@@ -1217,7 +1224,7 @@
     },
     {
       "date": "1984-08-16",
-      "title": "",
+      "title": "The single Torture by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Torture〉發行",
       "category": "release",
       "era": "thriller",
@@ -1453,7 +1460,7 @@
     },
     {
       "date": "1987-07-20",
-      "title": "",
+      "title": "The single I Just Can't Stop Loving You was released.",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉發行",
       "category": "release",
       "era": "bad",
@@ -1461,7 +1468,7 @@
     },
     {
       "date": "1987-08-31",
-      "title": "Bad released",
+      "title": "The album Bad was released.",
       "title_zh": "專輯《Bad》發行",
       "category": "release",
       "era": "bad",
@@ -1480,7 +1487,7 @@
     },
     {
       "date": "1987-09-07",
-      "title": "",
+      "title": "The single Bad was released.",
       "title_zh": "單曲〈Bad〉發行",
       "category": "release",
       "era": "bad",
@@ -1498,7 +1505,7 @@
     },
     {
       "date": "1987-10-31",
-      "title": "",
+      "title": "The single and short film The Way You Make Me Feel were released.",
       "title_zh": "音樂短片、單曲〈The Way You Make Me Feel〉發行",
       "category": "release",
       "era": "bad",
@@ -1515,7 +1522,7 @@
     },
     {
       "date": "1988-01-16",
-      "title": "",
+      "title": "The single Man in the Mirror was released.",
       "title_zh": "單曲〈Man in the Mirror〉發行",
       "category": "release",
       "era": "bad",
@@ -1564,7 +1571,7 @@
     },
     {
       "date": "1988-04-18",
-      "title": "",
+      "title": "The single Dirty Diana was released.",
       "title_zh": "單曲〈Dirty Diana〉發行",
       "category": "release",
       "era": "bad",
@@ -1572,7 +1579,7 @@
     },
     {
       "date": "1988-07-11",
-      "title": "",
+      "title": "The single Another Part of Me was released.",
       "title_zh": "單曲〈Another Part of Me〉發行",
       "category": "release",
       "era": "bad",
@@ -1607,7 +1614,7 @@
     },
     {
       "date": "1988-11-14",
-      "title": "",
+      "title": "The single Smooth Criminal was released.",
       "title_zh": "單曲〈Smooth Criminal〉發行",
       "category": "release",
       "era": "bad",
@@ -1633,7 +1640,7 @@
     },
     {
       "date": "1989-02-13",
-      "title": "",
+      "title": "The single Leave Me Alone was released.",
       "title_zh": "單曲〈Leave Me Alone〉發行",
       "category": "release",
       "era": "bad",
@@ -1663,7 +1670,7 @@
     },
     {
       "date": "1989-07-03",
-      "title": "",
+      "title": "The single Liberian Girl was released.",
       "title_zh": "單曲〈Liberian Girl〉發行",
       "category": "release",
       "era": "bad",
@@ -1868,7 +1875,7 @@
     },
     {
       "date": "1991-11-04",
-      "title": "",
+      "title": "The single Black or White was released.",
       "title_zh": "先行單曲〈Black or White〉發行",
       "category": "release",
       "era": "dangerous",
@@ -1900,7 +1907,7 @@
     },
     {
       "date": "1991-11-26",
-      "title": "Dangerous released",
+      "title": "The album Dangerous was released.",
       "title_zh": "專輯《Dangerous》發行",
       "category": "release",
       "era": "dangerous",
@@ -1925,7 +1932,7 @@
     },
     {
       "date": "1992-01-14",
-      "title": "",
+      "title": "The single Remember the Time was released.",
       "title_zh": "單曲〈Remember the Time〉發行",
       "category": "release",
       "era": "dangerous",
@@ -1966,7 +1973,7 @@
     },
     {
       "date": "1992-04-13",
-      "title": "",
+      "title": "The single In the Closet was released.",
       "title_zh": "單曲〈In the Closet〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2005,7 +2012,7 @@
     },
     {
       "date": "1992-06-19",
-      "title": "",
+      "title": "The single Jam was released.",
       "title_zh": "單曲〈Jam〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2031,7 +2038,7 @@
     },
     {
       "date": "1992-07-13",
-      "title": "",
+      "title": "The single Who Is It was released.",
       "title_zh": "單曲〈Who Is It〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2046,7 +2053,7 @@
     },
     {
       "date": "1992-11-09",
-      "title": "",
+      "title": "The single Heal the World was released.",
       "title_zh": "單曲〈Heal the World〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2071,7 +2078,7 @@
     },
     {
       "date": "1993-02-15",
-      "title": "",
+      "title": "The single Billie Jean was released.",
       "title_zh": "單曲〈Give In to Me〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2107,7 +2114,7 @@
     },
     {
       "date": "1993-06-28",
-      "title": "",
+      "title": "The single Will You Be There was released.",
       "title_zh": "單曲〈Will You Be There〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2241,7 +2248,7 @@
     },
     {
       "date": "1993-12-01",
-      "title": "",
+      "title": "The single Gone Too Soon was released.",
       "title_zh": "單曲〈Gone Too Soon〉發行",
       "category": "release",
       "era": "dangerous",
@@ -2300,7 +2307,7 @@
     },
     {
       "date": "1995-06-20",
-      "title": "HIStory: Past, Present and Future, Book I released",
+      "title": "The album HIStory: Past, Present and Future, Book I was released.",
       "title_zh": "專輯《HIStory》發行",
       "category": "release",
       "era": "history",
