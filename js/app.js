@@ -906,23 +906,20 @@ function buildYearStrip() {
   if (!years.length) return;
   const box = el("section", "ystrip");
   box.setAttribute("aria-label", "年度照片集");
-  const item = (y, clone) => {
-    const btn = el("button", "ys-item" + (clone ? " ys-clone" : ""));
+  const item = (y) => {
+    const btn = el("button", "ys-item");
     btn.type = "button";
-    btn.dataset.y = y;
     btn.setAttribute("aria-label", `跳到 ${y} 年`);
-    if (clone) { btn.tabIndex = -1; btn.setAttribute("aria-hidden", "true"); }
     const img = el("img");
-    img.src = images[y]; img.alt = ""; img.decoding = "async"; img.draggable = false;
-    img.onerror = () => box.querySelectorAll(`[data-y="${y}"]`).forEach((n) => n.remove()); // 讀不到的照片整格拿掉
+    img.alt = ""; img.decoding = "async"; img.draggable = false;
+    img.dataset.src = images[y]; // 快輪到它出現時才載入
     btn.append(img, el("span", "ys-year", String(y)));
     btn.onclick = () => jumpToYear(y);
     return btn;
   };
-  // 接兩份同樣的內容，移到底時無縫接回開頭
-  box.append(...years.map((y) => item(y, false)), ...years.map((y) => item(y, true)));
+  box.append(...years.map(item));
   const bar = el("input", "ys-bar");
-  bar.type = "range"; bar.min = 0; bar.max = 1000; bar.value = 0;
+  bar.type = "range"; bar.min = 0; bar.max = 999; bar.value = 0;
   bar.setAttribute("aria-label", "移動年度照片");
   const wrap = el("div", "ystrip-wrap");
   wrap.append(box, bar);
@@ -930,102 +927,134 @@ function buildYearStrip() {
   runStrip(wrap, box, bar);
 }
 
-// 自動播放，加上橫軸、滑鼠滾輪、拖動三種手動操作（手機也可以直接用手指滑）
+// 無限輪播：不使用瀏覽器捲動（iOS 上容易卡），改用 transform 移動每張照片；
+// 最後一張後面直接接第一張。畫面外的照片會隱藏，手機負擔較小。
 function runStrip(wrap, box, bar) {
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches; // 減少動態效果：不自動播放
-  if (still) box.classList.add("still");
-  let pos = 0, last = 0, hover = false, touching = false, holdUntil = 0;
-  let down = false, moved = false, startX = 0, startPos = 0;
-  let glide = null; // 滾輪的緩衝滑行：{ at: 目前位置, to: 目標位置 }
-
-  // 一份照片的總寬度；照片太少、不需要循環時回傳 0
-  const loopWidth = () => {
-    const first = box.querySelector(".ys-item:not(.ys-clone)"), copy = box.querySelector(".ys-clone");
-    const w = !still && first && copy ? copy.offsetLeft - first.offsetLeft : 0;
-    return w > box.clientWidth ? w : 0;
-  };
-  const range = () => loopWidth() || Math.max(box.scrollWidth - box.clientWidth, 0);
-  const syncBar = () => { const r = range(); bar.value = r ? Math.round((pos / r) * 1000) : 0; };
-  const moveTo = (x) => {
-    const loop = loopWidth();
-    pos = loop ? ((x % loop) + loop) % loop : Math.min(Math.max(x, 0), range());
-    box.scrollLeft = pos;
-    syncBar();
-  };
+  const items = [...box.children];
+  let pos = 0, step = 0, width = 0, total = 0, loop = false;
+  let v = 0, glide = 0, last = 0, hover = false, onScreen = true, holdUntil = 0;
+  let drag = null, moved = false;
+  const mod = (a, n) => ((a % n) + n) % n;
   const hold = () => { holdUntil = performance.now() + 2000; }; // 手動操作後 2 秒再繼續播放
+
+  const render = () => {
+    if (!step) return;
+    pos = loop ? mod(pos, total) : Math.min(Math.max(pos, 0), Math.max(total - width, 0));
+    items.forEach((it, i) => {
+      // 左邊多留一格，照片才會整張滑出畫面後再繞到隊伍最後面
+      const x = loop ? mod(i * step - pos + step, total) - step : i * step - pos;
+      const show = x > -step && x < width;
+      if (x > -step * 2 && x < width + step * 2) {
+        const img = it.firstChild;
+        if (img.dataset.src) { img.src = img.dataset.src; delete img.dataset.src; }
+      }
+      it.style.visibility = show ? "visible" : "hidden";
+      if (show) it.style.transform = `translate3d(${x}px,0,0)`;
+    });
+    const span = loop ? total : Math.max(total - width, 1);
+    bar.value = Math.min(999, Math.round((pos / span) * 1000));
+  };
+  const measure = () => {
+    if (!items.length || !box.clientWidth) return;
+    width = box.clientWidth;
+    const w = items[0].offsetWidth, gap = window.innerWidth <= 639 ? 10 : 14;
+    step = w + gap;
+    total = step * items.length;
+    loop = total >= width + step * 2;
+    box.style.height = items[0].offsetHeight + 4 + "px";
+    render();
+  };
+  items.forEach((it) => {
+    it.firstChild.onerror = () => { items.splice(items.indexOf(it), 1); it.remove(); measure(); }; // 讀不到的照片整格拿掉
+  });
+  new ResizeObserver(measure).observe(box);
+  if (window.IntersectionObserver) new IntersectionObserver((e) => { onScreen = e[0].isIntersecting; }).observe(box);
+  measure();
 
   wrap.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") hover = true; });
   wrap.addEventListener("pointerleave", () => { hover = false; });
+  box.addEventListener("scroll", () => { box.scrollLeft = 0; }); // 鍵盤聚焦時瀏覽器不要自己捲
 
   // 橫軸
-  bar.addEventListener("input", () => { glide = null; hold(); moveTo((bar.value / 1000) * Math.max(range() - 1, 0)); });
+  bar.addEventListener("input", () => {
+    v = glide = 0; hold();
+    pos = (bar.value / 1000) * (loop ? total : Math.max(total - width, 0));
+    render();
+  });
 
-  // 滑鼠滾輪：上下滾動改成左右移動照片
+  // 滑鼠滾輪
   box.addEventListener("wheel", (e) => {
-    if (e.ctrlKey) return; // 保留瀏覽器縮放
+    if (e.ctrlKey) return;
     let d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
     if (e.deltaMode === 1) d *= 40;
-    const r = range();
-    // 不循環時，滾到頭尾就讓頁面照常上下捲
-    if (!r || (!loopWidth() && ((d < 0 && box.scrollLeft <= 0) || (d > 0 && box.scrollLeft >= r - 1)))) return;
+    if (!loop && ((d < 0 && pos <= 0) || (d > 0 && pos >= total - width - 1))) return;
     e.preventDefault();
-    hold();
-    if (still) { moveTo(box.scrollLeft + d); return; }
-    if (!glide) glide = { at: box.scrollLeft, to: box.scrollLeft };
-    glide.to += d;
-    if (!loopWidth()) glide.to = Math.min(Math.max(glide.to, 0), r);
+    v = 0; glide += d; hold();
   }, { passive: false });
 
-  // 手指滑動
-  box.addEventListener("touchstart", () => {
-    touching = true;
-    glide = null;
-    const loop = loopWidth();
-    if (loop && box.scrollLeft < 1) box.scrollLeft = loop; // 在開頭也能往回滑
-  }, { passive: true });
-  const release = () => { touching = false; hold(); };
-  box.addEventListener("touchend", release, { passive: true });
-  box.addEventListener("touchcancel", release, { passive: true });
+  // 鍵盤左右鍵
+  box.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    v = 0; glide += e.key === "ArrowLeft" ? -step : step; hold();
+  });
 
-  // 電腦版按住滑鼠拖動
+  // 手指滑動與滑鼠拖動共用；放開後帶慣性滑行
   box.addEventListener("pointerdown", (e) => {
-    moved = false;
-    glide = null;
-    if (e.pointerType !== "mouse" || e.button !== 0) return;
-    down = true; startX = e.clientX; startPos = box.scrollLeft;
+    if (e.button !== 0) return;
+    moved = Math.abs(v) > 100; // 滑行中點一下只是停住，不跳年份
+    v = glide = 0;
+    drag = { x: e.clientX, y: e.clientY, pos, lastX: e.clientX, t: e.timeStamp, on: false };
   });
   window.addEventListener("pointermove", (e) => {
-    if (!down) return;
-    const dx = e.clientX - startX;
-    if (Math.abs(dx) > 5) { moved = true; box.classList.add("dragging"); }
-    if (moved) moveTo(startPos - dx);
+    if (!drag) return;
+    const dx = e.clientX - drag.x;
+    if (!drag.on) {
+      if (Math.abs(dx) < 6 || Math.abs(dx) < Math.abs(e.clientY - drag.y)) return;
+      drag.on = true; moved = true; box.classList.add("dragging");
+    }
+    const dt = Math.max(e.timeStamp - drag.t, 8) / 1000;
+    v = v * 0.3 + ((drag.lastX - e.clientX) / dt) * 0.7;
+    drag.lastX = e.clientX; drag.t = e.timeStamp;
+    pos = drag.pos - dx;
+    render();
   });
-  const up = () => { if (down && moved) hold(); down = false; box.classList.remove("dragging"); };
+  const up = (e) => {
+    if (!drag) return;
+    if (drag.on) hold();
+    if (e.timeStamp - drag.t > 80 || e.type === "pointercancel") v = 0; // 停住才放手就不滑行
+    v = Math.min(Math.max(v, -3000), 3000);
+    drag = null;
+    box.classList.remove("dragging");
+  };
   window.addEventListener("pointerup", up);
   window.addEventListener("pointercancel", up);
-  // 拖完放開時不要當成點擊照片
   box.addEventListener("click", (e) => {
     if (moved && e.detail) { e.preventDefault(); e.stopPropagation(); }
     moved = false;
   }, true);
 
-  const step = (now) => {
+  const frame = (now) => {
     const dt = last ? Math.min(now - last, 50) / 1000 : 0;
     last = now;
-    const paused = still || !tlReady || hover || down || touching || now < holdUntil || wrap.querySelector(":focus-visible");
-    if (glide) {
-      glide.at += (glide.to - glide.at) * (1 - Math.exp(-dt * 12));
-      const done = Math.abs(glide.to - glide.at) < 0.5;
-      moveTo(done ? glide.to : glide.at);
-      if (done) glide = null;
-    } else if (paused) { // 手指滑動時跟著目前位置
-      const loop = loopWidth();
-      pos = loop ? box.scrollLeft % loop : box.scrollLeft;
-      syncBar();
-    } else if (loopWidth()) moveTo(pos + STRIP_SPEED * dt);
-    requestAnimationFrame(step);
+    const before = pos;
+    if (drag) { /* 跟著手指 */ }
+    else if (glide) {
+      const m = Math.abs(glide) < 0.5 ? glide : glide * (1 - Math.exp(-dt * 12));
+      pos += m; glide -= m;
+    } else if (v) {
+      pos += v * dt;
+      v *= Math.exp(-dt * 3.5);
+      if (Math.abs(v) < 20) v = 0;
+      hold();
+    } else if (!still && loop && tlReady && onScreen && !hover && now >= holdUntil && !box.querySelector(":focus-visible")) {
+      pos += STRIP_SPEED * dt;
+    }
+    if (pos !== before) render();
+    requestAnimationFrame(frame);
   };
-  requestAnimationFrame(step);
+  requestAnimationFrame(frame);
 }
 
 /* ---------- 整頁的滑鼠滾輪緩衝捲動 ----------
@@ -1079,7 +1108,7 @@ function setupSmoothWheel() {
 }
 
 // 頁尾「問題回報／意見回饋」按鈕：把 Google 表單網址貼在引號裡，按鈕就會出現
-const FEEDBACK_URL = "https://forms.gle/q8g7PYJ644DLGxvX8";
+const FEEDBACK_URL = "";
 function setupFeedback() {
   if (!FEEDBACK_URL) return;
   const a = el("a", "feedback-btn", "✎ 問題回報／意見回饋");
