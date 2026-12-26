@@ -429,7 +429,7 @@ END：游標（已停用） ▲▲▲ */
 .quote.one-line .q-foot{justify-content:center}
 
 /* 年度照片集（語錄下方，左右拖動） */
-.ystrip{position:relative;display:flex;gap:14px;overflow-x:auto;margin:0 0 28px;padding:2px 0 4px;min-width:0;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;user-select:none}
+.ystrip{position:relative;overflow:hidden;height:300px;margin:0 0 28px;min-width:0;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}
 .ystrip::-webkit-scrollbar{display:none}
 .ystrip.dragging,.ystrip.dragging .ys-item{cursor:grabbing}
 .ys-item{flex:0 0 auto;width:220px;padding:0;background:none;border:0;cursor:pointer;color:var(--mute);text-align:center}
@@ -471,3 +471,7 @@ body.intro-open::before{display:none}
 /* 頁尾回報按鈕 */
 .feedback-btn{display:inline-block;margin-top:16px;padding:8px 18px;border:1px solid currentColor;border-radius:99px;color:inherit;font-size:.82rem;text-decoration:none}
 .feedback-btn:hover{color:var(--gold-b)}
+
+/* 無限輪播的照片定位 */
+.ys-item{position:absolute;left:0;top:2px;-webkit-tap-highlight-color:transparent}
+.ys-item img{-webkit-touch-callout:none;-webkit-user-drag:none;pointer-events:none}
