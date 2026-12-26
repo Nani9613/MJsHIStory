@@ -42,6 +42,10 @@
       "name_zh": "創作／錄製",
       "color": "#3CB371",
       "color_dark": "#79FF79"
+    },
+    "photoshoot": {
+      "name_zh": "攝影拍攝",
+      "color": "#FFAAD5"
     }
   },
   "tags": {
@@ -924,7 +928,7 @@
       "date": "1982-07-22",
       "title": "",
       "title_zh": "拍攝《Thriller》專輯封面，由攝影師 Dick Zimmerman 操刀",
-      "category": "history",
+      "category": "photoshoot",
       "era": "offthewall",
       "youtube": "https://www.youtube.com/watch?v=pKHmxza9WMc"
     },
@@ -2343,6 +2347,13 @@
       "image": "images/1996-HIStory-Earth Song.webp"
     },
     {
+      "date": "1996-01-18",
+      "title": "",
+      "title_zh": "與 Lisa Marie Presley 離婚",
+      "category": "history",
+      "era": "history"
+    },
+    {
       "date": "1996-02-19",
       "title": "Brit Awards: performs \"Earth Song\" (Artist of a Generation)",
       "title_zh": "全英音樂獎：演唱〈Earth Song〉，獲頒「世代藝人」獎",
@@ -2368,6 +2379,13 @@
       "era": "history",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "date": "1996-07-16",
+      "title": "",
+      "title_zh": "在汶萊舉辦皇家演唱會",
+      "category": "performance",
+      "era": "history"
     },
     {
       "date": "1996-09-09",
@@ -2414,7 +2432,7 @@
       "date": "1996-10-17",
       "title": "",
       "title_zh": "前往湯城園區購物，回晶華酒店為億碩（Esonic）產品拍攝照片",
-      "category": "appearance",
+      "category": "photoshoot",
       "era": "history",
       "tags": [
         "taiwan"
@@ -2492,12 +2510,40 @@
       ]
     },
     {
+      "date": "1996-11-15",
+      "title": "",
+      "title_zh": "與 Debbie Rowe 結婚",
+      "category": "history",
+      "era": "history"
+    },
+    {
+      "date": "1997-01-04",
+      "title": "",
+      "title_zh": "HIStory World Tour 第一階段於檀香山落幕",
+      "category": "tour",
+      "era": "history"
+    },
+    {
+      "date": "1997-02-13",
+      "title": "",
+      "title_zh": "長子 Prince 出生",
+      "category": "history",
+      "era": "history"
+    },
+    {
       "date": "1997-03-21",
       "title": "",
       "title_zh": "先行單曲〈Blood on the Dance Floor〉發行",
       "category": "release",
       "era": "blood",
       "image": "images/1997-botdf.webp"
+    },
+    {
+      "date": "1997-04-02",
+      "title": "",
+      "title_zh": "音樂短片〈Blood on the Dance Floor〉首播",
+      "category": "video_film",
+      "era": "blood"
     },
     {
       "date": "1997-05-06",
@@ -2518,6 +2564,13 @@
       "image": "images/1997-botdfcover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
+    },
+    {
+      "date": "1997-05-31",
+      "title": "",
+      "title_zh": "HIStory World Tour 第二階段於德國布萊梅展開",
+      "category": "tour",
+      "era": "blood"
     },
     {
       "date": "1997-06-01",
@@ -2548,6 +2601,20 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "date": "1998-04-03",
+      "title": "",
+      "title_zh": "女兒 Paris 出生",
+      "category": "history",
+      "era": "blood"
+    },
+    {
+      "date": "1999-03-20",
+      "title": "",
+      "title_zh": "在節目 Wetten Das 上宣布將在韓國及德國舉辦慈善演唱會",
+      "category": "tv",
+      "era": "blood"
+    },
+    {
       "date": "1999-06-25",
       "title": "Michael Jackson & Friends benefit concerts (Seoul and Munich)",
       "title_zh": "MJ & Friends 慈善演唱會於韓國首爾舉行",
@@ -2564,6 +2631,27 @@
       "category": "charity",
       "era": "blood",
       "youtube": "https://www.youtube.com/watch?v=WeoFEKFBpQ4&t=924s"
+    },
+    {
+      "date": "1999-10-08",
+      "title": "",
+      "title_zh": "與 Debbie Rowe 離婚",
+      "category": "history",
+      "era": "blood"
+    },
+    {
+      "date": "2000-03-10",
+      "title": "",
+      "title_zh": "世界音樂獎「千禧年最佳藝人」",
+      "category": "award",
+      "era": "blood"
+    },
+    {
+      "date": "2001-03-06",
+      "title": "",
+      "title_zh": "英國牛津大學演講",
+      "category": "charity",
+      "era": "blood"
     },
     {
       "date": "2001-03-19",
@@ -2633,6 +2721,20 @@
       "image": "images/2001-Invincible-Cry.webp"
     },
     {
+      "date": "2002-04-20",
+      "title": "",
+      "title_zh": "American Bandstand 表演",
+      "category": "performance",
+      "era": "invincible"
+    },
+    {
+      "date": "2002-04-24",
+      "title": "",
+      "title_zh": "「A Night at the Apollo」義演",
+      "category": "charity",
+      "era": "invincible"
+    },
+    {
       "date": "2003-02-03",
       "title": "Documentary Living with Michael Jackson airs in the UK",
       "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
@@ -2640,6 +2742,13 @@
       "era": "later",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
+    },
+    {
+      "date": "2003-08-30",
+      "title": "",
+      "title_zh": "參加粉絲社群舉辦的生日派對",
+      "category": "appearance",
+      "era": "later"
     },
     {
       "date": "2003-11-18",
@@ -2710,6 +2819,41 @@
       "youtube": "https://www.youtube.com/watch?v=WviiygVo3Oc",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
+    },
+    {
+      "date": "2006-12-25",
+      "title": "",
+      "title_zh": "出席 James Brown 葬禮",
+      "category": "appearance",
+      "era": "later"
+    },
+    {
+      "date": "2007-03-04",
+      "title": "",
+      "title_zh": "前往日本參加兩場粉絲活動",
+      "category": "appearance",
+      "era": "later"
+    },
+    {
+      "date": "2007-03-08",
+      "title": "",
+      "title_zh": "於東京舉行 VIP 見面會",
+      "category": "appearance",
+      "era": "later"
+    },
+    {
+      "date": "2007-09-19",
+      "title": "",
+      "title_zh": "拍攝《Vogue》雜誌",
+      "category": "photoshoot",
+      "era": "later"
+    },
+    {
+      "date": "2007-11-19",
+      "title": "",
+      "title_zh": "拍攝《Ebony》雜誌並接受專訪",
+      "category": "photoshoot",
+      "era": "later"
     },
     {
       "date": "2008-02-11",
