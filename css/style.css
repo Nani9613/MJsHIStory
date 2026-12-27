@@ -479,5 +479,5 @@ body.intro-open::before{display:none}
 /* 時期背景浮水印：濃淡改 opacity，大小改 .ico 的 width／height */
 .era-bg{position:fixed;inset:0;z-index:-1;display:flex;align-items:center;justify-content:center;pointer-events:none;color:var(--ink);opacity:0;transition:opacity .3s ease}
 .era-bg.on{opacity:.06}
-.era-bg .ico{width:min(80vw,80vh);height:min(80vw,80vh);font-size:min(60vw,60vh)}
+.era-bg .ico{width:min(80vw,80vh);height:min(80vw,80vh);font-size:min(60vw,60vh);transform:scale(var(--s,1))}
 body.intro-open .era-bg{display:none}
