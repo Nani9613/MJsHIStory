@@ -1,7 +1,6 @@
 // 網站程式：讀取 data/timeline.json，產生時間軸、篩選與搜尋。一般情況不需要修改此檔。
 let DATA = null;
-const activeCats = new Set(); // 目前選取的分類（空 = 全部）
-const activeTags = new Set(); // 目前選取的標籤（要同時符合）
+const activeTags = new Set(); // 目前選取的標籤（空 = 全部；多選時符合任一個即顯示）
 const allChips = [];          // 所有篩選按鈕（清除用）
 const navLinks = {};          // era id -> 導覽連結
 let query = "";
@@ -91,7 +90,16 @@ function normalizeEras() {
 }
 
 function tagInfo(key) {
-  return (DATA.tags && DATA.tags[key]) || { name_zh: key, color: "#999" };
+  return { name_zh: key, color: "#999", ...(DATA.tags && DATA.tags[key]) };
+}
+// JSON 的 tags 是陣列，轉成「key -> 標籤資料」方便查找（key 依序取 id / key / name_zh / name）
+function normalizeTags() {
+  if (!Array.isArray(DATA.tags)) return;
+  DATA.tags = Object.fromEntries(DATA.tags.map((t) => {
+    if (typeof t === "string") return [t, { name_zh: t }];
+    const key = t.id || t.key || t.name_zh || t.name;
+    return [key, { ...t, name_zh: t.name_zh || t.name || key }];
+  }));
 }
 // 設定顏色：淺色用 color，深色模式用 color_dark（沒填就沿用 color）
 function setColor(node, info) {
@@ -100,12 +108,10 @@ function setColor(node, info) {
 }
 
 function matches(ev) {
-  if (activeCats.size && !activeCats.has(ev.category)) return false;
   const tags = ev.tags || [];
-  for (const t of activeTags) if (!tags.includes(t)) return false;
+  if (activeTags.size && !tags.some((t) => activeTags.has(t))) return false;
   if (!query) return true;
-  const cat = DATA.categories[ev.category];
-  const text = [ev.title_zh, ev.title, ev.summary, ev.category, cat && cat.name_zh, ev.source, dateLabel(ev.date), ev.date,
+  const text = [ev.title_zh, ev.title, ev.summary, ev.source, dateLabel(ev.date), ev.date,
     ...tags.map((t) => tagInfo(t).name_zh)].join(" ").toLowerCase();
   return text.includes(query);
 }
@@ -337,10 +343,9 @@ function pill(key, cls) {
 }
 
 function buildEvent(ev) {
-  const cat = DATA.categories[ev.category] || { name_zh: ev.category, color: "#999" };
   const li = el("li", "ev reveal");
   li.dataset.ev = ev._i;
-  setColor(li, cat);
+  setColor(li, tagInfo((ev.tags || [])[0]));
   const label = ev.title_zh || ev.title;
 
   // 左側只顯示月日（年份已標在時間軸上）；所有日期字體大小一致
@@ -357,7 +362,7 @@ function buildEvent(ev) {
   h3.append(btn);
   for (const k of ev.tags || []) h3.append(pill(k, "pill"));
 
-  // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 分類／標籤／來源
+  // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 標籤／來源
   const wrap = el("div", "wrap");
   if (ev.title_zh && ev.title) wrap.append(el("p", "en", ev.title));
   if (ev.image) wrap.append(buildShot(ev.image, label));
@@ -365,9 +370,6 @@ function buildEvent(ev) {
   const vid = parseYouTube(ev.youtube);
   if (vid) wrap.append(buildVideo(vid, li, label));
   const meta = el("div", "meta");
-  const tag = el("span", "tag", cat.name_zh);
-  setColor(tag, cat);
-  meta.append(tag);
   for (const k of ev.tags || []) meta.append(pill(k, "tag"));
   if (ev.source_url) {
     const a = el("a", "", ev.source ? "來源：" + ev.source : "來源連結");
@@ -429,7 +431,7 @@ function render() {
   }
   if (shown) root.append(ul);
   else root.append(el("p", "empty", "找不到符合的事件。試試其他關鍵字，或取消篩選。"));
-  const n = activeCats.size + activeTags.size + (query ? 1 : 0);
+  const n = activeTags.size + (query ? 1 : 0);
   $("count").textContent = `顯示 ${shown} / ${DATA.events.length} 筆事件`;
   $("clear").hidden = !n;
   if (filterBtn) filterBtn.textContent = n ? `搜尋／篩選 · ${n}` : "搜尋／篩選";
@@ -475,7 +477,7 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 
 /* ---------- 左側選單 ---------- */
-// 時期、分類、標籤：點標題可垂直收合／展開（會記住你的選擇）
+// 時期、標籤：點標題可垂直收合／展開（會記住你的選擇）
 function setupGroups() {
   document.querySelectorAll(".group[data-key]").forEach((g) => {
     const key = "mj-sec-" + g.dataset.key;
@@ -684,7 +686,7 @@ function setupScrubber() {
   scrubSchedule();
 }
 
-// 建立一組篩選按鈕（分類或標籤）
+// 建立一組篩選按鈕（標籤）
 function buildChips(containerId, items, activeSet) {
   const box = $(containerId);
   for (const [key, info] of Object.entries(items)) {
@@ -732,13 +734,12 @@ function buildControls() {
     eraList.append(a);
     navLinks[era.id] = a;
   }
-  buildChips("catChips", DATA.categories, activeCats);
   if (DATA.tags && Object.keys(DATA.tags).length) buildChips("tagChips", DATA.tags, activeTags);
   else $("tagGroup").hidden = true;
 
   $("search").addEventListener("input", (e) => { query = e.target.value.trim().toLowerCase(); render(); });
   $("clear").onclick = () => {
-    activeCats.clear(); activeTags.clear(); query = ""; $("search").value = "";
+    activeTags.clear(); query = ""; $("search").value = "";
     allChips.forEach((b) => { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); });
     render();
   };
@@ -1723,6 +1724,7 @@ async function init() {
     dataDone();
     return;
   }
+  normalizeTags();
   normalizeEras();
   applySite();
   buildQuote();
