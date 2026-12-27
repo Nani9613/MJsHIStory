@@ -466,6 +466,25 @@ function startReveal() {
 
 
 // 捲動時：導覽標示目前時期，右側換成目前年份的照片
+// 背景浮水印：淡淡顯示目前捲到的時期 icon
+let eraBg = null, eraBgId = null, eraBgTimer = 0;
+function setEraBg(id) {
+  if (id === eraBgId) return;
+  eraBgId = id;
+  if (!eraBg) {
+    eraBg = el("div", "era-bg");
+    eraBg.setAttribute("aria-hidden", "true");
+    document.body.append(eraBg);
+  }
+  eraBg.classList.remove("on"); // 先淡出，換圖後再淡入
+  clearTimeout(eraBgTimer);
+  eraBgTimer = setTimeout(() => {
+    const era = (DATA.eras || []).find((e) => e.id === id);
+    const ic = era && iconEl(era.icon);
+    eraBg.replaceChildren();
+    if (ic) { eraBg.append(ic); eraBg.classList.add("on"); }
+  }, 300);
+}
 function updateCurrent() {
   let curEra = null;
   for (const m of document.querySelectorAll(".era-mark")) {
@@ -473,6 +492,7 @@ function updateCurrent() {
     else break;
   }
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
+  setEraBg(curEra);
   if (eraLabel) eraLabel.textContent = curEra && eraName[curEra] ? "時期：" + eraName[curEra] : "選擇時期";
 }
 window.addEventListener("scroll", () => {
