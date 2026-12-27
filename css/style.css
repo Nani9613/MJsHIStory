@@ -167,7 +167,7 @@ body.scrubbing{-webkit-user-select:none;user-select:none;cursor:grabbing}
 .ico{display:inline-flex;align-items:center;justify-content:center;width:1.2em;height:1.2em;flex:none;line-height:1}
 .ico svg,.ico img{display:block;width:100%;height:100%}
 .ico-mask{display:block;width:100%;height:100%;background-color:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
-.eras a .ico{font-size:1.15rem;color:var(--mute)}
+.eras a .ico{font-size:1.5rem;color:var(--mute)}
 .eras a:hover .ico,.eras a.cur .ico{color:var(--gold)}
 .eras a small{display:block;color:var(--mute);font:500 .78rem var(--num);letter-spacing:.04em}
 .eras a:hover,.eras a.cur{border-left-color:var(--gold-b);color:var(--gold)}
@@ -220,7 +220,7 @@ main{min-width:0;padding-top:28px}
 .era-mark:first-child{padding-top:10px}
 .era-mark::before{content:"";position:absolute;left:calc(var(--axis) - 6.5px);top:calc(34px + .45rem);width:13px;height:13px;border:2px solid var(--gold-b);background:var(--bg);border-radius:50%}
 .era-mark:first-child::before{top:calc(10px + .45rem)}
-.era-name .ico{margin-right:.4em;vertical-align:-.25em;font-size:1.2em}
+.era-name .ico{margin-right:.4em;vertical-align:-.4em;font-size:1.6em}
 .era-name{grid-column:2;padding-left:.4rem;font-size:.95rem;font-weight:700;color:var(--gold)}
 .era-name i{margin-left:.6em;font:italic 500 .9rem var(--disp);color:var(--mute)}
 .era-btn{all:unset;cursor:pointer}
@@ -310,7 +310,7 @@ footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center
   .era-list a:nth-child(1){--i:0}.era-list a:nth-child(2){--i:1}.era-list a:nth-child(3){--i:2}.era-list a:nth-child(4){--i:3}.era-list a:nth-child(5){--i:4}.era-list a:nth-child(6){--i:5}.era-list a:nth-child(7){--i:6}.era-list a:nth-child(8){--i:7}.era-list a:nth-child(n+9){--i:8}
   .eras a{border:0;border-bottom:1px solid var(--glass-sep);border-radius:0;padding:11px 4px;gap:10px;font-size:.95rem}
   .eras a:last-child{border-bottom:0}
-  .eras a .ico{font-size:1.1rem}
+  .eras a .ico{font-size:1.4rem}
   .eras a .era-t{flex:1;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
   .eras a small{display:inline}
   .eras a:hover,.eras a.cur{color:var(--gold);background:rgba(212,175,55,.08)}
