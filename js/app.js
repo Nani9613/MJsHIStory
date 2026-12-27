@@ -487,7 +487,7 @@ function setEraBg(id) {
   clearTimeout(eraBgTimer);
   eraBgTimer = setTimeout(() => {
     const era = (DATA.eras || []).find((e) => e.id === id);
-    const ic = era && iconEl(era.icon);
+    const ic = era && iconEl(era.bg || era.icon); // 有填 "bg" 就用它當背景，沒填就用 icon
     eraBg.replaceChildren();
     const hit = era && ERA_BG_SCALE.find(([re]) => re.test(`${era.id} ${era.name} ${era.name_zh || ""}`));
     eraBg.style.setProperty("--s", hit ? hit[1] : 1);
