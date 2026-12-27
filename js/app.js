@@ -467,6 +467,13 @@ function startReveal() {
 
 // 捲動時：導覽標示目前時期，右側換成目前年份的照片
 // 背景浮水印：淡淡顯示目前捲到的時期 icon
+// 各時期的放大倍率（沒列到的是 1）：用時期名稱比對，想調大小改後面的數字
+const ERA_BG_SCALE = [
+  [/jacksons/i, 1.4],
+  [/thriller/i, 1.5],
+  [/dangerous/i, 1.6],
+  [/blood|botdf/i, 2.1],
+];
 let eraBg = null, eraBgId = null, eraBgTimer = 0;
 function setEraBg(id) {
   if (id === eraBgId) return;
@@ -482,6 +489,8 @@ function setEraBg(id) {
     const era = (DATA.eras || []).find((e) => e.id === id);
     const ic = era && iconEl(era.icon);
     eraBg.replaceChildren();
+    const hit = era && ERA_BG_SCALE.find(([re]) => re.test(`${era.id} ${era.name} ${era.name_zh || ""}`));
+    eraBg.style.setProperty("--s", hit ? hit[1] : 1);
     if (ic) { eraBg.append(ic); eraBg.classList.add("on"); }
   }, 300);
 }
