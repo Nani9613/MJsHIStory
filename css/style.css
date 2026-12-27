@@ -250,8 +250,7 @@ main{min-width:0;padding-top:28px}
 .title-btn::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
 .ev.open .title-btn::after{content:"－"}
 .ev.open .title-btn,.ev.peek .title-btn{color:var(--gold)}
-.ev-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.pill{display:inline-block;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
+.pill{display:inline-block;margin-left:.5em;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
 
 /* 捲動進場動畫 */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
@@ -314,7 +313,7 @@ footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center
   .eras a .era-t{flex:1;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
   .eras a small{display:inline}
   .eras a:hover,.eras a.cur{color:var(--gold);background:rgba(212,175,55,.08)}
-  .eras-filter{display:inline-block;flex:none;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:2px 12px;font:inherit;font-size:.82rem;cursor:pointer}
+  .eras-filter{display:inline-block;flex:0 0 38%;text-align:center;white-space:nowrap;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:2px 12px;font:inherit;font-size:.82rem;cursor:pointer}
   .panel{display:block;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;clip-path:inset(0 -30px 100% -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s linear .34s;position:fixed;left:10px;right:10px;top:calc(var(--bar-h,46px) + 6px);z-index:19;background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.6);backdrop-filter:blur(8px) saturate(1.6);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 14px 32px rgba(0,0,0,.2);padding:12px 14px 14px;max-height:calc(100vh - var(--bar-h,46px) - 24px);overflow-y:auto}
   body.panel-open .panel{visibility:visible;opacity:1;pointer-events:auto;transform:none;clip-path:inset(0 -30px -40px -30px round 20px);transition:opacity .25s ease,transform .32s cubic-bezier(.2,.8,.2,1),clip-path .34s cubic-bezier(.2,.8,.2,1),visibility 0s}
   /* 搜尋／篩選：各區塊依序淡入、由上往下滑入 */
