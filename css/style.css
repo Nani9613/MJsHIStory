@@ -483,3 +483,5 @@ body.intro-open::before{display:none}
 /* 手機版：限制在螢幕寬度內（電腦版照上面的倍率放大） */
 @media(max-width:639px){.era-bg .ico{width:min(calc(80vmin * var(--s,1)),94vw);height:min(calc(80vmin * var(--s,1)),94vh);transform:none}}
 body.intro-open .era-bg{display:none}
+button.feedback-btn{background:none;font-family:inherit;line-height:inherit;cursor:pointer}
+button.feedback-btn[hidden]{display:none}
