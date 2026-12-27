@@ -474,25 +474,37 @@ const ERA_BG_SCALE = [
   [/dangerous/i, 1.6],
   [/blood|botdf/i, 2.1],
 ];
-let eraBg = null, eraBgId = null, eraBgTimer = 0;
+let eraBgId = null, eraBgTimer = 0;
 function setEraBg(id) {
   if (id === eraBgId) return;
   eraBgId = id;
-  if (!eraBg) {
-    eraBg = el("div", "era-bg");
-    eraBg.setAttribute("aria-hidden", "true");
-    document.body.append(eraBg);
-  }
-  eraBg.classList.remove("on"); // 先淡出，換圖後再淡入
   clearTimeout(eraBgTimer);
-  eraBgTimer = setTimeout(() => {
+  eraBgTimer = setTimeout(async () => { // 快速跳轉途中經過的時期不換，停下來才換
     const era = (DATA.eras || []).find((e) => e.id === id);
-    const ic = era && iconEl(era.bg || era.icon); // 有填 "bg" 就用它當背景，沒填就用 icon
-    eraBg.replaceChildren();
-    const hit = era && ERA_BG_SCALE.find(([re]) => re.test(`${era.id} ${era.name} ${era.name_zh || ""}`));
-    eraBg.style.setProperty("--s", hit ? hit[1] : 1);
-    if (ic) { eraBg.append(ic); eraBg.classList.add("on"); }
-  }, 300);
+    const src = era && (era.bg || era.icon); // 有填 "bg" 就用它當背景，沒填就用 icon
+    if (src && /\.(svg|png|jpe?g|webp|gif)$/i.test(src)) { // 圖片先載好再淡入，才不會中途突然跳出來
+      const img = new Image();
+      img.src = src;
+      try { await img.decode(); } catch (e) {}
+      if (id !== eraBgId) return; // 載入期間又換了時期
+    }
+    // 舊圖淡出、新圖淡入，各自一層（iPad 的 Safari 才不會略過動畫）
+    for (const old of document.querySelectorAll(".era-bg")) {
+      const from = getComputedStyle(old).opacity;
+      old.classList.remove("on");
+      if (!old.animate) { old.remove(); continue; }
+      old.animate([{ opacity: from }, { opacity: 0 }], { duration: 600, easing: "ease" }).onfinish = () => old.remove();
+    }
+    const ic = src && iconEl(src);
+    if (!ic) return;
+    const layer = el("div", "era-bg on");
+    layer.setAttribute("aria-hidden", "true");
+    const hit = ERA_BG_SCALE.find(([re]) => re.test(`${era.id} ${era.name} ${era.name_zh || ""}`));
+    layer.style.setProperty("--s", hit ? hit[1] : 1);
+    layer.append(ic);
+    document.body.append(layer);
+    if (layer.animate) layer.animate([{ opacity: 0 }, { opacity: getComputedStyle(layer).opacity }], { duration: 600, easing: "ease" });
+  }, 150);
 }
 function updateCurrent() {
   let curEra = null;
