@@ -1551,7 +1551,6 @@ function ptStop() { cancelAnimationFrame(PT.raf); PT.raf = 0; PT.parts = []; }
 function startParticleText() {
   const intro = $("intro"), canvas = $("ptCanvas");
   if (!intro || !canvas || !canvas.getContext) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; // 使用者要求減少動態效果：直接顯示一般文字
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
   PT.canvas = canvas; PT.ctx = ctx;
@@ -1599,6 +1598,8 @@ function closeIntroNow() {
   document.documentElement.classList.remove("intro-open");
 }
 let homeBusy = false;        // 返回首頁的動畫進行中，先不讓使用者再按一次進入
+let hideTimer = 0, enteringTimer = 0; // 進入後的收尾計時器，返回首頁時要取消
+let pendingHash = "";        // 網址帶 # 時，播完進場動畫再捲到該位置
 // 進入時間軸的音效（約 3 秒）。要換音效，換掉 audio/enter.mp3 即可
 const enterSound = new Audio("audio/enter.mp3");
 enterSound.preload = "auto";
@@ -1626,38 +1627,37 @@ function enterSite() {
   if (!introOpen || homeBusy) return;
   const intro = $("intro");
   introOpen = false;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const reveal = () => {
     document.body.classList.remove("intro-open");
     document.documentElement.classList.remove("intro-open");
-    if (!reduce) document.body.classList.add("entering");
+    document.body.classList.add("entering");
+    if (pendingHash) {
+      const target = document.getElementById(pendingHash);
+      pendingHash = "";
+      if (target) target.scrollIntoView({ block: "start", behavior: "instant" });
+    }
     tlReady = true;
     startReveal();
     updateCurrent();
   };
   playEnterSound(); // 必須在點擊當下直接呼叫，手機瀏覽器才允許出聲
   intro.classList.add("leaving");
-  if (reduce) {
-    reveal();
-    setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 320);
-  } else {
-    warpBoost();
-    ptBurst(PT.W / 2, PT.H / 2);
-    // 加速飛到音效重音（1.9 秒）；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
-    // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
-    const ready = Promise.race([dataReady, new Promise((r) => setTimeout(r, 8000))]);
-    let done = false;
-    const finish = () => { // 不再依賴 requestAnimationFrame（部分安卓瀏覽器會暫停它，造成卡在畫面上）；先淡出，再切換，出錯也不會卡住
-      if (done) return; done = true;
-      intro.classList.add("out");
-      try { reveal(); } catch (err) { console.error(err); }
-      setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1100);
-      setTimeout(() => document.body.classList.remove("entering"), 1250);
-    };
-    waitEnterHit().then(() => ready.then(finish, finish));
-    setTimeout(finish, 9600); // 保險：不論如何最晚這時一定會進入
-    setTimeout(ptStop, 1800); // 標題粒子早已淡出，提前停止繪製，把效能留給星空
-  }
+  warpBoost();
+  ptBurst(PT.W / 2, PT.H / 2);
+  // 加速飛到音效重音（1.9 秒）；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
+  // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
+  const ready = Promise.race([dataReady, new Promise((r) => setTimeout(r, 8000))]);
+  let done = false;
+  const finish = () => { // 不再依賴 requestAnimationFrame（部分安卓瀏覽器會暫停它，造成卡在畫面上）；先淡出，再切換，出錯也不會卡住
+    if (done) return; done = true;
+    intro.classList.add("out");
+    try { reveal(); } catch (err) { console.error(err); }
+    hideTimer = setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1100);
+    enteringTimer = setTimeout(() => document.body.classList.remove("entering"), 1250);
+  };
+  waitEnterHit().then(() => ready.then(finish, finish));
+  setTimeout(finish, 9600); // 保險：不論如何最晚這時一定會進入
+  setTimeout(ptStop, 1800); // 標題粒子早已淡出，提前停止繪製，把效能留給星空
   const m = document.querySelector("main");
   m.setAttribute("tabindex", "-1");
   m.focus({ preventScroll: true });
@@ -1671,7 +1671,9 @@ function returnHome() {
   homeBusy = true;
   enterSound.pause(); // 音效還沒播完就返回首頁時，立刻停掉
   introOpen = true;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  clearTimeout(hideTimer); clearTimeout(enteringTimer);
+  document.body.classList.remove("entering");
+  ptStop(); warpStop(); // 上一輪若還沒停，先停掉再重新啟動
   const lock = () => {
     document.body.classList.add("intro-open");
     document.documentElement.classList.add("intro-open");
@@ -1679,7 +1681,6 @@ function returnHome() {
   };
   intro.classList.remove("out", "leaving");
   intro.hidden = false;
-  if (reduce) { lock(); homeBusy = false; intro.focus({ preventScroll: true }); return; }
   intro.classList.add("leaving", "arriving", "returning");
   warpStart(); WP.mult = 58;
   gyroSetup();
@@ -1691,7 +1692,11 @@ function returnHome() {
 function setupIntro() {
   const intro = $("intro");
   if (!intro) { introOpen = false; return; }
-  if (location.hash) { closeIntroNow(); return; } // 從時期連結（網址帶 #）進來，就直接看時間軸
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual"; // 重新整理時不要自動捲回上次位置
+  if (location.hash) { // 網址帶 # 也先播首頁；把 # 記下來並從網址移除
+    try { pendingHash = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+    history.replaceState(null, "", location.pathname + location.search);
+  }
   document.body.classList.add("intro-open");
   document.documentElement.classList.add("intro-open");
   intro.addEventListener("click", (e) => { if (!e.target.closest("a, button")) enterSite(); }); // 點畫面任何地方都能進入
@@ -1700,7 +1705,7 @@ function setupIntro() {
   document.addEventListener("keydown", (e) => { // 按 Enter 也可以進入
     if (introOpen && e.key === "Enter" && !e.target.closest("a, button")) { e.preventDefault(); enterSite(); }
   });
-  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { warpStart(); gyroSetup(); }
+  warpStart(); gyroSetup();
   startParticleText();
 }
 
