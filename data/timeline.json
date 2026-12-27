@@ -19,7 +19,7 @@
       "color": "#c2185b"
     },
     "tv": {
-      "name_zh": "電視演出",
+      "name_zh": "電視節目",
       "color": "#2f7fc1"
     },
     "award": {
@@ -36,7 +36,7 @@
       "color": "#7e57c2"
     },
     "appearance": {
-      "name_zh": "公開活動",
+      "name_zh": "公開行程",
       "color": "#1b9aaa"
     },
     "history": {
@@ -49,7 +49,7 @@
       "color_dark": "#79FF79"
     },
     "photoshoot": {
-      "name_zh": "攝影拍攝",
+      "name_zh": "拍攝行程",
       "color": "#FFAAD5"
     },
     "interview": {
