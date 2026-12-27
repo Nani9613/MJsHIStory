@@ -489,5 +489,5 @@ button.feedback-btn{margin-right:10px;vertical-align:top}
 .feedback-btn{vertical-align:top}
 @media(max-width:400px){.feedback-btn{padding:8px 11px;font-size:.76rem}button.feedback-btn{margin-right:6px}}
 /* 年度照片集左右邊界柔化：--edge 是漸淡的寬度 */
-.ystrip{--edge:10%;-webkit-mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent);mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent)}
-@media(max-width:639px){.ystrip{--edge:8%}}
+.ystrip{--edge:3%;-webkit-mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent);mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent)}
+@media(max-width:639px){.ystrip{--edge:2.5%}}
