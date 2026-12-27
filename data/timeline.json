@@ -181,7 +181,8 @@
       "name_zh": "BOTDF 時期",
       "start": "1997-03-21",
       "end": "2001-08-21",
-      "icon": "images/icon/blood_icon.png"
+      "icon": "images/icon/blood.png",
+      "bg": "images/icon/blood_icon.png"
     },
     {
       "id": "invincible",
