@@ -154,7 +154,7 @@
       "name_zh": "Bad 時期",
       "start": "1987-07-20",
       "end": "1991-11-03",
-      "icon": "fedora"
+      "icon": "images/icon/bad_icon.svg"
     },
     {
       "id": "dangerous",
