@@ -485,3 +485,6 @@ body.intro-open::before{display:none}
 body.intro-open .era-bg{display:none}
 button.feedback-btn{background:none;font-family:inherit;line-height:inherit;cursor:pointer}
 button.feedback-btn[hidden]{display:none}
+button.feedback-btn{margin-right:10px;vertical-align:top}
+.feedback-btn{vertical-align:top}
+@media(max-width:400px){.feedback-btn{padding:8px 11px;font-size:.76rem}button.feedback-btn{margin-right:6px}}
