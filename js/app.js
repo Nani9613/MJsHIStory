@@ -354,14 +354,13 @@ function buildEvent(ev) {
   t.dateTime = ev.date;
   t.textContent = p.d ? `${p.m}月${p.d}日` : p.m ? `${p.m}月` : "日期未詳";
 
-  // 主標題：中文為主；標籤（如「台灣」）顯示在標題下方
+  // 主標題：中文為主；標籤（如「台灣」）顯示在標題旁
   const h3 = el("h3");
   const btn = el("button", "title-btn", label);
   btn.type = "button";
   btn.setAttribute("aria-expanded", "false");
   h3.append(btn);
-  const tagRow = el("div", "ev-tags");
-  for (const k of ev.tags || []) tagRow.append(pill(k, "pill"));
+  for (const k of ev.tags || []) h3.append(pill(k, "pill"));
 
   // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 來源
   const wrap = el("div", "wrap");
@@ -392,9 +391,7 @@ function buildEvent(ev) {
   });
 
   const body = el("div", "body");
-  body.append(h3);
-  if (tagRow.hasChildNodes()) body.append(tagRow);
-  body.append(more);
+  body.append(h3, more);
   li.append(t, body);
   return li;
 }
