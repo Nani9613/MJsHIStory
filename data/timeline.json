@@ -3,8 +3,7 @@
   "tags": {
     "taiwan": {
       "name_zh": "臺灣",
-      "color": "#b3261e",
-      "color_dark": "#ef6a5e"
+      "color": "#ff0000"
     },
     "accusation": {
       "name_zh": "指控案件",
@@ -25,36 +24,40 @@
     },
     "award": {
       "name_zh": "頒獎典禮",
-      "color": "#F9F900"
+      "color": "#f1c232"
     },
     "charity": {
       "name_zh": "慈善公益",
-      "color": "#2e8b57"
+      "color": "#38761d"
     },
     "video_film": {
       "name_zh": "短片／電影",
-      "color": "#7e57c2"
+      "color": "#674ea7"
     },
     "writing/recording": {
       "name_zh": "創作／錄製",
-      "color": "#3CB371",
-      "color_dark": "#79FF79"
+      "color": "#3cb371",
+      "color_dark": "#79ff79"
     },
     "photoshoot": {
       "name_zh": "拍攝行程",
-      "color": "#FFAAD5"
+      "color": "#c1769c",
+      "color_dark": "#ffaad5"
     },
     "interview": {
       "name_zh": "專訪",
-      "color": "#A6FFFF"
+      "color": "#45818e",
+      "color_dark": "#a6ffff"
     },
     "appearance": {
       "name_zh": "公開行程",
-      "color": "#1b9aaa"
+      "color": "#a64d79",
+      "color_dark": "#fa66af"
     },
     "tv": {
       "name_zh": "電視節目",
-      "color": "#2f7fc1"
+      "color": "#3abf8d",
+      "color_dark": "#4dffbc"
     },
     "history": {
       "name_zh": "歷史事件",
