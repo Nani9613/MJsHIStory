@@ -6,6 +6,11 @@
       "color": "#b3261e",
       "color_dark": "#ef6a5e"
     },
+    "accusation": {
+      "name_zh": "指控案件",
+      "color": "#1b1b1b",
+      "color_dark": "#e8e2cc"
+    },
     "performance": {
       "name_zh": "特別表演",
       "color": "#c2185b"
@@ -20,8 +25,7 @@
     },
     "award": {
       "name_zh": "頒獎典禮",
-      "color": "#1b1b1b",
-      "color_dark": "#e8e2cc"
+      "color": "#F9F900"
     },
     "charity": {
       "name_zh": "慈善公益",
