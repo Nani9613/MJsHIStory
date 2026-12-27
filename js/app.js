@@ -1779,3 +1779,30 @@ async function init() {
   dataDone();
 }
 init();
+
+/* ---------- 加入主畫面 ----------
+   Android／電腦版 Chrome、Edge：直接跳出安裝視窗。
+   iPhone／iPad 與 App 內建瀏覽器不允許網頁自動加入，改為顯示操作步驟。 */
+(function setupAddToHome() {
+  const btn = document.getElementById("a2hsBtn");
+  if (!btn) return;
+  if (window.matchMedia("(display-mode: standalone)").matches || navigator.standalone) return; // 已經是從主畫面開啟
+  const ua = navigator.userAgent;
+  const inApp = /FBAN|FBAV|Instagram|Line\/|Barcelona|Threads/i.test(ua);
+  const ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  let deferred = null;
+  btn.hidden = false;
+  window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; });
+  window.addEventListener("appinstalled", () => { btn.hidden = true; });
+  btn.addEventListener("click", async (e) => {
+    e.stopPropagation(); // 不要同時進入時間軸
+    if (deferred) {
+      const ev = deferred; deferred = null; // 安裝視窗只能叫出一次
+      ev.prompt();
+      return;
+    }
+    if (inApp) alert("請先點右上角的「⋯」選單，改用 Safari 或 Chrome 開啟本頁，再按一次「加入主畫面」。");
+    else if (ios) alert("請點瀏覽器的「分享」按鈕，往下找到「加入主畫面」，再按「加入」。");
+    else alert("請打開瀏覽器選單，選擇「加到主畫面」或「安裝應用程式」。");
+  });
+})();
