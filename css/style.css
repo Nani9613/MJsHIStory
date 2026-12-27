@@ -14,8 +14,8 @@ html[data-theme=dark]{
   color-scheme:dark;
 }
 /* 分類／標籤顏色：深色模式可用 color_dark 另外指定 */
-.ev,.chip,.tag,.pill{--c:var(--c-l)}
-html[data-theme=dark] .ev,html[data-theme=dark] .chip,html[data-theme=dark] .tag,html[data-theme=dark] .pill{--c:var(--c-d,var(--c-l))}
+.ev,.chip,.pill{--c:var(--c-l)}
+html[data-theme=dark] .ev,html[data-theme=dark] .chip,html[data-theme=dark] .pill{--c:var(--c-d,var(--c-l))}
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;scroll-padding-top:24px;overflow-y:scroll;scrollbar-gutter:stable}  /* 固定捲軸位置，避免畫面左右跳動 */
@@ -250,7 +250,8 @@ main{min-width:0;padding-top:28px}
 .title-btn::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
 .ev.open .title-btn::after{content:"－"}
 .ev.open .title-btn,.ev.peek .title-btn{color:var(--gold)}
-.pill{display:inline-block;margin-left:.5em;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
+.ev-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.pill{display:inline-block;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
 
 /* 捲動進場動畫 */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
@@ -272,7 +273,6 @@ main{min-width:0;padding-top:28px}
 .yt-icon::after{content:"";position:absolute;left:21px;top:16px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
 .yt-play:hover .yt-icon{background:#c00}
 .meta{margin:10px 0 2px;font-size:.8rem;color:var(--mute)}
-.tag{display:inline-block;color:var(--c);border:1px solid var(--c);padding:0 8px;margin-right:8px;border-radius:99px}
 
 .empty{color:var(--mute);text-align:center;padding:40px 0}
 .err{border:1px solid #c0583f;padding:16px;color:#d9705a}
