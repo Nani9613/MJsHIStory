@@ -1,7 +1,62 @@
 {
   "site": {},
-  "categories": {},
-  "tags": {},
+  "tags": {
+    "taiwan": {
+      "name_zh": "臺灣",
+      "color": "#b3261e",
+      "color_dark": "#ef6a5e"
+    },
+    "release": {
+      "name_zh": "官方發行",
+      "color": "#b8901f"
+    },
+    "tour": {
+      "name_zh": "巡迴演唱會",
+      "color": "#d9622b"
+    },
+    "performance": {
+      "name_zh": "特別表演",
+      "color": "#c2185b"
+    },
+    "tv": {
+      "name_zh": "電視演出",
+      "color": "#2f7fc1"
+    },
+    "award": {
+      "name_zh": "頒獎典禮",
+      "color": "#1b1b1b",
+      "color_dark": "#e8e2cc"
+    },
+    "charity": {
+      "name_zh": "慈善公益",
+      "color": "#2e8b57"
+    },
+    "video_film": {
+      "name_zh": "短片／電影",
+      "color": "#7e57c2"
+    },
+    "appearance": {
+      "name_zh": "公開活動",
+      "color": "#1b9aaa"
+    },
+    "history": {
+      "name_zh": "歷史事件",
+      "color": "#8a8a8a"
+    },
+    "writing/recording": {
+      "name_zh": "創作／錄製",
+      "color": "#3CB371",
+      "color_dark": "#79FF79"
+    },
+    "photoshoot": {
+      "name_zh": "攝影拍攝",
+      "color": "#FFAAD5"
+    },
+    "interview": {
+      "name_zh": "專訪",
+      "color": "#A6FFFF"
+    }
+  },
   "year_images": {
     "1958": "images/years/1958.webp",
     "1959": "images/years/1959.webp",
@@ -150,7 +205,6 @@
       "date": "1958-08-29",
       "title": "Michael Jackson born in Gary, Indiana",
       "title_zh": "出生於美國印第安納州蓋瑞市",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -162,7 +216,6 @@
       "date": "1964",
       "title": "The Jackson 5 formed",
       "title_zh": "Jackson 5 成軍",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -174,7 +227,6 @@
       "date": "1967-11",
       "title": "",
       "title_zh": "錄製 〈Big Boy〉",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "writing/recording"
@@ -184,7 +236,6 @@
       "date": "1968-1-30",
       "title": "",
       "title_zh": "單曲〈Big Boy〉推出，由 Steeltown 唱片發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -194,7 +245,6 @@
       "date": "1968-07",
       "title": "Jackson 5 audition for Motown in Detroit",
       "title_zh": "Jackson 5 在底特律參加 Motown 唱片試唱",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -207,7 +257,6 @@
       "date": "1968-07-26",
       "title": "",
       "title_zh": "Jackson 5 與 Motown 唱片簽訂一年合約",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -217,7 +266,6 @@
       "date": "1969-03-11",
       "title": "",
       "title_zh": "Jackson 5 與 Motown 唱片簽訂七年合約",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -227,7 +275,6 @@
       "date": "1969-10-07",
       "title": "The single I Want You Back was released.",
       "title_zh": "先行單曲〈I Want You Back〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -237,7 +284,6 @@
       "date": "1969-12-12",
       "title": "The album Diana Ross Presents The Jackson 5 was released.",
       "title_zh": "專輯《Diana Ross Presents The Jackson 5》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -249,7 +295,6 @@
       "date": "1969-12-14",
       "title": "The Jackson 5 on The Ed Sullivan Show",
       "title_zh": "Jackson 5 登上《The Ed Sullivan Show》節目",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "tv"
@@ -262,7 +307,6 @@
       "date": "1970-01-31",
       "title": "\"I Want You Back\" reaches No. 1 on the Billboard Hot 100",
       "title_zh": "〈I Want You Back〉登上告示牌百大單曲榜冠軍",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -274,7 +318,6 @@
       "date": "1970-02-24",
       "title": "The single ABC was released.",
       "title_zh": "先行單曲〈ABC〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -284,7 +327,6 @@
       "date": "1970-05-08",
       "title": "The album ABC was released.",
       "title_zh": "專輯《ABC》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -296,7 +338,6 @@
       "date": "1970-05-13",
       "title": "The single The Love You Save was released.",
       "title_zh": "單曲〈The Love You Save〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -306,7 +347,6 @@
       "date": "1970-08-28",
       "title": "The single I'll Be There was released.",
       "title_zh": "先行單曲〈I'll Be There〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -316,7 +356,6 @@
       "date": "1970-09-08",
       "title": "The album Third Album was released.",
       "title_zh": "專輯《Third Album》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -326,7 +365,6 @@
       "date": "1970-10-15",
       "title": "The album Christmas Album was released.",
       "title_zh": "聖誕專輯《Christmas Album》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -336,7 +374,6 @@
       "date": "1971-01-07",
       "title": "The single Mama's Pearl was released.",
       "title_zh": "單曲〈Mama's Pearl〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -346,7 +383,6 @@
       "date": "1971-03-16",
       "title": "The single Never Can Say Goodbye was released.",
       "title_zh": "單曲〈Never Can Say Goodbye〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -356,7 +392,6 @@
       "date": "1971-04-12",
       "title": "The album Maybe Tomorrow was released.",
       "title_zh": "專輯《Maybe Tomorrow》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -366,7 +401,6 @@
       "date": "1971-05-05",
       "title": "",
       "title_zh": "Joe Jackson 購買房產作為家族莊園，命名為 Hayvenhurst",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -376,7 +410,6 @@
       "date": "1971-09-11",
       "title": "The Jackson 5ive animated series premieres",
       "title_zh": "動畫影集《The Jackson 5ive》首播",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "tv"
@@ -388,7 +421,6 @@
       "date": "1972-01-24",
       "title": "The album Got to Be There, Michael's first solo album on Motown, was released.",
       "title_zh": "首張個人專輯《Got to Be There》發行，由 Motown 唱片推出",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -400,7 +432,6 @@
       "date": "1972-02",
       "title": "The single Rockin' Robin was released.",
       "title_zh": "單曲〈Rockin' Robin〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -410,7 +441,6 @@
       "date": "1972-05-02",
       "title": "The single I Wanna Be Where You Are was released.",
       "title_zh": "單曲〈I Wanna Be Where You Are〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -420,7 +450,6 @@
       "date": "1972-05-22",
       "title": "The album Lookin' Through The Windows was released.",
       "title_zh": "專輯《Lookin' Through The Windows》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -430,7 +459,6 @@
       "date": "1972-08-04",
       "title": "The album Ben, Michael's solo album on Motown, was released.",
       "title_zh": "個人專輯《Ben》發行，由 Motown 唱片推出",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -442,7 +470,6 @@
       "date": "1973-03-27",
       "title": "Performs \"Ben\" at the Academy Awards",
       "title_zh": "參加第 45 屆奧斯卡頒獎典禮，演唱〈Ben〉",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "performance"
@@ -455,7 +482,6 @@
       "date": "1973-03-29",
       "title": "",
       "title_zh": "專輯《Skywriter》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -465,7 +491,6 @@
       "date": "1973-04-13",
       "title": "The album Music & Me, Michael's solo album on Motown, was released.",
       "title_zh": "個人專輯《Music & Me》發行，由 Motown 唱片推出",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -477,7 +502,6 @@
       "date": "1973-09-12",
       "title": "The album Get It Together was released.",
       "title_zh": "專輯《Get It Together》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -487,7 +511,6 @@
       "date": "1974-01-19",
       "title": "",
       "title_zh": "the Jackson 5 首次表演〈Dancing Machine〉",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "performance"
@@ -498,7 +521,6 @@
       "date": "1974-02-19",
       "title": "The single Dancing Machine was released.",
       "title_zh": "單曲〈Dancing Machine〉發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -508,7 +530,6 @@
       "date": "1974-09-05",
       "title": "The album Dancing Machine was released.",
       "title_zh": "專輯《Dancing Machine》發行",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -518,7 +539,6 @@
       "date": "1975-01-16",
       "title": "The album Forever, Michael, Michael's last solo album on Motown, was released.",
       "title_zh": "個人專輯《Forever, Michael》發行，由 Motown 唱片推出",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "release"
@@ -530,7 +550,6 @@
       "date": "1975-06",
       "title": "The Jackson brothers leave Motown for Epic Records",
       "title_zh": "the Jacksons 離開 Motown 唱片，加入 Epic 唱片",
-      "category": "",
       "era": "jackson5",
       "tags": [
         "history"
@@ -542,7 +561,6 @@
       "date": "1976-06",
       "title": "The Jacksons variety series premieres on CBS",
       "title_zh": "綜藝節目《the Jacksons》在 CBS 首播",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "tv"
@@ -554,7 +572,6 @@
       "date": "1976-10-22",
       "title": "The single Enjoy Yourself by The Jacksons was released.",
       "title_zh": "先行單曲〈Enjoy Yourself〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -564,7 +581,6 @@
       "date": "1976-11-05",
       "title": "The album The Jacksons was released on Epic Records.",
       "title_zh": "專輯《The Jacksons》發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -576,7 +592,6 @@
       "date": "1977-03-07",
       "title": "The single Show You the Way to Go by The Jacksons was released.",
       "title_zh": "單曲〈Show You the Way to Go〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -586,7 +601,6 @@
       "date": "1977-07-29",
       "title": "The single Dreamer by The Jacksons was released.",
       "title_zh": "單曲〈Dreamer〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -596,7 +610,6 @@
       "date": "1977-10-18",
       "title": "The album Goin' Places by The Jacksons was released.",
       "title_zh": "專輯《Goin' Places》發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -608,7 +621,6 @@
       "date": "1977-10-21",
       "title": "The single Goin' Places by The Jacksons was released.",
       "title_zh": "單曲〈Goin' Places〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -618,7 +630,6 @@
       "date": "1977-10-24",
       "title": "",
       "title_zh": "與兄弟們前往紐約 Studio 54",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "appearance"
@@ -628,7 +639,6 @@
       "date": "1977-11-14",
       "title": "",
       "title_zh": "與 Studio 54 創辦人 Steve Rubell 一同出席 Studio 54 派對",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "appearance"
@@ -638,7 +648,6 @@
       "date": "1977-12-31",
       "title": "",
       "title_zh": "與演員 Liza Minnelli 在 Studio 54 跨年",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "appearance"
@@ -648,7 +657,6 @@
       "date": "1978",
       "title": "",
       "title_zh": "創作歌曲〈Little Susie〉",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "writing/recording"
@@ -658,7 +666,6 @@
       "date": "1978-08",
       "title": "",
       "title_zh": "the Jacksons 拍攝首支音樂錄影帶〈Blame It On The Boogie〉",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "video_film"
@@ -668,7 +675,6 @@
       "date": "1978-08-29",
       "title": "",
       "title_zh": "購買第一部勞斯萊斯汽車",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "history"
@@ -678,7 +684,6 @@
       "date": "1978-09",
       "title": "",
       "title_zh": "錄製〈Working Day and Night〉、〈Don't Stop Till You Get Enough〉演示歌曲",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "writing/recording"
@@ -688,7 +693,6 @@
       "date": "1978-09-08",
       "title": "The single Blame It on the Boogie by The Jacksons was released.",
       "title_zh": "先行單曲〈Blame It on the Boogie〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -699,7 +703,6 @@
       "date": "1978-09-18",
       "title": "",
       "title_zh": "電影原聲帶《The Wiz》發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -709,7 +712,6 @@
       "date": "1978-09-21",
       "title": "",
       "title_zh": "電影單曲〈Ease On Down The Road〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -720,7 +722,6 @@
       "date": "1978-10-24",
       "title": "The Wiz premieres",
       "title_zh": "電影《The Wiz》首映，麥可飾演稻草人",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "video_film"
@@ -732,7 +733,6 @@
       "date": "1978-10-24",
       "title": "",
       "title_zh": "錄製《Sesame Street》特別節目",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "tv"
@@ -742,7 +742,6 @@
       "date": "1978-11",
       "title": "",
       "title_zh": "錄製〈Wanna Be Startin' Somethin'〉",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "writing/recording"
@@ -752,7 +751,6 @@
       "date": "1978-11-1",
       "title": "",
       "title_zh": "與製作人 Quincy Jones 簽訂專輯合約",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "history"
@@ -762,7 +760,6 @@
       "date": "1978-12-04",
       "title": "",
       "title_zh": "開始為個人全新專輯錄製歌曲",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "history"
@@ -772,7 +769,6 @@
       "date": "1978-12-08",
       "title": "",
       "title_zh": "錄製歌曲〈Rock with You〉",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "writing/recording"
@@ -782,7 +778,6 @@
       "date": "1978-12-08",
       "title": "",
       "title_zh": "《Sesame Street》特別節目播出",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "tv"
@@ -792,7 +787,6 @@
       "date": "1978-12-17",
       "title": "The album Destiny by The Jacksons was released.",
       "title_zh": "專輯《Destiny》發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -804,7 +798,6 @@
       "date": "1978-12-29",
       "title": "The single Destiny by The Jacksons was released.",
       "title_zh": "單曲〈Destiny〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -814,7 +807,6 @@
       "date": "1979-01-11",
       "title": "The single You Can't Win from the movie The Wiz was released.",
       "title_zh": "電影單曲〈You Can't Win〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -825,7 +817,6 @@
       "date": "1979-01-16",
       "title": "The album Boogie by the Jackson 5 was released on Motown.",
       "title_zh": "專輯《Boogie》發行，由 Motown 唱片推出，收錄大量未發行歌曲",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -835,7 +826,6 @@
       "date": "1979-01-22",
       "title": "The Jacksons' Destiny World Tour began.",
       "title_zh": "Destiny World Tour 於德國不來梅開幕",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "tour"
@@ -845,7 +835,6 @@
       "date": "1979-02-12",
       "title": "The single Shake Your Body by The Jacksons was released.",
       "title_zh": "單曲〈Shake Your Body〉發行",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "release"
@@ -855,7 +844,6 @@
       "date": "1979-06-03",
       "title": "",
       "title_zh": "完成錄製工作，開始為個人新專輯選曲",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "history"
@@ -865,7 +853,6 @@
       "date": "1979-07",
       "title": "",
       "title_zh": "拍攝〈Don't Stop Till You Get Enough〉音樂錄影帶",
-      "category": "",
       "era": "jacksons",
       "tags": [
         "video_film"
@@ -875,7 +862,6 @@
       "date": "1979-07-10",
       "title": "The single Don't Stop 'Til You Get Enough was released.",
       "title_zh": "先行單曲〈Don't Stop 'Til You Get Enough〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -886,7 +872,6 @@
       "date": "1979-08-10",
       "title": "The album Off the Wall was released.",
       "title_zh": "個人專輯《Off the Wall》發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -900,7 +885,6 @@
       "date": "1979-08-29",
       "title": "",
       "title_zh": "與父親 Joe Jackson 的個人合約到期",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "history"
@@ -910,7 +894,6 @@
       "date": "1979-09",
       "title": "",
       "title_zh": "拍攝〈Rock with You〉、〈She's Out of My Life〉兩支音樂錄影帶",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "video_film"
@@ -920,7 +903,6 @@
       "date": "1979-10",
       "title": "",
       "title_zh": "音樂錄影帶〈Don't Stop Till You Get Enough〉首播",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "video_film"
@@ -931,7 +913,6 @@
       "date": "1979-11-03",
       "title": "The single Rock with You was released.",
       "title_zh": "單曲〈Rock with You〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -942,7 +923,6 @@
       "date": "1979-11-16",
       "title": "The single Off the Wall was released.",
       "title_zh": "單曲〈Off the Wall〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -953,7 +933,6 @@
       "date": "1980-01-13",
       "title": "The Jacksons' Destiny World Tour ended.",
       "title_zh": "Destiny World Tour 於美國檀香山閉幕",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "tour"
@@ -963,7 +942,6 @@
       "date": "1980-01-18",
       "title": "",
       "title_zh": "第 7 屆全美音樂獎，專輯《Off the Wall》抱回三座獎項",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "award"
@@ -974,7 +952,6 @@
       "date": "1980-02-27",
       "title": "Won his first Grammy Award for \"Don't Stop 'Til You Get Enough.\"",
       "title_zh": "獲得生涯首座葛萊美獎，最佳 R&B 男歌手獎項，因未入圍年度專輯拒絕出席",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "award"
@@ -986,7 +963,6 @@
       "date": "1980-04-01",
       "title": "The single She's Out of My Life was released.",
       "title_zh": "單曲〈She's Out of My Life〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -997,7 +973,6 @@
       "date": "1980-07",
       "title": "",
       "title_zh": "與歌手 Paul Anka 共同創作三首歌曲，包含〈Love Never Felt So Good〉、〈I Never Heard〉和〈It Don't Matter To Me〉",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "writing/recording"
@@ -1007,7 +982,6 @@
       "date": "1980-07-04",
       "title": "The single Girlfriend was released.",
       "title_zh": "單曲〈Girlfriend〉在英國發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1017,7 +991,6 @@
       "date": "1980-09-03",
       "title": "",
       "title_zh": "the Jacksons 獲頒好萊塢星光大道星星",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "history"
@@ -1028,7 +1001,6 @@
       "date": "1980-09-23",
       "title": "The single Lovely One by The Jacksons was released.",
       "title_zh": "the Jacksons 先行單曲〈Lovely One〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1038,7 +1010,6 @@
       "date": "1980-09-26",
       "title": "The album Triumph by The Jacksons was released.",
       "title_zh": "the Jacksons 專輯《Triumph》發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1050,7 +1021,6 @@
       "date": "1980-11-05",
       "title": "The single Heartbreak Hotel by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Heartbreak Hotel〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1060,7 +1030,6 @@
       "date": "1981-02-13",
       "title": "The single Can You Feel It by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Can You Feel It〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1070,7 +1039,6 @@
       "date": "1981-06-15",
       "title": "The single Walk Right Now by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Walk Right Now〉發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1080,7 +1048,6 @@
       "date": "1981-07-08",
       "title": "The Jacksons' Triumph Tour began.",
       "title_zh": "Triumph Tour 於美國田納西州開幕",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "tour"
@@ -1093,7 +1060,6 @@
       "date": "1981-08-18",
       "title": "",
       "title_zh": "Triumph Tour 在美國紐約舉行，藝術家 Andy Warhol 和演員 Katherine Hepburn 參加",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "tour"
@@ -1104,7 +1070,6 @@
       "date": "1981-09-26",
       "title": "The Jacksons' Triumph Tour ended.",
       "title_zh": "Triumph Tour 於美國加州閉幕",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "tour"
@@ -1117,7 +1082,6 @@
       "date": "1981-11",
       "title": "",
       "title_zh": "在家中創作〈Billie Jean〉、〈The Girl Is Mine〉、〈Wanna Be Startin' Somethin'〉等歌曲",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "writing/recording"
@@ -1127,7 +1091,6 @@
       "date": "1981-11-11",
       "title": "The live album The Jacksons Live! by The Jacksons was released.",
       "title_zh": "the Jacksons 演唱會專輯《The Jacksons Live!》發行",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "release"
@@ -1137,7 +1100,6 @@
       "date": "1982-04-14",
       "title": "",
       "title_zh": "錄製〈Baby Be Mine〉",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "writing/recording"
@@ -1147,7 +1109,6 @@
       "date": "1982-04-15",
       "title": "",
       "title_zh": "與 Paul McCartney 錄製〈The Girl Is Mine〉",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "writing/recording"
@@ -1157,7 +1118,6 @@
       "date": "1982-07-22",
       "title": "",
       "title_zh": "拍攝《Thriller》專輯封面，由攝影師 Dick Zimmerman 操刀",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "photoshoot"
@@ -1168,7 +1128,6 @@
       "date": "1982-10",
       "title": "",
       "title_zh": "錄製〈Beat It〉",
-      "category": "",
       "era": "offthewall",
       "tags": [
         "writing/recording"
@@ -1178,7 +1137,6 @@
       "date": "1982-10-18",
       "title": "The single The Girl Is Mine was released.",
       "title_zh": "先行單曲〈The Girl Is Mine〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1189,7 +1147,6 @@
       "date": "1982-11-08",
       "title": "",
       "title_zh": "完成《Thriller》專輯混音",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1199,7 +1156,6 @@
       "date": "1982-11-12",
       "title": "",
       "title_zh": "母親 Katherine Jackson 二度申請離婚",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1209,7 +1165,6 @@
       "date": "1982-11-15",
       "title": "E.T. the Extra-Terrestrial storybook album released",
       "title_zh": "有聲書《E.T. 外星人》發行，擔任說書人和演唱",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1221,7 +1176,6 @@
       "date": "1982-11-29",
       "title": "The album Thriller was released.",
       "title_zh": "專輯《Thriller》發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1236,7 +1190,6 @@
       "date": "1983-01-03",
       "title": "The single Billie Jean was released.",
       "title_zh": "單曲〈Billie Jean〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1247,7 +1200,6 @@
       "date": "1983-01-31",
       "title": "",
       "title_zh": "拍攝〈Billie Jean〉音樂短片",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1257,7 +1209,6 @@
       "date": "1983-02-14",
       "title": "The single Beat It was released.",
       "title_zh": "單曲〈Beat It〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1267,7 +1218,6 @@
       "date": "1983-03-09",
       "title": "",
       "title_zh": "拍攝〈Beat It〉音樂短片",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1277,7 +1227,6 @@
       "date": "1983-03-10",
       "title": "The short film Billie Jean premiered.",
       "title_zh": "音樂短片〈Billie Jean〉首播",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1288,7 +1237,6 @@
       "date": "1983-03-25",
       "title": "Motown 25: Yesterday, Today, Forever (Billie Jean performance, taping)",
       "title_zh": "錄製《Motown 25》特別節目",
-      "category": "",
       "era": "thriller",
       "tags": [
         "performance"
@@ -1300,7 +1248,6 @@
       "date": "1983-03-10",
       "title": "The short film Beat It premiered.",
       "title_zh": "音樂短片〈Beat It〉首播",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1311,7 +1258,6 @@
       "date": "1983-05-09",
       "title": "The single Wanna Be Startin' Somethin' was released.",
       "title_zh": "單曲〈Wanna Be Startin' Somethin'〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1322,7 +1268,6 @@
       "date": "1983-05-16",
       "title": "Motown 25 special airs on NBC",
       "title_zh": "《Motown 25》特別節目在 NBC 首播",
-      "category": "",
       "era": "thriller",
       "tags": [
         "tv"
@@ -1335,7 +1280,6 @@
       "date": "1983-05-17",
       "title": "",
       "title_zh": "Fred Astaire 打電話向麥可道賀，祝賀他憑藉〈Billie Jean〉的精彩演出，締造史無前例的成功",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1346,7 +1290,6 @@
       "date": "1983-07-04",
       "title": "The single Human Nature was released.",
       "title_zh": "單曲〈Human Nature〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1357,7 +1300,6 @@
       "date": "1983-08-14",
       "title": "",
       "title_zh": "參加 David Bowie 演唱會",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1367,7 +1309,6 @@
       "date": "1983-08-20",
       "title": "",
       "title_zh": "與導演 John Landis 討論拍攝音樂短片〈Thriller〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1377,7 +1318,6 @@
       "date": "1983-08-20",
       "title": "",
       "title_zh": "參加 James Brown 演唱會",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1388,7 +1328,6 @@
       "date": "1983-09-19",
       "title": "The single P.T.Y. (Pretty Young Thing) was released.",
       "title_zh": "單曲〈P.T.Y. (Pretty Young Thing)〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1399,7 +1338,6 @@
       "date": "1983-10-03",
       "title": "The single Say Say Say by Paul McCartney and Michael Jackson was released.",
       "title_zh": "單曲〈Say Say Say〉發行，與 Paul McCartney 合唱",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1409,7 +1347,6 @@
       "date": "1983-10-04",
       "title": "",
       "title_zh": "拍攝〈Say Say Say〉音樂短片",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1419,7 +1356,6 @@
       "date": "1983-10-11",
       "title": "",
       "title_zh": "音樂短片〈Thriller〉在美國洛杉磯開拍，為期九天",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1430,7 +1366,6 @@
       "date": "1983-10-12",
       "title": "",
       "title_zh": "與美國前總統夫人 Jacqueline Kennedy 一同去迪士尼樂園",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1440,7 +1375,6 @@
       "date": "1983-11",
       "title": "",
       "title_zh": "創作包含〈Liberian Girl〉和〈Dirty Diana〉在內的歌曲",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1450,7 +1384,6 @@
       "date": "1983-11-11",
       "title": "The single Thriller was released.",
       "title_zh": "單曲〈Thriller〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1461,7 +1394,6 @@
       "date": "1983-11-11",
       "title": "",
       "title_zh": "與百事可樂簽訂代言合約，百事可樂亦擔任巡演贊助商",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1471,7 +1403,6 @@
       "date": "1983-12-02",
       "title": "The short film Thriller premiered.",
       "title_zh": "音樂短片〈Thriller〉首播",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1486,7 +1417,6 @@
       "date": "1983-12-21",
       "title": "",
       "title_zh": "創作〈Liberian Girl〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1496,7 +1426,6 @@
       "date": "1984-01-27",
       "title": "Pepsi commercial filming accident",
       "title_zh": "拍攝第二支百事可樂廣告期間，因煙火特效發生意外，導致頭部著火",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1509,7 +1438,6 @@
       "date": "1984-02-28",
       "title": "26th Grammy Awards: wins a record eight awards",
       "title_zh": "第 26 屆葛萊美獎：單屆獲得 8 座獎項",
-      "category": "",
       "era": "thriller",
       "tags": [
         "award"
@@ -1522,7 +1450,6 @@
       "date": "1984-05-14",
       "title": "Honored at the White House for anti-drunk-driving support",
       "title_zh": "在白宮獲雷根總統表揚（支持反酒駕公益）",
-      "category": "",
       "era": "thriller",
       "tags": [
         "charity"
@@ -1535,7 +1462,6 @@
       "date": "1984-06-18",
       "title": "The single State of Shock by The Jacksons was released.",
       "title_zh": "the Jacksons 先行單曲〈State of Shock〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1545,7 +1471,6 @@
       "date": "1984-07-02",
       "title": "The album Victory by The Jacksons was released.",
       "title_zh": "the Jacksons 專輯《Victory》發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1557,7 +1482,6 @@
       "date": "1984-07-06",
       "title": "Victory Tour opening show, Kansas City",
       "title_zh": "Victory Tour 於美國堪薩斯城開幕",
-      "category": "",
       "era": "thriller",
       "tags": [
         "tour"
@@ -1570,7 +1494,6 @@
       "date": "1984-08-16",
       "title": "The single Torture by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Torture〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "release"
@@ -1581,7 +1504,6 @@
       "date": "1984-12-09",
       "title": "Victory Tour final show, Dodger Stadium",
       "title_zh": "Victory Tour 於美國洛杉磯閉幕",
-      "category": "",
       "era": "thriller",
       "tags": [
         "tour"
@@ -1594,7 +1516,6 @@
       "date": "1985-01-28",
       "title": "\"We Are the World\" recording session",
       "title_zh": "群星錄製〈We Are the World〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "charity"
@@ -1606,7 +1527,6 @@
       "date": "1985-03-07",
       "title": "",
       "title_zh": "慈善單曲〈We Are the World〉發行",
-      "category": "",
       "era": "thriller",
       "tags": [
         "charity"
@@ -1617,7 +1537,6 @@
       "date": "1985-08-10",
       "title": "Acquires the ATV Music Publishing catalog",
       "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
-      "category": "",
       "era": "thriller",
       "tags": [
         "history"
@@ -1629,7 +1548,6 @@
       "date": "1985-10-02",
       "title": "",
       "title_zh": "創作〈The Way You Make Me Feel〉＊原曲名Hot Fever",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1639,7 +1557,6 @@
       "date": "1986-01-28",
       "title": "",
       "title_zh": "錄製〈Liberian Girl〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1649,7 +1566,6 @@
       "date": "1986-02-22",
       "title": "",
       "title_zh": "錄製〈The Way You Make Me Feel〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1659,7 +1575,6 @@
       "date": "1986-05-19",
       "title": "",
       "title_zh": "創作〈Speed Demon〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1669,7 +1584,6 @@
       "date": "1986-07-15",
       "title": "",
       "title_zh": "錄製〈Smooth Criminal〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1679,7 +1593,6 @@
       "date": "1986-07-18",
       "title": "",
       "title_zh": "創作歌曲〈I Just Can't Stop Loving You〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1689,7 +1602,6 @@
       "date": "1986-08-04",
       "title": "",
       "title_zh": "錄製〈Dirty Diana〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1699,7 +1611,6 @@
       "date": "1986-09-12",
       "title": "Captain EO premieres at Disneyland",
       "title_zh": "3D 短片《Captain EO》在迪士尼樂園首映",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1711,7 +1622,6 @@
       "date": "1986-10-03",
       "title": "",
       "title_zh": "錄製〈Bad〉、〈Leave Me Alone〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1721,7 +1631,6 @@
       "date": "1986-10-17",
       "title": "",
       "title_zh": "錄製〈I Just Can't Stop Loving You〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1731,7 +1640,6 @@
       "date": "1986-10-26",
       "title": "",
       "title_zh": "錄製〈Come Together〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1741,7 +1649,6 @@
       "date": "1986-11-19",
       "title": "",
       "title_zh": "音樂短片〈Bad〉在美國紐約開拍，為期六週",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1751,7 +1658,6 @@
       "date": "1986-12-12",
       "title": "",
       "title_zh": "錄製〈Speed Demon〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1761,7 +1667,6 @@
       "date": "1986-12-28",
       "title": "",
       "title_zh": "錄製〈Leave Me Alone〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1771,7 +1676,6 @@
       "date": "1987-02",
       "title": "",
       "title_zh": "錄製〈Man in the Mirror〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1781,7 +1685,6 @@
       "date": "1987-02",
       "title": "",
       "title_zh": "音樂短片〈Smooth Criminal〉在美國紐約開拍，為期七週",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1792,7 +1695,6 @@
       "date": "1987-04-17",
       "title": "",
       "title_zh": "錄製〈Speed Demon〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1802,7 +1704,6 @@
       "date": "1987-05-05",
       "title": "",
       "title_zh": "創作〈Just Good Friends〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1812,7 +1713,6 @@
       "date": "1987-06",
       "title": "",
       "title_zh": "完成〈Bad〉、〈Just Good Friends〉、〈Man in the Mirror〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1822,7 +1722,6 @@
       "date": "1987-06-06",
       "title": "",
       "title_zh": "完成〈I Just Can't Stop Loving You〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1832,7 +1731,6 @@
       "date": "1987-06-09",
       "title": "",
       "title_zh": "拍攝〈The Way You Make Me Feel〉音樂短片",
-      "category": "",
       "era": "thriller",
       "tags": [
         "video_film"
@@ -1842,7 +1740,6 @@
       "date": "1987-06-23",
       "title": "",
       "title_zh": "完成〈Speed Demon〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1852,7 +1749,6 @@
       "date": "1987-06-25",
       "title": "",
       "title_zh": "完成〈Smooth Criminal〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1862,7 +1758,6 @@
       "date": "1987-06-27",
       "title": "",
       "title_zh": "完成〈Dirty Diana〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1872,7 +1767,6 @@
       "date": "1987-07-07",
       "title": "",
       "title_zh": "完成〈Liberian Girl〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1882,7 +1776,6 @@
       "date": "1987-07-06",
       "title": "",
       "title_zh": "完成〈The Way You Make Me Feel〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1892,7 +1785,6 @@
       "date": "1987-07-09",
       "title": "",
       "title_zh": "完成〈Leave Me Alone〉",
-      "category": "",
       "era": "thriller",
       "tags": [
         "writing/recording"
@@ -1902,7 +1794,6 @@
       "date": "1987-07-20",
       "title": "The single I Just Can't Stop Loving You was released.",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -1913,7 +1804,6 @@
       "date": "1987-08-31",
       "title": "The album Bad was released.",
       "title_zh": "專輯《Bad》發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -1927,7 +1817,6 @@
       "date": "1987-08-31",
       "title": "The short film Bad premiered.",
       "title_zh": "音樂短片〈Bad〉首播",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -1938,7 +1827,6 @@
       "date": "1987-09-07",
       "title": "The single Bad was released.",
       "title_zh": "單曲〈Bad〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -1949,7 +1837,6 @@
       "date": "1987-09-12",
       "title": "Bad World Tour opening show, Tokyo",
       "title_zh": "Bad World Tour 於日本東京開幕",
-      "category": "",
       "era": "bad",
       "tags": [
         "tour"
@@ -1962,7 +1849,6 @@
       "date": "1987-10-31",
       "title": "The single and short film The Way You Make Me Feel were released.",
       "title_zh": "音樂短片、單曲〈The Way You Make Me Feel〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -1974,7 +1860,6 @@
       "date": "1987-11-28",
       "title": "",
       "title_zh": "Bad World Tour 於澳洲布里斯本舉行，嘉賓 Stevie Wonder",
-      "category": "",
       "era": "bad",
       "tags": [
         "tour"
@@ -1985,7 +1870,6 @@
       "date": "1988-01-16",
       "title": "The single Man in the Mirror was released.",
       "title_zh": "單曲〈Man in the Mirror〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -1996,7 +1880,6 @@
       "date": "1988-01",
       "title": "",
       "title_zh": "拍攝〈Leave Me Alone〉音樂短片",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2006,7 +1889,6 @@
       "date": "1988-02-01",
       "title": "Autobiography Moonwalk published",
       "title_zh": "自傳《Moonwalk》出版",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2019,7 +1901,6 @@
       "date": "1988-03",
       "title": "Neverland Ranch purchased",
       "title_zh": "購買位於加州的 Sycamore Valley 牧場，並將其更名為 Neverland Ranch",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2031,7 +1912,6 @@
       "date": "1988-03",
       "title": "",
       "title_zh": "拍攝〈Dirty Diana〉音樂短片",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2041,7 +1921,6 @@
       "date": "1988-04-14",
       "title": "The short film Dirty Diana premiered.",
       "title_zh": "音樂短片〈Dirty Diana〉首播",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2052,7 +1931,6 @@
       "date": "1988-04-18",
       "title": "The single Dirty Diana was released.",
       "title_zh": "單曲〈Dirty Diana〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2063,7 +1941,6 @@
       "date": "1988-07-11",
       "title": "The single Another Part of Me was released.",
       "title_zh": "單曲〈Another Part of Me〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2074,7 +1951,6 @@
       "date": "1988-07-16",
       "title": "Wembley Stadium show attended by Prince Charles and Princess Diana",
       "title_zh": "Bad World Tour 於英國溫布利舉行（查爾斯王子與黛安娜王妃出席）",
-      "category": "",
       "era": "bad",
       "tags": [
         "tour"
@@ -2087,7 +1963,6 @@
       "date": "1988-10-29",
       "title": "Moonwalker released",
       "title_zh": "電影《Moonwalker》發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2099,7 +1974,6 @@
       "date": "1988-10-13",
       "title": "The short film Smooth Criminal premiered.",
       "title_zh": "音樂短片〈Smooth Criminal〉首播",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2110,7 +1984,6 @@
       "date": "1988-11-14",
       "title": "The single Smooth Criminal was released.",
       "title_zh": "單曲〈Smooth Criminal〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2121,7 +1994,6 @@
       "date": "1989-01-02",
       "title": "The short film Leave Me Alone premiered.",
       "title_zh": "音樂短片〈Leave Me Alone〉首播",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2132,7 +2004,6 @@
       "date": "1989-01-27",
       "title": "Bad World Tour final show, Los Angeles",
       "title_zh": "Bad World Tour 於美國洛杉磯閉幕",
-      "category": "",
       "era": "bad",
       "tags": [
         "tour"
@@ -2145,7 +2016,6 @@
       "date": "1989-02-13",
       "title": "The single Leave Me Alone was released.",
       "title_zh": "單曲〈Leave Me Alone〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2156,7 +2026,6 @@
       "date": "1989-04-16",
       "title": "",
       "title_zh": "the Jacksons 先行單曲〈2300 Jackson Street〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2167,7 +2036,6 @@
       "date": "1989-04-18",
       "title": "",
       "title_zh": "拍攝〈Liberian Girl〉音樂短片",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2177,7 +2045,6 @@
       "date": "1989-05-23",
       "title": "",
       "title_zh": "the Jacksons 專輯《2300 Jackson Street》發行（麥可僅參與一首歌曲）",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2187,7 +2054,6 @@
       "date": "1989-07-03",
       "title": "The single Liberian Girl was released.",
       "title_zh": "單曲〈Liberian Girl〉發行",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2198,7 +2064,6 @@
       "date": "1989-09-17",
       "title": "",
       "title_zh": "精選輯《Decade》製作前期",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2208,7 +2073,6 @@
       "date": "1990-01-06",
       "title": "",
       "title_zh": "邀請 82 名受虐兒至夢幻莊園遊玩",
-      "category": "",
       "era": "bad",
       "tags": [
         "charity"
@@ -2218,7 +2082,6 @@
       "date": "1990-01-26",
       "title": "",
       "title_zh": "個人肖像畫《The Book》揭幕，由藝術家 Brett Livingstone Strong 創作",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2228,7 +2091,6 @@
       "date": "1990-02-20",
       "title": "American Music Awards \"Artist of the Decade\"",
       "title_zh": "美國音樂獎「十年最佳藝人」",
-      "category": "",
       "era": "bad",
       "tags": [
         "award"
@@ -2240,7 +2102,6 @@
       "date": "1990-02-14",
       "title": "",
       "title_zh": "精選輯《Decade》完成選曲",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2250,7 +2111,6 @@
       "date": "1990-03-20",
       "title": "",
       "title_zh": "錄製〈Men in Black〉",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2260,7 +2120,6 @@
       "date": "1990-04-11",
       "title": "",
       "title_zh": "出席 Ryan White 葬禮",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2271,7 +2130,6 @@
       "date": "1990-05-18",
       "title": "",
       "title_zh": "出席 Sammy Davis Jr 葬禮",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2281,7 +2139,6 @@
       "date": "1990-07-24",
       "title": "",
       "title_zh": "SEGA 推出《Michael Jackson's Moonwalker》遊戲",
-      "category": "",
       "era": "bad",
       "tags": [
         "release"
@@ -2292,7 +2149,6 @@
       "date": "1990-08-06",
       "title": "",
       "title_zh": "LA Gear 代言鞋廣告首播",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2302,7 +2158,6 @@
       "date": "1990-12",
       "title": "",
       "title_zh": "取消精選輯《Decade》計劃，改製作一張全新專輯",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2312,7 +2167,6 @@
       "date": "1991-02-01",
       "title": "",
       "title_zh": "錄製〈Dangerous〉",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2322,7 +2176,6 @@
       "date": "1991-03-18",
       "title": "",
       "title_zh": "與 Madonna 在洛杉磯 Ivy 餐廳共進晚餐",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2332,7 +2185,6 @@
       "date": "1991-03-21",
       "title": "Signs record contract with Sony Music",
       "title_zh": "與 Sony Music 簽下唱片合約",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2344,7 +2196,6 @@
       "date": "1991-03-25",
       "title": "",
       "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
-      "category": "",
       "era": "bad",
       "tags": [
         "appearance"
@@ -2355,7 +2206,6 @@
       "date": "1991-03-25",
       "title": "",
       "title_zh": "新專輯名稱訂為《Dangerous》",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2365,7 +2215,6 @@
       "date": "1991-04",
       "title": "",
       "title_zh": "首次把 1981 年寫的歌曲〈The Toy〉改成〈Best of Joy〉",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2375,7 +2224,6 @@
       "date": "1991-04-08",
       "title": "",
       "title_zh": "籌辦黑猩猩派對，為 Jane Goodall 猿人研究所籌集資金",
-      "category": "",
       "era": "bad",
       "tags": [
         "charity"
@@ -2385,7 +2233,6 @@
       "date": "1991-04-09",
       "title": "",
       "title_zh": "與 Madonna 在洛杉磯 Spago 餐廳",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2395,7 +2242,6 @@
       "date": "1991-04-09",
       "title": "",
       "title_zh": "與 Madonna 合唱計劃破局",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2405,7 +2251,6 @@
       "date": "1991-06-10",
       "title": "",
       "title_zh": "為美國靈魂樂傳奇 David Ruffin 支付葬禮費用",
-      "category": "",
       "era": "bad",
       "tags": [
         "charity"
@@ -2415,7 +2260,6 @@
       "date": "1991-06-19",
       "title": "",
       "title_zh": "與 Macaulay Culkin 一家到百慕達旅遊",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2425,7 +2269,6 @@
       "date": "1991-06-22",
       "title": "",
       "title_zh": "與 Macaulay Culkin 一同潛水",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2435,7 +2278,6 @@
       "date": "1991-07-25",
       "title": "",
       "title_zh": "錄製〈Jam〉",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2445,7 +2287,6 @@
       "date": "1991-07-27",
       "title": "",
       "title_zh": "邀請傑克森家族到 Neverland 參加 Joe Jackson Day，父親 Joe 收到麥可與 Janet 贈送的船",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2455,7 +2296,6 @@
       "date": "1991-08-17",
       "title": "",
       "title_zh": "錄製〈Someone Put Your Hand Out〉",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2465,7 +2305,6 @@
       "date": "1991-08-22",
       "title": "",
       "title_zh": "錄製〈Will You Be There〉",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2475,7 +2314,6 @@
       "date": "1991-08-26",
       "title": "",
       "title_zh": "Macauley Culkin 在 Neverland 度過他的 11 歲生日",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2485,7 +2323,6 @@
       "date": "1991-09-02",
       "title": "",
       "title_zh": "拍攝〈Black or White〉音樂短片，為期兩週",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2496,7 +2333,6 @@
       "date": "1991-09-16",
       "title": "",
       "title_zh": "麥可繪製的米老鼠被收錄在《The Art of Mickey Mouse》一書",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2506,7 +2342,6 @@
       "date": "1991-10-03",
       "title": "",
       "title_zh": "補拍〈Black or White〉音樂短片",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2516,7 +2351,6 @@
       "date": "1991-10-07",
       "title": "",
       "title_zh": "Elizabeth Taylor 在 Neverland 舉辦婚禮",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2526,7 +2360,6 @@
       "date": "1991-10-18",
       "title": "",
       "title_zh": "拍攝〈Black or White〉音樂短片的額外場景",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2536,7 +2369,6 @@
       "date": "1991-10-29",
       "title": "",
       "title_zh": "完成新專輯《Dangerous》混音",
-      "category": "",
       "era": "bad",
       "tags": [
         "writing/recording"
@@ -2546,7 +2378,6 @@
       "date": "1991-10-30",
       "title": "",
       "title_zh": "補拍〈Black or White〉音樂短片，為期兩天",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2556,7 +2387,6 @@
       "date": "1991-11-02",
       "title": "",
       "title_zh": "補拍〈Black or White〉音樂短片",
-      "category": "",
       "era": "bad",
       "tags": [
         "video_film"
@@ -2566,7 +2396,6 @@
       "date": "1991-11-03",
       "title": "",
       "title_zh": "與哥哥 Jermaine 在 Hayvenhurst 就〈Word To The Badd〉一曲發生爭執",
-      "category": "",
       "era": "bad",
       "tags": [
         "history"
@@ -2576,7 +2405,6 @@
       "date": "1991-11-04",
       "title": "The single Black or White was released.",
       "title_zh": "先行單曲〈Black or White〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2587,7 +2415,6 @@
       "date": "1991-11-14",
       "title": "The short film Black or White premiered.",
       "title_zh": "音樂短片〈Black or White〉首播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2600,7 +2427,6 @@
       "date": "1991-11-15",
       "title": "",
       "title_zh": "音樂短片〈Black or White〉後段引發批評，麥可發佈聲明決定將編輯短片內容",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2610,7 +2436,6 @@
       "date": "1991-11-16",
       "title": "",
       "title_zh": "拍攝 MTV 10 週年紀念特別節目，表演〈Black or White〉（與 Guns N' Roses 吉他手 Slash 同台）、〈Will You Be There〉",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -2620,7 +2445,6 @@
       "date": "1991-11-18",
       "title": "",
       "title_zh": "與 Brooke Schields 在洛杉磯 Inn Of The Seventh Ray 餐廳共進晚餐",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -2630,7 +2454,6 @@
       "date": "1991-11-21",
       "title": "",
       "title_zh": "專輯《Dangerous》在歐洲搶先發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2640,7 +2463,6 @@
       "date": "1991-11-26",
       "title": "The album Dangerous was released.",
       "title_zh": "專輯《Dangerous》發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2653,7 +2475,6 @@
       "date": "1991-11-27",
       "title": "",
       "title_zh": "MTV 10 週年紀念特別節目首播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -2664,7 +2485,6 @@
       "date": "1992-01",
       "title": "",
       "title_zh": "拍攝〈Remember the Time〉音樂短片",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2674,7 +2494,6 @@
       "date": "1992-01-14",
       "title": "The single Remember the Time was released.",
       "title_zh": "單曲〈Remember the Time〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2685,7 +2504,6 @@
       "date": "1992-02-02",
       "title": "The short film Remember the Time premiered.",
       "title_zh": "音樂短片〈Remember the Time〉首播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2696,7 +2514,6 @@
       "date": "1992-02-05",
       "title": "Heal the World Foundation established",
       "title_zh": "成立 Heal the World 基金會",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "charity"
@@ -2708,7 +2525,6 @@
       "date": "1992-03-29",
       "title": "",
       "title_zh": "拍攝〈In the Closet〉音樂短片",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2719,7 +2535,6 @@
       "date": "1992-03-29",
       "title": "",
       "title_zh": "拍攝 MTV 特別節目《My Dinner With Michael》",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -2730,7 +2545,6 @@
       "date": "1992-04-13",
       "title": "The single In the Closet was released.",
       "title_zh": "單曲〈In the Closet〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2741,7 +2555,6 @@
       "date": "1992-04-20",
       "title": "",
       "title_zh": "拍攝〈Jam〉音樂短片",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2752,7 +2565,6 @@
       "date": "1992-04-23",
       "title": "The short film In the Closet premiered.",
       "title_zh": "音樂短片〈In the Closet〉首播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2763,7 +2575,6 @@
       "date": "1992-05-16",
       "title": "",
       "title_zh": "Dangerous World Tour 在 Culver Studios 進行彩排，過程被完整拍攝紀錄",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2773,7 +2584,6 @@
       "date": "1992-06-17",
       "title": "",
       "title_zh": "Dangerous World Tour 在美國洛杉磯進行彩排",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2783,7 +2593,6 @@
       "date": "1992-06-18",
       "title": "",
       "title_zh": "詩集、散文《Dancing the Dream》發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2793,7 +2602,6 @@
       "date": "1992-06-19",
       "title": "The short film Jam premiered.",
       "title_zh": "音樂短片〈Jam〉首播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2804,7 +2612,6 @@
       "date": "1992-06-19",
       "title": "The single Jam was released.",
       "title_zh": "單曲〈Jam〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2815,7 +2622,6 @@
       "date": "1992-06-25",
       "title": "",
       "title_zh": "拍攝〈Give In to Me〉音樂短片",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2826,7 +2632,6 @@
       "date": "1992-06-26",
       "title": "",
       "title_zh": "為 Dangerous World Tour 進行最後的彩排",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2836,7 +2641,6 @@
       "date": "1992-06-27",
       "title": "Dangerous World Tour begins in Munich",
       "title_zh": "Dangerous World Tour 於德國慕尼黑開幕",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2849,7 +2653,6 @@
       "date": "1992-07-13",
       "title": "The single Who Is It was released.",
       "title_zh": "單曲〈Who Is It〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2860,7 +2663,6 @@
       "date": "1992-08-25",
       "title": "",
       "title_zh": "註冊登記「反重力裝置鞋」專利",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -2870,7 +2672,6 @@
       "date": "1992-10-01",
       "title": "",
       "title_zh": "Dangerous World Tour 於羅馬尼亞舉行，該演出在全球61個國家進行直播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2880,7 +2681,6 @@
       "date": "1992-10-10",
       "title": "",
       "title_zh": "Dangerous World Tour 羅馬尼亞演唱會於 HBO 播出",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2890,7 +2690,6 @@
       "date": "1992-11-09",
       "title": "The single Heal the World was released.",
       "title_zh": "單曲〈Heal the World〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2901,7 +2700,6 @@
       "date": "1992-12-31",
       "title": "",
       "title_zh": "Dangerous World Tour 於日本東京舉行，嘉賓 Slash",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -2911,7 +2709,6 @@
       "date": "1993-01-09",
       "title": "",
       "title_zh": "與 Oprah 拍攝照片。用於宣傳即將播出的專訪節目",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -2921,7 +2718,6 @@
       "date": "1993-01-31",
       "title": "Super Bowl XXVII halftime show",
       "title_zh": "第 27 屆超級盃中場表演",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "performance"
@@ -2934,7 +2730,6 @@
       "date": "1993-02-10",
       "title": "Oprah Winfrey interview broadcast from Neverland",
       "title_zh": "接受 Oprah 專訪，透過電視向全球觀眾進行現場直播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "interview"
@@ -2947,7 +2742,6 @@
       "date": "1993-02-10",
       "title": "The short film Give In to Me premiered.",
       "title_zh": "音樂短片〈Give In to Me〉首播",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -2958,7 +2752,6 @@
       "date": "1993-02-15",
       "title": "The single Billie Jean was released.",
       "title_zh": "單曲〈Give In to Me〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -2969,7 +2762,6 @@
       "date": "1993-02-24",
       "title": "Receives the Grammy Legend Award",
       "title_zh": "與 Brooke Schields 出席葛萊美獎，麥可獲頒葛萊美傳奇獎",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "award"
@@ -2982,21 +2774,18 @@
       "date": "1993-03-30",
       "title": "",
       "title_zh": "單曲〈Watzupwitu〉發行",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-04-15",
       "title": "",
       "title_zh": "音樂錄影帶 〈Watzupwitu〉首播",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-06-28",
       "title": "The single Will You Be There was released.",
       "title_zh": "單曲〈Will You Be There〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -3007,28 +2796,24 @@
       "date": "1993-06-30",
       "title": "",
       "title_zh": "與 Gordon Sasaki 醫師會面，表達在為演唱會彩排時感到頭皮劇烈疼痛",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-07-03",
       "title": "",
       "title_zh": "醫師 Gordon Sasaki 首次給麥可開立 Percocet 止痛藥",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-07-20",
       "title": "",
       "title_zh": "彩排 Dangerous World Tour 期間，頭皮發生劇烈疼痛，再次提出服用 Percocet 止痛藥",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-08-10",
       "title": "",
       "title_zh": "拍攝《Is This Scary?》音樂短片",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -3039,35 +2824,30 @@
       "date": "1993-08-10",
       "title": "",
       "title_zh": "麥可提出取消或延期舉辦 Dangerous World Tour 被製作人 Marcel Avram 拒絕",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-08-15",
       "title": "",
       "title_zh": "由護理師 Debbie Rowe 陪同會面醫師 Gordon Sasaki ，並給麥可改注射 Demerol，以緩解他疤痕上的極度疼痛",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-08-16",
       "title": "",
       "title_zh": "Dangerous World Tour 在美國洛杉磯進行彩排",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-08-20",
       "title": "",
       "title_zh": "麥可改服用 Toradol 以緩解疼痛，晚間被帶離舊金山前往泰國進行巡演",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-08-21",
       "title": "",
       "title_zh": "抵達臺灣後，轉機飛往泰國",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history",
@@ -3078,7 +2858,6 @@
       "date": "1993-08-21",
       "title": "",
       "title_zh": "警方搜查 Neverland",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -3088,21 +2867,18 @@
       "date": "1993-08-30",
       "title": "",
       "title_zh": "警方搜查麥可在拉斯維加斯居住的酒店房間",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-08-30",
       "title": "",
       "title_zh": "頭部劇烈疼痛以至於在後臺倒下，新加坡第二場宣佈延期",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-09-03",
       "title": "Arrives in Taiwan for the first time with Elizabeth Taylor; stays at the Regent Taipei",
       "title_zh": "首度抵達臺灣（與伊麗莎白泰勒同行），下榻臺北晶華酒店",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "appearance",
@@ -3116,7 +2892,6 @@
       "date": "1993-09-03",
       "title": "",
       "title_zh": "傑克森家族抵達臺灣，支持麥可並介入他的用藥問題",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history",
@@ -3127,7 +2902,6 @@
       "date": "1993-09-04",
       "title": "Dangerous World Tour: first Taipei show, Taipei Municipal Stadium",
       "title_zh": "Dangerous World Tour 臺北首場（臺北市立體育場）",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour",
@@ -3143,7 +2917,6 @@
       "date": "1993-09-05",
       "title": "Shops at Toys \"R\" Us in Taipei; bodyguards scuffle with reporters",
       "title_zh": "在臺北逛玩具反斗城，保鑣與記者發生衝突（臺北警方當晚撤除特別護送）",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "appearance",
@@ -3157,7 +2930,6 @@
       "date": "1993-09-06",
       "title": "Dangerous World Tour: second Taipei show, Taipei Municipal Stadium",
       "title_zh": "Dangerous World Tour 臺北第二場（臺北市立體育場）",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour",
@@ -3171,7 +2943,6 @@
       "date": "1993-09-07",
       "title": "Leaves Taiwan for Japan",
       "title_zh": "結束兩場在臺灣的演出，麥可前往桃園國際機場飛往日本",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "appearance",
@@ -3185,7 +2956,6 @@
       "date": "1993-09-14",
       "title": "",
       "title_zh": "在俄羅斯創作〈Stranger In Moscow〉",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "writing/recording"
@@ -3195,14 +2965,12 @@
       "date": "1993-11-08",
       "title": "",
       "title_zh": "警方突襲搜查 Hayvenhurst",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-11-11",
       "title": "Dangerous World Tour final show, Mexico City (tour ends early)",
       "title_zh": "Dangerous World Tour 於墨西哥城閉幕，巡迴提前結束",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "tour"
@@ -3215,7 +2983,6 @@
       "date": "1993-11-14",
       "title": "",
       "title_zh": "百事可樂宣佈代言合約結束",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -3225,14 +2992,12 @@
       "date": "1993-11-19",
       "title": "",
       "title_zh": "住進歌手 Elton John 住所，Elton 替麥可安排治療師，以對抗藥物成癮",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-12-01",
       "title": "The single Gone Too Soon was released.",
       "title_zh": "單曲〈Gone Too Soon〉發行",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "release"
@@ -3243,42 +3008,36 @@
       "date": "1993-12-10",
       "title": "",
       "title_zh": "麥可離開英國倫敦返回 Neverland",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-12-13",
       "title": "",
       "title_zh": "搜索令核發，警方將對麥可的身體特徵及私密部位拍攝照片",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-12-20",
       "title": "",
       "title_zh": "警方持搜索令在醫師陪同下對麥可進行搜索拍攝",
-      "category": "",
       "era": ""
     },
     {
       "date": "1993-12-28",
       "title": "",
       "title_zh": "巡演製作人 Marcel Avram 對麥可提出 2000萬美元的違約指控",
-      "category": "",
       "era": ""
     },
     {
       "date": "1994-02-05",
       "title": "",
       "title_zh": "在美國紐約 Hit Factory 錄音室，開始製作新專輯",
-      "category": "",
       "era": ""
     },
     {
       "date": "1994-05-26",
       "title": "Marries Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 秘密結婚",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "history"
@@ -3290,28 +3049,24 @@
       "date": "1994-07-11",
       "title": "",
       "title_zh": "媒體得知麥可與 Lisa Marie Presley 已成為夫妻",
-      "category": "",
       "era": ""
     },
     {
       "date": "1994-07-25",
       "title": "",
       "title_zh": "兩方發言人皆出面駁斥婚姻關係",
-      "category": "",
       "era": ""
     },
     {
       "date": "1994-08-01",
       "title": "",
       "title_zh": "麥可與Lisa Marie Presley 宣佈成為夫妻",
-      "category": "",
       "era": ""
     },
     {
       "date": "1994-10",
       "title": "",
       "title_zh": "與 Janet Jackson 共同創作〈Scream〉",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "writing/recording"
@@ -3322,7 +3077,6 @@
       "date": "1995-05-15",
       "title": "",
       "title_zh": "拍攝〈Scream〉音樂短片",
-      "category": "",
       "era": "dangerous",
       "tags": [
         "video_film"
@@ -3333,7 +3087,6 @@
       "date": "1995-05-29",
       "title": "",
       "title_zh": "先行單曲〈Scream／Childhood〉發行",
-      "category": "",
       "era": "history",
       "tags": [
         "release"
@@ -3344,7 +3097,6 @@
       "date": "1995-06-15",
       "title": "The short film Scream premiered.",
       "title_zh": "音樂短片〈Scream〉首播",
-      "category": "",
       "era": "history",
       "tags": [
         "video_film"
@@ -3355,7 +3107,6 @@
       "date": "1995-06-14",
       "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 接受 Diane Sawyer 專訪",
-      "category": "",
       "era": "history",
       "tags": [
         "interview"
@@ -3368,7 +3119,6 @@
       "date": "1995-06-20",
       "title": "The album HIStory: Past, Present and Future, Book I was released.",
       "title_zh": "專輯《HIStory》發行",
-      "category": "",
       "era": "history",
       "tags": [
         "release"
@@ -3382,7 +3132,6 @@
       "date": "1995-08-15",
       "title": "",
       "title_zh": "單曲〈You Are Not Alone〉發行",
-      "category": "",
       "era": "history",
       "tags": [
         "release"
@@ -3393,7 +3142,6 @@
       "date": "1995-09-07",
       "title": "MTV Video Music Awards performance",
       "title_zh": "MTV 音樂錄影帶大獎表演",
-      "category": "",
       "era": "history",
       "tags": [
         "performance"
@@ -3406,7 +3154,6 @@
       "date": "1995-11-13",
       "title": "",
       "title_zh": "單曲〈Earth Song〉發行",
-      "category": "",
       "era": "history",
       "tags": [
         "release"
@@ -3417,7 +3164,6 @@
       "date": "1996-01-18",
       "title": "",
       "title_zh": "與 Lisa Marie Presley 離婚",
-      "category": "",
       "era": "history",
       "tags": [
         "history"
@@ -3427,7 +3173,6 @@
       "date": "1996-02-19",
       "title": "Brit Awards: performs \"Earth Song\" (Artist of a Generation)",
       "title_zh": "全英音樂獎：演唱〈Earth Song〉，獲頒「世代藝人」獎",
-      "category": "",
       "era": "history",
       "tags": [
         "performance"
@@ -3440,7 +3185,6 @@
       "date": "1996-04-08",
       "title": "",
       "title_zh": "單曲〈They Don't Care About Us〉發行",
-      "category": "",
       "era": "history",
       "tags": [
         "release"
@@ -3451,7 +3195,6 @@
       "date": "1996-05-29",
       "title": "HIStory World Tour announced",
       "title_zh": "HIStory World Tour 宣布展開",
-      "category": "",
       "era": "history",
       "tags": [
         "tour"
@@ -3463,7 +3206,6 @@
       "date": "1996-07-16",
       "title": "",
       "title_zh": "在汶萊舉辦皇家演唱會",
-      "category": "",
       "era": "history",
       "tags": [
         "performance"
@@ -3473,7 +3215,6 @@
       "date": "1996-09-09",
       "title": "",
       "title_zh": "單曲〈Stranger In Moscow〉發行",
-      "category": "",
       "era": "history",
       "tags": [
         "release"
@@ -3484,7 +3225,6 @@
       "date": "1996-09-07",
       "title": "HIStory World Tour begins in Prague",
       "title_zh": "HIStory World Tour 於捷克布拉格開幕",
-      "category": "",
       "era": "history",
       "tags": [
         "tour"
@@ -3496,7 +3236,6 @@
       "date": "1996-10-14",
       "title": "Arrives in Taiwan, stays at the Regent Taipei",
       "title_zh": "抵達桃園國際機場，下榻臺北晶華酒店",
-      "category": "",
       "era": "history",
       "tags": [
         "appearance",
@@ -3510,7 +3249,6 @@
       "date": "1996-10-15",
       "title": "",
       "title_zh": "前往泰一電器行和淘兒唱片購物",
-      "category": "",
       "era": "history",
       "tags": [
         "appearance",
@@ -3522,7 +3260,6 @@
       "date": "1996-10-17",
       "title": "",
       "title_zh": "前往湯城園區購物，回晶華酒店為億碩（Esonic）產品拍攝照片",
-      "category": "",
       "era": "history",
       "tags": [
         "photoshoot",
@@ -3534,7 +3271,6 @@
       "date": "1996-10-18",
       "title": "HIStory World Tour: first Taipei show, Zhongshan Soccer Stadium",
       "title_zh": "HIStory World Tour 臺北首場（中山足球場）",
-      "category": "",
       "era": "history",
       "tags": [
         "tour",
@@ -3548,7 +3284,6 @@
       "date": "1996-10-19",
       "title": "",
       "title_zh": "搭乘國內航班飛往高雄，下榻漢來飯店",
-      "category": "",
       "era": "history",
       "tags": [
         "appearance",
@@ -3560,7 +3295,6 @@
       "date": "1996-10-20",
       "title": "HIStory World Tour: Kaohsiung show, Chungcheng Stadium",
       "title_zh": "HIStory World Tour 高雄場（中正運動場）",
-      "category": "",
       "era": "history",
       "tags": [
         "tour",
@@ -3574,7 +3308,6 @@
       "date": "1996-10-21",
       "title": "",
       "title_zh": "搭乘國內航班返回臺北，為臺北第二場演出作準備",
-      "category": "",
       "era": "history",
       "tags": [
         "appearance",
@@ -3585,7 +3318,6 @@
       "date": "1996-10-22",
       "title": "HIStory World Tour: second Taipei show, Zhongshan Soccer Stadium",
       "title_zh": "HIStory World Tour 臺北第二場（中山足球場）",
-      "category": "",
       "era": "history",
       "tags": [
         "tour",
@@ -3599,7 +3331,6 @@
       "date": "1996-10-23",
       "title": "",
       "title_zh": "結束三場在臺灣的演出，麥可前往桃園國際機場飛往新加坡",
-      "category": "",
       "era": "history",
       "tags": [
         "appearance",
@@ -3610,7 +3341,6 @@
       "date": "1996-11-15",
       "title": "",
       "title_zh": "與 Debbie Rowe 結婚",
-      "category": "",
       "era": "history",
       "tags": [
         "history"
@@ -3620,7 +3350,6 @@
       "date": "1997-01-04",
       "title": "",
       "title_zh": "HIStory World Tour 第一階段於檀香山落幕",
-      "category": "",
       "era": "history",
       "tags": [
         "tour"
@@ -3630,7 +3359,6 @@
       "date": "1997-02-13",
       "title": "",
       "title_zh": "長子 Prince 出生",
-      "category": "",
       "era": "history",
       "tags": [
         "history"
@@ -3640,7 +3368,6 @@
       "date": "1997-03-21",
       "title": "",
       "title_zh": "先行單曲〈Blood on the Dance Floor〉發行",
-      "category": "",
       "era": "blood",
       "tags": [
         "release"
@@ -3651,7 +3378,6 @@
       "date": "1997-04-02",
       "title": "",
       "title_zh": "音樂短片〈Blood on the Dance Floor〉首播",
-      "category": "",
       "era": "blood",
       "tags": [
         "video_film"
@@ -3661,7 +3387,6 @@
       "date": "1997-05-06",
       "title": "Jackson 5 inducted into the Rock and Roll Hall of Fame",
       "title_zh": "Jackson 5 入選搖滾名人堂",
-      "category": "",
       "era": "blood",
       "tags": [
         "award"
@@ -3674,7 +3399,6 @@
       "date": "1997-05-14",
       "title": "Blood on the Dance Floor: HIStory in the Mix released",
       "title_zh": "混音專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
-      "category": "",
       "era": "blood",
       "tags": [
         "release"
@@ -3687,7 +3411,6 @@
       "date": "1997-05-31",
       "title": "",
       "title_zh": "HIStory World Tour 第二階段於德國布萊梅展開",
-      "category": "",
       "era": "blood",
       "tags": [
         "tour"
@@ -3697,7 +3420,6 @@
       "date": "1997-06-01",
       "title": "",
       "title_zh": "與臺灣電子公司億碩（Esonic）簽訂代言合約",
-      "category": "",
       "era": "blood",
       "tags": [
         "history",
@@ -3708,7 +3430,6 @@
       "date": "1997-07-30",
       "title": "",
       "title_zh": "單曲〈HIStory / Ghosts〉發行",
-      "category": "",
       "era": "blood",
       "tags": [
         "release"
@@ -3719,7 +3440,6 @@
       "date": "1997-10-15",
       "title": "HIStory World Tour ends in Durban, South Africa",
       "title_zh": "HIStory World Tour 於南非德班閉幕",
-      "category": "",
       "era": "blood",
       "tags": [
         "tour"
@@ -3732,7 +3452,6 @@
       "date": "1998-04-03",
       "title": "",
       "title_zh": "女兒 Paris 出生",
-      "category": "",
       "era": "blood",
       "tags": [
         "history"
@@ -3742,7 +3461,6 @@
       "date": "1999-03-20",
       "title": "",
       "title_zh": "在《Wetten Das 》節目上宣佈，將在韓國和德國舉辦慈善演唱會",
-      "category": "",
       "era": "blood",
       "tags": [
         "tv"
@@ -3752,7 +3470,6 @@
       "date": "1999-06-25",
       "title": "Michael Jackson & Friends benefit concerts (Seoul and Munich)",
       "title_zh": "MJ & Friends 慈善演唱會於韓國首爾舉行",
-      "category": "",
       "era": "blood",
       "tags": [
         "charity"
@@ -3765,7 +3482,6 @@
       "date": "1999-06-27",
       "title": "",
       "title_zh": "MJ & Friends 慈善演唱會於德國慕尼黑舉行",
-      "category": "",
       "era": "blood",
       "tags": [
         "charity"
@@ -3776,7 +3492,6 @@
       "date": "1999-10-08",
       "title": "",
       "title_zh": "與 Debbie Rowe 離婚",
-      "category": "",
       "era": "blood",
       "tags": [
         "history"
@@ -3786,7 +3501,6 @@
       "date": "2000-03-10",
       "title": "",
       "title_zh": "世界音樂獎「千禧年最佳藝人」",
-      "category": "",
       "era": "blood",
       "tags": [
         "award"
@@ -3796,7 +3510,6 @@
       "date": "2001-03-06",
       "title": "",
       "title_zh": "英國牛津大學演講",
-      "category": "",
       "era": "blood",
       "tags": [
         "charity"
@@ -3806,7 +3519,6 @@
       "date": "2001-03-19",
       "title": "Inducted into the Rock and Roll Hall of Fame as a solo artist",
       "title_zh": "以個人身分入選搖滾名人堂",
-      "category": "",
       "era": "blood",
       "tags": [
         "award"
@@ -3819,7 +3531,6 @@
       "date": "2001-08-22",
       "title": "",
       "title_zh": "先行單曲〈You Rock My World〉發行",
-      "category": "",
       "era": "invincible",
       "tags": [
         "release"
@@ -3830,7 +3541,6 @@
       "date": "2001-09-07",
       "title": "30th Anniversary Celebration, Madison Square Garden (first show)",
       "title_zh": "單飛 30 週年紀念演唱會於美國紐約舉行",
-      "category": "",
       "era": "invincible",
       "tags": [
         "performance"
@@ -3843,7 +3553,6 @@
       "date": "2001-09-10",
       "title": "30th Anniversary Celebration, Madison Square Garden (second show)",
       "title_zh": "單飛 30 週年紀念演唱會於美國紐約舉行，第二場",
-      "category": "",
       "era": "invincible",
       "tags": [
         "performance"
@@ -3856,7 +3565,6 @@
       "date": "2001-10-21",
       "title": "United We Stand: What More Can I Give benefit concert, Washington D.C.",
       "title_zh": "「United We Stand: What More Can I Give」義演（華盛頓特區）",
-      "category": "",
       "era": "invincible",
       "tags": [
         "charity"
@@ -3869,7 +3577,6 @@
       "date": "2001-10-30",
       "title": "Invincible released",
       "title_zh": "專輯《Invincible》發行",
-      "category": "",
       "era": "invincible",
       "tags": [
         "release"
@@ -3883,7 +3590,6 @@
       "date": "2001-12-05",
       "title": "",
       "title_zh": "單曲〈Cry〉發行",
-      "category": "",
       "era": "invincible",
       "tags": [
         "release"
@@ -3894,7 +3600,6 @@
       "date": "2002-04-20",
       "title": "",
       "title_zh": "American Bandstand 表演",
-      "category": "",
       "era": "invincible",
       "tags": [
         "performance"
@@ -3904,7 +3609,6 @@
       "date": "2002-04-24",
       "title": "",
       "title_zh": "「A Night at the Apollo」義演",
-      "category": "",
       "era": "invincible",
       "tags": [
         "charity"
@@ -3914,7 +3618,6 @@
       "date": "2003-02-03",
       "title": "Documentary Living with Michael Jackson airs in the UK",
       "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
-      "category": "",
       "era": "later",
       "tags": [
         "tv"
@@ -3926,7 +3629,6 @@
       "date": "2003-08-30",
       "title": "",
       "title_zh": "參加粉絲社群舉辦的生日派對",
-      "category": "",
       "era": "later",
       "tags": [
         "appearance"
@@ -3936,7 +3638,6 @@
       "date": "2003-11-18",
       "title": "Number Ones released",
       "title_zh": "精選輯《Number Ones》發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -3949,7 +3650,6 @@
       "date": "2003-11-22",
       "title": "",
       "title_zh": "單曲〈One More Chance〉發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -3961,7 +3661,6 @@
       "date": "2004-09-14",
       "title": "",
       "title_zh": "先行單曲〈Cheater〉在英國發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -3971,7 +3670,6 @@
       "date": "2004-11-16",
       "title": "",
       "title_zh": "精選套裝《The Ultimate Collection》發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -3982,7 +3680,6 @@
       "date": "2005-06-13",
       "title": "Verdict in the 2005 trial: not guilty on all counts",
       "title_zh": "2005 年審判宣判：所有罪名不成立",
-      "category": "",
       "era": "later",
       "tags": [
         "history"
@@ -3995,7 +3692,6 @@
       "date": "2005-07-19",
       "title": "",
       "title_zh": "精選輯《The Essential Michael Jackson》發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -4006,7 +3702,6 @@
       "date": "2005-07-25",
       "title": "",
       "title_zh": "演唱會實況《Live in Bucharest: The Dangerous Tour 》以 DVD 格式單獨發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -4017,7 +3712,6 @@
       "date": "2006-11-15",
       "title": "World Music Awards Diamond Award, London",
       "title_zh": "世界音樂獎「鑽石獎」（倫敦）",
-      "category": "",
       "era": "later",
       "tags": [
         "award"
@@ -4030,7 +3724,6 @@
       "date": "2006-12-25",
       "title": "",
       "title_zh": "出席 James Brown 葬禮",
-      "category": "",
       "era": "later",
       "tags": [
         "appearance"
@@ -4040,7 +3733,6 @@
       "date": "2007-03-04",
       "title": "",
       "title_zh": "前往日本參加兩場粉絲活動",
-      "category": "",
       "era": "later",
       "tags": [
         "appearance"
@@ -4050,7 +3742,6 @@
       "date": "2007-03-08",
       "title": "",
       "title_zh": "於東京舉行 VIP 見面會",
-      "category": "",
       "era": "later",
       "tags": [
         "appearance"
@@ -4060,7 +3751,6 @@
       "date": "2007-09-19",
       "title": "",
       "title_zh": "拍攝《Vogue》雜誌",
-      "category": "",
       "era": "later",
       "tags": [
         "photoshoot"
@@ -4070,7 +3760,6 @@
       "date": "2007-11-19",
       "title": "",
       "title_zh": "拍攝《Ebony》雜誌並接受專訪",
-      "category": "",
       "era": "later",
       "tags": [
         "photoshoot"
@@ -4080,7 +3769,6 @@
       "date": "2007-11-30",
       "title": "",
       "title_zh": "Epic 唱片宣佈將推出《Thriller 25》紀念專輯",
-      "category": "",
       "era": "later",
       "tags": [
         "history"
@@ -4090,7 +3778,6 @@
       "date": "2008-01-14",
       "title": "",
       "title_zh": "先行單曲〈The Girl Is Mine 2008〉在英國發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -4100,7 +3787,6 @@
       "date": "2008-01-23",
       "title": "",
       "title_zh": "單曲〈Wanna Be Startin' Somethin' 2008〉在英國發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -4110,7 +3796,6 @@
       "date": "2008-02-08",
       "title": "Thriller 25 released",
       "title_zh": "紀念專輯《Thriller 25》發行",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -4123,7 +3808,6 @@
       "date": "2008-08-22",
       "title": "",
       "title_zh": "精選輯《King of Pop》發行，為紀念麥可 50 歲生日",
-      "category": "",
       "era": "later",
       "tags": [
         "release"
@@ -4133,7 +3817,6 @@
       "date": "2009-03-05",
       "title": "Announces the This Is It concerts at The O2, London",
       "title_zh": "在倫敦 O2 宣布《THIS IS IT!》演唱會",
-      "category": "",
       "era": "later",
       "tags": [
         "appearance"
@@ -4146,7 +3829,6 @@
       "date": "2009-06-25",
       "title": "Death of Michael Jackson",
       "title_zh": "逝世於美國加州洛杉磯",
-      "category": "",
       "era": "later",
       "tags": [
         "history"
@@ -4158,7 +3840,6 @@
       "date": "2009-07-07",
       "title": "Michael Jackson memorial service, Staples Center",
       "title_zh": "追思會舉行，全球同步直播",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "history"
@@ -4171,7 +3852,6 @@
       "date": "2009-10-26",
       "title": "Michael Jackson's This Is It soundtrack released",
       "title_zh": "電影原聲帶《This Is It》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4184,7 +3864,6 @@
       "date": "2009-10-28",
       "title": "Michael Jackson's This Is It film released",
       "title_zh": "演唱會紀錄片《This Is It》上映",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "video_film"
@@ -4196,7 +3875,6 @@
       "date": "2010-11-02",
       "title": "",
       "title_zh": "太陽劇團宣佈推出《the Immortal World Tour 》巡迴致敬秀",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "history"
@@ -4206,7 +3884,6 @@
       "date": "2010-11-15",
       "title": "",
       "title_zh": "先行單曲〈Hold My Hand〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4217,7 +3894,6 @@
       "date": "2010-11-22",
       "title": "",
       "title_zh": "短片全紀錄套裝《Michael Jackson's Vision》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4228,7 +3904,6 @@
       "date": "2010-12-14",
       "title": "Michael released",
       "title_zh": "專輯《MICHAEL》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4242,7 +3917,6 @@
       "date": "2011-02-11",
       "title": "",
       "title_zh": "單曲〈Hollywood Tonight〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4253,7 +3927,6 @@
       "date": "2011-02-21",
       "title": "",
       "title_zh": "單曲〈Behind the Mask〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4264,7 +3937,6 @@
       "date": "2011-10-02",
       "title": "",
       "title_zh": "Immortal World Tour 於加拿大蒙特婁開幕",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "performance"
@@ -4274,7 +3946,6 @@
       "date": "2011-10-08",
       "title": "Michael Forever tribute concert, Cardiff",
       "title_zh": "「Michael Forever」紀念演唱會（卡地夫）",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "performance"
@@ -4286,7 +3957,6 @@
       "date": "2011-11-01",
       "title": "",
       "title_zh": "先行單曲〈Immortal Megamix〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4296,7 +3966,6 @@
       "date": "2011-11-07",
       "title": "Conrad Murray found guilty of involuntary manslaughter",
       "title_zh": "Conrad Murray 醫師過失致死罪名成立",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "history"
@@ -4308,7 +3977,6 @@
       "date": "2011-11-18",
       "title": "",
       "title_zh": "太陽劇團致敬秀原聲帶《Immortal》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4319,7 +3987,6 @@
       "date": "2012-06-01",
       "title": "",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉復刻發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4330,7 +3997,6 @@
       "date": "2012-08-14",
       "title": "",
       "title_zh": "先行混音單曲〈Bad (Afrojack Remix) [DJ Buddha Edit]〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4341,7 +4007,6 @@
       "date": "2012-09-18",
       "title": "Bad 25 released",
       "title_zh": "紀念專輯《Bad 25》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4355,7 +4020,6 @@
       "date": "2013-02-21",
       "title": "",
       "title_zh": "太陽劇團宣佈推出《Michael Jackson: One》駐場致敬秀",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "history"
@@ -4365,7 +4029,6 @@
       "date": "2013-06-28",
       "title": "",
       "title_zh": "Immortal World Tour 來臺灣舉辦五場演出",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "tour",
@@ -4376,7 +4039,6 @@
       "date": "2013-06-29",
       "title": "Cirque du Soleil's Michael Jackson ONE opens in Las Vegas",
       "title_zh": "《Michael Jackson: One》 於美國拉斯維加斯開幕",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "performance"
@@ -4388,7 +4050,6 @@
       "date": "2014-05-02",
       "title": "",
       "title_zh": "先行單曲〈Love Never Felt So Good〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4399,7 +4060,6 @@
       "date": "2014-05-13",
       "title": "Xscape released",
       "title_zh": "專輯《Xscape》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4413,7 +4073,6 @@
       "date": "2014-08-12",
       "title": "",
       "title_zh": "單曲〈A Place with No Name〉發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4424,7 +4083,6 @@
       "date": "2017-09-29",
       "title": "",
       "title_zh": "精選輯《Scream》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4435,7 +4093,6 @@
       "date": "2017-10-27",
       "title": "",
       "title_zh": "萬聖節動畫特輯《Michael Jackson's Halloween》於CBS播出",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "tv"
@@ -4445,7 +4102,6 @@
       "date": "2022-02-01",
       "title": "MJ the Musical opens on Broadway",
       "title_zh": "音樂劇《MJ》在百老匯開演",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "performance"
@@ -4457,7 +4113,6 @@
       "date": "2022-11-18",
       "title": "",
       "title_zh": "紀念專輯《Thriller 40》發行",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "release"
@@ -4468,7 +4123,6 @@
       "date": "2022-11-18",
       "title": "",
       "title_zh": "索尼音樂在誠品信義舉辦《Thriller 40》發行活動",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "history",
@@ -4479,7 +4133,6 @@
       "date": "2026-04-22",
       "title": "Biopic Michael released in Taiwan (as 麥可傑克森)",
       "title_zh": "傳記電影《麥可傑克森》在臺灣上映",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "video_film",
@@ -4493,7 +4146,6 @@
       "date": "2026-04-24",
       "title": "Biopic Michael released in theaters",
       "title_zh": "傳記電影《Michael》上映",
-      "category": "",
       "era": "posthumous",
       "tags": [
         "video_film"
