@@ -488,10 +488,6 @@ button.feedback-btn[hidden]{display:none}
 button.feedback-btn{margin-right:10px;vertical-align:top}
 .feedback-btn{vertical-align:top}
 @media(max-width:400px){.feedback-btn{padding:8px 11px;font-size:.76rem}button.feedback-btn{margin-right:6px}}
-/* 年度照片集左右毛玻璃：--edge 是模糊區寬度，--blur 是模糊強度 */
-.ystrip-wrap{position:relative;--edge:8%;--blur:6px}
-.ystrip{-webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}
-.ystrip-wrap::before,.ystrip-wrap::after{content:"";position:absolute;top:0;bottom:24px;width:var(--edge);z-index:5;pointer-events:none;-webkit-backdrop-filter:blur(var(--blur));backdrop-filter:blur(var(--blur))}
-.ystrip-wrap::before{left:0;-webkit-mask-image:linear-gradient(to right,#000 40%,transparent);mask-image:linear-gradient(to right,#000 40%,transparent)}
-.ystrip-wrap::after{right:0;-webkit-mask-image:linear-gradient(to left,#000 40%,transparent);mask-image:linear-gradient(to left,#000 40%,transparent)}
-@media(max-width:639px){.ystrip-wrap{--edge:9%;--blur:4px}}
+/* 年度照片集左右邊界柔化：--edge 是漸淡的寬度 */
+.ystrip{--edge:10%;-webkit-mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent);mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent)}
+@media(max-width:639px){.ystrip{--edge:8%}}
