@@ -162,7 +162,7 @@
       "name_zh": "Dangerous 時期",
       "start": "1991-11-04",
       "end": "1995-05-29",
-      "icon": "mask"
+      "icon": "images/icon/dangerous_icon.svg"
     },
     {
       "id": "history",
