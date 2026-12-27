@@ -122,7 +122,7 @@
       "name_zh": "Jackson 5 時期",
       "start": "1958",
       "end": "1975-06-30",
-      "icon": "images/icon/jackson5_icon.svg"
+      "icon": "images/icon/j5_icon.png"
     },
     {
       "id": "jacksons",
@@ -130,7 +130,7 @@
       "name_zh": "The Jacksons 時期",
       "start": "1975-07-01",
       "end": "1979-07-9",
-      "icon": "group"
+      "icon": "images/icon/jacksons_icon.png"
     },
     {
       "id": "offthewall",
@@ -154,7 +154,7 @@
       "name_zh": "Bad 時期",
       "start": "1987-07-20",
       "end": "1991-11-03",
-      "icon": "images/icon/bad_icon.svg"
+      "icon": "images/icon/bad_icon.png"
     },
     {
       "id": "dangerous",
@@ -162,7 +162,7 @@
       "name_zh": "Dangerous 時期",
       "start": "1991-11-04",
       "end": "1995-05-29",
-      "icon": "images/icon/dangerous_icon.svg"
+      "icon": "images/icon/dangerous_icon.png"
     },
     {
       "id": "history",
