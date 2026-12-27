@@ -354,15 +354,16 @@ function buildEvent(ev) {
   t.dateTime = ev.date;
   t.textContent = p.d ? `${p.m}月${p.d}日` : p.m ? `${p.m}月` : "日期未詳";
 
-  // 主標題：中文為主；標籤（如「台灣」）顯示在標題旁
+  // 主標題：中文為主；標籤（如「台灣」）顯示在標題下方
   const h3 = el("h3");
   const btn = el("button", "title-btn", label);
   btn.type = "button";
   btn.setAttribute("aria-expanded", "false");
   h3.append(btn);
-  for (const k of ev.tags || []) h3.append(pill(k, "pill"));
+  const tagRow = el("div", "ev-tags");
+  for (const k of ev.tags || []) tagRow.append(pill(k, "pill"));
 
-  // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 標籤／來源
+  // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 來源
   const wrap = el("div", "wrap");
   if (ev.title_zh && ev.title) wrap.append(el("p", "en", ev.title));
   if (ev.image) wrap.append(buildShot(ev.image, label));
@@ -370,7 +371,6 @@ function buildEvent(ev) {
   const vid = parseYouTube(ev.youtube);
   if (vid) wrap.append(buildVideo(vid, li, label));
   const meta = el("div", "meta");
-  for (const k of ev.tags || []) meta.append(pill(k, "tag"));
   if (ev.source_url) {
     const a = el("a", "", ev.source ? "來源：" + ev.source : "來源連結");
     a.href = ev.source_url; a.target = "_blank"; a.rel = "noopener";
@@ -378,7 +378,7 @@ function buildEvent(ev) {
   } else if (ev.source) {
     meta.append("來源：" + ev.source);
   }
-  wrap.append(meta);
+  if (meta.hasChildNodes()) wrap.append(meta); // 沒有來源就不留空白列
   const more = el("div", "more");
   more.append(wrap);
 
@@ -392,7 +392,9 @@ function buildEvent(ev) {
   });
 
   const body = el("div", "body");
-  body.append(h3, more);
+  body.append(h3);
+  if (tagRow.hasChildNodes()) body.append(tagRow);
+  body.append(more);
   li.append(t, body);
   return li;
 }
