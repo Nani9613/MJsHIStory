@@ -46,6 +46,10 @@
     "photoshoot": {
       "name_zh": "攝影拍攝",
       "color": "#FFAAD5"
+    },
+    "interview": {
+      "name_zh": "專訪",
+      "color": "#A6FFFF"
     }
   },
   "tags": {
@@ -1845,7 +1849,7 @@
     {
       "date": "1991-10-07",
       "title": "",
-      "title_zh": "ET 在 Neverland 舉辦婚禮",
+      "title_zh": "Elizabeth Taylor 在 Neverland 舉辦婚禮",
       "category": "history",
       "era": "bad"
     },
@@ -2051,7 +2055,7 @@
     {
       "date": "1992-08-25",
       "title": "",
-      "title_zh": "登記註冊「反重力裝置鞋」專利",
+      "title_zh": "註冊登記)「反重力裝置鞋」專利",
       "category": "history",
       "era": "dangerous"
     },
@@ -2102,7 +2106,7 @@
       "date": "1993-02-10",
       "title": "Oprah Winfrey interview broadcast from Neverland",
       "title_zh": "接受 Oprah 專訪，透過電視向全球觀眾進行現場直播",
-      "category": "tv",
+      "category": "interview",
       "era": "dangerous",
       "youtube": "https://www.youtube.com/watch?v=jKlqIh4STt8",
       "source": "Wikipedia",
@@ -2165,7 +2169,7 @@
     {
       "date": "1993-09-03",
       "title": "",
-      "title_zh": "傑克森家族抵達臺灣，支持麥可並試圖幫助他克服用藥問題",
+      "title_zh": "傑克森家族抵達臺灣，支持麥可並介入他的用藥問題",
       "category": "history",
       "era": "dangerous",
       "tags": [
@@ -2303,7 +2307,7 @@
       "date": "1995-06-14",
       "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 接受 Diane Sawyer 專訪",
-      "category": "tv",
+      "category": "interview",
       "era": "history",
       "youtube": "https://www.youtube.com/watch?v=tnFX4PgWNqw&t=326s",
       "source": "Wikipedia",
@@ -2610,7 +2614,7 @@
     {
       "date": "1999-03-20",
       "title": "",
-      "title_zh": "在節目 Wetten Das 上宣布將在韓國及德國舉辦慈善演唱會",
+      "title_zh": "在《Wetten Das 》節目上宣佈，將在韓國和德國舉辦慈善演唱會",
       "category": "tv",
       "era": "blood"
     },
@@ -2856,7 +2860,28 @@
       "era": "later"
     },
     {
-      "date": "2008-02-11",
+      "date": "2007-11-30",
+      "title": "",
+      "title_zh": "Epic 唱片宣佈將推出《Thriller 25》紀念專輯",
+      "category": "history",
+      "era": "later"
+    },
+    {
+      "date": "2008-01-14",
+      "title": "",
+      "title_zh": "先行單曲〈The Girl Is Mine 2008〉在英國發行",
+      "category": "release",
+      "era": "later"
+    },
+    {
+      "date": "2008-01-23",
+      "title": "",
+      "title_zh": "單曲〈Wanna Be Startin' Somethin' 2008〉在英國發行",
+      "category": "release",
+      "era": "later"
+    },
+    {
+      "date": "2008-02-08",
       "title": "Thriller 25 released",
       "title_zh": "紀念專輯《Thriller 25》發行",
       "category": "release",
@@ -2864,6 +2889,13 @@
       "image": "images/2008-thriller25cover.webp",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Thriller_25"
+    },
+    {
+      "date": "2008-08-22",
+      "title": "",
+      "title_zh": "精選輯《King of Pop》發行，為紀念麥可 50 歲生日",
+      "category": "release",
+      "era": "later"
     },
     {
       "date": "2009-03-05",
