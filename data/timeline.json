@@ -122,7 +122,7 @@
       "name_zh": "Jackson 5 時期",
       "start": "1958",
       "end": "1975-06-30",
-      "icon": "mic"
+      "icon": "images/icon/jackson5_icon.svg"
     },
     {
       "id": "jacksons",
@@ -146,7 +146,7 @@
       "name_zh": "Thriller 時期",
       "start": "1982-10-18",
       "end": "1987-07-19",
-      "icon": "glove"
+      "icon": "images/icon/thriller_icon.svg"
     },
     {
       "id": "bad",
@@ -170,7 +170,7 @@
       "name_zh": "HIStory 時期",
       "start": "1995-05-29",
       "end": "1997-03-20",
-      "icon": "book"
+      "icon": "images/icon/history_icon.png"
     },
     {
       "id": "blood",
@@ -186,7 +186,7 @@
       "name_zh": "Invincible 時期",
       "start": "2001-08-22",
       "end": "2003-02-02",
-      "icon": "shield"
+      "icon": "images/icon/invincible_icon.png"
     },
     {
       "id": "later",
@@ -201,7 +201,7 @@
       "name": "Posthumous",
       "name_zh": "逝世後",
       "start": "2009-06-25",
-      "icon": "heart"
+      "icon": "images/icon/estate_icon.png"
     }
   ],
   "events": [
