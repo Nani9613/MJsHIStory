@@ -475,10 +475,27 @@ const ERA_BG_SCALE = [
   [/blood|botdf/i, 2.1],
 ];
 let eraBgId = null, eraBgTimer = 0;
+let eraBgWarm = false;
+function preloadEraBg() { // 先在背景把各時期的圖抓下來，切換時比較不會空白
+  if (eraBgWarm || !DATA || !DATA.eras) return;
+  eraBgWarm = true;
+  for (const e of DATA.eras) {
+    const src = e.bg || e.icon;
+    if (src && /\.(svg|png|jpe?g|webp|gif)$/i.test(src)) new Image().src = src;
+  }
+}
 function setEraBg(id) {
   if (id === eraBgId) return;
+  preloadEraBg();
   eraBgId = id;
   clearTimeout(eraBgTimer);
+  // 一離開時期就淡出舊圖；新圖還沒載好之前保持空白（各自一層，iPad 的 Safari 才不會略過動畫）
+  for (const old of document.querySelectorAll(".era-bg")) {
+    const from = getComputedStyle(old).opacity;
+    old.classList.remove("on");
+    if (!old.animate) { old.remove(); continue; }
+    old.animate([{ opacity: from }, { opacity: 0 }], { duration: 350, easing: "ease" }).onfinish = () => old.remove();
+  }
   eraBgTimer = setTimeout(async () => { // 快速跳轉途中經過的時期不換，停下來才換
     const era = (DATA.eras || []).find((e) => e.id === id);
     const src = era && (era.bg || era.icon); // 有填 "bg" 就用它當背景，沒填就用 icon
@@ -487,13 +504,6 @@ function setEraBg(id) {
       img.src = src;
       try { await img.decode(); } catch (e) {}
       if (id !== eraBgId) return; // 載入期間又換了時期
-    }
-    // 舊圖淡出、新圖淡入，各自一層（iPad 的 Safari 才不會略過動畫）
-    for (const old of document.querySelectorAll(".era-bg")) {
-      const from = getComputedStyle(old).opacity;
-      old.classList.remove("on");
-      if (!old.animate) { old.remove(); continue; }
-      old.animate([{ opacity: from }, { opacity: 0 }], { duration: 600, easing: "ease" }).onfinish = () => old.remove();
     }
     const ic = src && iconEl(src);
     if (!ic) return;
