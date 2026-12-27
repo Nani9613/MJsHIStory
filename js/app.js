@@ -264,6 +264,12 @@ function iconEl(v) {
   box.setAttribute("aria-hidden", "true");
   if (ICONS[v]) {
     box.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + ICONS[v] + "</svg>";
+  } else if (/\.(svg|png|webp)$/i.test(v) && !/^https?:/.test(v)) {
+    // 單色透明圖：只取形狀，顏色跟著文字（淺色／深色／滑過都自動換）
+    const shape = el("span", "ico-mask");
+    const url = 'url("' + encodeURI(v) + '")';
+    shape.style.webkitMaskImage = url; shape.style.maskImage = url;
+    box.append(shape);
   } else if (/\.(svg|png|jpe?g|webp|gif)$/i.test(v) || /^https?:/.test(v)) {
     const img = el("img"); img.src = v; img.alt = ""; box.append(img);
   } else {
