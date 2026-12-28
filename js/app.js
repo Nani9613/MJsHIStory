@@ -940,7 +940,9 @@ function buildToday() {
     const b = el("button", "today-item");
     b.type = "button";
     const y = dateParts(ev.date).y, ago = cy - y;
-    b.append(el("span", "ty", String(y)), el("span", "tt", ev.title_zh || ev.title));
+    const tt = el("span", "tt", ev.title_zh || ev.title);
+    for (const k of ev.tags || []) tt.append(pill(k, "pill")); // 標籤接在名稱後面
+    b.append(el("span", "ty", String(y)), tt);
     b.addEventListener("click", () => {
       b.blur(); // 點完就取消焦點，區塊顏色立刻恢復（手機也不會卡在按下的顏色）
       jumpToEvent(ev._i);
