@@ -496,3 +496,5 @@ button.feedback-btn{margin-right:10px;vertical-align:top}
 /* 固定字級：避免部分手機瀏覽器自動放大文字 */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:639px){html{font-size:15px}}
+/* Blood on the Dance Floor 小圖示放大：改 scale 的數字 */
+.eras a .ico.ico-blood,.era-name .ico.ico-blood{transform:scale(1.4)}
