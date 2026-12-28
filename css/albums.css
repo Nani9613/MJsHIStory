@@ -1,0 +1,22 @@
+.g-sales{order:1;margin-top:14px}
+.sales-btn{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:none;color:inherit;font:inherit;cursor:pointer}
+.sales-btn:hover{color:var(--gold);border-color:var(--gold)}
+.sales-page{position:fixed;inset:0;z-index:150;overflow-y:auto;background:var(--bg,#121212);color:var(--ink);padding:calc(16px + env(safe-area-inset-top,0px)) 16px 48px}
+.sales-page[hidden]{display:none}
+.sales-wrap{max-width:960px;margin:0 auto}
+.sales-back{padding:8px 18px;border:1px solid var(--line);border-radius:99px;background:none;color:inherit;font:inherit;cursor:pointer}
+.sales-page h2{text-align:center;margin:20px 0}
+.sales-chart{display:flex;gap:10px;overflow-x:auto;padding-bottom:12px}
+.sales-col{flex:1 0 72px;display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0 2px}
+.sales-area{height:300px;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+.sales-bar{width:70%;background:var(--gold);opacity:.55;border-radius:4px 4px 0 0}
+.sales-col.empty .sales-bar{background:none;border:1px dashed currentColor}
+.sales-col:hover .sales-bar,.sales-col[aria-pressed="true"] .sales-bar{opacity:1}
+.sales-col[aria-pressed="true"] .sales-name{color:var(--gold)}
+.sales-val,.sales-year{font-size:.78rem;opacity:.75}
+.sales-name{font-size:.82rem;line-height:1.3;min-height:2.6em;text-align:center}
+.sales-info{margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+.sales-info h3{margin:0;font-size:1.5rem;color:var(--gold)}
+.sales-info ul{list-style:none;padding:0;line-height:2}
+.sales-info small,.sales-date,.sales-note{opacity:.65}
+body.sales-open{overflow:hidden}
