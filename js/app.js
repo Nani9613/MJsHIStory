@@ -288,7 +288,7 @@ function buildEra(era, count) {
   const btn = el("button", "era-btn");
   btn.type = "button";
   btn.setAttribute("aria-expanded", String(!collapsed));
-  const ic = iconEl(era.icon);
+  const ic = iconEl(era.bg || era.icon);
   if (ic) btn.append(ic);
   btn.append(el("span", "era-zh", era.name_zh || era.name));
   if (era.name_zh) btn.append(el("i", "", era.name));
@@ -362,11 +362,19 @@ function buildEvent(ev) {
 
   // 主標題：中文為主；標籤（如「台灣」）顯示在標題旁
   const h3 = el("h3");
-  const btn = el("button", "title-btn", label);
-  btn.type = "button";
+  // 用 span 當按鈕，文字才能自然換行；標題最後幾個字和第一個標籤綁在一起，標籤不會單獨掉到下一行
+  const btn = el("span", "title-btn");
+  btn.setAttribute("role", "button");
+  btn.tabIndex = 0;
   btn.setAttribute("aria-expanded", "false");
+  btn.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); btn.click(); } };
+  const tail = (label.match(/([A-Za-z0-9'’.\-]+[〉》」』）)]*|.{1,2}[〉》」』）)]*)$/u) || [label])[0];
+  const keep = el("span", "nw", tail);
+  keep.append(el("span", "sign"));
+  const tags = (ev.tags || []).map((k) => pill(k, "pill"));
+  if (tags.length) keep.append(tags.shift());
+  btn.append(label.slice(0, label.length - tail.length), keep, ...tags);
   h3.append(btn);
-  for (const k of ev.tags || []) h3.append(pill(k, "pill"));
 
   // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 來源
   const wrap = el("div", "wrap");
@@ -473,6 +481,7 @@ const ERA_BG_SCALE = [
   [/thriller/i, 1.5],
   [/dangerous/i, 1.6],
   [/blood|botdf/i, 2.1],
+  [/晚年/, 1, 1.9], // 第三個數字是手機版倍率（沒填就跟電腦版一樣）
 ];
 let eraBgId = null, eraBgTimer = 0;
 let eraBgWarm = false;
@@ -511,6 +520,7 @@ function setEraBg(id) {
     layer.setAttribute("aria-hidden", "true");
     const hit = ERA_BG_SCALE.find(([re]) => re.test(`${era.id} ${era.name} ${era.name_zh || ""}`));
     layer.style.setProperty("--s", hit ? hit[1] : 1);
+    layer.style.setProperty("--sm", hit ? hit[2] || hit[1] : 1);
     layer.append(ic);
     document.body.append(layer);
     if (layer.animate) layer.animate([{ opacity: 0 }, { opacity: getComputedStyle(layer).opacity }], { duration: 600, easing: "ease" });
