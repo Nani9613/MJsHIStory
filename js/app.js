@@ -869,7 +869,7 @@ function buildQuote() {
   const list = (DATA.quotes || []).filter((q) => q && (q.text_zh || q.text));
   box.replaceChildren();
   if (!list.length) { box.hidden = true; return; }
-  const now = new Date();
+  const now = appNow();
   const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000); // 以使用者本地日期為準
   const cycle = Math.floor(day / list.length);
   const q = list[seededShuffle(list.length, cycle)[day % list.length]];
@@ -891,6 +891,18 @@ function buildQuote() {
   centerShortQuote(box, txt);
 }
 
+// 網址參數預覽：?today=09-07 或 ?today=2027-09-07，沒帶或格式不對就用裝置的今天
+function appNow() {
+  const now = new Date();
+  const m = /^(?:(\d{4})-)?(\d{1,2})-(\d{1,2})$/.exec(new URLSearchParams(location.search).get("today") || "");
+  if (!m) return now;
+  const mm = +m[2], dd = +m[3];
+  let y = m[1] ? +m[1] : now.getFullYear();
+  if (!m[1] && mm === 2 && dd === 29) while (new Date(y, 1, 29).getDate() !== 29) y++; // 沒寫年份的 2/29 改用閏年
+  const d = new Date(y, mm - 1, dd);
+  return d.getMonth() === mm - 1 && d.getDate() === dd ? d : now; // 擋掉 13-01、02-30 這類日期
+}
+
 /* ---------- 歷史上的今天 ----------
    以使用者裝置的日期（月／日）比對所有「有完整月日」的事件，列出歷年同一天發生的事。
    今天沒有任何事件時，整個區塊不顯示。
@@ -898,7 +910,7 @@ function buildQuote() {
 function buildToday() {
   const box = $("today");
   if (!box) return;
-  const now = new Date();
+  const now = appNow();
   const cy = now.getFullYear(), tm = now.getMonth() + 1, td = now.getDate();
   const list = (DATA.events || [])
     .filter((ev) => { const p = dateParts(ev.date); return p.m === tm && p.d === td; })
