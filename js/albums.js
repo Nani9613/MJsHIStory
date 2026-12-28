@@ -1,11 +1,9 @@
 /* 專輯銷量頁：資料在 data/albums.json */
 (function () {
-  const openBtn = document.getElementById("salesBtn");
   const page = document.getElementById("salesPage");
-  if (!openBtn || !page) return;
+  const bar = page.querySelector(".ys-bar");
   const chart = page.querySelector(".sales-chart");
   const info = page.querySelector(".sales-info");
-  let loaded = false;
   const make = (tag, cls, text) => {
     const n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -31,14 +29,18 @@
     info.append(list);
   }
 
+  let data = null;
   async function load() {
-    if (loaded) return;
     try {
-      const res = await fetch("data/albums.json");
-      if (!res.ok) throw new Error(res.status);
-      const data = await res.json();
+      if (!data) {
+        const res = await fetch("data/albums.json");
+        if (!res.ok) throw new Error(res.status);
+        data = await res.json();
+      }
       const max = Math.max(1, ...data.albums.map((a) => a.sales || 0));
-      chart.replaceChildren();
+      chart.replaceChildren(); // 每次進來都重畫，動畫才會重播
+      chart.scrollLeft = 0; bar.value = 0;
+      info.replaceChildren(make("p", "", "點擊直條查看專輯資訊"));
       for (const a of data.albums) {
         const btn = make("button", "sales-col" + (has(a) ? "" : " empty"));
         btn.type = "button";
@@ -48,29 +50,52 @@
         bar.style.height = has(a) ? `${(a.sales / max) * 88}%` : "24px";
         area.append(make("span", "sales-val", has(a) ? a.sales + "M" : "待補"), bar);
         btn.append(area, make("span", "sales-name", a.title), make("span", "sales-year", a.date.slice(0, 4)));
+        btn.style.setProperty("--i", chart.children.length); // 由左到右依序長出來
+        if (has(a)) countUp(area.firstChild, a.sales, chart.children.length * 70);
         btn.onclick = () => select(a, btn, data.sales_label || "銷量");
         chart.append(btn);
       }
       page.querySelector(".sales-note").textContent = data.note || "";
-      loaded = true;
     } catch (e) {
       chart.textContent = "專輯資料載入失敗，請稍後再試。";
     }
   }
 
-  function show(on) {
+  // 數字跟著直條一起往上跳
+  function countUp(node, end, delay) {
+    const start = performance.now() + delay;
+    node.textContent = "0.0M";
+    const tick = (now) => {
+      const t = Math.min(1, Math.max(0, (now - start) / 1100));
+      node.textContent = t < 1 ? (end * (1 - Math.pow(1 - t, 3))).toFixed(1) + "M" : end + "M";
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  // 卷軸與直方圖互相同步
+  const range = () => chart.scrollWidth - chart.clientWidth;
+  bar.addEventListener("input", () => { chart.scrollLeft = (bar.value / 999) * range(); });
+  chart.addEventListener("scroll", () => { bar.value = range() > 0 ? Math.round((chart.scrollLeft / range()) * 999) : 0; }, { passive: true });
+
+  // 網址是 #album 就顯示排行頁；瀏覽器的上一頁、下一頁也適用
+  let savedY = 0;
+  function route() {
+    const on = location.hash === "#album";
+    if (on === !page.hidden) return;
+    if (on) savedY = window.scrollY;
     page.hidden = !on;
     document.body.classList.toggle("sales-open", on);
-    if (on) { load(); page.querySelector(".sales-back").focus(); }
-    else openBtn.focus({ preventScroll: true });
+    if (on) { page.scrollTop = 0; load(); }
+    else requestAnimationFrame(() => window.scrollTo({ top: savedY, behavior: "instant" })); // 回到原本的位置
   }
-  openBtn.onclick = () => {
+  const openBtn = document.getElementById("salesBtn");
+  openBtn.addEventListener("click", () => {
     if (document.body.classList.contains("panel-open")) document.getElementById("panelClose").click();
-    history.pushState({ sales: true }, "");
-    show(true);
-  };
-  const back = () => history.back(); // 與瀏覽器的「上一頁」走同一條路
-  page.querySelector(".sales-back").onclick = back;
+  });
+  const back = () => history.back();
+  page.querySelector(".sales-back").addEventListener("click", back);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !page.hidden) back(); });
-  window.addEventListener("popstate", (e) => show(!!(e.state && e.state.sales)));
+  window.addEventListener("hashchange", route);
+  window.addEventListener("popstate", route);
 })();

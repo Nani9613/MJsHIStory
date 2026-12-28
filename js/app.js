@@ -1743,6 +1743,7 @@ function enterSite() {
     document.body.classList.add("entering");
     if (pendingHash) {
       const target = document.getElementById(pendingHash);
+      if (pendingHash === "album") location.hash = "album"; // 直接開 /#album：播完進場動畫後顯示排行頁
       pendingHash = "";
       if (target) target.scrollIntoView({ block: "start", behavior: "instant" });
     }
