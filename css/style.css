@@ -501,3 +501,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* 標籤和事件文字置中對齊：偏高就把 .18em 改小，偏低就改大 */
 .ev h3 .pill,.today-item .pill{vertical-align:.18em;line-height:1.5}
 .today-item .tt .pill{margin-left:.9em}
+body.tag-filtering :is(.quote,.today,.ystrip-wrap){display:none!important}
