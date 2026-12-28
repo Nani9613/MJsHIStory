@@ -19,7 +19,7 @@
       "color": "#b8901f"
     },
     "tour": {
-      "name_zh": "巡迴演唱會",
+      "name_zh": "演唱會",
       "color": "#d9622b"
     },
     "award": {
@@ -27,7 +27,7 @@
       "color": "#f1c232"
     },
     "charity": {
-      "name_zh": "慈善公益",
+      "name_zh": "社會關懷",
       "color": "#38761d"
     },
     "video_film": {
@@ -35,17 +35,17 @@
       "color": "#674ea7"
     },
     "writing/recording": {
-      "name_zh": "創作／錄製",
+      "name_zh": "歌曲錄製",
       "color": "#3cb371",
       "color_dark": "#79ff79"
     },
     "photoshoot": {
-      "name_zh": "拍攝行程",
+      "name_zh": "商業攝影",
       "color": "#c1769c",
       "color_dark": "#ffaad5"
     },
     "interview": {
-      "name_zh": "專訪",
+      "name_zh": "專訪行程",
       "color": "#45818e",
       "color_dark": "#a6ffff"
     },
@@ -4773,8 +4773,8 @@
       "source": "1992 年 6 月 18 日《Dancing the Dream》詩集散文著作"
     },
     {
-      "text_zh": "請去追逐你的夢想。無論你的理想是什麼，你都能成為你想成為的人。",
-      "text": "Please go for your dreams. Whatever your ideals, you can become whatever you want to become."
+      "text_zh": "追尋你的夢想。無論你的理想是什麼，你都能成為你想成為的人。",
+      "text": "Go for your dreams. Whatever your ideals, you can become whatever you want to become."
     }
   ]
 }
