@@ -76,7 +76,11 @@ function normalizeEras() {
   (DATA.events || []).forEach((ev, i) => { ev._i = i; }); // 事件編號，「歷史上的今天」跳到時間軸上的事件時用
   for (const ev of DATA.events || []) {
     const key = eraBound(ev.date, false);
-    if (ev.era) {
+    // 早於第一個時期開始日的事件：不屬於任何時期，但仍顯示在時間軸最前面
+    ev._pre = !!eras.length && eras[0]._lo !== undefined && key < eras[0]._lo;
+    if (ev._pre) {
+      ev._era = null;
+    } else if (ev.era) {
       ev._era = ev.era;
       const e = byId[ev.era];
       if (!e) console.warn(`[事件] ${ev.id || ev.title_zh || ev.date} 的 era「${ev.era}」不存在`);
@@ -418,6 +422,28 @@ function render() {
   const ul = el("ul", "events"); // 所有時期共用同一條時間軸
   let shown = 0;
   let prevYear = null;
+  // 第一個時期之前的事件：沒有時期標題，直接排在時間軸最前面
+  const pre = DATA.events
+    .filter((e) => e._pre && matches(e))
+    .sort((a, b) => dateKey(a.date) - dateKey(b.date));
+  if (pre.length) {
+    shown += pre.length;
+    const group = el("li", "era-group");
+    const items = el("ul", "era-items");
+    let yg = null, ygRows = null;
+    for (const ev of pre) {
+      const y = dateParts(ev.date).y;
+      if (!yg || y !== prevYear) {
+        yg = buildYearGroup(y, y === prevYear);
+        ygRows = yg.querySelector(".yg-rows");
+        items.append(yg);
+      }
+      prevYear = y;
+      ygRows.append(buildEvent(ev));
+    }
+    group.append(items);
+    ul.append(group);
+  }
   for (const era of DATA.eras) {
     const list = DATA.events
       .filter((e) => e._era === era.id && matches(e))
