@@ -6,8 +6,8 @@
       "color": "#ff0000",
       "color_dark": "#ff0000"
     },
-    "accusation": {
-      "name_zh": "指控案件",
+    "lawsuit": {
+      "name_zh": "法律訴訟",
       "color": "#1b1b1b",
       "color_dark": "#e8e2cc"
     },
@@ -3223,19 +3223,28 @@
       "date": "1993-06-30",
       "title": "",
       "title_zh": "與 Gordon Sasaki 醫師會面，表達在為演唱會彩排時頭皮感到劇烈疼痛",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-07-03",
       "title": "",
       "title_zh": "醫師 Gordon Sasaki 首次給麥可開立 Percocet 止痛藥",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-07-20",
       "title": "",
       "title_zh": "彩排 Dangerous World Tour 期間，頭皮發生劇烈疼痛，再次提出服用 Percocet 止痛藥",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-08-10",
@@ -3251,25 +3260,38 @@
       "date": "1993-08-10",
       "title": "",
       "title_zh": "提出取消或延期舉辦 Dangerous World Tour 被製作人 Marcel Avram 拒絕",
-      "era": ""
+      "era": "",
+      "tags": [
+        "tour",
+        "history"
+      ]
     },
     {
       "date": "1993-08-15",
       "title": "",
       "title_zh": "護理師 Debbie Rowe 陪同會面醫師 Gordon Sasaki ，並給麥可改注射 Demerol，以緩解他疤痕上的極度疼痛",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-08-16",
       "title": "",
       "title_zh": "Dangerous World Tour 在美國洛杉磯進行彩排",
-      "era": ""
+      "era": "",
+      "tags": [
+        "tour"
+      ]
     },
     {
       "date": "1993-08-20",
       "title": "",
       "title_zh": "改服用 Toradol 以緩解疼痛，晚間被帶離舊金山前往泰國進行巡演",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-08-21",
@@ -3294,13 +3316,19 @@
       "date": "1993-08-30",
       "title": "",
       "title_zh": "警方搜查麥可在拉斯維加斯居住的酒店房間",
-      "era": ""
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
     },
     {
       "date": "1993-08-30",
       "title": "",
       "title_zh": "頭部劇烈疼痛以至於在後臺倒下，新加坡第二場宣佈延期",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-09-03",
@@ -3392,7 +3420,10 @@
       "date": "1993-11-08",
       "title": "",
       "title_zh": "警方突襲搜查 Hayvenhurst",
-      "era": ""
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
     },
     {
       "date": "1993-11-11",
@@ -3419,7 +3450,10 @@
       "date": "1993-11-19",
       "title": "",
       "title_zh": "住進歌手 Elton John 住所，Elton 替麥可安排治療師，以對抗藥物成癮",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-12-01",
@@ -3435,31 +3469,46 @@
       "date": "1993-12-10",
       "title": "",
       "title_zh": "麥可離開英國倫敦返回 Neverland",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1993-12-13",
       "title": "",
       "title_zh": "搜索令核發，警方將對麥可的身體特徵及私密部位拍攝照片",
-      "era": ""
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
     },
     {
       "date": "1993-12-20",
       "title": "",
       "title_zh": "警方持搜索令在醫師陪同下對麥可進行搜索拍攝",
-      "era": ""
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
     },
     {
       "date": "1993-12-28",
       "title": "",
       "title_zh": "巡演製作人 Marcel Avram 對麥可提出 2000 萬美元的違約指控",
-      "era": ""
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
     },
     {
       "date": "1994-02-05",
       "title": "",
       "title_zh": "在美國紐約 Hit Factory 錄音室，開始製作新專輯",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "date": "1994-05-26",
@@ -3476,19 +3525,28 @@
       "date": "1994-07-11",
       "title": "",
       "title_zh": "媒體得知麥可與 Lisa Marie Presley 已成為夫妻",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1994-07-25",
       "title": "",
       "title_zh": "兩方發言人皆出面駁斥婚姻消息",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1994-08-01",
       "title": "",
       "title_zh": "與 Lisa Marie Presley 共同宣佈成為夫妻",
-      "era": ""
+      "era": "",
+      "tags": [
+        "history"
+      ]
     },
     {
       "date": "1994-10",
@@ -4181,11 +4239,39 @@
       "title_zh": "2005 年審判宣判：所有罪名不成立",
       "era": "",
       "tags": [
+        "lawsuit",
         "history"
       ],
       "youtube": "https://www.youtube.com/watch?v=JFBEDgontj0&t=799s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "date": "2005-06-17",
+      "title": "",
+      "title_zh": "個人護照和 300 萬保釋金歸還給麥可",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2005-06-19",
+      "title": "",
+      "title_zh": "與孩子們一起前往法國巴黎，並表示不會再住在 Neverland",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2005-07-11",
+      "title": "",
+      "title_zh": "遭到金融公司起訴，要求賠償 4800 萬美元",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
     },
     {
       "date": "2005-07-19",
@@ -4208,9 +4294,180 @@
       "image": "images/2005-dangerous dvd.webp"
     },
     {
+      "date": "2005-11-21",
+      "title": "",
+      "title_zh": "前商業夥伴 Dieter Wiesner 對麥可提起民事訴訟",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2005-12-24",
+      "title": "",
+      "title_zh": "與孩子們一同觀賞電影《金剛》",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2005-12-30",
+      "title": "",
+      "title_zh": "與孩子們一同觀賞電影《哈利波特：火盃的考驗》",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-01-07",
+      "title": "",
+      "title_zh": "與孩子們一同觀賞電影《孤雛淚》",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-02-20",
+      "title": "",
+      "title_zh": "限量單曲套裝《Visionary：The Video Singles》發行",
+      "era": "",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "date": "2006-04",
+      "title": "",
+      "title_zh": "麥可的律師向加州最高法院提出複審請願，要求重新審查先前裁決，而該裁決讓前妻 Debbie Rowe 有機會取得 Prince 和 Paris 的監護權",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2006-04-17",
+      "title": "",
+      "title_zh": "法官駁回一起訴訟，Joseph Bartucci Jr.聲稱自己曾在 1984 年遭到麥可侵犯",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2006-05-24",
+      "title": "",
+      "title_zh": "法院駁回麥可針對前妻 Debbie Rowe 探視權判決所提出的上訴",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2006-05-26",
+      "title": "",
+      "title_zh": "與經紀人 Raymone 、保姆 Grace 及孩子們一同抵達日本東京",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-05-27",
+      "title": "",
+      "title_zh": "出席日本 MTV 頒獎典禮，獲頒 MTV 傳奇獎",
+      "era": "",
+      "tags": [
+        "award"
+      ]
+    },
+    {
+      "date": "2006-05-28",
+      "title": "",
+      "title_zh": "與經紀人 Raymone 、保姆 Grace 及孩子們一同拜訪東京的一家孤兒院",
+      "era": "",
+      "tags": [
+        "charity"
+      ]
+    },
+    {
+      "date": "2006-05-29",
+      "title": "",
+      "title_zh": "在日本東京的酒店開商務會議",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-05-30",
+      "title": "",
+      "title_zh": "與保姆 Grace 及孩子們一起去日本東京迪士尼樂園",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-05-31",
+      "title": "",
+      "title_zh": "驚喜現身日本東京的電視綜藝節目 SMAP×SMAP",
+      "era": "",
+      "tags": [
+        "tv"
+      ]
+    },
+    {
+      "date": "2006-07-03",
+      "title": "",
+      "title_zh": "前妻 Debbie Rowe 起訴麥可，要求他支付含生活費共 24 萬美元",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2006-08-29",
+      "title": "",
+      "title_zh": "保姆 Grace 、家教 Aileen 及孩子們在愛爾蘭 Luggala 城堡為麥可慶生",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-09-29",
+      "title": "",
+      "title_zh": "與前妻 Debbie Rowe 達成和解，簽署一份保密協議",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "date": "2006-10-30",
+      "title": "",
+      "title_zh": "向全球粉絲俱樂部代表宣佈，麥可將出席在英國倫敦舉辦的世界音樂獎，並獲頒鑽石獎",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-11-14",
+      "title": "",
+      "title_zh": "拜訪 金氏世界紀錄 辦公室，領取他的個人證書",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
       "date": "2006-11-15",
       "title": "World Music Awards Diamond Award, London",
-      "title_zh": "世界音樂獎「鑽石獎」（倫敦）",
+      "title_zh": "出席位於英國倫敦舉行的世界音樂獎，獲頒鑽石獎",
       "era": "",
       "tags": [
         "award"
@@ -4222,6 +4479,15 @@
     {
       "date": "2006-12-25",
       "title": "",
+      "title_zh": "贈送一隻小狗給兒子 Prince 作為聖誕節禮物",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2006-12-30",
+      "title": "",
       "title_zh": "出席 James Brown 葬禮",
       "era": "",
       "tags": [
@@ -4229,46 +4495,207 @@
       ]
     },
     {
-      "date": "2007-03-04",
+      "date": "2007-01-05",
       "title": "",
-      "title_zh": "前往日本參加兩場粉絲活動",
+      "title_zh": "與導演 Kenny Ortega 在美國拉斯維加斯 Wynn 餐廳共進晚餐",
       "era": "",
       "tags": [
-        "appearance"
+        "history"
+      ]
+    },
+    {
+      "date": "2007-01-24",
+      "title": "",
+      "title_zh": "與賭場大亨 Steve Wynn 在美國拉斯維加斯 Wynn 餐廳的包廂共進晚餐",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-01-26",
+      "title": "",
+      "title_zh": "接受 美聯社 電話採訪，提及將前往日本參與活動",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-01-28",
+      "title": "",
+      "title_zh": "與孩子們一同前往美國拉斯維加斯觀賞音樂劇《歌舞青春》",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-02",
+      "title": "",
+      "title_zh": "兄弟姐妹拜訪麥可，要求他與傑克森家族重聚舉辦演唱會，遭到麥可婉拒",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-02-17",
+      "title": "",
+      "title_zh": "與歌手 will.i.am 和演員 Chris Tucker 在美國拉斯維加斯參加 Prince 演唱會",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-02-18",
+      "title": "",
+      "title_zh": "與歌手 will.i.am 一同創作歌曲",
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
+    },
+    {
+      "date": "2007-02-27",
+      "title": "",
+      "title_zh": "經紀人 Raymone 發表聲明，駁斥傑克森家族重聚演唱會的計劃",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-03-04",
+      "title": "",
+      "title_zh": "與孩子們一同抵達日本東京",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-03-07",
+      "title": "",
+      "title_zh": "與孩子們一同前往日本東京迪士尼樂園",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
       "date": "2007-03-08",
       "title": "",
-      "title_zh": "於東京舉行 VIP 見面會",
+      "title_zh": "參加在日本東京舉辦的「麥可傑克森 VIP 派對」",
       "era": "",
       "tags": [
         "appearance"
       ]
     },
     {
-      "date": "2007-09-19",
+      "date": "2007-03-09",
       "title": "",
-      "title_zh": "拍攝《Vogue》雜誌",
+      "title_zh": "參加在日本東京舉辦的粉絲感謝活動",
+      "era": "",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "date": "2007-03-10",
+      "title": "",
+      "title_zh": "拜訪日本東京南部的美軍基地",
+      "era": "",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "date": "2007-03-14",
+      "title": "",
+      "title_zh": "與隨行人員離開日本東京，飛往英國倫敦",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-05-04",
+      "title": "",
+      "title_zh": "在美國拉斯維加斯觀賞電影《蜘蛛人 3》",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-08-18",
+      "title": "",
+      "title_zh": "重新錄製歌曲〈Wanna Be Startin' Somethin'〉人聲，並在〈Wanna Be Startin' Somethin' 2008〉混音版本中發行",
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
+    },
+    {
+      "date": "2007-09-15",
+      "title": "",
+      "title_zh": "為義大利 L'Uomo Vogue 雜誌拍攝照片",
       "era": "",
       "tags": [
         "photoshoot"
       ]
     },
     {
-      "date": "2007-11-19",
+      "date": "2007-09-24",
       "title": "",
-      "title_zh": "拍攝《Ebony》雜誌並接受專訪",
+      "title_zh": "與攝影師 Matthew Rolston 在美國紐約布魯克林博物館為即將出版的 Ebony 雜誌拍攝",
       "era": "",
       "tags": [
-        "photoshoot",
-        "interview"
+        "photoshoot"
       ]
     },
     {
       "date": "2007-11-30",
       "title": "",
       "title_zh": "Epic 唱片宣佈將推出《Thriller 25》紀念專輯",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-12-20",
+      "title": "",
+      "title_zh": "與歌手 Akon 創作歌曲〈Hold My Hands〉",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-12-20",
+      "title": "",
+      "title_zh": "與歌手 Akon 重新混音歌曲〈Wanna Be Startin' Somethin'〉",
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
+    },
+    {
+      "date": "2007-12-27",
+      "title": "",
+      "title_zh": "終止經紀人 Raymone 僱傭關係，支付她 48 萬美元",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "date": "2007-12-31",
+      "title": "",
+      "title_zh": "Sony／ATV 音樂目錄的貸款完成再融資，麥可獲得 2,500 萬美元的現金",
       "era": "",
       "tags": [
         "history"
