@@ -218,12 +218,12 @@ main{min-width:0;padding-top:28px}
 
 .era-mark{padding:34px 0 0}
 .era-mark:first-child{padding-top:10px}
-.era-mark::before{content:"";position:absolute;left:calc(var(--axis) - 6.5px);top:calc(34px + .45rem);width:13px;height:13px;border:2px solid var(--gold-b);background:var(--bg);border-radius:50%}
-.era-mark:first-child::before{top:calc(10px + .45rem)}
-.era-name .ico{margin-right:.4em;vertical-align:-.6em;font-size:2.2em}
+.era-mark::before{content:"";position:absolute;left:calc(var(--axis) - 6.5px);top:calc(34px + (2.09rem - 17px) / 2);width:13px;height:13px;border:2px solid var(--gold-b);background:var(--bg);border-radius:50%}
+.era-mark:first-child::before{top:calc(10px + (2.09rem - 17px) / 2)}
+.era-name .ico{margin-right:.4em;font-size:2.2em}
 .era-name{grid-column:2;padding-left:.4rem;font-size:.95rem;font-weight:700;color:var(--gold)}
 .era-name i{margin-left:.6em;font:italic 500 .9rem var(--disp);color:var(--mute)}
-.era-btn{all:unset;cursor:pointer}
+.era-btn{all:unset;cursor:pointer;display:inline-flex;flex-wrap:wrap;align-items:center}
 .era-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px}
 .era-count{margin-left:.7em;font:500 .75rem var(--sans);color:var(--mute)}
 .era-chev{display:inline-block;margin-left:.6em;font-size:.8em;transition:transform .25s ease}
@@ -248,8 +248,9 @@ main{min-width:0;padding-top:28px}
 .ev h3{margin:0;font-size:1.08rem;font-weight:500;line-height:1.5;padding-top:.1rem}
 .title-btn{all:unset;cursor:pointer}
 .title-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
-.title-btn::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
-.ev.open .title-btn::after{content:"－"}
+.title-btn .sign::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
+.title-btn .nw{white-space:nowrap}
+.ev.open .title-btn .sign::after{content:"－"}
 .ev.open .title-btn,.ev.peek .title-btn{color:var(--gold)}
 .pill{display:inline-block;margin-left:.5em;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
 
@@ -338,7 +339,7 @@ footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center
   :root{--dcol:62px;--gap:24px}
   .hint{font-size:.75rem}
   .era-mark{padding-top:24px}
-  .era-mark::before{top:calc(24px + .45rem)}
+  .era-mark::before{top:calc(24px + (1.87rem - 17px) / 2)}
   .era-name{font-size:.85rem}
   .era-name i{display:none}
   .year-mark{padding-top:16px}
@@ -479,9 +480,10 @@ body.intro-open::before{display:none}
 /* 時期背景浮水印：濃淡改 opacity，大小改 .ico 的 width／height */
 .era-bg{position:fixed;inset:0;z-index:-1;display:flex;align-items:center;justify-content:center;pointer-events:none;color:var(--ink);opacity:0;will-change:opacity}
 .era-bg.on{opacity:.06}
-.era-bg .ico{width:min(80vw,80vh);height:min(80vw,80vh);font-size:min(60vw,60vh);transform:scale(var(--s,1))}
-/* 手機版：限制在螢幕寬度內（電腦版照上面的倍率放大） */
-@media(max-width:639px){.era-bg .ico{width:min(calc(80vmin * var(--s,1)),94vw);height:min(calc(80vmin * var(--s,1)),94vh);transform:none}}
+/* 電腦、手機都不超出螢幕：寬最多 94vw、高最多 90vh */
+.era-bg .ico{width:min(calc(80vmin * var(--s,1)),94vw);height:min(calc(80vmin * var(--s,1)),90vh);font-size:min(60vw,60vh)}
+.era-bg .ico img{object-fit:contain}
+@media(max-width:639px){.era-bg .ico{width:min(calc(80vmin * var(--sm,1)),94vw);height:min(calc(80vmin * var(--sm,1)),90vh)}}
 body.intro-open .era-bg{display:none}
 button.feedback-btn{background:none;font-family:inherit;line-height:inherit;cursor:pointer}
 button.feedback-btn[hidden]{display:none}
@@ -491,3 +493,6 @@ button.feedback-btn{margin-right:10px;vertical-align:top}
 /* 年度照片集左右邊界柔化：--edge 是漸淡的寬度 */
 .ystrip{--edge:3%;-webkit-mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent);mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.15) calc(var(--edge) * .4),#000 var(--edge),#000 calc(100% - var(--edge)),rgba(0,0,0,.15) calc(100% - var(--edge) * .4),transparent)}
 @media(max-width:639px){.ystrip{--edge:2.5%}}
+/* 固定字級：避免部分手機瀏覽器自動放大文字 */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(max-width:639px){html{font-size:15px}}
