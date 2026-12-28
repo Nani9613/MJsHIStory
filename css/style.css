@@ -498,3 +498,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:639px){html{font-size:15px}}
 /* Blood on the Dance Floor 小圖示放大：改 scale 的數字 */
 .eras a .ico.ico-blood,.era-name .ico.ico-blood{transform:scale(1.4)}
+/* 標籤和事件文字置中對齊：偏高就把 .18em 改小，偏低就改大 */
+.ev h3 .pill,.today-item .pill{vertical-align:.18em;line-height:1.5}
+.today-item .tt .pill{margin-left:.9em}
