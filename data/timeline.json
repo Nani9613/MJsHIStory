@@ -3,7 +3,8 @@
   "tags": {
     "taiwan": {
       "name_zh": "臺灣",
-      "color": "#ff0000"
+      "color": "#ff0000",
+      "color_dark": "#ff0000"
     },
     "accusation": {
       "name_zh": "指控案件",
@@ -12,27 +13,33 @@
     },
     "performance": {
       "name_zh": "特別表演",
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "color_dark": "#c2185b"
     },
     "release": {
       "name_zh": "官方發行",
-      "color": "#b8901f"
+      "color": "#b8901f",
+      "color_dark": "#b8901f"
     },
     "tour": {
       "name_zh": "演唱會",
-      "color": "#d9622b"
+      "color": "#d9622b",
+      "color_dark": "#d9622b"
     },
     "award": {
       "name_zh": "頒獎典禮",
-      "color": "#f1c232"
+      "color": "#f1c232",
+      "color_dark": "#f1c232"
     },
     "charity": {
       "name_zh": "社會關懷",
-      "color": "#38761d"
+      "color": "#38761d",
+      "color_dark": "#38761d"
     },
     "video_film": {
       "name_zh": "短片／電影",
-      "color": "#674ea7"
+      "color": "#674ea7",
+      "color_dark": "#674ea7"
     },
     "writing/recording": {
       "name_zh": "歌曲錄製",
@@ -61,7 +68,8 @@
     },
     "history": {
       "name_zh": "歷史事件",
-      "color": "#8a8a8a"
+      "color": "#8a8a8a",
+      "color_dark": "#8a8a8a"
     }
   },
   "year_images": {
