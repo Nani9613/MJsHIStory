@@ -1,0 +1,19 @@
+{
+  "sales_label": "銷量",
+  "note": "",
+  "albums": [
+    {"title":"Got to Be There","date":"1972-01-24","sales":null,"charts":[["Billboard 200","#14",""],["UK Albums Chart","#37",""]]},
+    {"title":"Ben","date":"1972-08-04","sales":null,"charts":[["Billboard 200","#5",""],["UK Albums Chart","#17",""]]},
+    {"title":"Music & Me","date":"1973-04-13","sales":null,"charts":[["Billboard 200","#92",""]]},
+    {"title":"Forever, Michael","date":"1975-01-16","sales":null,"charts":[["Billboard 200","#101",""]]},
+    {"title":"Off the Wall","date":"1979-08-10","sales":32.8,"charts":[["Billboard 200","#3",""],["UK Albums Chart","#5",""]]},
+    {"title":"Thriller","date":"1982-11-30","sales":122.8,"charts":[["Billboard 200","#1",""],["UK Albums Chart","#1",""]]},
+    {"title":"Bad","date":"1987-08-31","sales":66.4,"charts":[["Billboard 200","#1",""],["UK Albums Chart","#1",""]]},
+    {"title":"Dangerous","date":"1991-11-26","sales":null,"charts":[["Billboard 200","#1",""],["UK Albums Chart","#1",""]]},
+    {"title":"HIStory","date":"1995-06-20","sales":null,"charts":[["Billboard 200","#1",""],["UK Albums Chart","#1",""]]},
+    {"title":"Blood on the Dance Floor","date":"1997-05-20","sales":null,"charts":[["Billboard 200","#24",""],["UK Albums Chart","#1",""]]},
+    {"title":"Invincible","date":"2001-10-30","sales":null,"charts":[["Billboard 200","#1",""],["UK Albums Chart","#1",""]]},
+    {"title":"Michael","date":"2010-12-10","sales":null,"charts":[["Billboard 200","#3",""],["UK Albums Chart","#4",""]]},
+    {"title":"Xscape","date":"2014-05-13","sales":null,"charts":[["Billboard 200","#2",""],["UK Albums Chart","#1",""]]}
+  ]
+}
