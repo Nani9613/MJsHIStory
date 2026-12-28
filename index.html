@@ -87,7 +87,7 @@
           <p class="count"><span id="count"></span> <button id="clear" type="button" hidden>清除篩選</button></p>
         </div>
         <div class="group g-sales">
-          <button id="salesBtn" class="sales-btn" type="button">▮ 專輯銷量排行</button>
+          <a id="salesBtn" class="sales-btn" href="#album">▮ 專輯銷量排行</a>
         </div>
         <div class="group g-tags" id="tagGroup" data-key="tags">
           <button class="lbl lbl-btn" type="button" aria-expanded="true"><span>標籤　TAG</span><span class="chev" aria-hidden="true">▾</span></button>
@@ -132,11 +132,14 @@
   </div>
 </footer>
 
-<section id="salesPage" class="sales-page" role="dialog" aria-modal="true" aria-label="專輯銷量排行" hidden>
+<section id="salesPage" class="sales-page" aria-label="專輯銷量排行" hidden>
   <div class="sales-wrap">
     <button class="sales-back" type="button">← 返回時間軸</button>
     <h2>專輯銷量排行</h2>
-    <div class="sales-chart"></div>
+    <div class="ystrip-wrap">
+      <div class="sales-chart"></div>
+      <input class="ys-bar" type="range" min="0" max="999" value="0" aria-label="左右移動專輯">
+    </div>
     <div class="sales-info" aria-live="polite"><p>點擊直條查看專輯資訊</p></div>
     <p class="sales-note"></p>
   </div>
