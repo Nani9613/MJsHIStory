@@ -289,6 +289,7 @@ function buildEra(era, count) {
   btn.type = "button";
   btn.setAttribute("aria-expanded", String(!collapsed));
   const ic = iconEl(era.bg || era.icon);
+  if (ic && /blood|botdf/i.test(`${era.id} ${era.name} ${era.name_zh || ""}`)) ic.classList.add("ico-blood");
   if (ic) btn.append(ic);
   btn.append(el("span", "era-zh", era.name_zh || era.name));
   if (era.name_zh) btn.append(el("i", "", era.name));
@@ -791,6 +792,7 @@ function buildControls() {
     eraName[era.id] = era.name_zh || era.name;
     const a = el("a");
     const ic = iconEl(era.icon);
+    if (ic && /blood|botdf/i.test(`${era.id} ${era.name} ${era.name_zh || ""}`)) ic.classList.add("ico-blood");
     if (ic) a.append(ic);
     const t = el("span", "era-t", era.name_zh || era.name);
     t.append(el("small", "", era.years));
