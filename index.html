@@ -38,6 +38,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Noto+Sans+TC:wght@400;500;700&family=Oswald:wght@400;500;600&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/albums.css">
 </head>
 <body>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -85,6 +86,9 @@
           <input id="search" type="search" placeholder="事件、年份、標籤…" aria-label="關鍵字搜尋">
           <p class="count"><span id="count"></span> <button id="clear" type="button" hidden>清除篩選</button></p>
         </div>
+        <div class="group g-sales">
+          <button id="salesBtn" class="sales-btn" type="button">▮ 專輯銷量排行</button>
+        </div>
         <div class="group g-tags" id="tagGroup" data-key="tags">
           <button class="lbl lbl-btn" type="button" aria-expanded="true"><span>標籤　TAG</span><span class="chev" aria-hidden="true">▾</span></button>
           <div class="gbody"><div class="gin">
@@ -128,6 +132,15 @@
   </div>
 </footer>
 
+<section id="salesPage" class="sales-page" role="dialog" aria-modal="true" aria-label="專輯銷量排行" hidden>
+  <div class="sales-wrap">
+    <button class="sales-back" type="button">← 返回時間軸</button>
+    <h2>專輯銷量排行</h2>
+    <div class="sales-chart"></div>
+    <div class="sales-info" aria-live="polite"><p>點擊直條查看專輯資訊</p></div>
+    <p class="sales-note"></p>
+  </div>
+</section>
 <div id="lightbox" class="lightbox" hidden role="dialog" aria-label="放大圖片">
   <img alt="">
   <button class="lb-x" type="button" aria-label="關閉">×</button>
@@ -135,5 +148,6 @@
 <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">☾ 深色模式</button>
 <button id="homeBtn" class="home-btn" type="button"><span class="arr" aria-hidden="true">←</span> 返回首頁</button>
 <script src="js/app.js"></script>
+<script src="js/albums.js"></script>
 </body>
 </html>
