@@ -416,6 +416,7 @@ function buildEvent(ev) {
 }
 
 function render() {
+  document.body.classList.toggle("tag-filtering", activeTags.size > 0); // 篩選標籤時收起頂部區塊
   if (SC.box) scrubInvalidate(); // 內容換了，進度條要重新量
   const root = $("timeline");
   root.replaceChildren();
