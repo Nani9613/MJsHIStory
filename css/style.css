@@ -502,3 +502,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .ev h3 .pill,.today-item .pill{vertical-align:.18em;line-height:1.5}
 .today-item .tt .pill{margin-left:.9em}
 body.tag-filtering :is(.quote,.today,.ystrip-wrap){display:none!important}
+
+/* 圖片保護：手機長按不跳出儲存選單、不能拖曳或選取圖片 */
+img,canvas,.shot,.ys-item,.yg-photo,.lightbox{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+img{-webkit-user-drag:none}
