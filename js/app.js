@@ -1743,7 +1743,6 @@ function enterSite() {
     document.body.classList.add("entering");
     if (pendingHash) {
       const target = document.getElementById(pendingHash);
-      if (pendingHash === "album") location.hash = "album"; // 直接開 /#album：播完進場動畫後顯示排行頁
       pendingHash = "";
       if (target) target.scrollIntoView({ block: "start", behavior: "instant" });
     }
@@ -1882,3 +1881,24 @@ init();
     else alert("請打開瀏覽器選單，選擇「加到主畫面」或「安裝應用程式」。");
   });
 })();
+
+/* ---------- 圖片保護：停用右鍵選單、長按選單與拖曳存圖 ----------
+   搜尋框保留右鍵／長按選單，才能貼上文字。 */
+const inField = (node) => !!(node && node.closest && node.closest("input, textarea"));
+document.addEventListener("contextmenu", (e) => {
+  if (!inField(e.target)) e.preventDefault();
+});
+document.addEventListener("dragstart", (e) => {
+  if (e.target.nodeName === "IMG" || e.target.nodeName === "A") e.preventDefault();
+});
+
+/* ---------- 複製文字時，自動附上網站名稱和網址 ---------- */
+const COPY_NAME = "麥可傑克森HIStory｜繁體中文生涯時間軸";
+const COPY_URL = "https://mjhistory-tw.vercel.app/"; // 換網址時改這裡
+document.addEventListener("copy", (e) => {
+  if (inField(document.activeElement)) return; // 搜尋框裡的文字照原樣複製
+  const text = String(window.getSelection() || "");
+  if (!text.trim() || !e.clipboardData) return;
+  e.clipboardData.setData("text/plain", `${text}\n\n來源：${COPY_NAME}\n${COPY_URL}`);
+  e.preventDefault();
+});
