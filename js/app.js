@@ -173,12 +173,14 @@ function toggleTheme() {
 function cssUrl(src) { return `url(${JSON.stringify(new URL(src, document.baseURI).href)})`; }
 
 // 圖片展示：模糊背景 + 完整顯示，點一下放大
-function buildShot(src, alt, extra) {
+function buildShot(src, alt, extra, defer) { // defer：先不下載，等事件展開時才載入
   const fig = el("div", "shot " + (extra || ""));
   const img = el("img");
-  img.src = src; img.alt = alt; img.loading = "lazy"; img.decoding = "async";
+  img.alt = alt; img.decoding = "async";
+  if (defer) { img.dataset.src = src; fig.classList.add("loading"); }
+  else { img.loading = "lazy"; img.src = src; }
   // 寬螢幕的年度照片：照片讀得到才顯示年份文字
-  img.onload = () => { const box = fig.closest(".yg-photo"); if (box) box.classList.add("ok"); };
+  img.onload = () => { fig.classList.remove("loading"); const box = fig.closest(".yg-photo"); if (box) box.classList.add("ok"); };
   // 圖片讀不到就隱藏，不顯示破圖；年度照片要連同年份文字一起拿掉
   img.onerror = () => {
     const box = fig.closest(".yg-photo");
@@ -230,7 +232,7 @@ function buildVideo(vid, li, label) {
   const btn = el("button", "yt-play");
   btn.type = "button";
   btn.setAttribute("aria-label", "播放影片：" + label);
-  btn.style.setProperty("--bg-img", cssUrl(`https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg`));
+  btn.dataset.bg = `https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg`; // 縮圖也等事件展開時才載入
   btn.append(el("span", "yt-icon"));
   btn.onclick = (e) => {
     e.stopPropagation();
@@ -245,6 +247,12 @@ function buildVideo(vid, li, label) {
   };
   box.append(btn);
   return box;
+}
+
+// 事件第一次展開（或滑鼠預覽）時，才下載裡面的圖片和影片縮圖
+function loadEventMedia(li) {
+  for (const img of li.querySelectorAll("img[data-src]")) { img.src = img.dataset.src; delete img.dataset.src; }
+  for (const btn of li.querySelectorAll(".yt-play[data-bg]")) { btn.style.setProperty("--bg-img", cssUrl(btn.dataset.bg)); delete btn.dataset.bg; }
 }
 
 /* ---------- 小圖示（時期用） ---------- */
@@ -384,7 +392,7 @@ function buildEvent(ev) {
   // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 來源
   const wrap = el("div", "wrap");
   if (ev.title_zh && ev.title) wrap.append(el("p", "en", ev.title));
-  if (ev.image) wrap.append(buildShot(ev.image, label));
+  if (ev.image) wrap.append(buildShot(ev.image, label, "", true));
   if (ev.summary) wrap.append(el("p", "summary", ev.summary));
   const vid = parseYouTube(ev.youtube);
   if (vid) wrap.append(buildVideo(vid, li, label));
@@ -401,10 +409,12 @@ function buildEvent(ev) {
   more.append(wrap);
 
   // 滑鼠移上去＝預覽（只認真正的滑鼠，手機不會有「卡住的 hover」）；點標題列＝固定展開／收起
-  li.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") li.classList.add("peek"); });
+  li.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") { loadEventMedia(li); li.classList.add("peek"); } });
   li.addEventListener("pointerleave", () => li.classList.remove("peek"));
   li.addEventListener("click", (e) => {
     if (e.target.closest(".more") || e.target.closest("a")) return; // 點展開內容本身不收起
+    if (e.target.closest(".title-btn") && String(window.getSelection())) return; // 正在選取標題文字：不展開／收起
+    loadEventMedia(li);
     btn.setAttribute("aria-expanded", li.classList.toggle("open"));
     setTimeout(updateCurrent, 320); // 展開／收起後，版面高度改變，重新判斷目前的年份
   });
@@ -979,6 +989,7 @@ function jumpToEvent(i) {
   if (g) setEraCollapsed(g.dataset.era, false); // 所屬時期被收合：先展開
   const go = () => {
     li.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    loadEventMedia(li);
     li.classList.add("open", "flash");
     const btn = li.querySelector(".title-btn");
     if (btn) btn.setAttribute("aria-expanded", "true");
@@ -1886,7 +1897,10 @@ init();
    搜尋框保留右鍵／長按選單，才能貼上文字。 */
 const inField = (node) => !!(node && node.closest && node.closest("input, textarea"));
 document.addEventListener("contextmenu", (e) => {
-  if (!inField(e.target)) e.preventDefault();
+  if (inField(e.target)) return;
+  // 手機長按文字要能選取複製，所以觸控時只擋圖片和連結
+  if (e.pointerType === "touch" && !e.target.closest("img, canvas, .shot, .ys-item, .lightbox, a")) return;
+  e.preventDefault();
 });
 document.addEventListener("dragstart", (e) => {
   if (e.target.nodeName === "IMG" || e.target.nodeName === "A") e.preventDefault();
