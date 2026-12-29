@@ -506,3 +506,10 @@ body.tag-filtering :is(.quote,.today,.ystrip-wrap){display:none!important}
 /* 圖片保護：手機長按不跳出儲存選單、不能拖曳或選取圖片 */
 img,canvas,.shot,.ys-item,.yg-photo,.lightbox{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 img{-webkit-user-drag:none}
+
+/* 事件名稱可以選取、複製（標籤不會一起被複製） */
+.ev .title-btn{-webkit-touch-callout:default;-webkit-user-select:text;user-select:text}
+.ev .title-btn .pill{-webkit-user-select:none;user-select:none}
+
+/* 事件圖片載入中：先保留一塊空間，避免版面突然跳動 */
+.ev .shot.loading{min-height:180px}
