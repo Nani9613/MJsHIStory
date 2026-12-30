@@ -544,3 +544,14 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 .rc-title{font-weight:500;line-height:1.5}
 .rc-desc{font-size:.85rem;line-height:1.7;color:var(--mute);white-space:pre-line}
 .rc-empty{text-align:center;color:var(--mute);font-size:.9rem}
+/* 近期更新視窗動畫：從右下角按鈕的方向彈出，關閉時縮回去 */
+.recent-dlg{transform-origin:100% 100%}
+.recent-dlg[open]{animation:rcIn .34s cubic-bezier(.2,.9,.25,1.15) both}
+.recent-dlg[open]::backdrop{animation:rcFade .3s ease both}
+.recent-dlg.closing{animation:rcOut .22s cubic-bezier(.4,0,1,1) both;pointer-events:none}
+.recent-dlg.closing::backdrop{animation:rcFadeOut .22s ease both}
+@keyframes rcIn{from{opacity:0;transform:translate(40px,60px) scale(.6)}to{opacity:1;transform:none}}
+@keyframes rcOut{from{opacity:1;transform:none}to{opacity:0;transform:translate(40px,60px) scale(.6)}}
+@keyframes rcFade{from{opacity:0}to{opacity:1}}
+@keyframes rcFadeOut{from{opacity:1}to{opacity:0}}
+@media(prefers-reduced-motion:reduce){.recent-dlg[open],.recent-dlg[open]::backdrop{animation:none}}
