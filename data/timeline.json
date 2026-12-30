@@ -7230,6 +7230,15 @@
       "image": "images/2010-vision.webp"
     },
     {
+      "date": "2010-12-11",
+      "title": "",
+      "title_zh": "索尼音樂在誠品信義舉辦《MICHAEL》專輯搶聽會",
+      "era": "",
+      "tags": [
+        "taiwan"
+      ]
+    },
+    {
       "date": "2010-12-14",
       "title": "The posthumous compilation album MICHAEL was released.",
       "title_zh": "專輯《MICHAEL》發行",
@@ -7384,6 +7393,15 @@
         "release"
       ],
       "image": "images/2014-LNFSG.webp"
+    },
+    {
+      "date": "2014-05-09",
+      "title": "",
+      "title_zh": "索尼音樂在臺北舉辦《Xscpae》粉絲搶聽會",
+      "era": "",
+      "tags": [
+        "taiwan"
+      ]
     },
     {
       "date": "2014-05-13",
@@ -7560,6 +7578,22 @@
     {
       "text_zh": "追尋你的夢想。無論你的理想是什麼，你都能成為你想成為的人。",
       "text": "Go for your dreams. Whatever your ideals, you can become whatever you want to become."
+    }
+  ],
+  "changelog": [
+    {
+      "id": "ev-2010-12-11-2661e62ad302",
+      "kind": "event",
+      "date": "2010-12-11",
+      "title": "索尼音樂在誠品信義舉辦《MICHAEL》專輯搶聽會",
+      "added_at": "2026-12-30T09:17:01.249Z"
+    },
+    {
+      "id": "ev-2014-05-09-9745b8e58ae9",
+      "kind": "event",
+      "date": "2014-05-09",
+      "title": "索尼音樂在臺北舉辦《Xscpae》粉絲搶聽會",
+      "added_at": "2026-12-30T09:17:01.249Z"
     }
   ]
 }
