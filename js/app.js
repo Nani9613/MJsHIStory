@@ -981,6 +981,64 @@ function buildToday() {
   box.hidden = false;
 }
 
+/* ---------- 近期更新：讀取 timeline.json 的 "changelog"，沒有或是空的就不顯示 ----------
+   最新加入的排最前面；每次打開網頁預設收起。點事件會跳到時間軸上該事件。 */
+function buildRecent() {
+  const box = $("recent");
+  if (!box) return;
+  const list = (Array.isArray(DATA.changelog) ? DATA.changelog : [])
+    .filter((c) => c && c.title)
+    .sort((a, b) => (Date.parse(b.added_at) || 0) - (Date.parse(a.added_at) || 0));
+  if (!list.length) return;
+
+  const head = el("button", "today-head");
+  head.type = "button";
+  head.append(el("span", "today-ttl", "近期更新"), el("span", "today-count", `${list.length} 筆`), el("span", "era-chev", "▾"));
+  head.setAttribute("aria-expanded", "false");
+  head.addEventListener("click", () => {
+    const on = box.classList.toggle("collapsed");
+    head.setAttribute("aria-expanded", String(!on));
+    setTimeout(scrubInvalidate, 350);
+  });
+
+  const ul = el("ul", "today-list");
+  const LIMIT = 5;
+  list.forEach((c, i) => {
+    const li = el("li", i >= LIMIT ? "today-more-item" : "");
+    const ev = (DATA.events || []).find((e) => c.id && e.id === c.id)
+      || (DATA.events || []).find((e) => e.date === c.date && (e.title_zh || e.title) === c.title);
+    const item = el(ev ? "button" : "div", "today-item"); // 時間軸上找不到的項目只顯示、不能點
+    const p = dateParts(c.date || "");
+    const when = [p.y, p.m, p.d].filter(Boolean).join(".");
+    item.append(el("span", "ty", when), el("span", "tt", c.title));
+    if (ev) {
+      item.type = "button";
+      item.addEventListener("click", () => { item.blur(); jumpToEvent(ev._i); });
+    }
+    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
+    li.append(el("span", "tn", added ? `${+added[1]}/${+added[2]} 新增` : ""), item);
+    ul.append(li);
+  });
+  const inner = el("div", "today-inner");
+  inner.append(ul);
+  if (list.length > LIMIT) {
+    const more = el("button", "today-toggle", `顯示全部 ${list.length} 筆`);
+    more.type = "button";
+    more.setAttribute("aria-expanded", "false");
+    more.addEventListener("click", () => {
+      const on = box.classList.toggle("all");
+      more.setAttribute("aria-expanded", String(on));
+      more.textContent = on ? "收起" : `顯示全部 ${list.length} 筆`;
+      scrubInvalidate();
+    });
+    inner.append(more);
+  }
+  const body = el("div", "today-body");
+  body.append(inner);
+  box.replaceChildren(head, body);
+  box.hidden = false;
+}
+
 function jumpToEvent(i) {
   let li = document.querySelector(`.ev[data-ev="${i}"]`);
   if (!li) { $("clear").click(); li = document.querySelector(`.ev[data-ev="${i}"]`); } // 被篩選掉了：清除篩選後再找
@@ -1853,6 +1911,7 @@ async function init() {
   normalizeEras();
   applySite();
   buildQuote();
+  buildRecent();
   buildToday();
   buildYearStrip();
   setupToTop();
