@@ -1353,7 +1353,7 @@ function setupToTop() {
   const btn = el("button", "to-top", "↑ 返回頂部");
   btn.type = "button";
   btn.onclick = () => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
-  document.body.append(btn);
+  $("fab").prepend(btn); // 放在按鈕組最上面
   const update = () => btn.classList.toggle("show", window.scrollY > 400);
   window.addEventListener("scroll", update, { passive: true });
   update();
@@ -1946,6 +1946,12 @@ async function init() {
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   $("themeToggle").onclick = toggleTheme;
   $("homeBtn").onclick = returnHome;
+  $("fabToggle").onclick = () => { // 收合／展開右下角按鈕；每次打開網頁預設展開
+    const closed = $("fab").classList.toggle("closed"), t = $("fabToggle");
+    t.textContent = closed ? "☰" : "×";
+    t.setAttribute("aria-expanded", String(!closed));
+    t.setAttribute("aria-label", closed ? "展開按鈕" : "收合按鈕");
+  };
   $("lightbox").addEventListener("click", closeLightbox);
   try {
     const res = await pending;
