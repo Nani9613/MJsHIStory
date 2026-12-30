@@ -97,7 +97,6 @@
   </aside>
   <main>
     <section id="quote" class="quote" aria-label="今日語錄" hidden></section>
-    <section id="recent" class="today recent collapsed" aria-label="近期更新" hidden></section>
     <section id="today" class="today" aria-label="歷史上的今天" hidden></section>
     <div id="timeline"></div>
   </main>
@@ -133,6 +132,8 @@
   <img alt="">
   <button class="lb-x" type="button" aria-label="關閉">×</button>
 </div>
+<button id="recentBtn" class="recent-btn" type="button" aria-haspopup="dialog" hidden>✦ 近期更新</button>
+<dialog id="recentDlg" class="recent-dlg" aria-label="近期更新"></dialog>
 <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">☾ 深色模式</button>
 <button id="homeBtn" class="home-btn" type="button"><span class="arr" aria-hidden="true">←</span> 返回首頁</button>
 <script src="js/app.js"></script>
