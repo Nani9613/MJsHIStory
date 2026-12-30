@@ -513,3 +513,11 @@ img{-webkit-user-drag:none}
 
 /* 事件圖片載入中：先保留一塊空間，避免版面突然跳動 */
 .ev .shot.loading{min-height:180px}
+
+/* 近期更新：沿用「歷史上的今天」樣式，日期欄放完整年月日 */
+.recent .today-item{grid-template-columns:5.6em 1fr}
+.recent .today-item .ty{font-size:.9rem;white-space:nowrap}
+div.today-item{cursor:default}
+/* 超過 5 筆先隱藏，按「顯示全部」才出現（近期更新、歷史上的今天共用） */
+.today .today-list li.today-more-item{display:none}
+.today.all .today-list li.today-more-item{display:grid}
