@@ -981,62 +981,72 @@ function buildToday() {
   box.hidden = false;
 }
 
-/* ---------- 近期更新：讀取 timeline.json 的 "changelog"，沒有或是空的就不顯示 ----------
-   最新加入的排最前面；每次打開網頁預設收起。點事件會跳到時間軸上該事件。 */
+/* ---------- 近期更新：右下角按鈕＋彈出視窗 ----------
+   「事件更新」讀 timeline.json 的 "changelog"；「功能更新」讀 "feature_updates"。兩個都沒有資料時不顯示按鈕。 */
 function buildRecent() {
-  const box = $("recent");
-  if (!box) return;
-  const list = (Array.isArray(DATA.changelog) ? DATA.changelog : [])
-    .filter((c) => c && c.title)
-    .sort((a, b) => (Date.parse(b.added_at) || 0) - (Date.parse(a.added_at) || 0));
-  if (!list.length) return;
+  const btn = $("recentBtn"), dlg = $("recentDlg");
+  if (!btn || !dlg) return;
+  const valid = (v) => (Array.isArray(v) ? v : []).filter((x) => x && x.title);
+  const time = (s) => Date.parse(s) || 0;
+  const events = valid(DATA.changelog).sort((a, b) => time(b.added_at) - time(a.added_at));
+  const features = valid(DATA.feature_updates).sort((a, b) => time(b.date) - time(a.date));
+  if (!events.length && !features.length) return;
 
-  const head = el("button", "today-head");
-  head.type = "button";
-  head.append(el("span", "today-ttl", "近期更新"), el("span", "today-count", `${list.length} 筆`), el("span", "era-chev", "▾"));
-  head.setAttribute("aria-expanded", "false");
-  head.addEventListener("click", () => {
-    const on = box.classList.toggle("collapsed");
-    head.setAttribute("aria-expanded", String(!on));
-    setTimeout(scrubInvalidate, 350);
-  });
+  const shut = () => { if (dlg.open) dlg.close(); document.body.classList.remove("dlg-open"); };
+  const dotDate = (d) => { const p = dateParts(d || ""); return [p.y, p.m, p.d].filter(Boolean).join("."); };
 
-  const ul = el("ul", "today-list");
-  const LIMIT = 5;
-  list.forEach((c, i) => {
-    const li = el("li", i >= LIMIT ? "today-more-item" : "");
+  const eventList = el("ul", "rc-list");
+  for (const c of events) {
     const ev = (DATA.events || []).find((e) => c.id && e.id === c.id)
       || (DATA.events || []).find((e) => e.date === c.date && (e.title_zh || e.title) === c.title);
-    const item = el(ev ? "button" : "div", "today-item"); // 時間軸上找不到的項目只顯示、不能點
-    const p = dateParts(c.date || "");
-    const when = [p.y, p.m, p.d].filter(Boolean).join(".");
-    item.append(el("span", "ty", when), el("span", "tt", c.title));
+    const item = el(ev ? "button" : "div", "rc-item"); // 時間軸上找不到的項目只顯示、不能點
+    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
+    item.append(el("span", "rc-meta", dotDate(c.date) + (added ? `　｜　${+added[1]}/${+added[2]} 新增` : "")), el("span", "rc-title", c.title));
     if (ev) {
       item.type = "button";
-      item.addEventListener("click", () => { item.blur(); jumpToEvent(ev._i); });
+      item.addEventListener("click", () => { shut(); jumpToEvent(ev._i); });
     }
-    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
-    li.append(el("span", "tn", added ? `${+added[1]}/${+added[2]} 新增` : ""), item);
-    ul.append(li);
-  });
-  const inner = el("div", "today-inner");
-  inner.append(ul);
-  if (list.length > LIMIT) {
-    const more = el("button", "today-toggle", `顯示全部 ${list.length} 筆`);
-    more.type = "button";
-    more.setAttribute("aria-expanded", "false");
-    more.addEventListener("click", () => {
-      const on = box.classList.toggle("all");
-      more.setAttribute("aria-expanded", String(on));
-      more.textContent = on ? "收起" : `顯示全部 ${list.length} 筆`;
-      scrubInvalidate();
-    });
-    inner.append(more);
+    const li = el("li"); li.append(item); eventList.append(li);
   }
-  const body = el("div", "today-body");
-  body.append(inner);
-  box.replaceChildren(head, body);
-  box.hidden = false;
+
+  const featureList = el("ul", "rc-list");
+  for (const f of features) {
+    const item = el("div", "rc-item");
+    item.append(el("span", "rc-meta", dotDate(f.date)), el("span", "rc-title", f.title));
+    if (f.desc) item.append(el("span", "rc-desc", f.desc));
+    const li = el("li"); li.append(item); featureList.append(li);
+  }
+
+  const top = el("div", "rc-head");
+  const x = el("button", "rc-x", "×");
+  x.type = "button"; x.setAttribute("aria-label", "關閉"); x.onclick = shut;
+  top.append(el("h2", "", "近期更新"), x);
+
+  const tabs = el("div", "rc-tabs");
+  const body = el("div", "rc-body");
+  const panes = [["事件更新", eventList, events.length], ["功能更新", featureList, features.length]].map(([name, list, n]) => {
+    const tab = el("button", "rc-tab", name);
+    tab.type = "button";
+    const pane = el("div");
+    pane.append(n ? list : el("p", "rc-empty", `目前沒有${name}`));
+    tab.onclick = () => select(tab);
+    tabs.append(tab); body.append(pane);
+    return { tab, pane };
+  });
+  function select(tab) {
+    for (const p of panes) {
+      p.pane.hidden = p.tab !== tab;
+      p.tab.setAttribute("aria-pressed", String(p.tab === tab));
+    }
+    body.scrollTop = 0;
+  }
+  select(panes[events.length ? 0 : 1].tab);
+
+  dlg.replaceChildren(top, tabs, body);
+  btn.onclick = () => { dlg.showModal(); document.body.classList.add("dlg-open"); };
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) shut(); }); // 點視窗外的暗色區域關閉
+  dlg.addEventListener("close", () => document.body.classList.remove("dlg-open")); // 按 Esc 關閉
+  btn.hidden = false;
 }
 
 function jumpToEvent(i) {
