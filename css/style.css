@@ -555,3 +555,14 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 @keyframes rcFade{from{opacity:0}to{opacity:1}}
 @keyframes rcFadeOut{from{opacity:1}to{opacity:0}}
 @media(prefers-reduced-motion:reduce){.recent-dlg[open],.recent-dlg[open]::backdrop{animation:none}}
+
+/* 效能：畫面外的事件暫時不繪製（高度先用預估值，繪製過後瀏覽器會記住實際高度） */
+.ev{content-visibility:auto;contain-intrinsic-size:auto 56px}
+
+/* 手機頂部兩個按鈕：統一外框樣式與高度；搜尋／篩選加放大鏡圖示 */
+@media(max-width:899px){
+  .eras .eras-pick,.eras .eras-filter{box-sizing:border-box;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);font:inherit;font-size:.85rem;line-height:1;cursor:pointer}
+  .eras .eras-filter{display:flex;align-items:center;justify-content:center;gap:7px}
+  .eras-filter::before{content:"";flex:none;width:15px;height:15px;background:currentColor;--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='7'/%3E%3Cpath d='M16 16l5 5'/%3E%3C/svg%3E");-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+  body.era-open .eras .eras-pick,body.panel-open .eras .eras-filter{border-color:var(--gold-b);color:var(--gold)}
+}
