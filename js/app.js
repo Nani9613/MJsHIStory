@@ -376,7 +376,7 @@ function buildEvent(ev) {
 
   // 主標題：中文為主；標籤（如「台灣」）顯示在標題旁
   const h3 = el("h3");
-  // 用 span 當按鈕，文字才能自然換行；標題最後幾個字和第一個標籤綁在一起，標籤不會單獨掉到下一行
+  // 用 span 當按鈕，文字才能自然換行；標題最後幾個字和 ＋ 號綁在一起。標籤放不下時自己換到下一行
   const btn = el("span", "title-btn");
   btn.setAttribute("role", "button");
   btn.tabIndex = 0;
@@ -386,8 +386,7 @@ function buildEvent(ev) {
   const keep = el("span", "nw", tail);
   keep.append(el("span", "sign"));
   const tags = (ev.tags || []).map((k) => pill(k, "pill"));
-  if (tags.length) keep.append(tags.shift());
-  btn.append(label.slice(0, label.length - tail.length), keep, ...tags);
+  btn.append(label.slice(0, label.length - tail.length), keep, ...tags.flatMap((t) => [el("wbr"), t]));
   h3.append(btn);
 
   // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 來源
@@ -957,7 +956,7 @@ function buildToday() {
     b.type = "button";
     const y = dateParts(ev.date).y, ago = cy - y;
     const tt = el("span", "tt", ev.title_zh || ev.title);
-    for (const k of ev.tags || []) tt.append(pill(k, "pill")); // 標籤接在名稱後面
+    for (const k of ev.tags || []) tt.append(el("wbr"), pill(k, "pill")); // 標籤接在名稱後面，放不下就自己換行
     b.append(el("span", "ty", String(y)), tt);
     b.addEventListener("click", () => {
       b.blur(); // 點完就取消焦點，區塊顏色立刻恢復（手機也不會卡在按下的顏色）
