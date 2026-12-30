@@ -566,3 +566,14 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
   .eras-filter::before{content:"";flex:none;width:15px;height:15px;background:currentColor;--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='7'/%3E%3Cpath d='M16 16l5 5'/%3E%3C/svg%3E");-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
   body.era-open .eras .eras-pick,body.panel-open .eras .eras-filter{border-color:var(--gold-b);color:var(--gold)}
 }
+
+/* 右下角按鈕組：直向排列，可收合成一顆按鈕 */
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none}
+.fab>button{pointer-events:auto}
+.fab>button:not(.fab-toggle){position:static;margin:0}
+.fab>button:not(.fab-toggle):not(.to-top){transition:opacity .22s,transform .22s,visibility .22s,border-color .2s}
+.fab.closed>button:not(.fab-toggle){opacity:0;visibility:hidden;transform:translateY(12px) scale(.9);pointer-events:none}
+.fab-toggle{width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--ink);font:inherit;font-size:1.15rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.fab-toggle:hover{border-color:var(--gold-b)}
+body.intro-open .fab{display:none}
+@media(max-width:639px){.fab{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));gap:8px}.fab-toggle{width:36px;height:36px}}
