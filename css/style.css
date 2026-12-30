@@ -20,7 +20,7 @@ html[data-theme=dark] .ev,html[data-theme=dark] .chip,html[data-theme=dark] .pil
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;scroll-padding-top:24px;overflow-y:scroll;scrollbar-gutter:stable}  /* 固定捲軸位置，避免畫面左右跳動 */
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.75 var(--sans)}
-body.noscroll{overflow:hidden}
+html:has(body.noscroll){overflow:hidden}
 a{color:var(--gold)}
 :focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
 [tabindex="-1"]:focus{outline:none}  /* 進入時間軸後，程式把焦點移到內容區，不要顯示外框 */
@@ -524,7 +524,7 @@ img{-webkit-user-drag:none}
 .to-top{bottom:146px}
 body.intro-open .recent-btn{display:none}
 @media(max-width:639px){.recent-btn{right:10px;bottom:94px;padding:6px 12px;font-size:.75rem}.to-top{bottom:136px}}
-body.dlg-open{overflow:hidden}
+html.dlg-open{overflow:hidden}  /* 鎖在 html 上，左側欄的固定位置才不會跑掉 */
 /* 近期更新視窗 */
 .recent-dlg{width:min(520px,calc(100vw - 28px));height:min(620px,80vh);height:min(620px,80dvh);padding:0;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden}
 .recent-dlg[open]{display:flex;flex-direction:column}
@@ -571,7 +571,7 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 .fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none}
 .fab>button{pointer-events:auto}
 .fab>button:not(.fab-toggle){position:static;margin:0}
-.fab>button:not(.fab-toggle):not(.to-top){transition:opacity .22s,transform .22s,visibility .22s,border-color .2s}
+.fab>button:not(.fab-toggle){transition:opacity .22s,transform .22s,visibility .22s,border-color .2s}
 .fab.closed>button:not(.fab-toggle){opacity:0;visibility:hidden;transform:translateY(12px) scale(.9);pointer-events:none}
 .fab-toggle{width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--ink);font:inherit;font-size:1.15rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .fab-toggle:hover{border-color:var(--gold-b)}
