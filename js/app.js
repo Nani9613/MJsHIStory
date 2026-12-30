@@ -992,7 +992,14 @@ function buildRecent() {
   const features = valid(DATA.feature_updates).sort((a, b) => time(b.date) - time(a.date));
   if (!events.length && !features.length) return;
 
-  const shut = () => { if (dlg.open) dlg.close(); document.body.classList.remove("dlg-open"); };
+  const shut = () => { // 先播關閉動畫，播完才真的關掉視窗
+    document.body.classList.remove("dlg-open");
+    if (!dlg.open || dlg.classList.contains("closing")) return;
+    const done = () => { dlg.classList.remove("closing"); dlg.close(); };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return done();
+    dlg.classList.add("closing");
+    setTimeout(done, 220); // 要和 CSS 的關閉動畫時間一致
+  };
   const dotDate = (d) => { const p = dateParts(d || ""); return [p.y, p.m, p.d].filter(Boolean).join("."); };
 
   const eventList = el("ul", "rc-list");
@@ -1045,7 +1052,8 @@ function buildRecent() {
   dlg.replaceChildren(top, tabs, body);
   btn.onclick = () => { dlg.showModal(); document.body.classList.add("dlg-open"); };
   dlg.addEventListener("click", (e) => { if (e.target === dlg) shut(); }); // 點視窗外的暗色區域關閉
-  dlg.addEventListener("close", () => document.body.classList.remove("dlg-open")); // 按 Esc 關閉
+  dlg.addEventListener("cancel", (e) => { e.preventDefault(); shut(); }); // 按 Esc 也播關閉動畫
+  dlg.addEventListener("close", () => document.body.classList.remove("dlg-open"));
   btn.hidden = false;
 }
 
