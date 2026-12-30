@@ -514,10 +514,33 @@ img{-webkit-user-drag:none}
 /* 事件圖片載入中：先保留一塊空間，避免版面突然跳動 */
 .ev .shot.loading{min-height:180px}
 
-/* 近期更新：沿用「歷史上的今天」樣式，日期欄放完整年月日 */
-.recent .today-item{grid-template-columns:5.6em 1fr}
-.recent .today-item .ty{font-size:.9rem;white-space:nowrap}
-div.today-item{cursor:default}
-/* 超過 5 筆先隱藏，按「顯示全部」才出現（近期更新、歷史上的今天共用） */
+/* 超過 5 筆先隱藏，按「顯示全部」才出現 */
 .today .today-list li.today-more-item{display:none}
 .today.all .today-list li.today-more-item{display:grid}
+
+/* 近期更新：右下角按鈕（放在深色模式上面，返回頂部往上移一格） */
+.recent-btn{position:fixed;right:14px;bottom:102px;z-index:50;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:inherit;font-size:.8rem;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.recent-btn:hover{border-color:var(--gold-b)}
+.to-top{bottom:146px}
+body.intro-open .recent-btn{display:none}
+@media(max-width:639px){.recent-btn{right:10px;bottom:94px;padding:6px 12px;font-size:.75rem}.to-top{bottom:136px}}
+body.dlg-open{overflow:hidden}
+/* 近期更新視窗 */
+.recent-dlg{width:min(520px,calc(100vw - 28px));height:min(620px,80vh);height:min(620px,80dvh);padding:0;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden}
+.recent-dlg[open]{display:flex;flex-direction:column}
+.recent-dlg::backdrop{background:rgba(0,0,0,.55)}
+.rc-head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 8px 20px}
+.rc-head h2{margin:0;font-size:1.15rem;color:var(--gold)}
+.rc-x{border:0;background:transparent;color:var(--mute);font-size:1.6rem;line-height:1;padding:4px 8px;cursor:pointer}
+.rc-tabs{display:flex;gap:8px;padding:0 20px 12px;border-bottom:1px solid var(--line)}
+.rc-tab{flex:1;padding:7px 0;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);font:inherit;font-size:.85rem;cursor:pointer}
+.rc-tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rc-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:14px 16px 18px}
+.rc-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rc-item{display:grid;gap:2px;width:100%;box-sizing:border-box;padding:10px 16px;border:1px solid var(--line);border-radius:14px;background:transparent;color:var(--ink);font:inherit;text-align:left}
+button.rc-item{cursor:pointer}
+button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
+.rc-meta{font-size:.76rem;color:var(--mute);font-variant-numeric:tabular-nums}
+.rc-title{font-weight:500;line-height:1.5}
+.rc-desc{font-size:.85rem;line-height:1.7;color:var(--mute);white-space:pre-line}
+.rc-empty{text-align:center;color:var(--mute);font-size:.9rem}
