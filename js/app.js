@@ -361,6 +361,7 @@ function pill(key, cls) {
   return s;
 }
 
+const PEEK_DELAY = 500; // 滑鼠停留多久（毫秒）才展開預覽
 function buildEvent(ev) {
   const li = el("li", "ev reveal");
   li.dataset.ev = ev._i;
@@ -409,8 +410,12 @@ function buildEvent(ev) {
   more.append(wrap);
 
   // 滑鼠移上去＝預覽（只認真正的滑鼠，手機不會有「卡住的 hover」）；點標題列＝固定展開／收起
-  li.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") { loadEventMedia(li); li.classList.add("peek"); } });
-  li.addEventListener("pointerleave", () => li.classList.remove("peek"));
+  let peekTimer = 0;
+  li.addEventListener("pointerenter", (e) => {
+    if (e.pointerType !== "mouse") return;
+    peekTimer = setTimeout(() => { loadEventMedia(li); li.classList.add("peek"); }, PEEK_DELAY);
+  });
+  li.addEventListener("pointerleave", () => { clearTimeout(peekTimer); li.classList.remove("peek"); });
   li.addEventListener("click", (e) => {
     if (e.target.closest(".more") || e.target.closest("a")) return; // 點展開內容本身不收起
     if (e.target.closest(".title-btn") && String(window.getSelection())) return; // 正在選取標題文字：不展開／收起
@@ -1057,6 +1062,22 @@ function buildRecent() {
   btn.hidden = false;
 }
 
+// 畫面外的事件高度是預估值，捲到定點後再校正一次，跳轉才會準。使用者自己動了畫面就不校正
+function settleScroll(node, block) {
+  let prev = null, same = 0, tries = 0, touched = false;
+  const types = ["wheel", "touchstart", "pointerdown", "keydown"];
+  const mark = () => { touched = true; };
+  types.forEach((t) => window.addEventListener(t, mark, { passive: true, capture: true }));
+  const timer = setInterval(() => {
+    same = window.scrollY === prev ? same + 1 : 0;
+    prev = window.scrollY;
+    if (!touched && same < 2 && ++tries < 40) return; // 還在捲動中
+    clearInterval(timer);
+    types.forEach((t) => window.removeEventListener(t, mark, { capture: true }));
+    if (!touched) node.scrollIntoView({ block, behavior: "instant" });
+  }, 120);
+}
+
 function jumpToEvent(i) {
   let li = document.querySelector(`.ev[data-ev="${i}"]`);
   if (!li) { $("clear").click(); li = document.querySelector(`.ev[data-ev="${i}"]`); } // 被篩選掉了：清除篩選後再找
@@ -1065,6 +1086,7 @@ function jumpToEvent(i) {
   if (g) setEraCollapsed(g.dataset.era, false); // 所屬時期被收合：先展開
   const go = () => {
     li.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    settleScroll(li, "center");
     loadEventMedia(li);
     li.classList.add("open", "flash");
     const btn = li.querySelector(".title-btn");
@@ -1092,6 +1114,7 @@ function jumpToYear(y) {
   if (g) setEraCollapsed(g.dataset.era, false);
   const go = () => {
     mark.scrollIntoView({ block: "start", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    settleScroll(mark, "start");
     setTimeout(updateCurrent, 600);
   };
   g ? setTimeout(go, 380) : go();
@@ -1166,7 +1189,12 @@ function runStrip(wrap, box, bar) {
     it.firstChild.onerror = () => { items.splice(items.indexOf(it), 1); it.remove(); measure(); }; // 讀不到的照片整格拿掉
   });
   new ResizeObserver(measure).observe(box);
-  if (window.IntersectionObserver) new IntersectionObserver((e) => { onScreen = e[0].isIntersecting; }).observe(box);
+  let raf = 0; // 動畫迴圈：離開畫面就整個停掉，回到畫面再啟動
+  if (window.IntersectionObserver) new IntersectionObserver((e) => {
+    onScreen = e[e.length - 1].isIntersecting;
+    if (onScreen && !raf) { last = 0; raf = requestAnimationFrame(frame); }
+    else if (!onScreen) { cancelAnimationFrame(raf); raf = 0; v = glide = 0; }
+  }).observe(box);
   measure();
 
   wrap.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") hover = true; });
@@ -1249,9 +1277,9 @@ function runStrip(wrap, box, bar) {
       pos += STRIP_SPEED * dt;
     }
     if (pos !== before) render();
-    requestAnimationFrame(frame);
+    raf = requestAnimationFrame(frame);
   };
-  requestAnimationFrame(frame);
+  raf = requestAnimationFrame(frame);
 }
 
 /* ---------- 整頁的滑鼠滾輪緩衝捲動 ----------
@@ -1259,7 +1287,7 @@ function runStrip(wrap, box, bar) {
 const WHEEL_EASE = 9; // 越小滑得越久（越「絲滑」），越大越跟手
 function setupSmoothWheel() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  let cur = 0, to = 0, raf = 0, last = 0, set = 0;
+  let cur = 0, to = 0, raf = 0, last = 0, set = 0, height = 0;
   const stop = () => { cancelAnimationFrame(raf); raf = 0; };
   const maxY = () => document.documentElement.scrollHeight - window.innerHeight;
   // 滑鼠底下有自己能捲動的區塊（側邊欄、選單）時，交給瀏覽器處理
@@ -1272,7 +1300,13 @@ function setupSmoothWheel() {
   };
   const step = (now) => {
     // 中途被別的方式移動（拖捲軸、點照片跳年份、按返回頂部）就停手
-    if (Math.abs(window.scrollY - set) > 2) { raf = 0; return; }
+    // 例外：頁面高度剛好改變（畫面外事件開始繪製）造成的位移，跟著平移後繼續滑
+    const h = document.documentElement.scrollHeight, shift = window.scrollY - set;
+    if (Math.abs(shift) > 2) {
+      if (h === height) { raf = 0; return; }
+      cur += shift; to += shift;
+    }
+    height = h;
     const dt = Math.min(Math.max(now - last, 0), 50) / 1000;
     last = now;
     to = Math.min(to, maxY());
@@ -1295,6 +1329,7 @@ function setupSmoothWheel() {
       stop();
       cur = to = set = window.scrollY;
       last = performance.now();
+      height = document.documentElement.scrollHeight;
       raf = requestAnimationFrame(step);
     }
     to = Math.min(Math.max(to + d, 0), maxY());
