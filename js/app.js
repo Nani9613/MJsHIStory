@@ -997,7 +997,7 @@ function buildRecent() {
   if (!events.length && !features.length) return;
 
   const shut = () => { // 先播關閉動畫，播完才真的關掉視窗
-    document.body.classList.remove("dlg-open");
+    document.documentElement.classList.remove("dlg-open");
     if (!dlg.open || dlg.classList.contains("closing")) return;
     const done = () => { dlg.classList.remove("closing"); dlg.close(); };
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return done();
@@ -1054,10 +1054,10 @@ function buildRecent() {
   select(panes[events.length ? 0 : 1].tab);
 
   dlg.replaceChildren(top, tabs, body);
-  btn.onclick = () => { dlg.showModal(); document.body.classList.add("dlg-open"); };
+  btn.onclick = () => { dlg.showModal(); document.documentElement.classList.add("dlg-open"); };
   dlg.addEventListener("click", (e) => { if (e.target === dlg) shut(); }); // 點視窗外的暗色區域關閉
   dlg.addEventListener("cancel", (e) => { e.preventDefault(); shut(); }); // 按 Esc 也播關閉動畫
-  dlg.addEventListener("close", () => document.body.classList.remove("dlg-open"));
+  dlg.addEventListener("close", () => document.documentElement.classList.remove("dlg-open"));
   btn.hidden = false;
 }
 
@@ -1317,7 +1317,7 @@ function setupSmoothWheel() {
   };
   window.addEventListener("wheel", (e) => {
     if (e.defaultPrevented || e.ctrlKey || e.shiftKey || introOpen || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-    if (!$("lightbox").hidden) return;
+    if (!$("lightbox").hidden || $("recentDlg").open) return; // 開著視窗時不要捲動後面的網頁
     let d = e.deltaY;
     if (e.deltaMode === 1) d *= 40;
     else if (e.deltaMode === 2) d *= window.innerHeight;
