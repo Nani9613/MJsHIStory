@@ -1486,6 +1486,7 @@ function warpFrame(now) {
   WP.raf = requestAnimationFrame(warpFrame);
   const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
   WP.last = now;
+  if (!WP.ready && !WP.enterAt) return; // 載入中：畫布不畫任何東西
   if (!WP.lowQ && !WP.enterAt && now - WP.t0 > 600 && now - WP.t0 < 6000) { // 效能偵測：連續太多幀太慢，就自動降低畫質（解析度降為 1x、星點與照片減半）
     WP.slow = (WP.slow || 0) + (dt > 0.034 ? 1 : 0);
     if (WP.slow > 25) {
@@ -1887,6 +1888,7 @@ function waitEnterHit() {
 function enterSite() {
   if (!introOpen || homeBusy) return;
   const intro = $("intro");
+  if (intro.classList.contains("loading")) return; // 還在載入中，先不能進入
   introOpen = false;
   const reveal = () => {
     document.body.classList.remove("intro-open");
@@ -1970,7 +1972,7 @@ function introReady() {
 }
 function showIntroContent(fade) {
   $("intro").classList.remove("loading");
-  if (!WP.ready) { WP.ready = true; WP.readyAt = fade ? performance.now() : 0; }
+  if (!WP.ready) { WP.ready = true; WP.readyAt = fade ? performance.now() : 0; WP.t0 = performance.now(); } // t0：效能偵測從開始播放才算
 }
 
 function setupIntro() {
