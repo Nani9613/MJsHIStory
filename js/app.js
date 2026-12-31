@@ -664,7 +664,7 @@ function setBarHeight() {
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
    只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸左邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
-const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0, touch: false, to: null, peek: null, peekI: -1 };
+const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0, touch: false, to: null };
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
 // 量測：會觸發版面計算，所以只在版面改變時做一次（視窗大小、時間軸高度、篩選、展開收合）。
@@ -683,15 +683,9 @@ function scrubMeasure() {
     if (mk.closest(".era-group.collapsed")) continue;
     marks.push({ y: mk.dataset.year, t: mk.getBoundingClientRect().top + sy }); // 年份標記在整頁的位置
   }
-  const evs = [];
-  for (const li of ul.querySelectorAll(".ev")) {
-    if (li.closest(".era-group.collapsed")) continue;
-    const ev = DATA.events[li.dataset.ev];
-    evs.push({ t: li.getBoundingClientRect().top + sy, text: `${dateLabel(ev.date)}　${ev.title_zh || ev.title}` });
-  }
   const startY = Math.max(0, r.top + sy - 8);
   const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-  SC.m = { ulTop: r.top + sy, ulBottom: r.bottom + sy, startY, endY, ok: endY - startY >= 160 && br.height > 0, marks, evs, boxTop: br.top, railH: br.height, th };
+  SC.m = { ulTop: r.top + sy, ulBottom: r.bottom + sy, startY, endY, ok: endY - startY >= 160 && br.height > 0, marks, boxTop: br.top, railH: br.height, th };
   SC.box.style.left = (r.left + axis - bw / 2) + "px";
 }
 
@@ -717,8 +711,8 @@ function scrubUpdate() {
       let to = SC.s0; // 以按下去的位置為基準，往上、往下各自換算，按下時頁面不會跳動
       if (y > SC.y0) to += (y - SC.y0) / Math.max(hi - SC.y0, track / 2) * (m.endY - SC.s0);
       else if (y < SC.y0) to -= (SC.y0 - y) / Math.max(SC.y0 - lo, track / 2) * (SC.s0 - top);
-      // 觸控：拖曳中頁面完全不捲動（iOS 邊捲邊回報的座標會讓滑塊暴衝），只更新預覽框，放開才跳過去
-      if (SC.touch) { SC.to = to; scrubPeek(to); }
+      // 觸控：拖曳中只平移內容，放開才真正捲到該位置（畫面看起來不變）
+      if (SC.touch) { SC.to = to; scrubShift(SC.s0 - to); }
       else window.scrollTo(0, to);
     }
   }
@@ -751,15 +745,9 @@ function scrubPoke() { // 顯示年份，停止移動 0.9 秒後淡出（拖曳�
 
 function scrubMove(clientY) { SC.py = clientY; scrubSchedule(); }
 
-// 觸控拖曳時的預覽框：列出「放開後會看到」的前幾筆事件
-function scrubPeek(to) {
-  const evs = SC.m.evs, at = to + window.innerHeight * 0.25;
-  let i = 0;
-  while (i < evs.length - 1 && evs[i].t < at) i++;
-  if (i === SC.peekI) return;
-  SC.peekI = i;
-  SC.peek.replaceChildren(...evs.slice(i, i + 6).map((x) => el("p", "", x.text)));
-  SC.peek.hidden = !evs.length;
+// 觸控拖曳時：平移內容來取代捲動視窗。畫面會跟著動，但視窗沒捲動，iOS 回報的手指座標就不會亂跳
+function scrubShift(dy) {
+  for (const n of [document.querySelector("main"), document.querySelector("footer")]) n.style.transform = dy ? `translate3d(0,${dy}px,0)` : "";
 }
 
 function setupScrubber() {
@@ -775,9 +763,6 @@ function setupScrubber() {
   box.append(thumb);
   document.body.append(box);
   SC.box = box; SC.thumb = thumb;
-  SC.peek = el("div", "scrub-peek");
-  SC.peek.hidden = true;
-  document.body.append(SC.peek);
 
   const begin = () => {
     SC.drag = true;
@@ -795,7 +780,7 @@ function setupScrubber() {
     SC.y0 = SC.y; SC.s0 = window.scrollY; SC.py = null;
     SC.touch = e.pointerType !== "mouse"; SC.to = null;
     SC.grab = e.clientY - SC.y;
-    SC.peekI = -1;
+    if (SC.touch) document.body.style.minHeight = document.documentElement.scrollHeight + "px"; // 固定頁面高度，平移時視窗才不會被往回推
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
@@ -811,8 +796,9 @@ function setupScrubber() {
     if (SC.drag) {
       if (SC.py !== null) scrubUpdate(); // 放開前最後一次移動也要套用
       SC.drag = false;
-      SC.peek.hidden = true;
+      scrubShift(0);
       if (SC.to !== null) { window.scrollTo({ top: SC.to, behavior: "instant" }); SC.to = null; }
+      document.body.style.minHeight = "";
       thumb.blur();
       box.classList.remove("drag");
       document.documentElement.classList.remove("scrubbing");
