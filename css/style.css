@@ -543,6 +543,9 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 .rc-meta{font-size:.76rem;color:var(--mute);font-variant-numeric:tabular-nums}
 .rc-title{font-weight:500;line-height:1.5}
 .rc-desc{font-size:.85rem;line-height:1.7;color:var(--mute);white-space:pre-line}
+.rc-more{font-size:.78rem;color:var(--gold)}
+.rc-sub{margin:8px 0 2px 12px;padding-left:10px;border-left:2px solid var(--gold-b)}
+.rc-sub[hidden]{display:none}
 .rc-empty{text-align:center;color:var(--mute);font-size:.9rem}
 /* 近期更新視窗動畫：從右下角按鈕的方向彈出，關閉時縮回去 */
 .recent-dlg{transform-origin:100% 100%}
