@@ -1590,7 +1590,6 @@ function warpFrame(now) {
 function warpStart() {
   const c = $("warpCanvas");
   if (!c || !c.getContext) return;
-  domFlightClear();
   WP.c = c; WP.ctx = c.getContext("2d");
   WP.intro = $("intro"); WP.vx = WP.vy = 1e9;
   WP.enterAt = 0; WP.mult = 1; WP.slow = 0; // 返回首頁時會重新啟動，要把進入時的狀態清掉
@@ -1613,9 +1612,6 @@ function warpStart() {
   WP.raf = requestAnimationFrame(warpFrame);
   window.addEventListener("resize", warpResize);
   if (WP.bound) return;
-  // 手機記憶體吃緊時畫布可能被系統回收（變全黑），恢復後重新設定尺寸
-  c.addEventListener("contextlost", (e) => e.preventDefault());
-  c.addEventListener("contextrestored", warpResize);
   WP.bound = true;
   $("intro").addEventListener("pointermove", (e) => {
     if (GY.got) return; // 已經在用陀螺儀就不吃觸控位置
@@ -1629,51 +1625,7 @@ function warpBoost() {
   for (const s of WP.stars) if (s.ex) s.z = 100 + Math.random() * WZ;
   WP.xcards.forEach((c, i) => { if (!(c.url && WP.thumbs.get(c.url))) c.url = warpNextLoaded() || c.url; warpPlace(c, 450 + (WZ - 450) * (i + Math.random()) / WP.xcards.length, true, true); });
 }
-// 手機版的快進動畫：用一般元素＋Web Animations（只動 transform／opacity），由瀏覽器的合成器播放，
-// 不必每一格重畫畫布，主程式忙碌時也不會停住或變黑
-function domFlight() {
-  const layer = el("div", "dom-warp");
-  layer.setAttribute("aria-hidden", "true");
-  const W = window.innerWidth, H = window.innerHeight, R = Math.hypot(W, H) / 2;
-  const rnd = (a, b) => a + Math.random() * (b - a);
-  const fly = (node, frames, dur, easing) => {
-    layer.append(node);
-    node.animate(frames, { duration: dur, delay: -Math.random() * dur, iterations: Infinity, easing });
-  };
-  for (let i = 0; i < 70; i++) { // 光線
-    const line = el("i", i % 6 ? "dw-line" : "dw-line gold"), a = `rotate(${rnd(0, 360)}deg)`;
-    fly(line, [
-      { transform: `${a} translateX(${rnd(10, 60)}px) scaleX(.1)`, opacity: 0 },
-      { opacity: 1, offset: 0.35 },
-      { transform: `${a} translateX(${R}px) scaleX(2.6)`, opacity: 0.9 },
-    ], rnd(450, 850), "cubic-bezier(.5,0,1,.7)");
-  }
-  const thumbs = [...WP.thumbs.values()].filter(Boolean).sort(() => Math.random() - 0.5).slice(0, 12);
-  thumbs.forEach((th, i) => { // 照片從中央深處飛向兩側
-    const card = document.createElement("canvas");
-    card.className = "dw-card"; card.width = th.width; card.height = th.height;
-    card.getContext("2d").drawImage(th, 0, 0);
-    const w = Math.min(W * 0.42, 190), h = w / th.ratio;
-    card.style.cssText = `width:${w}px;height:${h}px;margin:${-h / 2}px 0 0 ${-w / 2}px`;
-    const a = (i / thumbs.length) * 6.283 + rnd(-0.25, 0.25), x = Math.cos(a), y = Math.sin(a);
-    fly(card, [
-      { transform: `translate(${x * 24}px,${y * 36}px) scale(.08)`, opacity: 0 },
-      { opacity: 0.85, offset: 0.3 },
-      { transform: `translate(${x * W * 0.95}px,${y * H * 0.7}px) scale(2.3)`, opacity: 0.7 },
-    ], rnd(950, 1500), "cubic-bezier(.55,0,.9,.55)");
-  });
-  $("intro").append(layer);
-  layer.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, fill: "backwards" });
-  WP.dom = layer;
-  cancelAnimationFrame(WP.raf); WP.raf = 0; // 畫布停在最後一格並淡出，把效能讓給飛行動畫
-  WP.c.classList.add("faded");
-}
-function domFlightClear() {
-  if (WP.dom) { WP.dom.remove(); WP.dom = null; }
-  if (WP.c) WP.c.classList.remove("faded");
-}
-
-function warpStop() { domFlightClear();  cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); window.removeEventListener("deviceorientation", gyroHandler); GY.on = GY.got = false; WP.cards = []; WP.xcards = []; WP.stars = []; WP.thumbs.clear(); }
+function warpStop() {  cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); window.removeEventListener("deviceorientation", gyroHandler); GY.on = GY.got = false; WP.cards = []; WP.xcards = []; WP.stars = []; WP.thumbs.clear(); }
 
 
 /* ---------- 手機陀螺儀：用傾斜手機取代電腦版的游標 ----------
@@ -1939,7 +1891,7 @@ function waitEnterHit() {
       const hit = playing ? enterSound.currentTime >= ENTER_HIT : waited >= ENTER_HIT;
       // 有些手機瀏覽器回報的音檔位置不準（會立刻切走）或一時卡住（畫面沒更新），
       // 所以另外要求：至少飛滿實際時間、且畫出夠多幀；最久等 3.5 秒
-      const seen = waited >= ENTER_HIT - 0.3 && (WP.dom || (WP.frames || 0) - f0 >= 45);
+      const seen = waited >= ENTER_HIT - 0.3 && (WP.frames || 0) - f0 >= 45;
       if ((seen && (hit || waited >= ENTER_HIT + 0.7)) || waited >= 3.5) resolve();
       else setTimeout(tick, 16);
     };
@@ -1967,12 +1919,6 @@ function enterSite() {
   playEnterSound(); // 必須在點擊當下直接呼叫，手機瀏覽器才允許出聲
   intro.classList.add("leaving");
   warpBoost();
-  if (PT_MOBILE.matches && WP.c && document.body.animate) domFlight(); // 手機改用不依賴畫布的版本
-  // 備援：部分安卓瀏覽器會暫停 requestAnimationFrame，畫面就停住；超過 30 毫秒沒畫，改由計時器補畫
-  const watchdog = setInterval(() => {
-    if (!WP.raf || intro.hidden || introOpen) return clearInterval(watchdog);
-    if (performance.now() - WP.last > 30) { cancelAnimationFrame(WP.raf); warpFrame(performance.now()); }
-  }, 16);
   ptBurst(PT.W / 2, PT.H / 2);
   // 加速飛到音效重音（1.9 秒）；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
   // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
