@@ -592,3 +592,10 @@ html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!importan
 .intro.loading .warp-canvas,.intro.loading .warp-shade{visibility:hidden}
 .intro::after{content:"載入中...";opacity:0;pointer-events:none;transition:opacity .7s ease;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
 .intro.loading::after{opacity:1;transition:none}
+
+/* 進入時間軸的備援飛行效果：純 CSS，墊在畫布下面。畫布萬一沒畫出來，仍看得到星點迎面飛來，不會全黑 */
+.intro.leaving:not(.returning)::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:radial-gradient(circle,#f3efe6 0 1.2px,transparent 2px),radial-gradient(circle,#e8c448 0 1.5px,transparent 2.4px),radial-gradient(circle,rgba(243,239,230,.7) 0 1px,transparent 1.6px);
+  background-size:97px 113px,173px 151px,61px 71px;background-position:center;
+  animation:warpCss .55s cubic-bezier(.4,0,1,1) infinite}
+@keyframes warpCss{from{transform:scale(1);opacity:0}30%{opacity:.8}to{transform:scale(2.6);opacity:0}}
