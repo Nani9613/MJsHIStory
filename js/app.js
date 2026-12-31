@@ -1612,6 +1612,9 @@ function warpStart() {
   WP.raf = requestAnimationFrame(warpFrame);
   window.addEventListener("resize", warpResize);
   if (WP.bound) return;
+  // 手機記憶體吃緊時畫布可能被系統回收（變全黑），恢復後重新設定尺寸
+  c.addEventListener("contextlost", (e) => e.preventDefault());
+  c.addEventListener("contextrestored", warpResize);
   WP.bound = true;
   $("intro").addEventListener("pointermove", (e) => {
     if (GY.got) return; // 已經在用陀螺儀就不吃觸控位置
@@ -1919,6 +1922,11 @@ function enterSite() {
   playEnterSound(); // 必須在點擊當下直接呼叫，手機瀏覽器才允許出聲
   intro.classList.add("leaving");
   warpBoost();
+  // 備援：部分安卓瀏覽器會暫停 requestAnimationFrame，畫面就停住；超過 30 毫秒沒畫，改由計時器補畫
+  const watchdog = setInterval(() => {
+    if (!WP.raf || intro.hidden || introOpen) return clearInterval(watchdog);
+    if (performance.now() - WP.last > 30) { cancelAnimationFrame(WP.raf); warpFrame(performance.now()); }
+  }, 16);
   ptBurst(PT.W / 2, PT.H / 2);
   // 加速飛到音效重音（1.9 秒）；如果資料還沒讀完（手機第一次載入、網路慢），就繼續飛到資料到了（最多等 8 秒）才切換，
   // 這樣時間軸一定是在「進站畫面淡出」的同時才長出來，不會在被蓋住的時候就先播完
