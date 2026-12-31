@@ -577,3 +577,12 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 .fab-toggle:hover{border-color:var(--gold-b)}
 body.intro-open .fab{display:none}
 @media(max-width:639px){.fab{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));gap:8px}.fab-toggle{width:36px;height:36px}}
+
+/* App 內建瀏覽器：禁止自動放大文字；空間不夠時讓內容換行，不要撐破版面 */
+html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+.body,.ev h3,.today-item .tt,.rc-title,.rc-desc{min-width:0;overflow-wrap:anywhere}
+.foot-row,.foot-links,.rc-tabs{flex-wrap:wrap}
+
+/* 首頁載入中：只留黑色星空，標題和其他內容等資源備妥才出現（進場動畫那時才開始播） */
+.intro.loading .intro-inner,.intro.loading .pt-canvas{visibility:hidden;transition:none}
+.intro.loading .intro-inner *{animation:none!important}
