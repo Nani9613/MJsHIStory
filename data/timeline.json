@@ -218,6 +218,7 @@
   ],
   "events": [
     {
+      "id": "ev-1958-08-29-b747585d23aa",
       "date": "1958-08-29",
       "title": "Michael Jackson born in Gary, Indiana",
       "title_zh": "出生於美國印第安納州蓋瑞市",
@@ -229,6 +230,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1964-8d41d569d2a3",
       "date": "1964",
       "title": "the Jackson Brothers formed",
       "title_zh": "the Jackson Brothers 成軍",
@@ -240,6 +242,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
     {
+      "id": "ev-1965-08-29-071471a3c63f",
       "date": "1965-08-29",
       "title": "",
       "title_zh": "Jackson Brothers 首次獲邀表演，為兒童時裝秀表演，更新團體名為 Jackson 5",
@@ -249,6 +252,7 @@
       ]
     },
     {
+      "id": "ev-1965-12-927d6fd9638f",
       "date": "1965-12",
       "title": "",
       "title_zh": "父親 Joe 向 Motown 唱片創辦人 Berry Gordy 寄送錄音帶，三個月後被退回",
@@ -258,6 +262,7 @@
       ]
     },
     {
+      "id": "ev-1966-08-20-89fb74086177",
       "date": "1966-08-20",
       "title": "",
       "title_zh": "父親 Joe 帶著傑克森兄弟去探望他們的爺爺 Samuel Jackson",
@@ -267,6 +272,7 @@
       ]
     },
     {
+      "id": "ev-1967-01-00c01602494f",
       "date": "1967-01",
       "title": "",
       "title_zh": "在美國芝加哥為 One-derful 唱片錄製一首名為〈I'm A Big Boy Now〉歌曲",
@@ -276,6 +282,7 @@
       ]
     },
     {
+      "id": "ev-1967-03-22-07b49a468420",
       "date": "1967-03-22",
       "title": "",
       "title_zh": "在小學音樂會上首次個人表演，演唱〈Climb Every Mountain〉",
@@ -285,6 +292,7 @@
       ]
     },
     {
+      "id": "ev-1967-07-01-de2883d84426",
       "date": "1967-07-01",
       "title": "",
       "title_zh": "在威斯康辛州表演",
@@ -294,6 +302,7 @@
       ]
     },
     {
+      "id": "ev-1967-08-31-8aee7c7b01ca",
       "date": "1967-08-31",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 參加「Super Dogs」決賽並贏得冠軍",
@@ -303,6 +312,7 @@
       ]
     },
     {
+      "id": "ev-1967-11-21-f2d196c7ecfa",
       "date": "1967-11-21",
       "title": "",
       "title_zh": "父親 Joe 與 Steeltown 唱片簽訂 Jackson 5 首份合約",
@@ -312,6 +322,7 @@
       ]
     },
     {
+      "id": "ev-1967-11-8b90d8f385a1",
       "date": "1967-11",
       "title": "",
       "title_zh": "錄製〈I'm A Big Boy Now〉新版本，更名為 〈Big Boy〉",
@@ -321,6 +332,7 @@
       ]
     },
     {
+      "id": "ev-1967-12-66f69e1c826d",
       "date": "1967-12",
       "title": "",
       "title_zh": "錄製〈You’ve Changed〉、〈We Don’t Have To Be Over 21 (To Fall In Love)〉、〈Some Girls Want Me For Their Lover〉",
@@ -330,6 +342,7 @@
       ]
     },
     {
+      "id": "ev-1968-1-30-e82d94504f04",
       "date": "1968-1-30",
       "title": "",
       "title_zh": "單曲〈Big Boy〉推出，由 Steeltown 唱片發行",
@@ -339,6 +352,7 @@
       ]
     },
     {
+      "id": "ev-1968-02-14-66f4ac1eed21",
       "date": "1968-02-14",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -348,6 +362,7 @@
       ]
     },
     {
+      "id": "ev-1968-03-1f61e86dc6af",
       "date": "1968-03",
       "title": "",
       "title_zh": "為 Steeltown 唱片拍攝首組商業照片",
@@ -357,6 +372,7 @@
       ]
     },
     {
+      "id": "ev-1968-04-06-5f00c4179b58",
       "date": "1968-04-06",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -366,6 +382,7 @@
       ]
     },
     {
+      "id": "ev-1968-04-13-06d375971152",
       "date": "1968-04-13",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -375,6 +392,7 @@
       ]
     },
     {
+      "id": "ev-1968-04-26-af6d8da7ce4b",
       "date": "1968-04-26",
       "title": "",
       "title_zh": "在美國印第安納州 Thomas Edison 高中表演",
@@ -384,6 +402,7 @@
       ]
     },
     {
+      "id": "ev-1968-04-27-f152a769a1b6",
       "date": "1968-04-27",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -393,6 +412,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-04-9cd17e398bc0",
       "date": "1968-05-04",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -402,6 +422,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-11-27425163d1eb",
       "date": "1968-05-11",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -411,6 +432,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-24-4d533ce76824",
       "date": "1968-05-24",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -420,6 +442,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-25-28c67a6735a5",
       "date": "1968-05-25",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -429,6 +452,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-26-b0013c1823b4",
       "date": "1968-05-26",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -438,6 +462,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-27-f4bd09e37bad",
       "date": "1968-05-27",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -447,6 +472,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-28-31a8ebf1ee0f",
       "date": "1968-05-28",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -456,6 +482,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-29-4724605de93c",
       "date": "1968-05-29",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -465,6 +492,7 @@
       ]
     },
     {
+      "id": "ev-1968-05-30-fdc0be422b8a",
       "date": "1968-05-30",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -474,6 +502,7 @@
       ]
     },
     {
+      "id": "ev-1968-07-1db2a3566939",
       "date": "1968-07",
       "title": "Jackson 5 audition for Motown in Detroit",
       "title_zh": "在美國底特律參加 Motown 唱片試唱",
@@ -486,6 +515,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
     {
+      "id": "ev-1968-07-23-59e8b507849d",
       "date": "1968-07-23",
       "title": "",
       "title_zh": "試鏡表演的錄影帶寄給 Berry Gordy",
@@ -495,6 +525,7 @@
       ]
     },
     {
+      "id": "ev-1968-07-26-317ebbf952b0",
       "date": "1968-07-26",
       "title": "",
       "title_zh": "與 Motown 唱片簽訂一年合約",
@@ -504,6 +535,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-11-d7ea49a80718",
       "date": "1968-08-11",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演，晚間 23:30 進行演出",
@@ -513,6 +545,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-12-2bf58da5ae6f",
       "date": "1968-08-12",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -522,6 +555,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-13-0de3d65945f3",
       "date": "1968-08-13",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -531,6 +565,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-14-5fc96cec1f05",
       "date": "1968-08-14",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -540,6 +575,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-15-ee57ac840187",
       "date": "1968-08-15",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -549,6 +585,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-16-42ea467d7715",
       "date": "1968-08-16",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -558,6 +595,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-17-21c0ea9a1521",
       "date": "1968-08-17",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -567,6 +605,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-18-cf82fc69334b",
       "date": "1968-08-18",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -576,6 +615,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-19-f4c726f50f82",
       "date": "1968-08-19",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -585,6 +625,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-21-c63d8c782c11",
       "date": "1968-08-21",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -594,6 +635,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-22-474bd277b6b9",
       "date": "1968-08-22",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -603,6 +645,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-23-d9b325eb9a75",
       "date": "1968-08-23",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -612,6 +655,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-25-daae24ef3f43",
       "date": "1968-08-25",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -621,6 +665,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-26-3fbb048b657a",
       "date": "1968-08-26",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -630,6 +675,7 @@
       ]
     },
     {
+      "id": "ev-1968-08-27-eaac4b6ec756",
       "date": "1968-08-27",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -639,6 +685,7 @@
       ]
     },
     {
+      "id": "ev-1968-09-27-f816f2cdf5f5",
       "date": "1968-09-27",
       "title": "",
       "title_zh": "出席慈善演唱會，目的是為了籌措蓋瑞市市長的競選費用",
@@ -648,6 +695,7 @@
       ]
     },
     {
+      "id": "ev-1968-10-06-6f886f9f24dc",
       "date": "1968-10-06",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -657,6 +705,7 @@
       ]
     },
     {
+      "id": "ev-1968-10-13-2ced8da39f5c",
       "date": "1968-10-13",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -666,6 +715,7 @@
       ]
     },
     {
+      "id": "ev-1968-11-01-8e0bd1b64e6a",
       "date": "1968-11-01",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -675,6 +725,7 @@
       ]
     },
     {
+      "id": "ev-1968-11-30-bbb905c0ccac",
       "date": "1968-11-30",
       "title": "",
       "title_zh": "在美國芝加哥 Avalon Theater 表演",
@@ -684,6 +735,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-21-f0680afc84e2",
       "date": "1968-12-21",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -693,6 +745,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-22-3eb893545785",
       "date": "1968-12-22",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -702,6 +755,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-23-fd0fab2894d4",
       "date": "1968-12-23",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -711,6 +765,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-24-e18f66f1b551",
       "date": "1968-12-24",
       "title": "",
       "title_zh": "獲邀前往 Berry Gordy 在美國底特律的住家，度過聖誕節",
@@ -720,6 +775,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-29-55de65e8c733",
       "date": "1968-12-29",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -729,6 +785,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-30-44f80f1fbdf0",
       "date": "1968-12-30",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -738,6 +795,7 @@
       ]
     },
     {
+      "id": "ev-1968-12-31-7e13afe3a08a",
       "date": "1968-12-31",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -747,6 +805,7 @@
       ]
     },
     {
+      "id": "ev-1969-01-01-b47924bb8642",
       "date": "1969-01-01",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -756,6 +815,7 @@
       ]
     },
     {
+      "id": "ev-1969-01-02-e2073c398d1c",
       "date": "1969-01-02",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -765,6 +825,7 @@
       ]
     },
     {
+      "id": "ev-1969-02-28-d391ebd7b4ef",
       "date": "1969-02-28",
       "title": "",
       "title_zh": "在美國印第安納州聖約翰浸信會表演",
@@ -774,6 +835,7 @@
       ]
     },
     {
+      "id": "ev-1969-03-07-f0bdcc8ada1a",
       "date": "1969-03-07",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -783,6 +845,7 @@
       ]
     },
     {
+      "id": "ev-1969-03-08-9e0f9780ceba",
       "date": "1969-03-08",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -792,6 +855,7 @@
       ]
     },
     {
+      "id": "ev-1969-03-09-4d87fd34fe7a",
       "date": "1969-03-09",
       "title": "",
       "title_zh": "在美國印第安納州聖約翰浸信會表演",
@@ -801,6 +865,7 @@
       ]
     },
     {
+      "id": "ev-1969-03-07-f0bdcc8ada1a",
       "date": "1969-03-07",
       "title": "",
       "title_zh": "在美國芝加哥 High Chaparral Lounge 酒吧表演",
@@ -810,6 +875,7 @@
       ]
     },
     {
+      "id": "ev-1969-03-11-9dae1954693b",
       "date": "1969-03-11",
       "title": "",
       "title_zh": "與 Motown 唱片簽訂七年合約",
@@ -819,6 +885,7 @@
       ]
     },
     {
+      "id": "ev-1969-03-28-310f71d1c528",
       "date": "1969-03-28",
       "title": "",
       "title_zh": "在美國印第安納州聖約翰浸信會表演",
@@ -828,6 +895,7 @@
       ]
     },
     {
+      "id": "ev-1969-04-06-ca354a38d54a",
       "date": "1969-04-06",
       "title": "",
       "title_zh": "在美國印第安納州聖約翰浸信會表演",
@@ -837,6 +905,7 @@
       ]
     },
     {
+      "id": "ev-1969-04-18-3347dc7ef47d",
       "date": "1969-04-18",
       "title": "",
       "title_zh": "在美國印第安納州聖約翰浸信會表演",
@@ -846,6 +915,7 @@
       ]
     },
     {
+      "id": "ev-1969-04-27-68fb6a9a498c",
       "date": "1969-04-27",
       "title": "",
       "title_zh": "在美國印第安納州聖約翰浸信會表演",
@@ -855,6 +925,7 @@
       ]
     },
     {
+      "id": "ev-1969-04-28-84ea1aa926ef",
       "date": "1969-04-28",
       "title": "",
       "title_zh": "在美國芝加哥 Met Theater 表演",
@@ -864,6 +935,7 @@
       ]
     },
     {
+      "id": "ev-1969-04-29-53dda0091bd8",
       "date": "1969-04-29",
       "title": "",
       "title_zh": "在美國芝加哥 Met Theater 表演",
@@ -873,6 +945,7 @@
       ]
     },
     {
+      "id": "ev-1969-04-30-9477338105cd",
       "date": "1969-04-30",
       "title": "",
       "title_zh": "在美國芝加哥 Met Theater 表演",
@@ -882,6 +955,7 @@
       ]
     },
     {
+      "id": "ev-1969-05-01-ec103c5ccfcd",
       "date": "1969-05-01",
       "title": "",
       "title_zh": "在美國芝加哥 Met Theater 表演",
@@ -891,6 +965,7 @@
       ]
     },
     {
+      "id": "ev-1969-05-04-9a026a065b29",
       "date": "1969-05-04",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演",
@@ -900,6 +975,7 @@
       ]
     },
     {
+      "id": "ev-1969-05-09-66543320a531",
       "date": "1969-05-09",
       "title": "",
       "title_zh": "在美國芝加哥 Knights of Columbus Hall 表演",
@@ -909,6 +985,7 @@
       ]
     },
     {
+      "id": "ev-1969-05-17-f218d58e9b57",
       "date": "1969-05-17",
       "title": "",
       "title_zh": "錄製〈Stand!〉",
@@ -918,6 +995,7 @@
       ]
     },
     {
+      "id": "ev-1969-05-18-7bede67d2f8e",
       "date": "1969-05-18",
       "title": "",
       "title_zh": "在美國芝加哥 Knights of Columbus Hall 表演",
@@ -927,6 +1005,7 @@
       ]
     },
     {
+      "id": "ev-1969-05-30-f9ddc4e53c89",
       "date": "1969-05-30",
       "title": "",
       "title_zh": "在美國芝加哥 Knights of Columbus Hall 表演",
@@ -936,6 +1015,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-08-b62351270ccb",
       "date": "1969-06-08",
       "title": "",
       "title_zh": "在美國芝加哥 Knights of Columbus Hall 表演",
@@ -945,6 +1025,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-20-85e7b4f35291",
       "date": "1969-06-20",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -954,6 +1035,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-21-e972e1329a63",
       "date": "1969-06-21",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -963,6 +1045,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-22-dfca3e933fb1",
       "date": "1969-06-22",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -972,6 +1055,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-23-aa7ce54d9717",
       "date": "1969-06-23",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -981,6 +1065,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-24-8a22fb9ce6b0",
       "date": "1969-06-24",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -990,6 +1075,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-25-2c0d494d8f36",
       "date": "1969-06-25",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -999,6 +1085,7 @@
       ]
     },
     {
+      "id": "ev-1969-06-26-385409b73102",
       "date": "1969-06-26",
       "title": "",
       "title_zh": "在美國紐約 Apollo Theater 表演",
@@ -1008,6 +1095,7 @@
       ]
     },
     {
+      "id": "ev-1969-07-11-78bea792ee9e",
       "date": "1969-07-11",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演，晚間 23:30 進行演出",
@@ -1017,6 +1105,7 @@
       ]
     },
     {
+      "id": "ev-1969-07-12-114b3be5b32a",
       "date": "1969-07-12",
       "title": "",
       "title_zh": "在美國芝加哥 Guys & Gals 俱樂部表演，凌晨 02:00 進行演出",
@@ -1026,6 +1115,7 @@
       ]
     },
     {
+      "id": "ev-1969-08-29686f3ebaab",
       "date": "1969-08",
       "title": "",
       "title_zh": "錄製〈I Want You Back〉",
@@ -1035,6 +1125,7 @@
       ]
     },
     {
+      "id": "ev-1969-08-09-cee2b06e39af",
       "date": "1969-08-09",
       "title": "",
       "title_zh": "Diana Ross 發送電報，將公開介紹 Jackson 5",
@@ -1044,6 +1135,7 @@
       ]
     },
     {
+      "id": "ev-1969-08-11-84e4c981356c",
       "date": "1969-08-11",
       "title": "",
       "title_zh": "Diana Ross 在比佛利山莊的私人會展上介紹 Jackson 5，現場約 300 名貴賓，全都是業界人士",
@@ -1053,6 +1145,7 @@
       ]
     },
     {
+      "id": "ev-1969-08-16-af09c59c6ebf",
       "date": "1969-08-16",
       "title": "",
       "title_zh": "在 Diana Ross 所屬團體 the Supremes 演唱會上作為開場嘉賓",
@@ -1062,6 +1155,7 @@
       ]
     },
     {
+      "id": "ev-1969-09-d7a121973293",
       "date": "1969-09",
       "title": "",
       "title_zh": "麥可開始就讀小學六年級",
@@ -1071,6 +1165,7 @@
       ]
     },
     {
+      "id": "ev-1969-10-01-47d7d2168804",
       "date": "1969-10-01",
       "title": "",
       "title_zh": "麥可住進歌手 Diana Ross 私人住所",
@@ -1080,6 +1175,7 @@
       ]
     },
     {
+      "id": "ev-1969-10-02-459020b352b1",
       "date": "1969-10-02",
       "title": "",
       "title_zh": "完成歌曲〈I Want You Back〉最終混音",
@@ -1089,6 +1185,7 @@
       ]
     },
     {
+      "id": "ev-1969-10-07-bd36ae0b9f05",
       "date": "1969-10-07",
       "title": "The single I Want You Back was released.",
       "title_zh": "先行單曲〈I Want You Back〉發行",
@@ -1098,6 +1195,7 @@
       ]
     },
     {
+      "id": "ev-1969-12-12-94488c297e97",
       "date": "1969-12-12",
       "title": "The album Diana Ross Presents The Jackson 5 was released.",
       "title_zh": "專輯《Diana Ross Presents The Jackson 5》發行",
@@ -1109,6 +1207,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Diana_Ross_Presents_the_Jackson_5"
     },
     {
+      "id": "ev-1969-12-14-a8541645755a",
       "date": "1969-12-14",
       "title": "The Jackson 5 on The Ed Sullivan Show",
       "title_zh": "登上《The Ed Sullivan Show》節目",
@@ -1122,6 +1221,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
     {
+      "id": "ev-1970-01-31-abe5abaa40bc",
       "date": "1970-01-31",
       "title": "\"I Want You Back\" reaches No. 1 on the Billboard Hot 100",
       "title_zh": "〈I Want You Back〉登上告示牌百大單曲榜冠軍",
@@ -1133,6 +1233,7 @@
       "source_url": "https://en.wikipedia.org/wiki/I_Want_You_Back_(Jackson_5_song)"
     },
     {
+      "id": "ev-1970-02-24-36860d1251c0",
       "date": "1970-02-24",
       "title": "The single ABC was released.",
       "title_zh": "先行單曲〈ABC〉發行",
@@ -1142,6 +1243,7 @@
       ]
     },
     {
+      "id": "ev-1970-05-08-70d1ef3fbb94",
       "date": "1970-05-08",
       "title": "The album ABC was released.",
       "title_zh": "專輯《ABC》發行",
@@ -1153,6 +1255,7 @@
       "source_url": "https://en.wikipedia.org/wiki/ABC_(Jackson_5_album)"
     },
     {
+      "id": "ev-1970-05-02-5356c789439f",
       "date": "1970-05-02",
       "title": "",
       "title_zh": "首次全國巡演",
@@ -1162,6 +1265,7 @@
       ]
     },
     {
+      "id": "ev-1970-05-13-ca8d1753a7f2",
       "date": "1970-05-13",
       "title": "The single The Love You Save was released.",
       "title_zh": "單曲〈The Love You Save〉發行",
@@ -1171,6 +1275,7 @@
       ]
     },
     {
+      "id": "ev-1970-08-28-7e716b16a83a",
       "date": "1970-08-28",
       "title": "The single I'll Be There was released.",
       "title_zh": "先行單曲〈I'll Be There〉發行",
@@ -1180,6 +1285,7 @@
       ]
     },
     {
+      "id": "ev-1970-09-08-fef9bcf7b2df",
       "date": "1970-09-08",
       "title": "The album Third Album was released.",
       "title_zh": "專輯《Third Album》發行",
@@ -1189,6 +1295,7 @@
       ]
     },
     {
+      "id": "ev-1970-10-15-b0e0193137af",
       "date": "1970-10-15",
       "title": "The album Christmas Album was released.",
       "title_zh": "聖誕專輯《Christmas Album》發行",
@@ -1198,6 +1305,7 @@
       ]
     },
     {
+      "id": "ev-1971-01-07-56725e019f4f",
       "date": "1971-01-07",
       "title": "The single Mama's Pearl was released.",
       "title_zh": "單曲〈Mama's Pearl〉發行",
@@ -1207,6 +1315,7 @@
       ]
     },
     {
+      "id": "ev-1971-03-16-25e70504ceb1",
       "date": "1971-03-16",
       "title": "The single Never Can Say Goodbye was released.",
       "title_zh": "單曲〈Never Can Say Goodbye〉發行",
@@ -1216,6 +1325,7 @@
       ]
     },
     {
+      "id": "ev-1971-04-12-9190347a7117",
       "date": "1971-04-12",
       "title": "The album Maybe Tomorrow was released.",
       "title_zh": "專輯《Maybe Tomorrow》發行",
@@ -1225,6 +1335,7 @@
       ]
     },
     {
+      "id": "ev-1971-05-05-1291b1f86b4e",
       "date": "1971-05-05",
       "title": "",
       "title_zh": "父親 Joe 購買房產作為家族莊園，命名為 Hayvenhurst",
@@ -1234,6 +1345,7 @@
       ]
     },
     {
+      "id": "ev-1971-09-11-45aa666039a0",
       "date": "1971-09-11",
       "title": "The Jackson 5ive animated series premieres",
       "title_zh": "動畫影集《The Jackson 5ive》首播",
@@ -1245,6 +1357,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
     {
+      "id": "ev-1972-01-24-88422d8de00f",
       "date": "1972-01-24",
       "title": "The album Got to Be There, Michael's first solo album on Motown, was released.",
       "title_zh": "首張個人專輯《Got to Be There》發行，由 Motown 唱片推出",
@@ -1256,6 +1369,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Got_to_Be_There_(album)"
     },
     {
+      "id": "ev-1972-02-12bf5b396264",
       "date": "1972-02",
       "title": "The single Rockin' Robin was released.",
       "title_zh": "單曲〈Rockin' Robin〉發行",
@@ -1265,6 +1379,7 @@
       ]
     },
     {
+      "id": "ev-1972-05-02-33d6c82d9ce5",
       "date": "1972-05-02",
       "title": "The single I Wanna Be Where You Are was released.",
       "title_zh": "單曲〈I Wanna Be Where You Are〉發行",
@@ -1274,6 +1389,7 @@
       ]
     },
     {
+      "id": "ev-1972-05-22-5d8a7252cb0c",
       "date": "1972-05-22",
       "title": "The album Lookin' Through The Windows was released.",
       "title_zh": "專輯《Lookin' Through The Windows》發行",
@@ -1283,6 +1399,7 @@
       ]
     },
     {
+      "id": "ev-1972-08-04-e5f62a6a429e",
       "date": "1972-08-04",
       "title": "The album Ben, Michael's solo album on Motown, was released.",
       "title_zh": "個人專輯《Ben》發行，由 Motown 唱片推出",
@@ -1294,6 +1411,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Ben_(album)"
     },
     {
+      "id": "ev-1973-03-27-90f3e747d7e7",
       "date": "1973-03-27",
       "title": "Performs \"Ben\" at the Academy Awards",
       "title_zh": "參加第 45 屆奧斯卡頒獎典禮，演唱〈Ben〉",
@@ -1306,6 +1424,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Ben_(song)"
     },
     {
+      "id": "ev-1973-03-29-8abf602208ff",
       "date": "1973-03-29",
       "title": "",
       "title_zh": "專輯《Skywriter》發行",
@@ -1315,6 +1434,7 @@
       ]
     },
     {
+      "id": "ev-1973-04-13-aa4a43321b40",
       "date": "1973-04-13",
       "title": "The album Music & Me, Michael's solo album on Motown, was released.",
       "title_zh": "個人專輯《Music & Me》發行，由 Motown 唱片推出",
@@ -1326,6 +1446,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Music_%26_Me"
     },
     {
+      "id": "ev-1973-04-23-233151f979c8",
       "date": "1973-04-23",
       "title": "",
       "title_zh": "首次踏上日本準備進行巡迴演唱會",
@@ -1335,6 +1456,7 @@
       ]
     },
     {
+      "id": "ev-1973-09-12-909db9f22274",
       "date": "1973-09-12",
       "title": "The album Get It Together was released.",
       "title_zh": "專輯《Get It Together》發行",
@@ -1344,6 +1466,7 @@
       ]
     },
     {
+      "id": "ev-1974-01-19-aaa62135ccb9",
       "date": "1974-01-19",
       "title": "",
       "title_zh": "首次表演〈Dancing Machine〉大獲好評",
@@ -1354,6 +1477,7 @@
       "youtube": "https://www.youtube.com/watch?v=7Jb_zyKLsfk"
     },
     {
+      "id": "ev-1974-02-19-ae6edb1f531a",
       "date": "1974-02-19",
       "title": "The single Dancing Machine was released.",
       "title_zh": "單曲〈Dancing Machine〉發行",
@@ -1363,6 +1487,7 @@
       ]
     },
     {
+      "id": "ev-1974-09-05-c1e24cd340b1",
       "date": "1974-09-05",
       "title": "The album Dancing Machine was released.",
       "title_zh": "專輯《Dancing Machine》發行",
@@ -1372,6 +1497,7 @@
       ]
     },
     {
+      "id": "ev-1975-01-16-d040bd8e80ba",
       "date": "1975-01-16",
       "title": "The album Forever, Michael, Michael's last solo album on Motown, was released.",
       "title_zh": "個人專輯《Forever, Michael》發行，由 Motown 唱片推出",
@@ -1383,6 +1509,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Forever,_Michael"
     },
     {
+      "id": "ev-1975-06-53237f0d2c62",
       "date": "1975-06",
       "title": "The Jackson brothers leave Motown for Epic Records",
       "title_zh": "Jackson 5 離開 Motown 唱片，加入 Epic 唱片，團體名改為 the Jacksons",
@@ -1394,6 +1521,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Jackson_5"
     },
     {
+      "id": "ev-1976-06-61447029278c",
       "date": "1976-06",
       "title": "The Jacksons variety series premieres on CBS",
       "title_zh": "綜藝節目《the Jacksons》在 CBS 首播",
@@ -1405,6 +1533,7 @@
       "source_url": "https://en.wikipedia.org/wiki/The_Jacksons"
     },
     {
+      "id": "ev-1976-10-22-9ccd6097d42d",
       "date": "1976-10-22",
       "title": "The single Enjoy Yourself by The Jacksons was released.",
       "title_zh": "先行單曲〈Enjoy Yourself〉發行",
@@ -1414,6 +1543,7 @@
       ]
     },
     {
+      "id": "ev-1976-11-05-b9cda78f8a89",
       "date": "1976-11-05",
       "title": "The album The Jacksons was released on Epic Records.",
       "title_zh": "專輯《The Jacksons》發行",
@@ -1425,6 +1555,7 @@
       "source_url": "https://en.wikipedia.org/wiki/The_Jacksons_(album)"
     },
     {
+      "id": "ev-1977-03-07-891bd5a55c66",
       "date": "1977-03-07",
       "title": "The single Show You the Way to Go by The Jacksons was released.",
       "title_zh": "單曲〈Show You the Way to Go〉發行",
@@ -1434,6 +1565,7 @@
       ]
     },
     {
+      "id": "ev-1977-07-29-89f0b313f311",
       "date": "1977-07-29",
       "title": "The single Dreamer by The Jacksons was released.",
       "title_zh": "單曲〈Dreamer〉發行",
@@ -1443,6 +1575,7 @@
       ]
     },
     {
+      "id": "ev-1977-10-18-85300e61c624",
       "date": "1977-10-18",
       "title": "The album Goin' Places by The Jacksons was released.",
       "title_zh": "專輯《Goin' Places》發行",
@@ -1454,6 +1587,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Goin%27_Places"
     },
     {
+      "id": "ev-1977-10-21-4e02456c30bd",
       "date": "1977-10-21",
       "title": "The single Goin' Places by The Jacksons was released.",
       "title_zh": "單曲〈Goin' Places〉發行",
@@ -1463,6 +1597,7 @@
       ]
     },
     {
+      "id": "ev-1977-10-24-a3efde0a28df",
       "date": "1977-10-24",
       "title": "",
       "title_zh": "與兄弟們前往紐約 Studio 54",
@@ -1472,6 +1607,7 @@
       ]
     },
     {
+      "id": "ev-1977-11-14-007f54c77731",
       "date": "1977-11-14",
       "title": "",
       "title_zh": "與 Studio 54 創辦人 Steve Rubell 一同出席 Studio 54 派對",
@@ -1481,6 +1617,7 @@
       ]
     },
     {
+      "id": "ev-1977-12-31-a7a83c6a1506",
       "date": "1977-12-31",
       "title": "",
       "title_zh": "與演員 Liza Minnelli 在 Studio 54 跨年",
@@ -1490,6 +1627,7 @@
       ]
     },
     {
+      "id": "ev-1978-41d2dc02ed60",
       "date": "1978",
       "title": "",
       "title_zh": "創作歌曲〈Little Susie〉",
@@ -1499,15 +1637,17 @@
       ]
     },
     {
+      "id": "ev-1978-08-d38d1a6f01d1",
       "date": "1978-08",
       "title": "",
-      "title_zh": "拍攝首支 the Jacksons 音樂錄影帶〈Blame It On The Boogie〉",
+      "title_zh": "拍攝音樂錄影帶〈Blame It On The Boogie〉",
       "era": "",
       "tags": [
         "video_film"
       ]
     },
     {
+      "id": "ev-1978-08-29-35885e670cb4",
       "date": "1978-08-29",
       "title": "",
       "title_zh": "購買第一部勞斯萊斯汽車",
@@ -1517,6 +1657,7 @@
       ]
     },
     {
+      "id": "ev-1978-09-d7b32e9f1dfd",
       "date": "1978-09",
       "title": "",
       "title_zh": "錄製〈Working Day and Night〉、〈Don't Stop Till You Get Enough〉演示歌曲",
@@ -1526,6 +1667,7 @@
       ]
     },
     {
+      "id": "ev-1978-09-08-16271dac67bd",
       "date": "1978-09-08",
       "title": "The single Blame It on the Boogie by The Jacksons was released.",
       "title_zh": "先行單曲〈Blame It on the Boogie〉發行",
@@ -1536,6 +1678,7 @@
       "youtube": "https://www.youtube.com/watch?v=nqxVMLVe62U"
     },
     {
+      "id": "ev-1978-09-18-e36052b7d28a",
       "date": "1978-09-18",
       "title": "",
       "title_zh": "電影原聲帶《The Wiz》發行",
@@ -1545,6 +1688,7 @@
       ]
     },
     {
+      "id": "ev-1978-09-21-ff3ec202e1c9",
       "date": "1978-09-21",
       "title": "",
       "title_zh": "電影單曲〈Ease On Down The Road〉發行",
@@ -1555,6 +1699,7 @@
       "youtube": "https://www.youtube.com/watch?v=uNKmKOjGUbw"
     },
     {
+      "id": "ev-1978-10-24-b75f9ac981a2",
       "date": "1978-10-24",
       "title": "The Wiz premieres",
       "title_zh": "電影《The Wiz》首映，麥可飾演稻草人",
@@ -1566,6 +1711,7 @@
       "source_url": "https://en.wikipedia.org/wiki/The_Wiz_(film)"
     },
     {
+      "id": "ev-1978-10-24-251ae90ffc92",
       "date": "1978-10-24",
       "title": "",
       "title_zh": "錄製《Sesame Street》特別節目",
@@ -1575,6 +1721,7 @@
       ]
     },
     {
+      "id": "ev-1978-11-2741c1c5e11b",
       "date": "1978-11",
       "title": "",
       "title_zh": "錄製〈Wanna Be Startin' Somethin'〉",
@@ -1584,6 +1731,7 @@
       ]
     },
     {
+      "id": "ev-1978-11-1-a13d2701c003",
       "date": "1978-11-1",
       "title": "",
       "title_zh": "與製作人 Quincy Jones 簽訂專輯合約",
@@ -1593,6 +1741,7 @@
       ]
     },
     {
+      "id": "ev-1978-12-04-14f25fc53fe0",
       "date": "1978-12-04",
       "title": "",
       "title_zh": "開始為個人全新專輯錄製歌曲",
@@ -1602,6 +1751,7 @@
       ]
     },
     {
+      "id": "ev-1978-12-08-d443543b79c0",
       "date": "1978-12-08",
       "title": "",
       "title_zh": "錄製〈Rock with You〉",
@@ -1611,6 +1761,7 @@
       ]
     },
     {
+      "id": "ev-1978-12-08-3e3d4095992e",
       "date": "1978-12-08",
       "title": "",
       "title_zh": "《Sesame Street》特別節目播出",
@@ -1620,6 +1771,7 @@
       ]
     },
     {
+      "id": "ev-1978-12-17-eaddcc801cc2",
       "date": "1978-12-17",
       "title": "The album Destiny by The Jacksons was released.",
       "title_zh": "專輯《Destiny》發行",
@@ -1631,6 +1783,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Destiny_(The_Jacksons_album)"
     },
     {
+      "id": "ev-1978-12-29-0187d89f87fd",
       "date": "1978-12-29",
       "title": "The single Destiny by The Jacksons was released.",
       "title_zh": "單曲〈Destiny〉發行",
@@ -1640,6 +1793,7 @@
       ]
     },
     {
+      "id": "ev-1979-01-11-5565ba3291a5",
       "date": "1979-01-11",
       "title": "The single You Can't Win from the movie The Wiz was released.",
       "title_zh": "電影單曲〈You Can't Win〉發行",
@@ -1650,6 +1804,7 @@
       "youtube": "https://www.youtube.com/watch?v=QETufw9amdk"
     },
     {
+      "id": "ev-1979-01-16-4fffa8163153",
       "date": "1979-01-16",
       "title": "The album Boogie by the Jackson 5 was released on Motown.",
       "title_zh": "專輯《Boogie》發行，由 Motown 唱片推出，收錄大量未發行歌曲",
@@ -1659,6 +1814,7 @@
       ]
     },
     {
+      "id": "ev-1979-01-22-43b865b0f40a",
       "date": "1979-01-22",
       "title": "The Jacksons' Destiny World Tour began.",
       "title_zh": "Destiny World Tour 於德國不萊梅開幕",
@@ -1668,6 +1824,7 @@
       ]
     },
     {
+      "id": "ev-1979-02-12-2fc5a8b0b9fe",
       "date": "1979-02-12",
       "title": "The single Shake Your Body by The Jacksons was released.",
       "title_zh": "單曲〈Shake Your Body〉發行",
@@ -1677,6 +1834,7 @@
       ]
     },
     {
+      "id": "ev-1979-06-03-ab5e0ab4f794",
       "date": "1979-06-03",
       "title": "",
       "title_zh": "完成錄製工作，開始為個人新專輯選曲",
@@ -1686,6 +1844,7 @@
       ]
     },
     {
+      "id": "ev-1979-07-62519b36272a",
       "date": "1979-07",
       "title": "",
       "title_zh": "拍攝〈Don't Stop Till You Get Enough〉音樂錄影帶",
@@ -1695,6 +1854,7 @@
       ]
     },
     {
+      "id": "ev-1979-07-10-842adbaee8d3",
       "date": "1979-07-10",
       "title": "The single Don't Stop 'Til You Get Enough was released.",
       "title_zh": "先行單曲〈Don't Stop 'Til You Get Enough〉發行",
@@ -1705,6 +1865,7 @@
       "image": "images/1979-Don’t stop.webp"
     },
     {
+      "id": "ev-1979-08-10-c1708c016694",
       "date": "1979-08-10",
       "title": "The album Off the Wall was released.",
       "title_zh": "個人專輯《Off the Wall》發行",
@@ -1718,6 +1879,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Off_the_Wall"
     },
     {
+      "id": "ev-1979-08-29-a52b4c9cc321",
       "date": "1979-08-29",
       "title": "",
       "title_zh": "與父親 Joe Jackson 的個人合約到期",
@@ -1727,6 +1889,7 @@
       ]
     },
     {
+      "id": "ev-1979-09-0bb377504214",
       "date": "1979-09",
       "title": "",
       "title_zh": "拍攝〈Rock with You〉、〈She's Out of My Life〉兩支音樂錄影帶",
@@ -1736,6 +1899,7 @@
       ]
     },
     {
+      "id": "ev-1979-10-50b1ca505b19",
       "date": "1979-10",
       "title": "",
       "title_zh": "音樂錄影帶〈Don't Stop Till You Get Enough〉首播",
@@ -1746,6 +1910,7 @@
       "youtube": "https://www.youtube.com/watch?v=yURRmWtbTbo"
     },
     {
+      "id": "ev-1979-11-03-d76c36d7ec6d",
       "date": "1979-11-03",
       "title": "The single Rock with You was released.",
       "title_zh": "單曲〈Rock with You〉發行",
@@ -1756,6 +1921,7 @@
       "image": "images/1979-Off the wall rock with you.webp"
     },
     {
+      "id": "ev-1979-11-16-8d4310fcd5d2",
       "date": "1979-11-16",
       "title": "The single Off the Wall was released.",
       "title_zh": "單曲〈Off the Wall〉發行",
@@ -1766,6 +1932,7 @@
       "image": "images/1979-Off the wall single.webp"
     },
     {
+      "id": "ev-1980-01-13-e70fbd0504ff",
       "date": "1980-01-13",
       "title": "The Jacksons' Destiny World Tour ended.",
       "title_zh": "Destiny World Tour 於美國檀香山閉幕",
@@ -1775,6 +1942,7 @@
       ]
     },
     {
+      "id": "ev-1980-01-18-7844c9f283e7",
       "date": "1980-01-18",
       "title": "",
       "title_zh": "第 7 屆全美音樂獎，專輯《Off the Wall》抱回三座獎項",
@@ -1785,6 +1953,7 @@
       "youtube": "https://www.youtube.com/watch?v=1KAsAJMyGVk"
     },
     {
+      "id": "ev-1980-02-27-1f371b399984",
       "date": "1980-02-27",
       "title": "Won his first Grammy Award for \"Don't Stop 'Til You Get Enough.\"",
       "title_zh": "獲得生涯首座葛萊美獎，最佳 R&B 男歌手獎項，因未入圍年度專輯拒絕出席",
@@ -1796,6 +1965,7 @@
       "source_url": "https://en.wikipedia.org/wiki/22nd_Annual_Grammy_Awards"
     },
     {
+      "id": "ev-1980-04-01-bdd567ba85bd",
       "date": "1980-04-01",
       "title": "The single She's Out of My Life was released.",
       "title_zh": "單曲〈She's Out of My Life〉發行",
@@ -1806,6 +1976,7 @@
       "image": "images/1979-Off the Wall-She’s Out of My Life.webp"
     },
     {
+      "id": "ev-1980-07-ac4b3f79398b",
       "date": "1980-07",
       "title": "",
       "title_zh": "與歌手 Paul Anka 共同創作歌曲，包含〈Love Never Felt So Good〉、〈I Never Heard〉和〈It Don't Matter To Me〉共三首",
@@ -1815,6 +1986,7 @@
       ]
     },
     {
+      "id": "ev-1980-07-04-c2b82ca26fac",
       "date": "1980-07-04",
       "title": "The single Girlfriend was released.",
       "title_zh": "單曲〈Girlfriend〉在英國發行",
@@ -1824,6 +1996,7 @@
       ]
     },
     {
+      "id": "ev-1980-09-03-8f7ed81f86ea",
       "date": "1980-09-03",
       "title": "",
       "title_zh": "the Jacksons 獲頒好萊塢星光大道星星",
@@ -1834,6 +2007,7 @@
       "youtube": "https://www.youtube.com/watch?v=EZKKFXKIXl4"
     },
     {
+      "id": "ev-1980-09-23-33d8bb2f8663",
       "date": "1980-09-23",
       "title": "The single Lovely One by The Jacksons was released.",
       "title_zh": "the Jacksons 先行單曲〈Lovely One〉發行",
@@ -1843,6 +2017,7 @@
       ]
     },
     {
+      "id": "ev-1980-09-26-bb1dc6b61a00",
       "date": "1980-09-26",
       "title": "The album Triumph by The Jacksons was released.",
       "title_zh": "the Jacksons 專輯《Triumph》發行",
@@ -1854,6 +2029,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_(The_Jacksons_album)"
     },
     {
+      "id": "ev-1980-11-05-2b11f2e9ee02",
       "date": "1980-11-05",
       "title": "The single Heartbreak Hotel by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Heartbreak Hotel〉發行",
@@ -1863,6 +2039,7 @@
       ]
     },
     {
+      "id": "ev-1981-02-13-090a1f0d9dcb",
       "date": "1981-02-13",
       "title": "The single Can You Feel It by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Can You Feel It〉發行",
@@ -1872,6 +2049,7 @@
       ]
     },
     {
+      "id": "ev-1981-06-15-ad0b1559b9fe",
       "date": "1981-06-15",
       "title": "The single Walk Right Now by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Walk Right Now〉發行",
@@ -1881,6 +2059,7 @@
       ]
     },
     {
+      "id": "ev-1981-07-08-af359cb61a64",
       "date": "1981-07-08",
       "title": "The Jacksons' Triumph Tour began.",
       "title_zh": "Triumph Tour 於美國田納西州開幕",
@@ -1893,6 +2072,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
     {
+      "id": "ev-1981-08-18-b84ee484327e",
       "date": "1981-08-18",
       "title": "",
       "title_zh": "Triumph Tour 在美國紐約舉行，藝術家 Andy Warhol 和演員 Katherine Hepburn 參加",
@@ -1903,6 +2083,7 @@
       "youtube": "https://www.youtube.com/watch?v=nQId37sIqwo"
     },
     {
+      "id": "ev-1981-09-26-5d5c6ac9a4a6",
       "date": "1981-09-26",
       "title": "The Jacksons' Triumph Tour ended.",
       "title_zh": "Triumph Tour 於美國加州閉幕",
@@ -1915,6 +2096,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Triumph_Tour"
     },
     {
+      "id": "ev-1981-11-0fce19c0de5d",
       "date": "1981-11",
       "title": "",
       "title_zh": "在 Hayvenhurst 錄製〈Billie Jean〉、〈The Girl Is Mine〉、〈Wanna Be Startin' Somethin'〉等歌曲",
@@ -1924,6 +2106,7 @@
       ]
     },
     {
+      "id": "ev-1981-11-11-aef2ce56e5ba",
       "date": "1981-11-11",
       "title": "The live album The Jacksons Live! by The Jacksons was released.",
       "title_zh": "the Jacksons 演唱會專輯《The Jacksons Live!》發行",
@@ -1933,6 +2116,7 @@
       ]
     },
     {
+      "id": "ev-1982-04-14-6ffc621f87a8",
       "date": "1982-04-14",
       "title": "",
       "title_zh": "錄製〈Baby Be Mine〉",
@@ -1942,6 +2126,7 @@
       ]
     },
     {
+      "id": "ev-1982-04-15-9a8fd1cfba98",
       "date": "1982-04-15",
       "title": "",
       "title_zh": "與 Paul McCartney 錄製〈The Girl Is Mine〉",
@@ -1951,6 +2136,7 @@
       ]
     },
     {
+      "id": "ev-1982-07-22-43c9fe5a7716",
       "date": "1982-07-22",
       "title": "",
       "title_zh": "拍攝《Thriller》專輯封面，由攝影師 Dick Zimmerman 操刀",
@@ -1961,6 +2147,7 @@
       "youtube": "https://www.youtube.com/watch?v=pKHmxza9WMc"
     },
     {
+      "id": "ev-1982-10-7275f01a17c9",
       "date": "1982-10",
       "title": "",
       "title_zh": "錄製〈Beat It〉",
@@ -1970,6 +2157,7 @@
       ]
     },
     {
+      "id": "ev-1982-10-18-298b2576deb3",
       "date": "1982-10-18",
       "title": "The single The Girl Is Mine was released.",
       "title_zh": "先行單曲〈The Girl Is Mine〉發行",
@@ -1980,6 +2168,7 @@
       "image": "images/1982-Thriller-The Girl Is Mine.webp"
     },
     {
+      "id": "ev-1982-11-08-38fdbfe00123",
       "date": "1982-11-08",
       "title": "",
       "title_zh": "完成《Thriller》專輯混音",
@@ -1989,6 +2178,7 @@
       ]
     },
     {
+      "id": "ev-1982-11-12-bbdfee608d72",
       "date": "1982-11-12",
       "title": "",
       "title_zh": "母親 Katherine Jackson 二度申請離婚",
@@ -1998,6 +2188,7 @@
       ]
     },
     {
+      "id": "ev-1982-11-15-70c1cf2de44d",
       "date": "1982-11-15",
       "title": "E.T. the Extra-Terrestrial storybook album released",
       "title_zh": "有聲書《E.T. 外星人》發行，擔任說書人和演唱",
@@ -2009,6 +2200,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
     },
     {
+      "id": "ev-1982-11-29-cd5ce7457850",
       "date": "1982-11-29",
       "title": "The album Thriller was released.",
       "title_zh": "專輯《Thriller》發行",
@@ -2023,6 +2215,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Thriller_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-1983-01-03-b0ae713744e1",
       "date": "1983-01-03",
       "title": "The single Billie Jean was released.",
       "title_zh": "單曲〈Billie Jean〉發行",
@@ -2033,6 +2226,7 @@
       "image": "images/1983-Thriller-Billie Jean.webp"
     },
     {
+      "id": "ev-1983-01-31-c74e5de1cd5a",
       "date": "1983-01-31",
       "title": "",
       "title_zh": "拍攝〈Billie Jean〉音樂短片",
@@ -2042,6 +2236,7 @@
       ]
     },
     {
+      "id": "ev-1983-02-14-feb0f3d66a43",
       "date": "1983-02-14",
       "title": "The single Beat It was released.",
       "title_zh": "單曲〈Beat It〉發行",
@@ -2051,6 +2246,7 @@
       ]
     },
     {
+      "id": "ev-1983-03-09-0d7557db2884",
       "date": "1983-03-09",
       "title": "",
       "title_zh": "拍攝〈Beat It〉音樂短片",
@@ -2060,6 +2256,7 @@
       ]
     },
     {
+      "id": "ev-1983-03-10-37d638d4423f",
       "date": "1983-03-10",
       "title": "The short film Billie Jean premiered.",
       "title_zh": "音樂短片〈Billie Jean〉首播",
@@ -2070,6 +2267,7 @@
       "youtube": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y"
     },
     {
+      "id": "ev-1983-03-25-ae8ccd0b2f37",
       "date": "1983-03-25",
       "title": "Motown 25: Yesterday, Today, Forever (Billie Jean performance, taping)",
       "title_zh": "錄製《Motown 25》特別節目",
@@ -2081,6 +2279,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
     },
     {
+      "id": "ev-1983-03-10-b39bd2bfe067",
       "date": "1983-03-10",
       "title": "The short film Beat It premiered.",
       "title_zh": "音樂短片〈Beat It〉首播",
@@ -2091,6 +2290,7 @@
       "youtube": "https://www.youtube.com/watch?v=oRdxUFDoQe0"
     },
     {
+      "id": "ev-1983-05-09-8491cd2a85d9",
       "date": "1983-05-09",
       "title": "The single Wanna Be Startin' Somethin' was released.",
       "title_zh": "單曲〈Wanna Be Startin' Somethin'〉發行",
@@ -2101,6 +2301,7 @@
       "image": "images/1983-Wanna Be Startin' Somethin'.webp"
     },
     {
+      "id": "ev-1983-05-16-542b773f195e",
       "date": "1983-05-16",
       "title": "Motown 25 special airs on NBC",
       "title_zh": "《Motown 25》特別節目在 NBC 首播",
@@ -2114,6 +2315,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Motown_25:_Yesterday,_Today,_Forever"
     },
     {
+      "id": "ev-1983-05-17-5a9f353d407f",
       "date": "1983-05-17",
       "title": "",
       "title_zh": "Fred Astaire 打電話向麥可道賀，祝賀他憑藉〈Billie Jean〉的精彩演出，締造史無前例的成功",
@@ -2124,6 +2326,7 @@
       "youtube": "https://www.youtube.com/shorts/ElTgNtcm1QQ"
     },
     {
+      "id": "ev-1983-07-04-970521845db1",
       "date": "1983-07-04",
       "title": "The single Human Nature was released.",
       "title_zh": "單曲〈Human Nature〉發行",
@@ -2134,6 +2337,7 @@
       "image": "images/1983-Thriller-Human Nature1.webp"
     },
     {
+      "id": "ev-1983-08-14-e96f4adcfbf7",
       "date": "1983-08-14",
       "title": "",
       "title_zh": "參加 David Bowie 演唱會",
@@ -2143,6 +2347,7 @@
       ]
     },
     {
+      "id": "ev-1983-08-20-950e8760635d",
       "date": "1983-08-20",
       "title": "",
       "title_zh": "與導演 John Landis 討論拍攝音樂短片〈Thriller〉",
@@ -2152,6 +2357,7 @@
       ]
     },
     {
+      "id": "ev-1983-08-20-af078eda1f6d",
       "date": "1983-08-20",
       "title": "",
       "title_zh": "參加 James Brown 演唱會",
@@ -2162,6 +2368,7 @@
       "youtube": "https://www.youtube.com/watch?v=zIU8TBJ7SYU"
     },
     {
+      "id": "ev-1983-09-19-6ace816a80d5",
       "date": "1983-09-19",
       "title": "The single P.T.Y. (Pretty Young Thing) was released.",
       "title_zh": "單曲〈P.T.Y. (Pretty Young Thing)〉發行",
@@ -2172,6 +2379,7 @@
       "image": "images/1983-PYT Single1.webp"
     },
     {
+      "id": "ev-1983-10-03-d3c409934805",
       "date": "1983-10-03",
       "title": "The single Say Say Say by Paul McCartney and Michael Jackson was released.",
       "title_zh": "單曲〈Say Say Say〉發行，與 Paul McCartney 合唱",
@@ -2181,6 +2389,7 @@
       ]
     },
     {
+      "id": "ev-1983-10-04-99cbe5466921",
       "date": "1983-10-04",
       "title": "",
       "title_zh": "拍攝〈Say Say Say〉音樂短片",
@@ -2190,6 +2399,7 @@
       ]
     },
     {
+      "id": "ev-1983-10-11-d25ebd199c0b",
       "date": "1983-10-11",
       "title": "",
       "title_zh": "音樂短片〈Thriller〉在美國洛杉磯開拍，為期九天",
@@ -2200,6 +2410,7 @@
       "youtube": "https://www.youtube.com/watch?v=7mO7Nbbr1Lk"
     },
     {
+      "id": "ev-1983-10-12-8cbfd1281ce4",
       "date": "1983-10-12",
       "title": "",
       "title_zh": "與美國前總統夫人 Jacqueline Kennedy 一同去迪士尼樂園",
@@ -2209,6 +2420,7 @@
       ]
     },
     {
+      "id": "ev-1983-11-c1e0ddcea7e9",
       "date": "1983-11",
       "title": "",
       "title_zh": "創作包含〈Liberian Girl〉和〈Dirty Diana〉在內的歌曲",
@@ -2218,6 +2430,7 @@
       ]
     },
     {
+      "id": "ev-1983-11-11-f8318bc0cb1d",
       "date": "1983-11-11",
       "title": "The single Thriller was released.",
       "title_zh": "單曲〈Thriller〉發行",
@@ -2228,6 +2441,7 @@
       "image": "images/1983-Thriller-Thriller.webp"
     },
     {
+      "id": "ev-1983-11-11-e8fcfa9993fb",
       "date": "1983-11-11",
       "title": "",
       "title_zh": "與百事可樂簽訂代言合約，百事可樂亦擔任巡演贊助商",
@@ -2237,6 +2451,7 @@
       ]
     },
     {
+      "id": "ev-1983-12-02-6b9b2e236fec",
       "date": "1983-12-02",
       "title": "The short film Thriller premiered.",
       "title_zh": "音樂短片〈Thriller〉首播",
@@ -2251,6 +2466,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Thriller_(music_video)"
     },
     {
+      "id": "ev-1983-12-21-7a9a4ce6abd4",
       "date": "1983-12-21",
       "title": "",
       "title_zh": "錄製〈Liberian Girl〉",
@@ -2260,6 +2476,7 @@
       ]
     },
     {
+      "id": "ev-1984-01-27-9329971bc663",
       "date": "1984-01-27",
       "title": "Pepsi commercial filming accident",
       "title_zh": "拍攝第二支百事可樂廣告期間，因煙火特效發生意外，導致頭部著火",
@@ -2272,6 +2489,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1984-02-28-1711423f791f",
       "date": "1984-02-28",
       "title": "26th Grammy Awards: wins a record eight awards",
       "title_zh": "第 26 屆葛萊美獎：單屆獲得 8 座獎項",
@@ -2284,6 +2502,7 @@
       "source_url": "https://en.wikipedia.org/wiki/26th_Annual_Grammy_Awards"
     },
     {
+      "id": "ev-1984-05-14-945fb2f05a48",
       "date": "1984-05-14",
       "title": "Honored at the White House for anti-drunk-driving support",
       "title_zh": "支持反酒駕公益，在白宮獲雷根總統公開)表揚",
@@ -2296,6 +2515,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1984-06-18-94cb828a2861",
       "date": "1984-06-18",
       "title": "The single State of Shock by The Jacksons was released.",
       "title_zh": "the Jacksons 先行單曲〈State of Shock〉發行",
@@ -2305,6 +2525,7 @@
       ]
     },
     {
+      "id": "ev-1984-07-02-a3fc2066fd11",
       "date": "1984-07-02",
       "title": "The album Victory by The Jacksons was released.",
       "title_zh": "the Jacksons 專輯《Victory》發行",
@@ -2316,6 +2537,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Victory_(The_Jacksons_album)"
     },
     {
+      "id": "ev-1984-07-06-682af07ad74a",
       "date": "1984-07-06",
       "title": "Victory Tour opening show, Kansas City",
       "title_zh": "Victory Tour 於美國堪薩斯城開幕",
@@ -2328,6 +2550,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
     },
     {
+      "id": "ev-1984-08-16-7bf9d0fb304e",
       "date": "1984-08-16",
       "title": "The single Torture by The Jacksons was released.",
       "title_zh": "the Jacksons 單曲〈Torture〉發行",
@@ -2338,6 +2561,7 @@
       "youtube": "https://www.youtube.com/watch?v=DxSfQeCoFUM"
     },
     {
+      "id": "ev-1984-12-09-cfb769d42044",
       "date": "1984-12-09",
       "title": "Victory Tour final show, Dodger Stadium",
       "title_zh": "Victory Tour 於美國洛杉磯閉幕",
@@ -2350,6 +2574,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Victory_Tour_(The_Jacksons_tour)"
     },
     {
+      "id": "ev-1985-01-28-518d3e636a9c",
       "date": "1985-01-28",
       "title": "\"We Are the World\" recording session",
       "title_zh": "群星錄製〈We Are the World〉",
@@ -2362,6 +2587,7 @@
       "source_url": "https://en.wikipedia.org/wiki/We_Are_the_World"
     },
     {
+      "id": "ev-1985-03-07-5ab52f6ffaee",
       "date": "1985-03-07",
       "title": "",
       "title_zh": "慈善單曲〈We Are the World〉發行",
@@ -2373,6 +2599,7 @@
       "youtube": "https://www.youtube.com/watch?v=s3wNuru4U0I"
     },
     {
+      "id": "ev-1985-08-10-d36db1cba2be",
       "date": "1985-08-10",
       "title": "Acquires the ATV Music Publishing catalog",
       "title_zh": "買下 ATV 音樂版權公司（含披頭四歌曲版權）",
@@ -2384,6 +2611,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1985-10-02-f520867565f8",
       "date": "1985-10-02",
       "title": "",
       "title_zh": "創作〈The Way You Make Me Feel〉＊原曲名Hot Fever",
@@ -2393,6 +2621,7 @@
       ]
     },
     {
+      "id": "ev-1986-01-28-b0f064cd255f",
       "date": "1986-01-28",
       "title": "",
       "title_zh": "錄製〈Liberian Girl〉",
@@ -2402,6 +2631,7 @@
       ]
     },
     {
+      "id": "ev-1986-02-22-1202a72bd92a",
       "date": "1986-02-22",
       "title": "",
       "title_zh": "錄製〈The Way You Make Me Feel〉",
@@ -2411,6 +2641,7 @@
       ]
     },
     {
+      "id": "ev-1986-05-19-c4978f148cc7",
       "date": "1986-05-19",
       "title": "",
       "title_zh": "創作〈Speed Demon〉",
@@ -2420,6 +2651,7 @@
       ]
     },
     {
+      "id": "ev-1986-07-15-4d989da7acd7",
       "date": "1986-07-15",
       "title": "",
       "title_zh": "錄製〈Smooth Criminal〉",
@@ -2429,6 +2661,7 @@
       ]
     },
     {
+      "id": "ev-1986-07-18-36219973501d",
       "date": "1986-07-18",
       "title": "",
       "title_zh": "創作歌曲〈I Just Can't Stop Loving You〉",
@@ -2438,6 +2671,7 @@
       ]
     },
     {
+      "id": "ev-1986-08-04-d51aa5d545fe",
       "date": "1986-08-04",
       "title": "",
       "title_zh": "錄製〈Dirty Diana〉",
@@ -2447,6 +2681,7 @@
       ]
     },
     {
+      "id": "ev-1986-09-12-4b1a30de7aff",
       "date": "1986-09-12",
       "title": "Captain EO premieres at Disneyland",
       "title_zh": "3D 短片《Captain EO》在迪士尼樂園首映",
@@ -2458,6 +2693,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Captain_EO"
     },
     {
+      "id": "ev-1986-10-03-5e954b2356a6",
       "date": "1986-10-03",
       "title": "",
       "title_zh": "錄製〈Bad〉、〈Leave Me Alone〉",
@@ -2467,6 +2703,7 @@
       ]
     },
     {
+      "id": "ev-1986-10-17-dcb1d98dfc15",
       "date": "1986-10-17",
       "title": "",
       "title_zh": "錄製〈I Just Can't Stop Loving You〉",
@@ -2476,6 +2713,7 @@
       ]
     },
     {
+      "id": "ev-1986-10-26-4e13e379f5a3",
       "date": "1986-10-26",
       "title": "",
       "title_zh": "錄製〈Come Together〉",
@@ -2485,6 +2723,7 @@
       ]
     },
     {
+      "id": "ev-1986-11-19-305ce5ef5ed2",
       "date": "1986-11-19",
       "title": "",
       "title_zh": "音樂短片〈Bad〉在美國紐約開拍，為期六週",
@@ -2494,6 +2733,7 @@
       ]
     },
     {
+      "id": "ev-1986-12-12-be0c4738fc48",
       "date": "1986-12-12",
       "title": "",
       "title_zh": "錄製〈Speed Demon〉",
@@ -2503,6 +2743,7 @@
       ]
     },
     {
+      "id": "ev-1986-12-28-54892a2ed7c5",
       "date": "1986-12-28",
       "title": "",
       "title_zh": "錄製〈Leave Me Alone〉",
@@ -2512,6 +2753,7 @@
       ]
     },
     {
+      "id": "ev-1987-02-13eff5fa59ac",
       "date": "1987-02",
       "title": "",
       "title_zh": "錄製〈Man in the Mirror〉",
@@ -2521,6 +2763,7 @@
       ]
     },
     {
+      "id": "ev-1987-02-9c32dc91df5d",
       "date": "1987-02",
       "title": "",
       "title_zh": "音樂短片〈Smooth Criminal〉在美國紐約開拍，為期七週",
@@ -2531,6 +2774,7 @@
       "youtube": "https://www.youtube.com/watch?v=_4swhCc8XAU&t=24s"
     },
     {
+      "id": "ev-1987-04-17-1d2b04f3c5d8",
       "date": "1987-04-17",
       "title": "",
       "title_zh": "錄製〈Speed Demon〉",
@@ -2540,6 +2784,7 @@
       ]
     },
     {
+      "id": "ev-1987-05-05-4c69280c820e",
       "date": "1987-05-05",
       "title": "",
       "title_zh": "錄製〈Just Good Friends〉",
@@ -2549,6 +2794,7 @@
       ]
     },
     {
+      "id": "ev-1987-06-69a294f42dc0",
       "date": "1987-06",
       "title": "",
       "title_zh": "錄製〈Bad〉、〈Just Good Friends〉、〈Man in the Mirror〉",
@@ -2558,6 +2804,7 @@
       ]
     },
     {
+      "id": "ev-1987-06-06-d4851ea89c5a",
       "date": "1987-06-06",
       "title": "",
       "title_zh": "錄製〈I Just Can't Stop Loving You〉",
@@ -2567,6 +2814,7 @@
       ]
     },
     {
+      "id": "ev-1987-06-09-c7ba09d66808",
       "date": "1987-06-09",
       "title": "",
       "title_zh": "拍攝〈The Way You Make Me Feel〉音樂短片",
@@ -2576,6 +2824,7 @@
       ]
     },
     {
+      "id": "ev-1987-06-23-9915c2393dec",
       "date": "1987-06-23",
       "title": "",
       "title_zh": "錄製〈Speed Demon〉",
@@ -2585,6 +2834,7 @@
       ]
     },
     {
+      "id": "ev-1987-06-25-b25bc68ad63f",
       "date": "1987-06-25",
       "title": "",
       "title_zh": "錄製〈Smooth Criminal〉",
@@ -2594,6 +2844,7 @@
       ]
     },
     {
+      "id": "ev-1987-06-27-38e5ff03405c",
       "date": "1987-06-27",
       "title": "",
       "title_zh": "錄製〈Dirty Diana〉",
@@ -2603,6 +2854,7 @@
       ]
     },
     {
+      "id": "ev-1987-07-07-50ecb929c41d",
       "date": "1987-07-07",
       "title": "",
       "title_zh": "錄製〈Liberian Girl〉",
@@ -2612,6 +2864,7 @@
       ]
     },
     {
+      "id": "ev-1987-07-06-69f29f280d08",
       "date": "1987-07-06",
       "title": "",
       "title_zh": "錄製〈The Way You Make Me Feel〉",
@@ -2621,6 +2874,7 @@
       ]
     },
     {
+      "id": "ev-1987-07-09-f7d742c76c72",
       "date": "1987-07-09",
       "title": "",
       "title_zh": "錄製〈Leave Me Alone〉",
@@ -2630,6 +2884,7 @@
       ]
     },
     {
+      "id": "ev-1987-07-20-1517ea81cf9e",
       "date": "1987-07-20",
       "title": "The single I Just Can't Stop Loving You was released.",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉發行",
@@ -2640,6 +2895,7 @@
       "image": "images/1987-Bad-I Just Can’t Stop Loving You.webp"
     },
     {
+      "id": "ev-1987-08-31-e053684a26b9",
       "date": "1987-08-31",
       "title": "The album Bad was released.",
       "title_zh": "專輯《Bad》發行",
@@ -2653,6 +2909,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Bad_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-1987-08-31-9d8994b556cc",
       "date": "1987-08-31",
       "title": "The short film Bad premiered.",
       "title_zh": "音樂短片〈Bad〉首播",
@@ -2663,6 +2920,7 @@
       "youtube": "https://www.youtube.com/watch?v=Sd4SJVsTulc"
     },
     {
+      "id": "ev-1987-09-07-9f5a9a4b1f9c",
       "date": "1987-09-07",
       "title": "The single Bad was released.",
       "title_zh": "單曲〈Bad〉發行",
@@ -2673,6 +2931,7 @@
       "image": "images/1987-Bad-BAD.webp"
     },
     {
+      "id": "ev-1987-09-12-de2331964c34",
       "date": "1987-09-12",
       "title": "Bad World Tour opening show, Tokyo",
       "title_zh": "Bad World Tour 日本東京演唱會；開幕首場",
@@ -2685,6 +2944,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Bad_World_Tour"
     },
     {
+      "id": "ev-1987-09-13-342ee74deba6",
       "date": "1987-09-13",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -2694,6 +2954,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-14-6fabbf852615",
       "date": "1987-09-14",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -2703,6 +2964,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-19-58a30adec0dc",
       "date": "1987-09-19",
       "title": "",
       "title_zh": "Bad World Tour 日本大阪演唱會",
@@ -2712,6 +2974,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-20-60cee78f21d8",
       "date": "1987-09-20",
       "title": "",
       "title_zh": "Bad World Tour 日本大阪演唱會",
@@ -2721,6 +2984,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-21-e952f6168546",
       "date": "1987-09-21",
       "title": "",
       "title_zh": "Bad World Tour 日本大阪演唱會",
@@ -2730,6 +2994,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-25-4e3835db79c4",
       "date": "1987-09-25",
       "title": "",
       "title_zh": "Bad World Tour 日本橫濱演唱會",
@@ -2739,6 +3004,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-26-3f451210b016",
       "date": "1987-09-26",
       "title": "",
       "title_zh": "Bad World Tour 日本橫濱演唱會",
@@ -2748,6 +3014,7 @@
       ]
     },
     {
+      "id": "ev-1987-09-27-0383c4b6aaf3",
       "date": "1987-09-27",
       "title": "",
       "title_zh": "Bad World Tour 日本橫濱演唱會",
@@ -2757,6 +3024,7 @@
       ]
     },
     {
+      "id": "ev-1987-10-03-baf0478eaf92",
       "date": "1987-10-03",
       "title": "",
       "title_zh": "Bad World Tour 日本橫濱演唱會",
@@ -2766,6 +3034,7 @@
       ]
     },
     {
+      "id": "ev-1987-10-04-5f66a9d397d9",
       "date": "1987-10-04",
       "title": "",
       "title_zh": "Bad World Tour 日本橫濱演唱會",
@@ -2775,6 +3044,7 @@
       ]
     },
     {
+      "id": "ev-1987-10-10-ea408de78992",
       "date": "1987-10-10",
       "title": "",
       "title_zh": "Bad World Tour 日本大阪演唱會",
@@ -2784,6 +3054,7 @@
       ]
     },
     {
+      "id": "ev-1987-10-11-6bb631aea34b",
       "date": "1987-10-11",
       "title": "",
       "title_zh": "Bad World Tour 日本大阪演唱會",
@@ -2793,6 +3064,7 @@
       ]
     },
     {
+      "id": "ev-1987-10-12-c1bf30b52518",
       "date": "1987-10-12",
       "title": "",
       "title_zh": "Bad World Tour 日本大阪演唱會",
@@ -2802,6 +3074,7 @@
       ]
     },
     {
+      "id": "ev-1987-10-31-cc9e76cb0257",
       "date": "1987-10-31",
       "title": "The single and short film The Way You Make Me Feel were released.",
       "title_zh": "音樂短片、單曲〈The Way You Make Me Feel〉發行",
@@ -2813,6 +3086,7 @@
       "image": "images/1987-Bad-The Way You Make Me Feel.webp"
     },
     {
+      "id": "ev-1987-11-13-f3f2a8e635af",
       "date": "1987-11-13",
       "title": "",
       "title_zh": "Bad World Tour 澳洲墨爾本演唱會",
@@ -2822,6 +3096,7 @@
       ]
     },
     {
+      "id": "ev-1987-11-20-43352077bc73",
       "date": "1987-11-20",
       "title": "",
       "title_zh": "Bad World Tour 澳洲雪梨演唱會",
@@ -2831,6 +3106,7 @@
       ]
     },
     {
+      "id": "ev-1987-11-21-39a87e2fdf62",
       "date": "1987-11-21",
       "title": "",
       "title_zh": "Bad World Tour 澳洲雪梨演唱會",
@@ -2840,6 +3116,7 @@
       ]
     },
     {
+      "id": "ev-1987-11-25-40285949adc1",
       "date": "1987-11-25",
       "title": "",
       "title_zh": "Bad World Tour 澳洲布里斯本演唱會",
@@ -2849,6 +3126,7 @@
       ]
     },
     {
+      "id": "ev-1987-11-28-84a4c58e2b33",
       "date": "1987-11-28",
       "title": "",
       "title_zh": "Bad World Tour 澳洲布里斯本演唱會；嘉賓 Stevie Wonder",
@@ -2859,6 +3137,7 @@
       "youtube": "https://www.youtube.com/watch?v=qaJFOb5TxIU"
     },
     {
+      "id": "ev-1988-01-16-19234b388fa5",
       "date": "1988-01-16",
       "title": "The single Man in the Mirror was released.",
       "title_zh": "單曲〈Man in the Mirror〉發行",
@@ -2869,6 +3148,7 @@
       "image": "images/1988-Bad-Man in the Mirror.webp"
     },
     {
+      "id": "ev-1988-01-31fe3c8f30b3",
       "date": "1988-01",
       "title": "",
       "title_zh": "拍攝〈Leave Me Alone〉音樂短片",
@@ -2878,6 +3158,7 @@
       ]
     },
     {
+      "id": "ev-1988-02-01-5443f5bdb6ad",
       "date": "1988-02-01",
       "title": "Autobiography Moonwalk published",
       "title_zh": "自傳《Moonwalk》出版",
@@ -2890,6 +3171,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1988-02-23-e73a513227cc",
       "date": "1988-02-23",
       "title": "",
       "title_zh": "Bad World Tour 美國堪薩斯城演唱會",
@@ -2899,6 +3181,7 @@
       ]
     },
     {
+      "id": "ev-1988-02-24-16ae53e14b1a",
       "date": "1988-02-24",
       "title": "",
       "title_zh": "Bad World Tour 美國堪薩斯城演唱會",
@@ -2908,6 +3191,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-5499fac67e0c",
       "date": "1988-03",
       "title": "Neverland Ranch purchased",
       "title_zh": "購買位於加州的 Sycamore Valley 牧場，並將其更名為 Neverland Ranch",
@@ -2919,6 +3203,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Neverland_Ranch"
     },
     {
+      "id": "ev-1988-03-03-47c16067f5bf",
       "date": "1988-03-03",
       "title": "",
       "title_zh": "Bad World Tour 美國紐約演唱會",
@@ -2928,6 +3213,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-04-7f527600a908",
       "date": "1988-03-04",
       "title": "",
       "title_zh": "Bad World Tour 美國紐約演唱會",
@@ -2937,6 +3223,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-05-dcce83585185",
       "date": "1988-03-05",
       "title": "",
       "title_zh": "Bad World Tour 美國紐約演唱會",
@@ -2946,6 +3233,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-02c9ff0db564",
       "date": "1988-03",
       "title": "",
       "title_zh": "拍攝〈Dirty Diana〉音樂短片",
@@ -2955,6 +3243,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-12-a2e5596bb7ef",
       "date": "1988-03-12",
       "title": "",
       "title_zh": "Bad World Tour 美國聖路易演唱會",
@@ -2964,6 +3253,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-13-3a3489105d2a",
       "date": "1988-03-13",
       "title": "",
       "title_zh": "Bad World Tour 美國聖路易演唱會",
@@ -2973,6 +3263,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-18-40b701117fce",
       "date": "1988-03-18",
       "title": "",
       "title_zh": "Bad World Tour 美國印第安納波利斯演唱會",
@@ -2982,6 +3273,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-19-236d3a83edd3",
       "date": "1988-03-19",
       "title": "",
       "title_zh": "Bad World Tour 美國印第安納波利斯演唱會",
@@ -2991,6 +3283,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-20-be8fea0177a5",
       "date": "1988-03-20",
       "title": "",
       "title_zh": "Bad World Tour 美國路易維爾演唱會",
@@ -3000,6 +3293,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-23-c6444ce3d79c",
       "date": "1988-03-23",
       "title": "",
       "title_zh": "Bad World Tour 美國丹佛演唱會",
@@ -3009,6 +3303,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-24-37d373876cee",
       "date": "1988-03-24",
       "title": "",
       "title_zh": "Bad World Tour 美國丹佛演唱會",
@@ -3018,6 +3313,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-30-aaa6e2222bbc",
       "date": "1988-03-30",
       "title": "",
       "title_zh": "Bad World Tour 美國哈特佛演唱會",
@@ -3027,6 +3323,7 @@
       ]
     },
     {
+      "id": "ev-1988-03-31-4dabb6e5d0f3",
       "date": "1988-03-31",
       "title": "",
       "title_zh": "Bad World Tour 美國哈特佛演唱會",
@@ -3036,6 +3333,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-01-d36e3e3b1bc4",
       "date": "1988-04-01",
       "title": "",
       "title_zh": "Bad World Tour 美國哈特佛演唱會",
@@ -3045,6 +3343,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-08-4d20edeb8990",
       "date": "1988-04-08",
       "title": "",
       "title_zh": "Bad World Tour 美國休斯頓演唱會",
@@ -3054,6 +3353,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-09-48ab517c63f1",
       "date": "1988-04-09",
       "title": "",
       "title_zh": "Bad World Tour 美國休斯頓演唱會",
@@ -3063,6 +3363,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-10-39344f382450",
       "date": "1988-04-10",
       "title": "",
       "title_zh": "Bad World Tour 美國休斯頓演唱會",
@@ -3072,6 +3373,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-13-07e8132e1047",
       "date": "1988-04-13",
       "title": "",
       "title_zh": "Bad World Tour 美國亞特蘭大演唱會",
@@ -3081,6 +3383,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-14-ad2aa1809921",
       "date": "1988-04-14",
       "title": "The short film Dirty Diana premiered.",
       "title_zh": "音樂短片〈Dirty Diana〉首播",
@@ -3091,6 +3394,7 @@
       "youtube": "https://www.youtube.com/watch?v=yUi_S6YWjZw"
     },
     {
+      "id": "ev-1988-04-14-9a670550232e",
       "date": "1988-04-14",
       "title": "",
       "title_zh": "Bad World Tour 美國亞特蘭大演唱會",
@@ -3100,6 +3404,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-15-dc2b52fed284",
       "date": "1988-04-15",
       "title": "",
       "title_zh": "Bad World Tour 美國亞特蘭大演唱會",
@@ -3109,6 +3414,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-18-3b22f5dcc86b",
       "date": "1988-04-18",
       "title": "The single Dirty Diana was released.",
       "title_zh": "單曲〈Dirty Diana〉發行",
@@ -3119,6 +3425,7 @@
       "image": "images/1988-Bad-Dirty Diana.webp"
     },
     {
+      "id": "ev-1988-04-19-cce5e01d00bf",
       "date": "1988-04-19",
       "title": "",
       "title_zh": "Bad World Tour 美國芝加哥演唱會",
@@ -3128,6 +3435,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-20-724c09123e11",
       "date": "1988-04-20",
       "title": "",
       "title_zh": "Bad World Tour 美國芝加哥演唱會",
@@ -3137,6 +3445,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-21-0ed2ee14a807",
       "date": "1988-04-21",
       "title": "",
       "title_zh": "Bad World Tour 美國芝加哥演唱會",
@@ -3146,6 +3455,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-25-3fc2f5dc40f6",
       "date": "1988-04-25",
       "title": "",
       "title_zh": "Bad World Tour 美國達拉斯演唱會",
@@ -3155,6 +3465,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-26-ad8d6153c6c7",
       "date": "1988-04-26",
       "title": "",
       "title_zh": "Bad World Tour 美國達拉斯演唱會",
@@ -3164,6 +3475,7 @@
       ]
     },
     {
+      "id": "ev-1988-04-27-8fdd1b98f0b6",
       "date": "1988-04-27",
       "title": "",
       "title_zh": "Bad World Tour 美國達拉斯演唱會",
@@ -3173,6 +3485,7 @@
       ]
     },
     {
+      "id": "ev-1998-05-04-e78935c70447",
       "date": "1998-05-04",
       "title": "",
       "title_zh": "Bad World Tour 美國明尼亞波利斯演唱會",
@@ -3182,6 +3495,7 @@
       ]
     },
     {
+      "id": "ev-1988-05-05-5e3008677ec8",
       "date": "1988-05-05",
       "title": "",
       "title_zh": "Bad World Tour 美國明尼亞波利斯演唱會",
@@ -3191,6 +3505,7 @@
       ]
     },
     {
+      "id": "ev-1988-05-06-ffdfe73605b5",
       "date": "1988-05-06",
       "title": "",
       "title_zh": "Bad World Tour 美國明尼亞波利斯演唱會",
@@ -3200,6 +3515,7 @@
       ]
     },
     {
+      "id": "ev-1988-05-23-b95e6339d245",
       "date": "1988-05-23",
       "title": "",
       "title_zh": "Bad World Tour 義大利羅馬演唱會",
@@ -3209,6 +3525,7 @@
       ]
     },
     {
+      "id": "ev-1988-05-24-bf141cc71afb",
       "date": "1988-05-24",
       "title": "",
       "title_zh": "Bad World Tour 義大利羅馬演唱會",
@@ -3218,6 +3535,7 @@
       ]
     },
     {
+      "id": "ev-1988-05-29-25cfa3db6f70",
       "date": "1988-05-29",
       "title": "",
       "title_zh": "Bad World Tour 義大利杜林演唱會",
@@ -3227,6 +3545,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-02-52b9996e5a89",
       "date": "1988-06-02",
       "title": "",
       "title_zh": "Bad World Tour 奧地利維也納演唱會",
@@ -3236,6 +3555,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-05-eabe0a3badc6",
       "date": "1988-06-05",
       "title": "",
       "title_zh": "Bad World Tour 荷蘭鹿特丹演唱會",
@@ -3245,6 +3565,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-06-293c062d0460",
       "date": "1988-06-06",
       "title": "",
       "title_zh": "Bad World Tour 荷蘭鹿特丹演唱會",
@@ -3254,6 +3575,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-07-b214693ccc27",
       "date": "1988-06-07",
       "title": "",
       "title_zh": "Bad World Tour 荷蘭鹿特丹演唱會",
@@ -3263,6 +3585,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-11-fb48cefbaf75",
       "date": "1988-06-11",
       "title": "",
       "title_zh": "Bad World Tour 瑞典戈森堡演唱會",
@@ -3272,6 +3595,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-12-e71f8636f26d",
       "date": "1988-06-12",
       "title": "",
       "title_zh": "Bad World Tour 瑞典戈森堡演唱會",
@@ -3281,6 +3605,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-16-836f6438d520",
       "date": "1988-06-16",
       "title": "",
       "title_zh": "Bad World Tour 瑞士巴塞爾演唱會",
@@ -3290,6 +3615,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-19-155f895c9e79",
       "date": "1988-06-19",
       "title": "",
       "title_zh": "Bad World Tour 德國柏林演唱會",
@@ -3299,6 +3625,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-27-02b6ba7f2e2c",
       "date": "1988-06-27",
       "title": "",
       "title_zh": "Bad World Tour 法國巴黎演唱會",
@@ -3308,6 +3635,7 @@
       ]
     },
     {
+      "id": "ev-1988-06-28-28ed991c00f8",
       "date": "1988-06-28",
       "title": "",
       "title_zh": "Bad World Tour 法國巴黎演唱會",
@@ -3317,6 +3645,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-01-1fb4a09f4623",
       "date": "1988-07-01",
       "title": "",
       "title_zh": "Bad World Tour 德國漢堡演唱會",
@@ -3326,6 +3655,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-03-654c3906a39a",
       "date": "1988-07-03",
       "title": "",
       "title_zh": "Bad World Tour 德國科隆演唱會",
@@ -3335,6 +3665,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-08-0810b4902e49",
       "date": "1988-07-08",
       "title": "",
       "title_zh": "Bad World Tour 德國慕尼黑演唱會",
@@ -3344,6 +3675,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-10-42426903fa49",
       "date": "1988-07-10",
       "title": "",
       "title_zh": "Bad World Tour 德國霍肯海姆演唱會",
@@ -3353,6 +3685,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-11-d6d05c255011",
       "date": "1988-07-11",
       "title": "The single Another Part of Me was released.",
       "title_zh": "單曲〈Another Part of Me〉發行",
@@ -3363,6 +3696,7 @@
       "image": "images/1988-bad-apom.webp"
     },
     {
+      "id": "ev-1988-07-14-070b1cca30c4",
       "date": "1988-07-14",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會",
@@ -3372,6 +3706,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-15-92ddd4cf4de1",
       "date": "1988-07-15",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會",
@@ -3381,6 +3716,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-16-59b9077116de",
       "date": "1988-07-16",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會；英國皇室成員出席",
@@ -3390,6 +3726,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-22-4e82f4116dc2",
       "date": "1988-07-22",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會",
@@ -3399,6 +3736,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-23-7049f0392aa1",
       "date": "1988-07-23",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會",
@@ -3408,6 +3746,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-26-be555a2053b2",
       "date": "1988-07-26",
       "title": "",
       "title_zh": "Bad World Tour 威爾斯卡地夫演唱會",
@@ -3417,6 +3756,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-30-aef228b05ac6",
       "date": "1988-07-30",
       "title": "",
       "title_zh": "Bad World Tour 愛爾蘭科克演唱會",
@@ -3426,6 +3766,7 @@
       ]
     },
     {
+      "id": "ev-1988-07-31-8608ea3fb5c3",
       "date": "1988-07-31",
       "title": "",
       "title_zh": "Bad World Tour 愛爾蘭科克演唱會",
@@ -3435,6 +3776,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-05-e2dfa89b865c",
       "date": "1988-08-05",
       "title": "",
       "title_zh": "Bad World Tour 西班牙馬貝拉演唱會",
@@ -3444,6 +3786,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-07-74895945acdb",
       "date": "1988-08-07",
       "title": "",
       "title_zh": "Bad World Tour 西班牙馬德里演唱會",
@@ -3453,6 +3796,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-09-422239ed5e24",
       "date": "1988-08-09",
       "title": "",
       "title_zh": "Bad World Tour 西班牙巴塞隆納演唱會",
@@ -3462,6 +3806,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-11-693c856608db",
       "date": "1988-08-11",
       "title": "",
       "title_zh": "Bad World Tour 法國尼斯演唱會",
@@ -3471,6 +3816,7 @@
       ]
     },
     {
+      "id": "ev-1998-08-14-8474ffb340f2",
       "date": "1998-08-14",
       "title": "",
       "title_zh": "Bad World Tour 法國蒙彼利埃演唱會",
@@ -3480,6 +3826,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-19-917a7b7a54d9",
       "date": "1988-08-19",
       "title": "",
       "title_zh": "Bad World Tour 法國洛桑演唱會",
@@ -3489,6 +3836,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-21-3d6b49589ecd",
       "date": "1988-08-21",
       "title": "",
       "title_zh": "Bad World Tour 德國烏茲堡演唱會",
@@ -3498,6 +3846,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-23-85500acab60a",
       "date": "1988-08-23",
       "title": "",
       "title_zh": "Bad World Tour 比利時韋爾赫特演唱會",
@@ -3507,6 +3856,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-26-a43ef718697b",
       "date": "1988-08-26",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會",
@@ -3516,6 +3866,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-27-c68929cc6de9",
       "date": "1988-08-27",
       "title": "",
       "title_zh": "Bad World Tour 英國倫敦演唱會",
@@ -3525,6 +3876,7 @@
       ]
     },
     {
+      "id": "ev-1988-08-29-27d90e8768bd",
       "date": "1988-08-29",
       "title": "",
       "title_zh": "Bad World Tour 英國里茲演唱會",
@@ -3534,6 +3886,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-02-d9c0bf4fe065",
       "date": "1988-09-02",
       "title": "",
       "title_zh": "Bad World Tour 德國漢諾威演唱會",
@@ -3543,6 +3896,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-04-4271d282fd2c",
       "date": "1988-09-04",
       "title": "",
       "title_zh": "Bad World Tour 德國蓋爾森基興演唱會",
@@ -3552,6 +3906,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-06-4720308f8d91",
       "date": "1988-09-06",
       "title": "",
       "title_zh": "Bad World Tour 奧地利林茲演唱會",
@@ -3561,6 +3916,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-10-8e5eb36ac703",
       "date": "1988-09-10",
       "title": "",
       "title_zh": "Bad World Tour 英國米爾頓演唱會",
@@ -3570,6 +3926,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-11-785aa0970053",
       "date": "1988-09-11",
       "title": "",
       "title_zh": "Bad World Tour 英國利物浦演唱會",
@@ -3579,6 +3936,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-26-f0942018d48d",
       "date": "1988-09-26",
       "title": "",
       "title_zh": "Bad World Tour 美國匹茲堡演唱會",
@@ -3588,6 +3946,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-27-3dd2037e252f",
       "date": "1988-09-27",
       "title": "",
       "title_zh": "Bad World Tour 美國匹茲堡演唱會",
@@ -3597,6 +3956,7 @@
       ]
     },
     {
+      "id": "ev-1988-09-28-a0875d9a689f",
       "date": "1988-09-28",
       "title": "",
       "title_zh": "Bad World Tour 美國匹茲堡演唱會",
@@ -3606,6 +3966,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-03-f1d26f45bfc5",
       "date": "1988-10-03",
       "title": "",
       "title_zh": "Bad World Tour 美國盧瑟福演唱會",
@@ -3615,6 +3976,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-04-440f540cbfcf",
       "date": "1988-10-04",
       "title": "",
       "title_zh": "Bad World Tour 美國盧瑟福演唱會",
@@ -3624,6 +3986,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-05-353483270b58",
       "date": "1988-10-05",
       "title": "",
       "title_zh": "Bad World Tour 美國盧瑟福演唱會",
@@ -3633,6 +3996,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-10-6c9e6240cb39",
       "date": "1988-10-10",
       "title": "",
       "title_zh": "Bad World Tour 美國利奇菲爾德演唱會",
@@ -3642,6 +4006,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-11-f214e8181c98",
       "date": "1988-10-11",
       "title": "",
       "title_zh": "Bad World Tour 美國利奇菲爾德演唱會",
@@ -3651,6 +4016,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-13-425043678722",
       "date": "1988-10-13",
       "title": "The short film Smooth Criminal premiered.",
       "title_zh": "音樂短片〈Smooth Criminal〉首播",
@@ -3661,6 +4027,7 @@
       "youtube": "https://www.youtube.com/watch?v=h_D3VFfhvs4"
     },
     {
+      "id": "ev-1988-10-13-dae917b96664",
       "date": "1988-10-13",
       "title": "",
       "title_zh": "Bad World Tour 美國蘭德威演唱會",
@@ -3670,6 +4037,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-17-bd80965fb46a",
       "date": "1988-10-17",
       "title": "",
       "title_zh": "Bad World Tour 美國蘭德威演唱會",
@@ -3679,6 +4047,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-18-93551248ec06",
       "date": "1988-10-18",
       "title": "",
       "title_zh": "Bad World Tour 美國蘭德威演唱會",
@@ -3688,6 +4057,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-19-42934249d0fe",
       "date": "1988-10-19",
       "title": "",
       "title_zh": "Bad World Tour 美國蘭德威演唱會",
@@ -3697,6 +4067,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-24-f790ec898049",
       "date": "1988-10-24",
       "title": "",
       "title_zh": "Bad World Tour 美國底特律演唱會",
@@ -3706,6 +4077,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-25-e541fab26264",
       "date": "1988-10-25",
       "title": "",
       "title_zh": "Bad World Tour 美國底特律演唱會",
@@ -3715,6 +4087,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-26-a7c09add1bee",
       "date": "1988-10-26",
       "title": "",
       "title_zh": "Bad World Tour 美國底特律演唱會",
@@ -3724,6 +4097,7 @@
       ]
     },
     {
+      "id": "ev-1988-10-29-ce4362ec2a68",
       "date": "1988-10-29",
       "title": "Moonwalker released",
       "title_zh": "電影《Moonwalker》發行",
@@ -3735,6 +4109,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Moonwalker"
     },
     {
+      "id": "ev-1988-11-07-f1bbef67c36e",
       "date": "1988-11-07",
       "title": "",
       "title_zh": "Bad World Tour 美國歐文演唱會",
@@ -3744,6 +4119,7 @@
       ]
     },
     {
+      "id": "ev-1988-11-08-8767cbdcff0f",
       "date": "1988-11-08",
       "title": "",
       "title_zh": "Bad World Tour 美國歐文演唱會",
@@ -3753,6 +4129,7 @@
       ]
     },
     {
+      "id": "ev-1988-11-09-8f04689d3c24",
       "date": "1988-11-09",
       "title": "",
       "title_zh": "Bad World Tour 美國歐文演唱會",
@@ -3762,6 +4139,7 @@
       ]
     },
     {
+      "id": "ev-1988-11-13-b7e9a842a1f0",
       "date": "1988-11-13",
       "title": "",
       "title_zh": "Bad World Tour 美國洛杉磯演唱會",
@@ -3771,6 +4149,7 @@
       ]
     },
     {
+      "id": "ev-1988-11-14-2d7073f4e53f",
       "date": "1988-11-14",
       "title": "The single Smooth Criminal was released.",
       "title_zh": "單曲〈Smooth Criminal〉發行",
@@ -3781,6 +4160,7 @@
       "image": "images/1988-Bad-Smooth Criminal.webp"
     },
     {
+      "id": "ev-1988-12-09-86b5b2855282",
       "date": "1988-12-09",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3790,6 +4170,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-10-749fc01d8bde",
       "date": "1988-12-10",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3799,6 +4180,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-11-68d93d654791",
       "date": "1988-12-11",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3808,6 +4190,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-17-f0e5faa42dc6",
       "date": "1988-12-17",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3817,6 +4200,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-18-10e32b0b16e1",
       "date": "1988-12-18",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3826,6 +4210,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-19-b461e6d9c98b",
       "date": "1988-12-19",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3835,6 +4220,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-24-8d7962284897",
       "date": "1988-12-24",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3844,6 +4230,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-25-d3b41f555dde",
       "date": "1988-12-25",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3853,6 +4240,7 @@
       ]
     },
     {
+      "id": "ev-1988-12-26-16e2460406fc",
       "date": "1988-12-26",
       "title": "",
       "title_zh": "Bad World Tour 日本東京演唱會",
@@ -3862,6 +4250,7 @@
       ]
     },
     {
+      "id": "ev-1989-01-02-ae674ba62421",
       "date": "1989-01-02",
       "title": "The short film Leave Me Alone premiered.",
       "title_zh": "音樂短片〈Leave Me Alone〉首播",
@@ -3872,6 +4261,7 @@
       "youtube": "https://www.youtube.com/watch?v=crbFmpezO4A"
     },
     {
+      "id": "ev-1989-01-16-ce984887ccae",
       "date": "1989-01-16",
       "title": "",
       "title_zh": "Bad World Tour 美國洛杉磯演唱會",
@@ -3881,6 +4271,7 @@
       ]
     },
     {
+      "id": "ev-1989-01-17-ef45a1dd5ae1",
       "date": "1989-01-17",
       "title": "",
       "title_zh": "Bad World Tour 美國洛杉磯演唱會",
@@ -3890,6 +4281,7 @@
       ]
     },
     {
+      "id": "ev-1989-01-18-3ec9aecb1e74",
       "date": "1989-01-18",
       "title": "",
       "title_zh": "Bad World Tour 美國洛杉磯演唱會",
@@ -3899,6 +4291,7 @@
       ]
     },
     {
+      "id": "ev-1989-01-26-466cfd257c4e",
       "date": "1989-01-26",
       "title": "",
       "title_zh": "Bad World Tour 美國洛杉磯演唱會",
@@ -3908,6 +4301,7 @@
       ]
     },
     {
+      "id": "ev-1989-01-27-566639c3c175",
       "date": "1989-01-27",
       "title": "",
       "title_zh": "Bad World Tour 美國洛杉磯演唱會；閉幕終場",
@@ -3917,6 +4311,7 @@
       ]
     },
     {
+      "id": "ev-1989-02-13-f44039065742",
       "date": "1989-02-13",
       "title": "The single Leave Me Alone was released.",
       "title_zh": "單曲〈Leave Me Alone〉發行",
@@ -3927,6 +4322,7 @@
       "image": "images/1989-Bad-Leave Me Alone.webp"
     },
     {
+      "id": "ev-1989-04-16-7e1174df14b7",
       "date": "1989-04-16",
       "title": "",
       "title_zh": "the Jacksons 先行單曲〈2300 Jackson Street〉發行",
@@ -3937,6 +4333,7 @@
       "youtube": "https://www.youtube.com/watch?v=n6dsIUvxgUg"
     },
     {
+      "id": "ev-1989-04-18-9816bec71c19",
       "date": "1989-04-18",
       "title": "",
       "title_zh": "拍攝〈Liberian Girl〉音樂短片",
@@ -3946,6 +4343,7 @@
       ]
     },
     {
+      "id": "ev-1989-05-23-0afec91d3c33",
       "date": "1989-05-23",
       "title": "",
       "title_zh": "the Jacksons 專輯《2300 Jackson Street》發行（麥可僅參與一首歌曲）",
@@ -3955,6 +4353,7 @@
       ]
     },
     {
+      "id": "ev-1989-07-03-b0c16eb19aac",
       "date": "1989-07-03",
       "title": "The single Liberian Girl was released.",
       "title_zh": "單曲〈Liberian Girl〉發行",
@@ -3965,6 +4364,7 @@
       "image": "images/1989-bad-lg.webp"
     },
     {
+      "id": "ev-1989-09-17-eb3d762b56d4",
       "date": "1989-09-17",
       "title": "",
       "title_zh": "精選輯《Decade》製作前期",
@@ -3974,6 +4374,7 @@
       ]
     },
     {
+      "id": "ev-1990-01-06-d46fcad13fb3",
       "date": "1990-01-06",
       "title": "",
       "title_zh": "邀請 82 名受虐兒至夢幻莊園遊玩",
@@ -3983,6 +4384,7 @@
       ]
     },
     {
+      "id": "ev-1990-01-26-89c8ca9c4559",
       "date": "1990-01-26",
       "title": "",
       "title_zh": "個人肖像畫《The Book》揭幕，由藝術家 Brett Livingstone Strong 創作",
@@ -3992,6 +4394,7 @@
       ]
     },
     {
+      "id": "ev-1990-02-20-eae8a6fc85f1",
       "date": "1990-02-20",
       "title": "American Music Awards \"Artist of the Decade\"",
       "title_zh": "美國音樂獎「十年最佳藝人」",
@@ -4003,6 +4406,7 @@
       "source_url": "https://en.wikipedia.org/wiki/American_Music_Awards"
     },
     {
+      "id": "ev-1990-02-14-54f514b7016c",
       "date": "1990-02-14",
       "title": "",
       "title_zh": "精選輯《Decade》完成選曲",
@@ -4012,6 +4416,7 @@
       ]
     },
     {
+      "id": "ev-1990-03-20-c48e53721baa",
       "date": "1990-03-20",
       "title": "",
       "title_zh": "錄製〈Men in Black〉",
@@ -4021,6 +4426,7 @@
       ]
     },
     {
+      "id": "ev-1990-04-11-e529fdbb0a66",
       "date": "1990-04-11",
       "title": "",
       "title_zh": "出席 Ryan White 葬禮",
@@ -4031,6 +4437,7 @@
       "youtube": "https://www.youtube.com/watch?v=rvzRjZb4fik"
     },
     {
+      "id": "ev-1990-05-18-d91993e3d2ec",
       "date": "1990-05-18",
       "title": "",
       "title_zh": "出席 Sammy Davis Jr 葬禮",
@@ -4040,6 +4447,7 @@
       ]
     },
     {
+      "id": "ev-1990-07-24-0ef700746e29",
       "date": "1990-07-24",
       "title": "",
       "title_zh": "SEGA 推出《Michael Jackson's Moonwalker》遊戲",
@@ -4050,6 +4458,7 @@
       "youtube": "https://www.youtube.com/watch?v=tMiK42nqfPk"
     },
     {
+      "id": "ev-1990-08-06-988a590f86b5",
       "date": "1990-08-06",
       "title": "",
       "title_zh": "LA Gear 代言鞋廣告首播",
@@ -4059,6 +4468,7 @@
       ]
     },
     {
+      "id": "ev-1990-12-4a78c4dbbcbf",
       "date": "1990-12",
       "title": "",
       "title_zh": "取消精選輯《Decade》計劃，改製作一張全新專輯",
@@ -4068,6 +4478,7 @@
       ]
     },
     {
+      "id": "ev-1991-02-01-9e1a239be58b",
       "date": "1991-02-01",
       "title": "",
       "title_zh": "錄製〈Dangerous〉",
@@ -4077,6 +4488,7 @@
       ]
     },
     {
+      "id": "ev-1991-03-18-59f614e1ec27",
       "date": "1991-03-18",
       "title": "",
       "title_zh": "與 Madonna 在洛杉磯 Ivy 餐廳共進晚餐",
@@ -4086,6 +4498,7 @@
       ]
     },
     {
+      "id": "ev-1991-03-21-5b059016e3ae",
       "date": "1991-03-21",
       "title": "Signs record contract with Sony Music",
       "title_zh": "與 Sony Music 簽下唱片合約",
@@ -4097,6 +4510,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1991-03-25-5be56c62a4d6",
       "date": "1991-03-25",
       "title": "",
       "title_zh": "陪同 Madonna 出席第 63 屆奧斯卡頒獎典禮",
@@ -4107,6 +4521,7 @@
       "youtube": "https://www.youtube.com/watch?v=JkRmXCOUlSA"
     },
     {
+      "id": "ev-1991-03-25-5924e420d371",
       "date": "1991-03-25",
       "title": "",
       "title_zh": "新專輯名稱訂為《Dangerous》",
@@ -4116,6 +4531,7 @@
       ]
     },
     {
+      "id": "ev-1991-04-ffd0ad5295ed",
       "date": "1991-04",
       "title": "",
       "title_zh": "把 1981 年寫的歌曲〈The Toy〉改成〈Best of Joy〉",
@@ -4125,6 +4541,7 @@
       ]
     },
     {
+      "id": "ev-1991-04-08-a73fe53c3ea3",
       "date": "1991-04-08",
       "title": "",
       "title_zh": "籌辦黑猩猩派對，為 Jane Goodall 猿人研究所籌集資金",
@@ -4134,6 +4551,7 @@
       ]
     },
     {
+      "id": "ev-1991-04-09-22a81de14adc",
       "date": "1991-04-09",
       "title": "",
       "title_zh": "與 Madonna 在洛杉磯 Spago 餐廳",
@@ -4143,6 +4561,7 @@
       ]
     },
     {
+      "id": "ev-1991-04-09-8805484731cb",
       "date": "1991-04-09",
       "title": "",
       "title_zh": "與 Madonna 合唱計劃破局",
@@ -4152,6 +4571,7 @@
       ]
     },
     {
+      "id": "ev-1991-06-10-c619c3a55369",
       "date": "1991-06-10",
       "title": "",
       "title_zh": "為美國靈魂樂傳奇 David Ruffin 支付葬禮費用",
@@ -4161,6 +4581,7 @@
       ]
     },
     {
+      "id": "ev-1991-06-19-384892fbfe5e",
       "date": "1991-06-19",
       "title": "",
       "title_zh": "與 Macaulay Culkin 一家到百慕達旅遊",
@@ -4170,6 +4591,7 @@
       ]
     },
     {
+      "id": "ev-1991-06-22-0822d518b803",
       "date": "1991-06-22",
       "title": "",
       "title_zh": "與 Macaulay Culkin 一同潛水",
@@ -4179,6 +4601,7 @@
       ]
     },
     {
+      "id": "ev-1991-07-25-45502da7ddd7",
       "date": "1991-07-25",
       "title": "",
       "title_zh": "錄製〈Jam〉",
@@ -4188,6 +4611,7 @@
       ]
     },
     {
+      "id": "ev-1991-07-27-09171d9761ed",
       "date": "1991-07-27",
       "title": "",
       "title_zh": "邀請傑克森家族到 Neverland 參加 Joe Jackson Day，父親 Joe 收到麥可與 Janet 贈送的船",
@@ -4197,6 +4621,7 @@
       ]
     },
     {
+      "id": "ev-1991-08-17-112cd3e98d77",
       "date": "1991-08-17",
       "title": "",
       "title_zh": "錄製〈Someone Put Your Hand Out〉",
@@ -4206,6 +4631,7 @@
       ]
     },
     {
+      "id": "ev-1991-08-22-7bfd78b29bb2",
       "date": "1991-08-22",
       "title": "",
       "title_zh": "錄製〈Will You Be There〉",
@@ -4215,6 +4641,7 @@
       ]
     },
     {
+      "id": "ev-1991-08-26-65958b9643a5",
       "date": "1991-08-26",
       "title": "",
       "title_zh": "與 Macauley Culkin 在 Neverland 度過他的 11 歲生日",
@@ -4224,6 +4651,7 @@
       ]
     },
     {
+      "id": "ev-1991-09-02-8d807ce7dfe9",
       "date": "1991-09-02",
       "title": "",
       "title_zh": "拍攝〈Black or White〉音樂短片，為期兩週",
@@ -4234,6 +4662,7 @@
       "youtube": "https://www.youtube.com/watch?v=kpOblKVixEY&t=27s"
     },
     {
+      "id": "ev-1991-09-16-23792f3df6d4",
       "date": "1991-09-16",
       "title": "",
       "title_zh": "麥可繪製的米老鼠被收錄在《The Art of Mickey Mouse》一書",
@@ -4243,6 +4672,7 @@
       ]
     },
     {
+      "id": "ev-1991-10-03-8ad3507ad02a",
       "date": "1991-10-03",
       "title": "",
       "title_zh": "補拍〈Black or White〉音樂短片",
@@ -4252,6 +4682,7 @@
       ]
     },
     {
+      "id": "ev-1991-10-07-a34db15e60e0",
       "date": "1991-10-07",
       "title": "",
       "title_zh": "為 Elizabeth Taylor 在 Neverland 舉行婚禮",
@@ -4261,6 +4692,7 @@
       ]
     },
     {
+      "id": "ev-1991-10-18-63b7cc943333",
       "date": "1991-10-18",
       "title": "",
       "title_zh": "拍攝〈Black or White〉音樂短片的額外場景",
@@ -4270,6 +4702,7 @@
       ]
     },
     {
+      "id": "ev-1991-10-29-b0f1840c5ec5",
       "date": "1991-10-29",
       "title": "",
       "title_zh": "完成新專輯《Dangerous》混音",
@@ -4279,6 +4712,7 @@
       ]
     },
     {
+      "id": "ev-1991-10-30-edef7db2d69a",
       "date": "1991-10-30",
       "title": "",
       "title_zh": "補拍〈Black or White〉音樂短片，為期兩天",
@@ -4288,6 +4722,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-02-deedd602f00e",
       "date": "1991-11-02",
       "title": "",
       "title_zh": "補拍〈Black or White〉音樂短片",
@@ -4297,6 +4732,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-03-cb0a01206b5f",
       "date": "1991-11-03",
       "title": "",
       "title_zh": "與哥哥 Jermaine 在 Hayvenhurst 就〈Word To The Badd〉一曲發生爭執",
@@ -4306,6 +4742,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-04-67b0e4f4e65c",
       "date": "1991-11-04",
       "title": "The single Black or White was released.",
       "title_zh": "先行單曲〈Black or White〉發行",
@@ -4316,6 +4753,7 @@
       "image": "images/1991-Dangerous-Black or White.webp"
     },
     {
+      "id": "ev-1991-11-14-d2e5169b6f5d",
       "date": "1991-11-14",
       "title": "The short film Black or White premiered.",
       "title_zh": "音樂短片〈Black or White〉首播",
@@ -4328,6 +4766,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Black_or_White"
     },
     {
+      "id": "ev-1991-11-15-5c032c91dcc8",
       "date": "1991-11-15",
       "title": "",
       "title_zh": "音樂短片〈Black or White〉後段引發批評，麥可發佈聲明決定將編輯短片內容",
@@ -4337,6 +4776,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-16-ff61d159065a",
       "date": "1991-11-16",
       "title": "",
       "title_zh": "拍攝 MTV 10 週年紀念特別節目，表演〈Black or White〉（與 Guns N' Roses 吉他手 Slash 同台）、〈Will You Be There〉",
@@ -4346,6 +4786,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-18-08f38779cef6",
       "date": "1991-11-18",
       "title": "",
       "title_zh": "與 Brooke Schields 在洛杉磯 Inn Of The Seventh Ray 餐廳共進晚餐",
@@ -4355,6 +4796,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-21-3da2ea69623b",
       "date": "1991-11-21",
       "title": "",
       "title_zh": "專輯《Dangerous》在歐洲搶先發行",
@@ -4364,6 +4806,7 @@
       ]
     },
     {
+      "id": "ev-1991-11-26-0055c2e6a437",
       "date": "1991-11-26",
       "title": "The album Dangerous was released.",
       "title_zh": "專輯《Dangerous》發行",
@@ -4376,6 +4819,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-1991-11-27-d3df8c2e8f86",
       "date": "1991-11-27",
       "title": "",
       "title_zh": "MTV 10 週年紀念特別節目首播",
@@ -4388,6 +4832,7 @@
       "youtube": "https://www.youtube.com/watch?v=SXghWv20JVQ"
     },
     {
+      "id": "ev-1992-01-c8852c3476e3",
       "date": "1992-01",
       "title": "",
       "title_zh": "拍攝〈Remember the Time〉音樂短片",
@@ -4397,6 +4842,7 @@
       ]
     },
     {
+      "id": "ev-1992-01-14-040b2bd15ba8",
       "date": "1992-01-14",
       "title": "The single Remember the Time was released.",
       "title_zh": "單曲〈Remember the Time〉發行",
@@ -4407,6 +4853,7 @@
       "image": "images/1992-RTT.webp"
     },
     {
+      "id": "ev-1992-02-02-29e9ad763e83",
       "date": "1992-02-02",
       "title": "The short film Remember the Time premiered.",
       "title_zh": "音樂短片〈Remember the Time〉首播",
@@ -4417,6 +4864,7 @@
       "youtube": "https://www.youtube.com/watch?v=LeiFF0gvqcc"
     },
     {
+      "id": "ev-1992-02-05-2bed950597d7",
       "date": "1992-02-05",
       "title": "Heal the World Foundation established",
       "title_zh": "成立 Heal the World 基金會",
@@ -4428,6 +4876,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Heal_the_World_Foundation"
     },
     {
+      "id": "ev-1992-03-29-d7237f227032",
       "date": "1992-03-29",
       "title": "",
       "title_zh": "拍攝〈In the Closet〉音樂短片",
@@ -4438,6 +4887,7 @@
       "youtube": "https://www.youtube.com/watch?v=ielPOtSoGyQ"
     },
     {
+      "id": "ev-1992-03-29-90bfb92033a5",
       "date": "1992-03-29",
       "title": "",
       "title_zh": "拍攝 MTV 特別節目《My Dinner With Michael》",
@@ -4449,6 +4899,7 @@
       "youtube": "https://www.youtube.com/watch?v=PeoEvTSQNEs"
     },
     {
+      "id": "ev-1992-04-13-98e35d04068e",
       "date": "1992-04-13",
       "title": "The single In the Closet was released.",
       "title_zh": "單曲〈In the Closet〉發行",
@@ -4459,6 +4910,7 @@
       "image": "images/1992-Dangerous-In the Closet.webp"
     },
     {
+      "id": "ev-1992-04-20-f200735e3e4b",
       "date": "1992-04-20",
       "title": "",
       "title_zh": "拍攝〈Jam〉音樂短片",
@@ -4469,6 +4921,7 @@
       "youtube": "https://www.youtube.com/watch?v=jTzcn2bZ-yQ"
     },
     {
+      "id": "ev-1992-04-23-0ca3174c6aa7",
       "date": "1992-04-23",
       "title": "The short film In the Closet premiered.",
       "title_zh": "音樂短片〈In the Closet〉首播",
@@ -4479,6 +4932,7 @@
       "youtube": "https://www.youtube.com/watch?v=4qLY0vbrT8Q"
     },
     {
+      "id": "ev-1992-05-16-dd3e38f3a16f",
       "date": "1992-05-16",
       "title": "",
       "title_zh": "Dangerous World Tour 在 Culver Studios 進行彩排，過程被完整拍攝紀錄",
@@ -4488,6 +4942,7 @@
       ]
     },
     {
+      "id": "ev-1992-06-17-19d599778a91",
       "date": "1992-06-17",
       "title": "",
       "title_zh": "Dangerous World Tour 在美國洛杉磯進行彩排",
@@ -4497,6 +4952,7 @@
       ]
     },
     {
+      "id": "ev-1992-06-18-d2a993c2eaf7",
       "date": "1992-06-18",
       "title": "",
       "title_zh": "詩集、散文《Dancing the Dream》發行",
@@ -4506,6 +4962,7 @@
       ]
     },
     {
+      "id": "ev-1992-06-19-42679010c23b",
       "date": "1992-06-19",
       "title": "The short film Jam premiered.",
       "title_zh": "音樂短片〈Jam〉首播",
@@ -4516,6 +4973,7 @@
       "youtube": "https://www.youtube.com/watch?v=JbHI1yI1Ndk"
     },
     {
+      "id": "ev-1992-06-19-624f338e2d64",
       "date": "1992-06-19",
       "title": "The single Jam was released.",
       "title_zh": "單曲〈Jam〉發行",
@@ -4526,6 +4984,7 @@
       "image": "images/1992-Dangerous-Jam.webp"
     },
     {
+      "id": "ev-1992-06-25-ce6aa483c30f",
       "date": "1992-06-25",
       "title": "",
       "title_zh": "拍攝〈Give In to Me〉音樂短片",
@@ -4536,6 +4995,7 @@
       "youtube": "https://www.youtube.com/watch?v=Q0ccRJtlePw"
     },
     {
+      "id": "ev-1992-06-26-6e1c26c92e51",
       "date": "1992-06-26",
       "title": "",
       "title_zh": "為 Dangerous World Tour 進行最後的彩排",
@@ -4545,6 +5005,7 @@
       ]
     },
     {
+      "id": "ev-1992-06-27-faa10c29a0b1",
       "date": "1992-06-27",
       "title": "Dangerous World Tour begins in Munich",
       "title_zh": "Dangerous World Tour 德國慕尼黑演唱會；開幕首場",
@@ -4557,6 +5018,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
     {
+      "id": "ev-1992-06-30-21aa54cf1407",
       "date": "1992-06-30",
       "title": "",
       "title_zh": "Dangerous World Tour 荷蘭鹿特丹演唱會",
@@ -4566,6 +5028,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-01-a4ab74a49f50",
       "date": "1992-07-01",
       "title": "",
       "title_zh": "Dangerous World Tour 荷蘭鹿特丹演唱會",
@@ -4575,6 +5038,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-04-4126ae8da864",
       "date": "1992-07-04",
       "title": "",
       "title_zh": "Dangerous World Tour 義大利羅馬演唱會",
@@ -4584,6 +5048,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-06-129fff694a9c",
       "date": "1992-07-06",
       "title": "",
       "title_zh": "Dangerous World Tour 義大利蒙扎演唱會",
@@ -4593,6 +5058,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-07-50d3533cb08e",
       "date": "1992-07-07",
       "title": "",
       "title_zh": "Dangerous World Tour 義大利蒙扎演唱會",
@@ -4602,6 +5068,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-11-8fba67a9f736",
       "date": "1992-07-11",
       "title": "",
       "title_zh": "Dangerous World Tour 德國科隆演唱會",
@@ -4611,6 +5078,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-13-09383b8079f7",
       "date": "1992-07-13",
       "title": "The single Who Is It was released.",
       "title_zh": "單曲〈Who Is It〉發行",
@@ -4621,6 +5089,7 @@
       "image": "images/1992-Dangerous-Who Is It.webp"
     },
     {
+      "id": "ev-1992-07-15-9f7ffa856e3c",
       "date": "1992-07-15",
       "title": "",
       "title_zh": "Dangerous World Tour 挪威奧斯陸演唱會",
@@ -4630,6 +5099,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-17-16468443f55f",
       "date": "1992-07-17",
       "title": "",
       "title_zh": "Dangerous World Tour 瑞典斯德哥爾摩演唱會",
@@ -4639,6 +5109,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-18-f3118b91260c",
       "date": "1992-07-18",
       "title": "",
       "title_zh": "Dangerous World Tour 瑞典斯德哥爾摩演唱會",
@@ -4648,6 +5119,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-20-f98cd21b5b66",
       "date": "1992-07-20",
       "title": "",
       "title_zh": "Dangerous World Tour 丹麥哥本哈根演唱會",
@@ -4657,6 +5129,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-22-f1b3af3dcc76",
       "date": "1992-07-22",
       "title": "",
       "title_zh": "Dangerous World Tour 比利時韋爾赫特演唱會",
@@ -4666,6 +5139,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-25-e0246c07758b",
       "date": "1992-07-25",
       "title": "",
       "title_zh": "Dangerous World Tour 愛爾蘭都柏林演唱會",
@@ -4675,6 +5149,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-30-c4fa04797c43",
       "date": "1992-07-30",
       "title": "",
       "title_zh": "Dangerous World Tour 英國倫敦演唱會",
@@ -4684,6 +5159,7 @@
       ]
     },
     {
+      "id": "ev-1992-07-31-9a08068e1c59",
       "date": "1992-07-31",
       "title": "",
       "title_zh": "Dangerous World Tour 英國倫敦演唱會",
@@ -4693,6 +5169,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-05-f40b6d014033",
       "date": "1992-08-05",
       "title": "",
       "title_zh": "Dangerous World Tour 英國加地夫演唱會",
@@ -4702,6 +5179,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-08-f669536bf69f",
       "date": "1992-08-08",
       "title": "",
       "title_zh": "Dangerous World Tour 德國不萊梅演唱會",
@@ -4711,6 +5189,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-10-1fe532e6f904",
       "date": "1992-08-10",
       "title": "",
       "title_zh": "Dangerous World Tour 德國漢堡演唱會",
@@ -4720,6 +5199,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-13-b74e59bb9c18",
       "date": "1992-08-13",
       "title": "",
       "title_zh": "Dangerous World Tour 德國哈默爾恩演唱會",
@@ -4729,6 +5209,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-16-c0234f720c9e",
       "date": "1992-08-16",
       "title": "",
       "title_zh": "Dangerous World Tour 英國利茲演唱會",
@@ -4738,6 +5219,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-18-5d3cdc1ea8f9",
       "date": "1992-08-18",
       "title": "",
       "title_zh": "Dangerous World Tour 英國格拉斯哥演唱會",
@@ -4747,6 +5229,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-20-d6a5472b62db",
       "date": "1992-08-20",
       "title": "",
       "title_zh": "Dangerous World Tour 英國倫敦演唱會",
@@ -4756,6 +5239,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-22-ee722d8899ee",
       "date": "1992-08-22",
       "title": "",
       "title_zh": "Dangerous World Tour 英國倫敦演唱會",
@@ -4765,6 +5249,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-23-c48c20301b0e",
       "date": "1992-08-23",
       "title": "",
       "title_zh": "Dangerous World Tour 英國倫敦演唱會",
@@ -4774,6 +5259,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-25-4e827c3272e0",
       "date": "1992-08-25",
       "title": "",
       "title_zh": "註冊登記「反重力裝置鞋」專利",
@@ -4783,6 +5269,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-26-5054ed51ed00",
       "date": "1992-08-26",
       "title": "",
       "title_zh": "Dangerous World Tour 奧地利維也納演唱會",
@@ -4792,6 +5279,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-28-3da3e5219db8",
       "date": "1992-08-28",
       "title": "",
       "title_zh": "Dangerous World Tour 德國法蘭克福演唱會",
@@ -4801,6 +5289,7 @@
       ]
     },
     {
+      "id": "ev-1992-08-30-b66ac90e2450",
       "date": "1992-08-30",
       "title": "",
       "title_zh": "Dangerous World Tour 德國路德維希港演唱會",
@@ -4810,6 +5299,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-02-d4f42a27bd94",
       "date": "1992-09-02",
       "title": "",
       "title_zh": "Dangerous World Tour 德國拜羅伊特演唱會",
@@ -4819,6 +5309,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-04-1954d188e0eb",
       "date": "1992-09-04",
       "title": "",
       "title_zh": "Dangerous World Tour 德國柏林演唱會",
@@ -4828,6 +5319,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-08-d8404859d376",
       "date": "1992-09-08",
       "title": "",
       "title_zh": "Dangerous World Tour 瑞士洛桑演唱會",
@@ -4837,6 +5329,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-13-4e954c88f14c",
       "date": "1992-09-13",
       "title": "",
       "title_zh": "Dangerous World Tour 法國巴黎演唱會",
@@ -4846,6 +5339,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-16-e2c68e568cf7",
       "date": "1992-09-16",
       "title": "",
       "title_zh": "Dangerous World Tour 法國土魯斯演唱會",
@@ -4855,6 +5349,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-18-3c56a3f69726",
       "date": "1992-09-18",
       "title": "",
       "title_zh": "Dangerous World Tour 西班牙巴塞隆納演唱會",
@@ -4864,6 +5359,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-21-3a7a588a7255",
       "date": "1992-09-21",
       "title": "",
       "title_zh": "Dangerous World Tour 西班牙奧維耶多演唱會",
@@ -4873,6 +5369,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-22-1ae20d8c1971",
       "date": "1992-09-22",
       "title": "",
       "title_zh": "Dangerous World Tour 西班牙馬德里演唱會",
@@ -4882,6 +5379,7 @@
       ]
     },
     {
+      "id": "ev-1992-09-26-08270ab28279",
       "date": "1992-09-26",
       "title": "",
       "title_zh": "Dangerous World Tour 葡萄牙里斯本演唱會",
@@ -4891,6 +5389,7 @@
       ]
     },
     {
+      "id": "ev-1992-10-01-356fccfe5a05",
       "date": "1992-10-01",
       "title": "",
       "title_zh": "Dangerous World Tour 羅馬尼亞布加勒斯特演唱會；首次全球 61 個國家直播演出",
@@ -4900,6 +5399,7 @@
       ]
     },
     {
+      "id": "ev-1992-10-10-cdb74ff40ef4",
       "date": "1992-10-10",
       "title": "",
       "title_zh": "Dangerous World Tour 羅馬尼亞布加勒斯特演唱會於 HBO 播出",
@@ -4909,6 +5409,7 @@
       ]
     },
     {
+      "id": "ev-1992-11-09-8b9806127e67",
       "date": "1992-11-09",
       "title": "The single Heal the World was released.",
       "title_zh": "單曲〈Heal the World〉發行",
@@ -4919,6 +5420,7 @@
       "image": "images/1992-Dangerous-Heal the World.webp"
     },
     {
+      "id": "ev-1992-12-12-3706e0033cab",
       "date": "1992-12-12",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4928,6 +5430,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-14-9e3cf954fa08",
       "date": "1992-12-14",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4937,6 +5440,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-17-e3d28d138e85",
       "date": "1992-12-17",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4946,6 +5450,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-19-3b8c061c2abb",
       "date": "1992-12-19",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4955,6 +5460,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-22-bc124a39e414",
       "date": "1992-12-22",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4964,6 +5470,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-24-b9e784b6785e",
       "date": "1992-12-24",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4973,6 +5480,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-30-29ba7d3e839a",
       "date": "1992-12-30",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會",
@@ -4982,6 +5490,7 @@
       ]
     },
     {
+      "id": "ev-1992-12-31-946788d4f757",
       "date": "1992-12-31",
       "title": "",
       "title_zh": "Dangerous World Tour 日本東京演唱會；嘉賓 Slash",
@@ -4991,6 +5500,7 @@
       ]
     },
     {
+      "id": "ev-1993-01-09-d113341a6ead",
       "date": "1993-01-09",
       "title": "",
       "title_zh": "與 Oprah 拍攝照片，用於宣傳即將播出的專訪節目",
@@ -5001,6 +5511,7 @@
       ]
     },
     {
+      "id": "ev-1993-01-31-4183feab4717",
       "date": "1993-01-31",
       "title": "Super Bowl XXVII halftime show",
       "title_zh": "第 27 屆超級盃中場表演",
@@ -5013,6 +5524,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII"
     },
     {
+      "id": "ev-1993-02-10-958f815afb17",
       "date": "1993-02-10",
       "title": "Oprah Winfrey interview broadcast from Neverland",
       "title_zh": "接受 Oprah 專訪，透過電視向全球觀眾進行現場直播",
@@ -5025,6 +5537,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1993-02-10-58c9869e4f26",
       "date": "1993-02-10",
       "title": "The short film Give In to Me premiered.",
       "title_zh": "音樂短片〈Give In to Me〉首播",
@@ -5035,6 +5548,7 @@
       "youtube": "https://www.youtube.com/watch?v=LJ7qXHjxj_0"
     },
     {
+      "id": "ev-1993-02-15-7ec916c7945f",
       "date": "1993-02-15",
       "title": "The single Billie Jean was released.",
       "title_zh": "單曲〈Give In to Me〉發行",
@@ -5045,6 +5559,7 @@
       "image": "images/1993-GITM.webp"
     },
     {
+      "id": "ev-1993-02-24-a19c28af7a26",
       "date": "1993-02-24",
       "title": "Receives the Grammy Legend Award",
       "title_zh": "與 Brooke Schields 出席葛萊美獎，麥可獲頒葛萊美傳奇獎",
@@ -5058,6 +5573,7 @@
       "source_url": "https://en.wikipedia.org/wiki/35th_Annual_Grammy_Awards"
     },
     {
+      "id": "ev-1993-03-30-eec28b67d411",
       "date": "1993-03-30",
       "title": "",
       "title_zh": "單曲〈Watzupwitu〉發行",
@@ -5067,6 +5583,7 @@
       ]
     },
     {
+      "id": "ev-1993-04-15-f33d01a32768",
       "date": "1993-04-15",
       "title": "",
       "title_zh": "音樂錄影帶 〈Watzupwitu〉首播",
@@ -5076,6 +5593,7 @@
       ]
     },
     {
+      "id": "ev-1993-06-28-093fff2d49fa",
       "date": "1993-06-28",
       "title": "The single Will You Be There was released.",
       "title_zh": "單曲〈Will You Be There〉發行",
@@ -5086,6 +5604,7 @@
       "image": "images/1993-Dangerous-Will You Be There.webp"
     },
     {
+      "id": "ev-1993-06-30-87455d914cf8",
       "date": "1993-06-30",
       "title": "",
       "title_zh": "與 Gordon Sasaki 醫師會面，表達在為演唱會彩排時頭皮感到劇烈疼痛",
@@ -5095,6 +5614,7 @@
       ]
     },
     {
+      "id": "ev-1993-07-03-edbb59ab4e82",
       "date": "1993-07-03",
       "title": "",
       "title_zh": "醫師 Gordon Sasaki 首次給麥可開立 Percocet 止痛藥",
@@ -5104,6 +5624,7 @@
       ]
     },
     {
+      "id": "ev-1993-07-20-645dcb06d551",
       "date": "1993-07-20",
       "title": "",
       "title_zh": "彩排 Dangerous World Tour 期間，頭皮發生劇烈疼痛，再次提出服用 Percocet 止痛藥",
@@ -5113,6 +5634,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-10-3584e0dabb3f",
       "date": "1993-08-10",
       "title": "",
       "title_zh": "拍攝《Is This Scary?》音樂短片",
@@ -5123,6 +5645,7 @@
       "youtube": "https://www.youtube.com/watch?v=4AHwmBGg3kQ"
     },
     {
+      "id": "ev-1993-08-10-1ae00024318a",
       "date": "1993-08-10",
       "title": "",
       "title_zh": "提出取消或延期舉辦 Dangerous World Tour 被製作人 Marcel Avram 拒絕",
@@ -5133,6 +5656,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-15-b32680d59eb5",
       "date": "1993-08-15",
       "title": "",
       "title_zh": "護理師 Debbie Rowe 陪同會面醫師 Gordon Sasaki ，並給麥可改注射 Demerol，以緩解他疤痕上的極度疼痛",
@@ -5142,6 +5666,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-16-fcfd678846f5",
       "date": "1993-08-16",
       "title": "",
       "title_zh": "Dangerous World Tour 在美國洛杉磯進行彩排",
@@ -5151,6 +5676,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-20-62a515cc4712",
       "date": "1993-08-20",
       "title": "",
       "title_zh": "改服用 Toradol 以緩解疼痛，晚間被帶離舊金山前往泰國進行巡演",
@@ -5160,6 +5686,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-21-25a819f3e627",
       "date": "1993-08-21",
       "title": "",
       "title_zh": "抵達臺灣後，轉機飛往泰國",
@@ -5170,6 +5697,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-21-937afdaf2e7e",
       "date": "1993-08-21",
       "title": "",
       "title_zh": "警方搜查 Neverland",
@@ -5179,6 +5707,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-24-4093f03aac89",
       "date": "1993-08-24",
       "title": "",
       "title_zh": "Dangerous World Tour 泰國曼谷演唱會",
@@ -5188,6 +5717,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-25-232ef4db90e1",
       "date": "1993-08-25",
       "title": "",
       "title_zh": "宣佈第二場 Dangerous World Tour 泰國曼谷演唱會延期",
@@ -5197,6 +5727,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-26-ca0bcea5af1c",
       "date": "1993-08-26",
       "title": "",
       "title_zh": "宣佈第二場 Dangerous World Tour 泰國曼谷演唱會二度延期",
@@ -5206,6 +5737,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-27-dd2c74631ff9",
       "date": "1993-08-27",
       "title": "",
       "title_zh": "Dangerous World Tour 泰國曼谷演唱會",
@@ -5215,6 +5747,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-29-511f1fdcaa10",
       "date": "1993-08-29",
       "title": "",
       "title_zh": "Dangerous World Tour 新加坡演唱會",
@@ -5224,6 +5757,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-30-80d2ff3a095b",
       "date": "1993-08-30",
       "title": "",
       "title_zh": "警方搜查麥可在拉斯維加斯居住的酒店房間",
@@ -5233,6 +5767,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-30-41a40a7643a8",
       "date": "1993-08-30",
       "title": "",
       "title_zh": "頭部劇烈疼痛以至於在演唱會後臺倒下",
@@ -5242,6 +5777,7 @@
       ]
     },
     {
+      "id": "ev-1993-08-30-86ebdbc1bdab",
       "date": "1993-08-30",
       "title": "",
       "title_zh": "宣佈第二場 Dangerous World Tour 新加坡演唱會延期",
@@ -5251,6 +5787,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-01-220c58a3af17",
       "date": "1993-09-01",
       "title": "",
       "title_zh": "Dangerous World Tour 新加坡演唱會",
@@ -5260,6 +5797,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-03-402dd5ba5f01",
       "date": "1993-09-03",
       "title": "Arrives in Taiwan for the first time with Elizabeth Taylor; stays at the Regent Taipei",
       "title_zh": "首度抵達臺灣（與伊麗莎白泰勒同行），下榻臺北晶華酒店",
@@ -5273,6 +5811,7 @@
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
     {
+      "id": "ev-1993-09-03-3cc1253cfc16",
       "date": "1993-09-03",
       "title": "",
       "title_zh": "傑克森家族抵達臺灣，支持麥可並介入他的用藥問題",
@@ -5283,6 +5822,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-04-0df20b9287cf",
       "date": "1993-09-04",
       "title": "Dangerous World Tour: first Taipei show, Taipei Municipal Stadium",
       "title_zh": "Dangerous World Tour 臺灣臺北演唱會",
@@ -5298,6 +5838,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
     {
+      "id": "ev-1993-09-05-70dd4612c14c",
       "date": "1993-09-05",
       "title": "Shops at Toys \"R\" Us in Taipei; bodyguards scuffle with reporters",
       "title_zh": "在臺北逛玩具反斗城，保鑣與記者發生衝突（臺北警方當晚撤除特別護送）",
@@ -5311,6 +5852,7 @@
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
     {
+      "id": "ev-1993-09-06-f4cacfe402e5",
       "date": "1993-09-06",
       "title": "Dangerous World Tour: second Taipei show, Taipei Municipal Stadium",
       "title_zh": "Dangerous World Tour 臺灣臺北演唱會",
@@ -5324,6 +5866,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
     {
+      "id": "ev-1993-09-07-8ff3262c06c1",
       "date": "1993-09-07",
       "title": "Leaves Taiwan for Japan",
       "title_zh": "結束兩場在臺灣臺北的演出，麥可前往桃園國際機場飛往日本福岡",
@@ -5337,6 +5880,7 @@
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
     {
+      "id": "ev-1993-09-10-d05601101381",
       "date": "1993-09-10",
       "title": "",
       "title_zh": "Dangerous World Tour 日本福岡演唱會",
@@ -5346,6 +5890,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-11-7312b9a225ce",
       "date": "1993-09-11",
       "title": "",
       "title_zh": "Dangerous World Tour 日本福岡演唱會",
@@ -5355,6 +5900,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-14-b77ff6be3546",
       "date": "1993-09-14",
       "title": "",
       "title_zh": "在俄羅斯創作〈Stranger In Moscow〉",
@@ -5364,6 +5910,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-15-db4b0f23c237",
       "date": "1993-09-15",
       "title": "",
       "title_zh": "Dangerous World Tour 俄羅斯莫斯科演唱會",
@@ -5373,6 +5920,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-19-8de166b7f037",
       "date": "1993-09-19",
       "title": "",
       "title_zh": "Dangerous World Tour 以色列特拉維夫演唱會",
@@ -5382,6 +5930,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-21-2a4512e6f932",
       "date": "1993-09-21",
       "title": "",
       "title_zh": "Dangerous World Tour 以色列特拉維夫演唱會",
@@ -5391,6 +5940,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-23-c9d5e06c671c",
       "date": "1993-09-23",
       "title": "",
       "title_zh": "Dangerous World Tour 土耳其伊斯坦堡演唱會",
@@ -5400,6 +5950,7 @@
       ]
     },
     {
+      "id": "ev-1993-09-26-1295eb535282",
       "date": "1993-09-26",
       "title": "",
       "title_zh": "Dangerous World Tour 加納利群島演唱會",
@@ -5409,6 +5960,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-08-4f87d7f345c2",
       "date": "1993-10-08",
       "title": "",
       "title_zh": "Dangerous World Tour 阿根廷布宜諾斯艾利斯演唱會",
@@ -5418,6 +5970,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-10-ad684f21a0da",
       "date": "1993-10-10",
       "title": "",
       "title_zh": "Dangerous World Tour 阿根廷布宜諾斯艾利斯演唱會",
@@ -5427,6 +5980,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-12-cc41faee56a4",
       "date": "1993-10-12",
       "title": "",
       "title_zh": "Dangerous World Tour 阿根廷布宜諾斯艾利斯演唱會",
@@ -5436,6 +5990,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-15-5f80d7000dca",
       "date": "1993-10-15",
       "title": "",
       "title_zh": "Dangerous World Tour 巴西聖保羅演唱會",
@@ -5445,6 +6000,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-17-aaef239cf363",
       "date": "1993-10-17",
       "title": "",
       "title_zh": "Dangerous World Tour 巴西聖保羅演唱會",
@@ -5454,6 +6010,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-23-51abeaa23dfd",
       "date": "1993-10-23",
       "title": "",
       "title_zh": "Dangerous World Tour 智利聖地牙哥演唱會",
@@ -5463,6 +6020,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-29-580a4bfa91f4",
       "date": "1993-10-29",
       "title": "",
       "title_zh": "Dangerous World Tour 墨西哥墨西哥城演唱會",
@@ -5472,6 +6030,7 @@
       ]
     },
     {
+      "id": "ev-1993-10-31-f5d0d73f41b0",
       "date": "1993-10-31",
       "title": "",
       "title_zh": "Dangerous World Tour 墨西哥墨西哥城演唱會",
@@ -5481,6 +6040,7 @@
       ]
     },
     {
+      "id": "ev-1993-11-07-4103cac8a8a2",
       "date": "1993-11-07",
       "title": "",
       "title_zh": "Dangerous World Tour 墨西哥墨西哥城演唱會",
@@ -5490,6 +6050,7 @@
       ]
     },
     {
+      "id": "ev-1993-11-08-020e76563fd6",
       "date": "1993-11-08",
       "title": "",
       "title_zh": "警方突襲搜查 Hayvenhurst",
@@ -5499,6 +6060,7 @@
       ]
     },
     {
+      "id": "ev-1993-11-09-1f76f1d14c5c",
       "date": "1993-11-09",
       "title": "",
       "title_zh": "Dangerous World Tour 墨西哥墨西哥城演唱會",
@@ -5508,6 +6070,7 @@
       ]
     },
     {
+      "id": "ev-1993-11-11-8767c711c2d1",
       "date": "1993-11-11",
       "title": "Dangerous World Tour final show, Mexico City (tour ends early)",
       "title_zh": "Dangerous World Tour 墨西哥墨西哥城演唱會；閉幕提前結束",
@@ -5520,6 +6083,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
     },
     {
+      "id": "ev-1993-11-14-4d8b9146edc9",
       "date": "1993-11-14",
       "title": "",
       "title_zh": "百事可樂宣佈代言合約結束",
@@ -5529,6 +6093,7 @@
       ]
     },
     {
+      "id": "ev-1993-11-19-8e0e347ec683",
       "date": "1993-11-19",
       "title": "",
       "title_zh": "住進歌手 Elton John 住所，Elton 替麥可安排治療師，以對抗藥物成癮",
@@ -5538,6 +6103,7 @@
       ]
     },
     {
+      "id": "ev-1993-12-01-4e176a2dd265",
       "date": "1993-12-01",
       "title": "The single Gone Too Soon was released.",
       "title_zh": "單曲〈Gone Too Soon〉發行",
@@ -5548,6 +6114,7 @@
       "image": "images/1993-Dangerous-Gone Too Soon.webp"
     },
     {
+      "id": "ev-1993-12-10-f6d14349454b",
       "date": "1993-12-10",
       "title": "",
       "title_zh": "麥可離開英國倫敦返回 Neverland",
@@ -5557,6 +6124,7 @@
       ]
     },
     {
+      "id": "ev-1993-12-13-faa5be8eb0d5",
       "date": "1993-12-13",
       "title": "",
       "title_zh": "搜索令核發，警方將對麥可的身體特徵及私密部位拍攝照片",
@@ -5566,6 +6134,7 @@
       ]
     },
     {
+      "id": "ev-1993-12-20-be3092a19413",
       "date": "1993-12-20",
       "title": "",
       "title_zh": "警方持搜索令在醫師陪同下對麥可進行搜索拍攝",
@@ -5575,6 +6144,7 @@
       ]
     },
     {
+      "id": "ev-1993-12-28-88f515267785",
       "date": "1993-12-28",
       "title": "",
       "title_zh": "巡演製作人 Marcel Avram 對麥可提出 2000 萬美元的違約指控",
@@ -5584,6 +6154,7 @@
       ]
     },
     {
+      "id": "ev-1994-02-05-a691bca7e903",
       "date": "1994-02-05",
       "title": "",
       "title_zh": "在美國紐約 Hit Factory 錄音室，開始製作新專輯",
@@ -5593,6 +6164,7 @@
       ]
     },
     {
+      "id": "ev-1994-05-26-47cc67ee71b8",
       "date": "1994-05-26",
       "title": "Marries Lisa Marie Presley",
       "title_zh": "與 Lisa Marie Presley 秘密結婚",
@@ -5604,6 +6176,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1994-07-11-bf25ab4c7443",
       "date": "1994-07-11",
       "title": "",
       "title_zh": "媒體得知麥可與 Lisa Marie Presley 已成為夫妻",
@@ -5613,6 +6186,7 @@
       ]
     },
     {
+      "id": "ev-1994-07-25-00a338b4a901",
       "date": "1994-07-25",
       "title": "",
       "title_zh": "兩方發言人皆出面駁斥婚姻消息",
@@ -5622,6 +6196,7 @@
       ]
     },
     {
+      "id": "ev-1994-08-01-ee17123d794f",
       "date": "1994-08-01",
       "title": "",
       "title_zh": "與 Lisa Marie Presley 共同宣佈成為夫妻",
@@ -5631,6 +6206,7 @@
       ]
     },
     {
+      "id": "ev-1994-10-162db3b09a74",
       "date": "1994-10",
       "title": "",
       "title_zh": "與 Janet Jackson 共同創作〈Scream〉",
@@ -5641,6 +6217,7 @@
       "youtube": "https://www.youtube.com/watch?v=bEDBA3kPKGo"
     },
     {
+      "id": "ev-1995-05-15-0f2fc01ced0f",
       "date": "1995-05-15",
       "title": "",
       "title_zh": "拍攝〈Scream〉音樂短片",
@@ -5651,6 +6228,7 @@
       "youtube": "https://www.youtube.com/watch?v=9H-BXQ6XwHg"
     },
     {
+      "id": "ev-1995-05-29-c9211588c215",
       "date": "1995-05-29",
       "title": "",
       "title_zh": "先行單曲〈Scream／Childhood〉發行",
@@ -5661,6 +6239,7 @@
       "image": "images/1995-HIStory-Scream.webp"
     },
     {
+      "id": "ev-1995-06-15-89c1b5dfb3e0",
       "date": "1995-06-15",
       "title": "The short film Scream premiered.",
       "title_zh": "音樂短片〈Scream〉首播",
@@ -5671,6 +6250,7 @@
       "youtube": "https://www.youtube.com/watch?v=0P4A1K4lXDo"
     },
     {
+      "id": "ev-1995-06-14-f7e394f0b1fc",
       "date": "1995-06-14",
       "title": "Diane Sawyer interview with Michael Jackson and Lisa Marie Presley",
       "title_zh": "與妻子 Lisa Marie Presley 接受 Diane Sawyer 專訪",
@@ -5684,6 +6264,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1995-06-20-bc2d75734d80",
       "date": "1995-06-20",
       "title": "The album HIStory: Past, Present and Future, Book I was released.",
       "title_zh": "專輯《HIStory》發行",
@@ -5697,6 +6278,7 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory"
     },
     {
+      "id": "ev-1995-08-15-7ca1ee07238b",
       "date": "1995-08-15",
       "title": "",
       "title_zh": "單曲〈You Are Not Alone〉發行",
@@ -5707,6 +6289,7 @@
       "image": "images/1996-You are not alone.webp"
     },
     {
+      "id": "ev-1995-09-07-cc0db6c2d638",
       "date": "1995-09-07",
       "title": "MTV Video Music Awards performance",
       "title_zh": "MTV 音樂錄影帶大獎表演",
@@ -5719,6 +6302,7 @@
       "source_url": "https://en.wikipedia.org/wiki/1995_MTV_Video_Music_Awards"
     },
     {
+      "id": "ev-1995-11-13-369ae92bf1cd",
       "date": "1995-11-13",
       "title": "",
       "title_zh": "單曲〈Earth Song〉發行",
@@ -5729,6 +6313,7 @@
       "image": "images/1996-HIStory-Earth Song.webp"
     },
     {
+      "id": "ev-1995-12-10-4b5f6b7094bb",
       "date": "1995-12-10",
       "title": "",
       "title_zh": "與妻子 Lisa Marie Presley 分居",
@@ -5738,6 +6323,7 @@
       ]
     },
     {
+      "id": "ev-1996-01-1f461654c984",
       "date": "1996-01",
       "title": "",
       "title_zh": "護理師 Debbie Rowe 提議可為麥可生子；懷孕後流產",
@@ -5747,6 +6333,7 @@
       ]
     },
     {
+      "id": "ev-1996-01-09-dc36e735b6f9",
       "date": "1996-01-09",
       "title": "",
       "title_zh": "在美國紐約拍攝〈They Don't Care About Us〉音樂短片",
@@ -5756,6 +6343,7 @@
       ]
     },
     {
+      "id": "ev-1996-01-18-1a8d5a6efbde",
       "date": "1996-01-18",
       "title": "",
       "title_zh": "與 Lisa Marie Presley 離婚",
@@ -5765,6 +6353,7 @@
       ]
     },
     {
+      "id": "ev-1996-01-24-62f32136deec",
       "date": "1996-01-24",
       "title": "",
       "title_zh": "與化妝師 Karen Faye 前往美國紐約 Motown 咖啡廳",
@@ -5774,6 +6363,7 @@
       ]
     },
     {
+      "id": "ev-1996-02-10-2bd8672c4ae8",
       "date": "1996-02-10",
       "title": "",
       "title_zh": "在巴西里約熱內盧拍攝〈They Don't Care About Us〉音樂短片",
@@ -5783,6 +6373,7 @@
       ]
     },
     {
+      "id": "ev-1996-02-11-3f4605ef8cd4",
       "date": "1996-02-11",
       "title": "",
       "title_zh": "在巴西里約熱內盧拍攝〈They Don't Care About Us〉音樂短片",
@@ -5792,6 +6383,7 @@
       ]
     },
     {
+      "id": "ev-1996-02-18-23c7da6ec71e",
       "date": "1996-02-18",
       "title": "",
       "title_zh": "與 Cascio 一家抵達英國倫敦",
@@ -5801,6 +6393,7 @@
       ]
     },
     {
+      "id": "ev-1996-02-19-f0a6d9ac4cc4",
       "date": "1996-02-19",
       "title": "Brit Awards: performs \"Earth Song\" (Artist of a Generation)",
       "title_zh": "出席全英音樂獎，獲頒「年代藝人」獎；表演〈Earth Song〉時，遭到英國樂團 Pulp 隊長 Jarvis Cocker 上台鬧場",
@@ -5814,6 +6407,7 @@
       "source_url": "https://en.wikipedia.org/wiki/1996_Brit_Awards"
     },
     {
+      "id": "ev-1996-02-20-b3db5bfa998b",
       "date": "1996-02-20",
       "title": "",
       "title_zh": "與 Cascio 一家在法國巴黎迪士尼樂園",
@@ -5823,6 +6417,7 @@
       ]
     },
     {
+      "id": "ev-1996-03-eb7961159c5d",
       "date": "1996-03",
       "title": "",
       "title_zh": "護理師 Debbie Rowe 兩度流產",
@@ -5832,6 +6427,7 @@
       ]
     },
     {
+      "id": "ev-1996-03-43e0f9dd9d0d",
       "date": "1996-03",
       "title": "",
       "title_zh": "拍攝〈GHOSTS〉音樂長片",
@@ -5841,6 +6437,7 @@
       ]
     },
     {
+      "id": "ev-1996-03-01-8715f62f3b43",
       "date": "1996-03-01",
       "title": "",
       "title_zh": "錄製長達三小時的證詞，起因是五名 Neverland 員工遭解僱而提出訴訟",
@@ -5850,6 +6447,7 @@
       ]
     },
     {
+      "id": "ev-1996-03-19-66d9703f0254",
       "date": "1996-03-19",
       "title": "",
       "title_zh": "與沙烏地阿拉伯王子Al-Waleed bin Talal，共同宣佈成立 Kingdom Entertainment 娛樂公司",
@@ -5859,6 +6457,7 @@
       ]
     },
     {
+      "id": "ev-1996-04-b4b1ceda21e2",
       "date": "1996-04",
       "title": "",
       "title_zh": "拍攝〈GHOSTS〉音樂長片",
@@ -5868,6 +6467,7 @@
       ]
     },
     {
+      "id": "ev-1996-04-08-194903d7f3e1",
       "date": "1996-04-08",
       "title": "",
       "title_zh": "單曲〈They Don't Care About Us〉發行",
@@ -5878,6 +6478,7 @@
       "image": "images/1996-they don’t.webp"
     },
     {
+      "id": "ev-1996-04-28-9c2eb0aaa668",
       "date": "1996-04-28",
       "title": "",
       "title_zh": "與護理師 Debbie Rowe 一同前往觀賞音樂劇《Sisterella》；該劇由麥可擔任製作人之一",
@@ -5887,6 +6488,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-98e46d76e801",
       "date": "1996-05",
       "title": "",
       "title_zh": "護理師 Debbie Rowe 前往探班〈GHOSTS〉音樂長片的拍攝；宣佈她已懷孕",
@@ -5896,6 +6498,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-07-f1c709f68c1c",
       "date": "1996-05-07",
       "title": "",
       "title_zh": "拍攝〈GHOSTS〉音樂長片期間休假；前往摩納哥",
@@ -5905,6 +6508,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-08-4b36a8f9552a",
       "date": "1996-05-08",
       "title": "",
       "title_zh": "出席在摩納哥舉行的世界音樂獎，表演〈Earth Song〉",
@@ -5914,6 +6518,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-11-d0852c932730",
       "date": "1996-05-11",
       "title": "",
       "title_zh": "與朋友 Anton Schleiter 一同參觀德國科隆的一座遊樂園",
@@ -5923,6 +6528,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-12-afea83d4054d",
       "date": "1996-05-12",
       "title": "",
       "title_zh": "前往英國倫敦 Evolutions 錄音室，編輯世界音樂獎表演影片",
@@ -5932,6 +6538,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-13-803f290b4319",
       "date": "1996-05-13",
       "title": "",
       "title_zh": "抵達法國巴黎",
@@ -5941,6 +6548,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-14-e6abc392127b",
       "date": "1996-05-14",
       "title": "",
       "title_zh": "前往法國巴黎郊區參觀 Pierrefonds 城堡",
@@ -5950,6 +6558,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-15-44e5a237d96b",
       "date": "1996-05-15",
       "title": "",
       "title_zh": "從法國巴黎返回美國洛杉磯，繼續拍攝〈GHOSTS〉音樂長片",
@@ -5959,6 +6568,7 @@
       ]
     },
     {
+      "id": "ev-1996-05-29-0fe5d932c508",
       "date": "1996-05-29",
       "title": "HIStory World Tour announced",
       "title_zh": "HIStory World Tour 宣佈展開",
@@ -5970,6 +6580,7 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "id": "ev-1996-07-16-e1582d9fbfb3",
       "date": "1996-07-16",
       "title": "",
       "title_zh": "在汶萊舉辦皇家演唱會",
@@ -5979,6 +6590,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-09-3f97e04f7955",
       "date": "1996-09-09",
       "title": "",
       "title_zh": "單曲〈Stranger In Moscow〉發行",
@@ -5989,6 +6601,7 @@
       "image": "images/1996-Stranger In Moscow.webp"
     },
     {
+      "id": "ev-1996-09-07-15fa01b361fe",
       "date": "1996-09-07",
       "title": "HIStory World Tour begins in Prague",
       "title_zh": "HIStory World Tour 捷克布拉格演唱會；開幕首場",
@@ -6000,6 +6613,7 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "id": "ev-1996-09-10-38c8c7ce735b",
       "date": "1996-09-10",
       "title": "",
       "title_zh": "HIStory World Tour 匈牙利布達佩斯演唱會",
@@ -6009,6 +6623,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-14-951ad0472a10",
       "date": "1996-09-14",
       "title": "",
       "title_zh": "HIStory World Tour 羅馬尼亞布加勒斯特演唱會",
@@ -6018,6 +6633,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-17-c8af5cbb398c",
       "date": "1996-09-17",
       "title": "",
       "title_zh": "HIStory World Tour 俄羅斯莫斯科演唱會",
@@ -6027,6 +6643,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-20-7445faadfda5",
       "date": "1996-09-20",
       "title": "",
       "title_zh": "HIStory World Tour 波蘭華沙演唱會",
@@ -6036,6 +6653,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-24-423789f79511",
       "date": "1996-09-24",
       "title": "",
       "title_zh": "HIStory World Tour 西班牙薩拉戈薩演唱會",
@@ -6045,6 +6663,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-28-967ac6350964",
       "date": "1996-09-28",
       "title": "",
       "title_zh": "HIStory World Tour 荷蘭阿姆斯特丹演唱會",
@@ -6054,6 +6673,7 @@
       ]
     },
     {
+      "id": "ev-1996-09-30-ec074ca260e9",
       "date": "1996-09-30",
       "title": "",
       "title_zh": "HIStory World Tour 荷蘭阿姆斯特丹演唱會",
@@ -6063,6 +6683,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-02-2405555c3864",
       "date": "1996-10-02",
       "title": "",
       "title_zh": "HIStory World Tour 荷蘭阿姆斯特丹演唱會",
@@ -6072,6 +6693,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-07-c045ddfeb789",
       "date": "1996-10-07",
       "title": "",
       "title_zh": "HIStory World Tour 突尼西亞突尼西市演唱會",
@@ -6081,6 +6703,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-11-59839e67c267",
       "date": "1996-10-11",
       "title": "",
       "title_zh": "HIStory World Tour 南韓首爾演唱會",
@@ -6090,6 +6713,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-13-7d16eeb6e3ba",
       "date": "1996-10-13",
       "title": "",
       "title_zh": "HIStory World Tour 南韓首爾演唱會",
@@ -6099,6 +6723,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-14-efd12f1cde02",
       "date": "1996-10-14",
       "title": "Arrives in Taiwan, stays at the Regent Taipei",
       "title_zh": "抵達桃園國際機場，下榻臺北晶華酒店",
@@ -6112,6 +6737,7 @@
       "source_url": "https://www.nownews.com/news/6836033"
     },
     {
+      "id": "ev-1996-10-15-2524103bbf9e",
       "date": "1996-10-15",
       "title": "",
       "title_zh": "前往泰一電器行和淘兒唱片購物",
@@ -6123,6 +6749,7 @@
       "youtube": "https://www.youtube.com/watch?v=Utfhh1CvzEI"
     },
     {
+      "id": "ev-1996-10-17-4de53feb6ca5",
       "date": "1996-10-17",
       "title": "",
       "title_zh": "前往湯城園區購物，回晶華酒店為億碩（Esonic）產品拍攝照片",
@@ -6134,6 +6761,7 @@
       "youtube": "https://www.youtube.com/watch?v=yNs41fcRPqg"
     },
     {
+      "id": "ev-1996-10-18-f3be644f6776",
       "date": "1996-10-18",
       "title": "HIStory World Tour: first Taipei show, Zhongshan Soccer Stadium",
       "title_zh": "HIStory World Tour 臺灣臺北演唱會",
@@ -6147,6 +6775,7 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "id": "ev-1996-10-19-a98a9b118580",
       "date": "1996-10-19",
       "title": "",
       "title_zh": "搭乘國內航班飛往高雄，下榻漢來飯店",
@@ -6158,6 +6787,7 @@
       "youtube": "https://www.youtube.com/watch?v=pMVFJ9Vnr_M"
     },
     {
+      "id": "ev-1996-10-20-2ef699ef914d",
       "date": "1996-10-20",
       "title": "HIStory World Tour: Kaohsiung show, Chungcheng Stadium",
       "title_zh": "HIStory World Tour 臺灣高雄演唱會",
@@ -6171,6 +6801,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Chungcheng_Stadium"
     },
     {
+      "id": "ev-1996-10-21-40e6010ed299",
       "date": "1996-10-21",
       "title": "",
       "title_zh": "搭乘國內航班返回臺北，為臺北第二場演出作準備",
@@ -6181,6 +6812,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-22-8ff28fba08d6",
       "date": "1996-10-22",
       "title": "HIStory World Tour: second Taipei show, Zhongshan Soccer Stadium",
       "title_zh": "HIStory World Tour 臺灣臺北演唱會",
@@ -6194,6 +6826,7 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "id": "ev-1996-10-23-4093af6e2269",
       "date": "1996-10-23",
       "title": "",
       "title_zh": "結束三場在臺灣的演出，麥可前往桃園國際機場飛往新加坡",
@@ -6204,6 +6837,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-25-fe094f69ea5e",
       "date": "1996-10-25",
       "title": "",
       "title_zh": "HIStory World Tour 新加坡加冷演唱會",
@@ -6213,6 +6847,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-27-2079633750ee",
       "date": "1996-10-27",
       "title": "",
       "title_zh": "HIStory World Tour 馬來西亞吉隆坡演唱會",
@@ -6222,6 +6857,7 @@
       ]
     },
     {
+      "id": "ev-1996-10-29-66f814bf9105",
       "date": "1996-10-29",
       "title": "",
       "title_zh": "HIStory World Tour 馬來西亞吉隆坡演唱會",
@@ -6231,6 +6867,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-01-80825850fd63",
       "date": "1996-11-01",
       "title": "",
       "title_zh": "HIStory World Tour 印度孟買演唱會",
@@ -6240,6 +6877,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-05-3865d169256f",
       "date": "1996-11-05",
       "title": "",
       "title_zh": "HIStory World Tour 泰國曼谷演唱會",
@@ -6249,6 +6887,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-09-55a20b6b1cba",
       "date": "1996-11-09",
       "title": "",
       "title_zh": "HIStory World Tour 紐西蘭奧克蘭演唱會",
@@ -6258,6 +6897,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-11-4ff9c8eaaea6",
       "date": "1996-11-11",
       "title": "",
       "title_zh": "HIStory World Tour 紐西蘭奧克蘭演唱會",
@@ -6267,6 +6907,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-14-fbf19c7328e4",
       "date": "1996-11-14",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲雪梨演唱會",
@@ -6276,6 +6917,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-15-3bd98e0f5933",
       "date": "1996-11-15",
       "title": "",
       "title_zh": "與 Debbie Rowe 結婚",
@@ -6285,6 +6927,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-16-d30b42aa1da8",
       "date": "1996-11-16",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲雪梨演唱會",
@@ -6294,6 +6937,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-19-837af63e97f0",
       "date": "1996-11-19",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲布里斯本演唱會",
@@ -6303,6 +6947,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-22-38eed169cb60",
       "date": "1996-11-22",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲墨爾本演唱會",
@@ -6312,6 +6957,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-24-56159e6ed822",
       "date": "1996-11-24",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲墨爾本演唱會",
@@ -6321,6 +6967,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-26-35a04370ac80",
       "date": "1996-11-26",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲阿德雷德演唱會",
@@ -6330,6 +6977,7 @@
       ]
     },
     {
+      "id": "ev-1996-11-30-1d577354ecda",
       "date": "1996-11-30",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲柏斯演唱會",
@@ -6339,6 +6987,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-04-2ea9835ec42d",
       "date": "1996-12-04",
       "title": "",
       "title_zh": "HIStory World Tour 澳洲柏斯演唱會",
@@ -6348,6 +6997,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-08-c5a9d32756bb",
       "date": "1996-12-08",
       "title": "",
       "title_zh": "HIStory World Tour 菲律賓馬尼拉演唱會",
@@ -6357,6 +7007,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-10-a1eaa198f63c",
       "date": "1996-12-10",
       "title": "",
       "title_zh": "HIStory World Tour 菲律賓馬尼拉演唱會",
@@ -6366,6 +7017,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-12-4f5e1373e72d",
       "date": "1996-12-12",
       "title": "",
       "title_zh": "HIStory World Tour 日本東京演唱會",
@@ -6375,6 +7027,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-15-99b1a6ed6202",
       "date": "1996-12-15",
       "title": "",
       "title_zh": "HIStory World Tour 日本東京演唱會",
@@ -6384,6 +7037,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-17-3f8287f1aa32",
       "date": "1996-12-17",
       "title": "",
       "title_zh": "HIStory World Tour 日本東京演唱會",
@@ -6393,6 +7047,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-20-bb3d3379e4f1",
       "date": "1996-12-20",
       "title": "",
       "title_zh": "HIStory World Tour 日本東京演唱會",
@@ -6402,6 +7057,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-26-105d3a3bc810",
       "date": "1996-12-26",
       "title": "",
       "title_zh": "HIStory World Tour 日本福岡演唱會",
@@ -6411,6 +7067,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-28-5cf9aca42c20",
       "date": "1996-12-28",
       "title": "",
       "title_zh": "HIStory World Tour 日本福岡演唱會",
@@ -6420,6 +7077,7 @@
       ]
     },
     {
+      "id": "ev-1996-12-31-aec1bfc6d38e",
       "date": "1996-12-31",
       "title": "",
       "title_zh": "HIStory World Tour 汶萊斯里巴加灣市演唱會",
@@ -6429,6 +7087,7 @@
       ]
     },
     {
+      "id": "ev-1997-01-03-4be6c6f0b6fc",
       "date": "1997-01-03",
       "title": "",
       "title_zh": "HIStory World Tour 美國檀香山演唱會",
@@ -6438,6 +7097,7 @@
       ]
     },
     {
+      "id": "ev-1997-01-04-051258f0612e",
       "date": "1997-01-04",
       "title": "",
       "title_zh": "HIStory World Tour 美國檀香山演唱會",
@@ -6447,6 +7107,7 @@
       ]
     },
     {
+      "id": "ev-1997-01-24-556ed6e0eed1",
       "date": "1997-01-24",
       "title": "",
       "title_zh": "在法國巴黎迪士尼樂園渡假，為期八天",
@@ -6456,6 +7117,7 @@
       ]
     },
     {
+      "id": "ev-1997-02-04-ae0537dcd3e1",
       "date": "1997-02-04",
       "title": "",
       "title_zh": "出庭作證，有關義大利歌手 Al Bano 指控〈Will You Be There〉抄襲",
@@ -6465,6 +7127,7 @@
       ]
     },
     {
+      "id": "ev-1997-02-07-874884e8cbcd",
       "date": "1997-02-07",
       "title": "",
       "title_zh": "彩排〈Blood on the Dance Floor〉音樂短片，為期兩天",
@@ -6474,6 +7137,7 @@
       ]
     },
     {
+      "id": "ev-1997-02-10-9cf3d89f2559",
       "date": "1997-02-10",
       "title": "",
       "title_zh": "拍攝〈Blood on the Dance Floor〉音樂短片，為期兩天",
@@ -6483,6 +7147,7 @@
       ]
     },
     {
+      "id": "ev-1997-02-13-5d895b326093",
       "date": "1997-02-13",
       "title": "",
       "title_zh": "長子 Prince 於美國洛杉磯出生",
@@ -6492,6 +7157,7 @@
       ]
     },
     {
+      "id": "ev-1997-02-15-d0068be6091a",
       "date": "1997-02-15",
       "title": "",
       "title_zh": "為致敬 Elizabeth Taylor 表演進行彩排",
@@ -6501,6 +7167,7 @@
       ]
     },
     {
+      "id": "ev-1997-02-16-c469735a937e",
       "date": "1997-02-16",
       "title": "",
       "title_zh": "與 Elizabeth Taylor 一同出席 Elizabeth Taylor 生日晚宴，表演歌曲〈Elizabeth I Love You〉",
@@ -6510,6 +7177,7 @@
       ]
     },
     {
+      "id": "ev-1997-03-21-c2e5de513c8a",
       "date": "1997-03-21",
       "title": "",
       "title_zh": "先行單曲〈Blood on the Dance Floor〉發行",
@@ -6520,6 +7188,7 @@
       "image": "images/1997-botdf.webp"
     },
     {
+      "id": "ev-1997-04-02-55fd7344dbbc",
       "date": "1997-04-02",
       "title": "",
       "title_zh": "音樂短片〈Blood on the Dance Floor〉首播",
@@ -6529,6 +7198,7 @@
       ]
     },
     {
+      "id": "ev-1997-05-05-6bf16a27f035",
       "date": "1997-05-05",
       "title": "",
       "title_zh": "與 Tarak Ben Ammar 出席義大利米蘭頒獎典禮，與 Luciano Pavarotti 共同頒發獎項",
@@ -6538,6 +7208,7 @@
       ]
     },
     {
+      "id": "ev-1997-05-06-7657eac68539",
       "date": "1997-05-06",
       "title": "Jackson 5 inducted into the Rock and Roll Hall of Fame",
       "title_zh": "Jackson 5 入選搖滾名人堂",
@@ -6551,6 +7222,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
     },
     {
+      "id": "ev-1997-05-14-b72970a7c87f",
       "date": "1997-05-14",
       "title": "Blood on the Dance Floor: HIStory in the Mix released",
       "title_zh": "混音專輯《Blood on the Dance Floor: HIStory in the Mix》發行",
@@ -6563,6 +7235,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
     },
     {
+      "id": "ev-1997-05-31-6d49e857848f",
       "date": "1997-05-31",
       "title": "",
       "title_zh": "HIStory World Tour 德國不萊梅演唱會",
@@ -6572,6 +7245,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-01-60ae2bfe2095",
       "date": "1997-06-01",
       "title": "",
       "title_zh": "與臺灣電子公司億碩（Esonic）簽訂代言合約",
@@ -6582,6 +7256,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-01-4cad97567860",
       "date": "1997-06-01",
       "title": "",
       "title_zh": "HIStory World Tour 在德國科隆進行彩排",
@@ -6591,6 +7266,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-03-b6c62b230c24",
       "date": "1997-06-03",
       "title": "",
       "title_zh": "HIStory World Tour 德國科隆演唱會",
@@ -6600,6 +7276,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-06-b427223fe390",
       "date": "1997-06-06",
       "title": "",
       "title_zh": "HIStory World Tour 德國不萊梅演唱會",
@@ -6609,6 +7286,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-08-4c88a3704cba",
       "date": "1997-06-08",
       "title": "",
       "title_zh": "HIStory World Tour 荷蘭阿姆斯特丹演唱會",
@@ -6618,6 +7296,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-10-ce16080cf31f",
       "date": "1997-06-10",
       "title": "",
       "title_zh": "HIStory World Tour 荷蘭阿姆斯特丹演唱會",
@@ -6627,6 +7306,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-13-875eabd3ae50",
       "date": "1997-06-13",
       "title": "",
       "title_zh": "HIStory World Tour 德國基爾演唱會",
@@ -6636,6 +7316,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-15-66ce4cfe596a",
       "date": "1997-06-15",
       "title": "",
       "title_zh": "HIStory World Tour 德國蓋爾森基辛演唱會",
@@ -6645,6 +7326,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-18-8e82b872def7",
       "date": "1997-06-18",
       "title": "",
       "title_zh": "HIStory World Tour 義大利米蘭演唱會",
@@ -6654,6 +7336,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-20-a0e9ae6e1e17",
       "date": "1997-06-20",
       "title": "",
       "title_zh": "HIStory World Tour 瑞士洛桑演唱會",
@@ -6663,6 +7346,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-22-6a6d199e2bee",
       "date": "1997-06-22",
       "title": "",
       "title_zh": "HIStory World Tour 盧森堡貝唐堡演唱會",
@@ -6672,6 +7356,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-25-cc5019e28170",
       "date": "1997-06-25",
       "title": "",
       "title_zh": "HIStory World Tour 法國里昂演唱會",
@@ -6681,6 +7366,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-27-e7512d11b564",
       "date": "1997-06-27",
       "title": "",
       "title_zh": "HIStory World Tour 法國巴黎演唱會",
@@ -6690,6 +7376,7 @@
       ]
     },
     {
+      "id": "ev-1997-06-29-7999bb8af143",
       "date": "1997-06-29",
       "title": "",
       "title_zh": "HIStory World Tour 法國巴黎演唱會",
@@ -6699,6 +7386,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-02-402670110c0e",
       "date": "1997-07-02",
       "title": "",
       "title_zh": "HIStory World Tour 奧地利維也納演唱會",
@@ -6708,6 +7396,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-04-19a899c60214",
       "date": "1997-07-04",
       "title": "",
       "title_zh": "HIStory World Tour 德國慕尼黑演唱會",
@@ -6717,6 +7406,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-06-0344078cc17b",
       "date": "1997-07-06",
       "title": "",
       "title_zh": "HIStory World Tour 德國慕尼黑演唱會",
@@ -6727,6 +7417,7 @@
       "youtube": "https://www.youtube.com/watch?v=pmLHu8TrM7Y"
     },
     {
+      "id": "ev-1997-07-09-7024a07305e0",
       "date": "1997-07-09",
       "title": "",
       "title_zh": "HIStory World Tour 英國謝菲爾德演唱會",
@@ -6736,6 +7427,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-12-9c7383e3acff",
       "date": "1997-07-12",
       "title": "",
       "title_zh": "HIStory World Tour 英國倫敦演唱會",
@@ -6745,6 +7437,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-15-1e8686b6bb68",
       "date": "1997-07-15",
       "title": "",
       "title_zh": "HIStory World Tour 英國倫敦演唱會",
@@ -6754,6 +7447,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-17-bdf641081ee5",
       "date": "1997-07-17",
       "title": "",
       "title_zh": "HIStory World Tour 英國倫敦演唱會",
@@ -6763,6 +7457,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-19-336a647eb5dc",
       "date": "1997-07-19",
       "title": "",
       "title_zh": "HIStory World Tour 愛爾蘭都柏林演唱會",
@@ -6772,6 +7467,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-25-3c28c771002a",
       "date": "1997-07-25",
       "title": "",
       "title_zh": "HIStory World Tour 瑞士巴塞爾演唱會",
@@ -6781,6 +7477,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-27-f67d8c54ef0e",
       "date": "1997-07-27",
       "title": "",
       "title_zh": "HIStory World Tour 法國尼斯演唱會",
@@ -6790,6 +7487,7 @@
       ]
     },
     {
+      "id": "ev-1997-07-30-0f228cef4a1b",
       "date": "1997-07-30",
       "title": "",
       "title_zh": "單曲〈HIStory / Ghosts〉發行",
@@ -6800,6 +7498,7 @@
       "image": "images/1997-history-ghosts.webp"
     },
     {
+      "id": "ev-1997-08-01-b29a1a97c6c9",
       "date": "1997-08-01",
       "title": "",
       "title_zh": "HIStory World Tour 德國柏林演唱會",
@@ -6809,6 +7508,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-03-47c29331d791",
       "date": "1997-08-03",
       "title": "",
       "title_zh": "HIStory World Tour 德國萊比錫演唱會",
@@ -6818,6 +7518,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-10-680767036087",
       "date": "1997-08-10",
       "title": "",
       "title_zh": "HIStory World Tour 德國霍肯海姆演唱會",
@@ -6827,6 +7528,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-14-b4b64eafd508",
       "date": "1997-08-14",
       "title": "",
       "title_zh": "HIStory World Tour 丹麥哥本哈根演唱會",
@@ -6836,6 +7538,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-16-c48f643ed4a6",
       "date": "1997-08-16",
       "title": "",
       "title_zh": "HIStory World Tour 瑞典哥德堡演唱會",
@@ -6845,6 +7548,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-19-91d24cc9cc35",
       "date": "1997-08-19",
       "title": "",
       "title_zh": "HIStory World Tour 挪威奧斯陸演唱會",
@@ -6854,6 +7558,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-22-8da8a08ca3bf",
       "date": "1997-08-22",
       "title": "",
       "title_zh": "HIStory World Tour 愛沙尼亞塔林演唱會",
@@ -6863,6 +7568,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-24-bbef8291021b",
       "date": "1997-08-24",
       "title": "",
       "title_zh": "HIStory World Tour 芬蘭赫爾辛基演唱會",
@@ -6872,6 +7578,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-26-860f6dbb5648",
       "date": "1997-08-26",
       "title": "",
       "title_zh": "HIStory World Tour 芬蘭赫爾辛基演唱會",
@@ -6881,6 +7588,7 @@
       ]
     },
     {
+      "id": "ev-1997-08-29-7a0d869f49ca",
       "date": "1997-08-29",
       "title": "",
       "title_zh": "HIStory World Tour 丹麥哥本哈根演唱會",
@@ -6890,6 +7598,7 @@
       ]
     },
     {
+      "id": "ev-1997-09-03-979ce172fe2b",
       "date": "1997-09-03",
       "title": "",
       "title_zh": "HIStory World Tour 比利時奧斯坦德演唱會",
@@ -6899,6 +7608,7 @@
       ]
     },
     {
+      "id": "ev-1997-09-06-9c17984c80aa",
       "date": "1997-09-06",
       "title": "",
       "title_zh": "HIStory World Tour 西班牙巴利亞多利德演唱會",
@@ -6908,6 +7618,7 @@
       ]
     },
     {
+      "id": "ev-1997-10-04-7c172b19ccd8",
       "date": "1997-10-04",
       "title": "",
       "title_zh": "HIStory World Tour 南非開普敦演唱會",
@@ -6917,6 +7628,7 @@
       ]
     },
     {
+      "id": "ev-1997-10-06-c121e29f6599",
       "date": "1997-10-06",
       "title": "",
       "title_zh": "HIStory World Tour 南非開普敦演唱會",
@@ -6926,6 +7638,7 @@
       ]
     },
     {
+      "id": "ev-1997-10-10-7185d24a8cc3",
       "date": "1997-10-10",
       "title": "",
       "title_zh": "HIStory World Tour 南非約翰尼斯堡演唱會",
@@ -6935,6 +7648,7 @@
       ]
     },
     {
+      "id": "ev-1997-10-12-3b1c154a12b2",
       "date": "1997-10-12",
       "title": "",
       "title_zh": "HIStory World Tour 南非約翰尼斯堡演唱會",
@@ -6944,6 +7658,7 @@
       ]
     },
     {
+      "id": "ev-1997-10-15-d76c10e1f778",
       "date": "1997-10-15",
       "title": "",
       "title_zh": "演出開始前在南非德班演唱會後臺寫信給臺灣",
@@ -6955,6 +7670,7 @@
       "image": "images/1997-handwrittentotaiwan.webp"
     },
     {
+      "id": "ev-1997-10-15-4df1083cb032",
       "date": "1997-10-15",
       "title": "HIStory World Tour ends in Durban, South Africa",
       "title_zh": "HIStory World Tour 南非德班演唱會；閉幕首場",
@@ -6967,6 +7683,7 @@
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
     {
+      "id": "ev-1998-04-03-503451a282c9",
       "date": "1998-04-03",
       "title": "",
       "title_zh": "女兒 Paris 出生",
@@ -6976,6 +7693,7 @@
       ]
     },
     {
+      "id": "ev-1999-03-20-8ed1bbc3509a",
       "date": "1999-03-20",
       "title": "",
       "title_zh": "在《Wetten Das》節目上宣佈，將在韓國和德國舉辦慈善演唱會",
@@ -6985,6 +7703,7 @@
       ]
     },
     {
+      "id": "ev-1999-06-25-d2c5653f8d75",
       "date": "1999-06-25",
       "title": "Michael Jackson & Friends benefit concerts (Seoul and Munich)",
       "title_zh": "MJ & Friends 慈善演唱會於韓國首爾舉行",
@@ -6998,6 +7717,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-1999-06-27-a1bf18e7eeab",
       "date": "1999-06-27",
       "title": "",
       "title_zh": "MJ & Friends 慈善演唱會於德國慕尼黑舉行",
@@ -7009,6 +7729,7 @@
       "youtube": "https://www.youtube.com/watch?v=WeoFEKFBpQ4&t=924s"
     },
     {
+      "id": "ev-1999-10-08-7d8e7c96f231",
       "date": "1999-10-08",
       "title": "",
       "title_zh": "與 Debbie Rowe 離婚",
@@ -7018,6 +7739,7 @@
       ]
     },
     {
+      "id": "ev-2000-03-10-2c5cb9ad5cc0",
       "date": "2000-03-10",
       "title": "",
       "title_zh": "世界音樂獎「千禧年最佳藝人」",
@@ -7027,6 +7749,7 @@
       ]
     },
     {
+      "id": "ev-2001-03-06-4be9f74ec265",
       "date": "2001-03-06",
       "title": "",
       "title_zh": "英國牛津大學演講",
@@ -7037,6 +7760,7 @@
       ]
     },
     {
+      "id": "ev-2001-03-19-5017f347c082",
       "date": "2001-03-19",
       "title": "Inducted into the Rock and Roll Hall of Fame as a solo artist",
       "title_zh": "以個人身分入選搖滾名人堂",
@@ -7050,6 +7774,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame"
     },
     {
+      "id": "ev-2001-08-22-12ba020ead1a",
       "date": "2001-08-22",
       "title": "",
       "title_zh": "先行單曲〈You Rock My World〉發行",
@@ -7060,6 +7785,7 @@
       "image": "images/2001-you rock my world.webp"
     },
     {
+      "id": "ev-2001-09-07-929108a73895",
       "date": "2001-09-07",
       "title": "30th Anniversary Celebration, Madison Square Garden (first show)",
       "title_zh": "單飛 30 週年紀念演唱會於美國紐約",
@@ -7072,6 +7798,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-2001-09-10-a1ab8e8575b4",
       "date": "2001-09-10",
       "title": "30th Anniversary Celebration, Madison Square Garden (second show)",
       "title_zh": "單飛 30 週年紀念演唱會於美國紐約",
@@ -7084,6 +7811,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-2001-10-21-3d864365a3be",
       "date": "2001-10-21",
       "title": "United We Stand: What More Can I Give benefit concert, Washington D.C.",
       "title_zh": "「United We Stand: What More Can I Give」義演（華盛頓特區）",
@@ -7097,6 +7825,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-2001-10-30-b2b9abaf506b",
       "date": "2001-10-30",
       "title": "Invincible released",
       "title_zh": "專輯《Invincible》發行",
@@ -7110,6 +7839,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Invincible_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-2001-12-05-d0d2dc1f5a83",
       "date": "2001-12-05",
       "title": "",
       "title_zh": "單曲〈Cry〉發行",
@@ -7120,6 +7850,7 @@
       "image": "images/2001-Invincible-Cry.webp"
     },
     {
+      "id": "ev-2002-04-20-581aa384c6b2",
       "date": "2002-04-20",
       "title": "",
       "title_zh": "American Bandstand 表演",
@@ -7129,6 +7860,7 @@
       ]
     },
     {
+      "id": "ev-2002-04-24-0004ed23361a",
       "date": "2002-04-24",
       "title": "",
       "title_zh": "「A Night at the Apollo」義演",
@@ -7139,6 +7871,7 @@
       ]
     },
     {
+      "id": "ev-2003-02-03-62b20b88e2d8",
       "date": "2003-02-03",
       "title": "Documentary Living with Michael Jackson airs in the UK",
       "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
@@ -7150,6 +7883,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
     },
     {
+      "id": "ev-2003-08-30-18e01c2b376f",
       "date": "2003-08-30",
       "title": "",
       "title_zh": "參加粉絲社群舉辦的生日派對",
@@ -7159,6 +7893,7 @@
       ]
     },
     {
+      "id": "ev-2003-11-18-8a8897c74191",
       "date": "2003-11-18",
       "title": "Number Ones released",
       "title_zh": "精選輯《Number Ones》發行",
@@ -7171,6 +7906,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-2003-11-22-ef6ef0ac2894",
       "date": "2003-11-22",
       "title": "",
       "title_zh": "單曲〈One More Chance〉發行",
@@ -7182,6 +7918,7 @@
       "image": "images/2003-one more chance.webp"
     },
     {
+      "id": "ev-2004-09-14-3ebc38483c3a",
       "date": "2004-09-14",
       "title": "",
       "title_zh": "先行單曲〈Cheater〉在英國發行",
@@ -7191,6 +7928,7 @@
       ]
     },
     {
+      "id": "ev-2004-11-16-3382f046f2a7",
       "date": "2004-11-16",
       "title": "",
       "title_zh": "精選套裝《The Ultimate Collection》發行",
@@ -7201,6 +7939,7 @@
       "image": "images/2004-UCcover.webp"
     },
     {
+      "id": "ev-2005-06-13-5387bd9ca27d",
       "date": "2005-06-13",
       "title": "Verdict in the 2005 trial: not guilty on all counts",
       "title_zh": "2005 年審判宣判：所有罪名不成立",
@@ -7214,6 +7953,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-2005-06-17-b86481a9d9c7",
       "date": "2005-06-17",
       "title": "",
       "title_zh": "個人護照和 300 萬保釋金歸還給麥可",
@@ -7223,6 +7963,7 @@
       ]
     },
     {
+      "id": "ev-2005-06-19-e5752c46dc0b",
       "date": "2005-06-19",
       "title": "",
       "title_zh": "與孩子們一起前往法國巴黎，並表示不會再住在 Neverland",
@@ -7232,6 +7973,7 @@
       ]
     },
     {
+      "id": "ev-2005-07-11-dfcfeabba172",
       "date": "2005-07-11",
       "title": "",
       "title_zh": "遭到金融公司起訴，要求賠償 4800 萬美元",
@@ -7241,6 +7983,7 @@
       ]
     },
     {
+      "id": "ev-2005-07-19-26b7eecf36c1",
       "date": "2005-07-19",
       "title": "",
       "title_zh": "精選輯《The Essential Michael Jackson》發行",
@@ -7251,6 +7994,7 @@
       "image": "images/2005-The Essential Michael Jackson.webp"
     },
     {
+      "id": "ev-2005-07-25-507dbf735e62",
       "date": "2005-07-25",
       "title": "",
       "title_zh": "演唱會實況《Live in Bucharest: The Dangerous Tour 》以 DVD 格式單獨發行",
@@ -7261,6 +8005,7 @@
       "image": "images/2005-dangerous dvd.webp"
     },
     {
+      "id": "ev-2005-11-21-e9744913af3e",
       "date": "2005-11-21",
       "title": "",
       "title_zh": "前商業夥伴 Dieter Wiesner 對麥可提起民事訴訟",
@@ -7270,6 +8015,7 @@
       ]
     },
     {
+      "id": "ev-2005-12-24-14f0ef177f3c",
       "date": "2005-12-24",
       "title": "",
       "title_zh": "與孩子們一同觀賞電影《金剛》",
@@ -7279,6 +8025,7 @@
       ]
     },
     {
+      "id": "ev-2005-12-30-d6b2c4257efc",
       "date": "2005-12-30",
       "title": "",
       "title_zh": "與孩子們一同觀賞電影《哈利波特：火盃的考驗》",
@@ -7288,6 +8035,7 @@
       ]
     },
     {
+      "id": "ev-2006-01-07-54b42be832cf",
       "date": "2006-01-07",
       "title": "",
       "title_zh": "與孩子們一同觀賞電影《孤雛淚》",
@@ -7297,6 +8045,7 @@
       ]
     },
     {
+      "id": "ev-2006-02-20-86b561e6ff16",
       "date": "2006-02-20",
       "title": "",
       "title_zh": "限量單曲套裝《Visionary：The Video Singles》發行",
@@ -7306,6 +8055,7 @@
       ]
     },
     {
+      "id": "ev-2006-04-2d1b8333ce29",
       "date": "2006-04",
       "title": "",
       "title_zh": "麥可的律師向加州最高法院提出複審請願，要求重新審查先前裁決，而該裁決讓前妻 Debbie Rowe 有機會取得 Prince 和 Paris 的監護權",
@@ -7315,6 +8065,7 @@
       ]
     },
     {
+      "id": "ev-2006-04-17-b4b20a6652ff",
       "date": "2006-04-17",
       "title": "",
       "title_zh": "法官駁回一起訴訟，Joseph Bartucci Jr.聲稱自己曾在 1984 年遭到麥可侵犯",
@@ -7324,6 +8075,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-24-0068fc80ecfd",
       "date": "2006-05-24",
       "title": "",
       "title_zh": "法院駁回麥可針對前妻 Debbie Rowe 探視權判決所提出的上訴",
@@ -7333,6 +8085,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-26-4adbadd0b387",
       "date": "2006-05-26",
       "title": "",
       "title_zh": "與經紀人 Raymone 、保姆 Grace 及孩子們一同抵達日本東京",
@@ -7342,6 +8095,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-27-7673ed783bfd",
       "date": "2006-05-27",
       "title": "",
       "title_zh": "出席日本 MTV 頒獎典禮，獲頒 MTV 傳奇獎",
@@ -7351,6 +8105,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-28-437997fada48",
       "date": "2006-05-28",
       "title": "",
       "title_zh": "與經紀人 Raymone 、保姆 Grace 及孩子們一同拜訪東京的一家孤兒院",
@@ -7360,6 +8115,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-29-028822ba3b3f",
       "date": "2006-05-29",
       "title": "",
       "title_zh": "在日本東京的酒店開商務會議",
@@ -7369,6 +8125,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-30-bd9049c40a96",
       "date": "2006-05-30",
       "title": "",
       "title_zh": "與保姆 Grace 及孩子們一起去日本東京迪士尼樂園",
@@ -7378,6 +8135,7 @@
       ]
     },
     {
+      "id": "ev-2006-05-31-a3b00f645f99",
       "date": "2006-05-31",
       "title": "",
       "title_zh": "驚喜現身日本東京的電視綜藝節目 SMAP×SMAP",
@@ -7387,6 +8145,7 @@
       ]
     },
     {
+      "id": "ev-2006-07-03-c4f079d7a4e5",
       "date": "2006-07-03",
       "title": "",
       "title_zh": "前妻 Debbie Rowe 起訴麥可，要求他支付含生活費共 24 萬美元",
@@ -7396,6 +8155,7 @@
       ]
     },
     {
+      "id": "ev-2006-08-29-c040d9cda710",
       "date": "2006-08-29",
       "title": "",
       "title_zh": "保姆 Grace 、家教 Aileen 及孩子們在愛爾蘭 Luggala 城堡為麥可慶生",
@@ -7405,6 +8165,7 @@
       ]
     },
     {
+      "id": "ev-2006-09-29-bd95cd4eb53f",
       "date": "2006-09-29",
       "title": "",
       "title_zh": "與前妻 Debbie Rowe 達成和解，簽署一份保密協議",
@@ -7414,6 +8175,7 @@
       ]
     },
     {
+      "id": "ev-2006-10-30-cd85581cbb10",
       "date": "2006-10-30",
       "title": "",
       "title_zh": "向全球粉絲俱樂部代表宣佈，麥可將出席在英國倫敦舉辦的世界音樂獎，並獲頒鑽石獎",
@@ -7423,6 +8185,7 @@
       ]
     },
     {
+      "id": "ev-2006-11-14-ef297d6193fd",
       "date": "2006-11-14",
       "title": "",
       "title_zh": "拜訪 金氏世界紀錄 辦公室，領取他的個人證書",
@@ -7432,6 +8195,7 @@
       ]
     },
     {
+      "id": "ev-2006-11-15-c78df730abc6",
       "date": "2006-11-15",
       "title": "World Music Awards Diamond Award, London",
       "title_zh": "出席位於英國倫敦舉行的世界音樂獎，獲頒鑽石獎",
@@ -7444,6 +8208,7 @@
       "source_url": "https://en.wikipedia.org/wiki/World_Music_Awards"
     },
     {
+      "id": "ev-2006-12-25-32d1f6d1118c",
       "date": "2006-12-25",
       "title": "",
       "title_zh": "贈送一隻小狗給兒子 Prince 作為聖誕節禮物",
@@ -7453,6 +8218,7 @@
       ]
     },
     {
+      "id": "ev-2006-12-30-5e337ea427b5",
       "date": "2006-12-30",
       "title": "",
       "title_zh": "出席 James Brown 葬禮",
@@ -7462,6 +8228,7 @@
       ]
     },
     {
+      "id": "ev-2007-01-05-cd014200fef3",
       "date": "2007-01-05",
       "title": "",
       "title_zh": "與導演 Kenny Ortega 在美國拉斯維加斯 Wynn 餐廳共進晚餐",
@@ -7471,6 +8238,7 @@
       ]
     },
     {
+      "id": "ev-2007-01-24-0e7c27a748ba",
       "date": "2007-01-24",
       "title": "",
       "title_zh": "與賭場大亨 Steve Wynn 在美國拉斯維加斯 Wynn 餐廳的包廂共進晚餐",
@@ -7480,6 +8248,7 @@
       ]
     },
     {
+      "id": "ev-2007-01-26-c9fe75c8899a",
       "date": "2007-01-26",
       "title": "",
       "title_zh": "接受 美聯社 電話採訪，提及將前往日本參與活動",
@@ -7489,6 +8258,7 @@
       ]
     },
     {
+      "id": "ev-2007-01-28-364a1b1369a0",
       "date": "2007-01-28",
       "title": "",
       "title_zh": "與孩子們一同前往美國拉斯維加斯觀賞音樂劇《歌舞青春》",
@@ -7498,6 +8268,7 @@
       ]
     },
     {
+      "id": "ev-2007-02-8ad5ff101300",
       "date": "2007-02",
       "title": "",
       "title_zh": "兄弟姐妹拜訪麥可，要求他與傑克森家族重聚舉辦演唱會，遭到麥可婉拒",
@@ -7507,6 +8278,7 @@
       ]
     },
     {
+      "id": "ev-2007-02-17-893bd912860f",
       "date": "2007-02-17",
       "title": "",
       "title_zh": "與歌手 will.i.am 和演員 Chris Tucker 在美國拉斯維加斯參加 Prince 演唱會",
@@ -7516,6 +8288,7 @@
       ]
     },
     {
+      "id": "ev-2007-02-18-87032f321d32",
       "date": "2007-02-18",
       "title": "",
       "title_zh": "與歌手 will.i.am 一同創作歌曲",
@@ -7525,6 +8298,7 @@
       ]
     },
     {
+      "id": "ev-2007-02-27-758dc60bac3b",
       "date": "2007-02-27",
       "title": "",
       "title_zh": "經紀人 Raymone 發表聲明，駁斥傑克森家族重聚演唱會的計劃",
@@ -7534,6 +8308,7 @@
       ]
     },
     {
+      "id": "ev-2007-03-04-738ef2a01a02",
       "date": "2007-03-04",
       "title": "",
       "title_zh": "與孩子們一同抵達日本東京",
@@ -7543,6 +8318,7 @@
       ]
     },
     {
+      "id": "ev-2007-03-07-971d0a4e66d4",
       "date": "2007-03-07",
       "title": "",
       "title_zh": "與孩子們一同前往日本東京迪士尼樂園",
@@ -7552,6 +8328,7 @@
       ]
     },
     {
+      "id": "ev-2007-03-08-66e4d969e6c6",
       "date": "2007-03-08",
       "title": "",
       "title_zh": "參加在日本東京舉辦的「麥可傑克森 VIP 派對」",
@@ -7561,6 +8338,7 @@
       ]
     },
     {
+      "id": "ev-2007-03-09-6c92d5882001",
       "date": "2007-03-09",
       "title": "",
       "title_zh": "參加在日本東京舉辦的粉絲感謝活動",
@@ -7570,6 +8348,7 @@
       ]
     },
     {
+      "id": "ev-2007-03-10-bb17be29ef7f",
       "date": "2007-03-10",
       "title": "",
       "title_zh": "拜訪日本東京南部的美軍基地",
@@ -7579,6 +8358,7 @@
       ]
     },
     {
+      "id": "ev-2007-03-14-cd5ee1c6b38a",
       "date": "2007-03-14",
       "title": "",
       "title_zh": "與隨行人員離開日本東京，飛往英國倫敦",
@@ -7588,6 +8368,7 @@
       ]
     },
     {
+      "id": "ev-2007-05-04-1cb5bb744e47",
       "date": "2007-05-04",
       "title": "",
       "title_zh": "在美國拉斯維加斯觀賞電影《蜘蛛人 3》",
@@ -7597,6 +8378,7 @@
       ]
     },
     {
+      "id": "ev-2007-08-18-71de7005cfa2",
       "date": "2007-08-18",
       "title": "",
       "title_zh": "重新錄製歌曲〈Wanna Be Startin' Somethin'〉人聲，並在〈Wanna Be Startin' Somethin' 2008〉混音版本中發行",
@@ -7606,6 +8388,7 @@
       ]
     },
     {
+      "id": "ev-2007-09-15-5b2b8f0e88c6",
       "date": "2007-09-15",
       "title": "",
       "title_zh": "為義大利 L'Uomo Vogue 雜誌拍攝照片",
@@ -7615,6 +8398,7 @@
       ]
     },
     {
+      "id": "ev-2007-09-24-8b9a77df305c",
       "date": "2007-09-24",
       "title": "",
       "title_zh": "與攝影師 Matthew Rolston 在美國紐約布魯克林博物館為即將出版的 Ebony 雜誌拍攝",
@@ -7624,6 +8408,7 @@
       ]
     },
     {
+      "id": "ev-2007-11-30-cd7862a4e932",
       "date": "2007-11-30",
       "title": "",
       "title_zh": "Epic 唱片宣佈將推出《Thriller 25》紀念專輯",
@@ -7633,6 +8418,7 @@
       ]
     },
     {
+      "id": "ev-2007-12-20-fe1abc749fa2",
       "date": "2007-12-20",
       "title": "",
       "title_zh": "與歌手 Akon 創作歌曲〈Hold My Hands〉",
@@ -7642,6 +8428,7 @@
       ]
     },
     {
+      "id": "ev-2007-12-20-022b2bfb5b44",
       "date": "2007-12-20",
       "title": "",
       "title_zh": "與歌手 Akon 重新混音歌曲〈Wanna Be Startin' Somethin'〉",
@@ -7651,6 +8438,7 @@
       ]
     },
     {
+      "id": "ev-2007-12-27-4b73753cc344",
       "date": "2007-12-27",
       "title": "",
       "title_zh": "終止經紀人 Raymone 僱傭關係，支付她 48 萬美元",
@@ -7660,6 +8448,7 @@
       ]
     },
     {
+      "id": "ev-2007-12-31-5f3bd4214755",
       "date": "2007-12-31",
       "title": "",
       "title_zh": "Sony／ATV 音樂目錄的貸款完成再融資，麥可獲得 2,500 萬美元的現金",
@@ -7669,6 +8458,7 @@
       ]
     },
     {
+      "id": "ev-2008-01-14-91f9db437d0e",
       "date": "2008-01-14",
       "title": "",
       "title_zh": "先行單曲〈The Girl Is Mine 2008〉在英國發行",
@@ -7678,6 +8468,7 @@
       ]
     },
     {
+      "id": "ev-2008-01-23-c94803edbdee",
       "date": "2008-01-23",
       "title": "",
       "title_zh": "單曲〈Wanna Be Startin' Somethin' 2008〉在英國發行",
@@ -7687,6 +8478,7 @@
       ]
     },
     {
+      "id": "ev-2008-02-08-d209ae36400a",
       "date": "2008-02-08",
       "title": "Thriller 25 released",
       "title_zh": "紀念專輯《Thriller 25》發行",
@@ -7699,6 +8491,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Thriller_25"
     },
     {
+      "id": "ev-2008-05-16-c01fb2ceb27b",
       "date": "2008-05-16",
       "title": "",
       "title_zh": "與孩子們一同觀賞電影《納尼亞傳奇：賈思潘王子》",
@@ -7708,6 +8501,7 @@
       ]
     },
     {
+      "id": "ev-2008-06-06-a1165adcf1cb",
       "date": "2008-06-06",
       "title": "",
       "title_zh": "與孩子們一同觀賞電影《功夫熊貓》",
@@ -7717,6 +8511,7 @@
       ]
     },
     {
+      "id": "ev-2008-08-22-d34de4fc53a0",
       "date": "2008-08-22",
       "title": "",
       "title_zh": "精選輯《King of Pop》發行，為紀念麥可 50 歲生日",
@@ -7726,6 +8521,7 @@
       ]
     },
     {
+      "id": "ev-2009-01-28-e2e9a04441c4",
       "date": "2009-01-28",
       "title": "",
       "title_zh": "與 AEG Live 代表在 Carolwood 莊園會面，商討舉行演唱會的可能性",
@@ -7735,6 +8531,7 @@
       ]
     },
     {
+      "id": "ev-2009-02-18-ba023bedb750",
       "date": "2009-02-18",
       "title": "",
       "title_zh": "與 AEG Live 協商於英國倫敦舉辦演唱會",
@@ -7744,6 +8541,7 @@
       ]
     },
     {
+      "id": "ev-2009-03-05-bed58d319d08",
       "date": "2009-03-05",
       "title": "Announces the This Is It concerts at The O2, London",
       "title_zh": "在英國倫敦 O2 宣佈《THIS IS IT!》演唱會，將進行十場演出",
@@ -7756,6 +8554,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
     },
     {
+      "id": "ev-2009-03-06-a416175fa165",
       "date": "2009-03-06",
       "title": "",
       "title_zh": "與孩子們在英國皇家劇院觀賞《Oliver》音樂劇",
@@ -7765,6 +8564,7 @@
       ]
     },
     {
+      "id": "ev-2009-03-11-a3447c3ea14f",
       "date": "2009-03-11",
       "title": "",
       "title_zh": "《THIS IS IT!》演唱會預售，超過 150 萬名粉絲湧入預售網站，四小時售出 75 萬張票，主辦單位 AEG Live 宣佈加場，共計 50 場演出",
@@ -7774,6 +8574,7 @@
       ]
     },
     {
+      "id": "ev-2009-04-06-2e06ecd66f23",
       "date": "2009-04-06",
       "title": "",
       "title_zh": "醫師 Conrad Murray 首次為麥可訂購 Propofol",
@@ -7783,6 +8584,7 @@
       ]
     },
     {
+      "id": "ev-2009-06-25-405da9427fea",
       "date": "2009-06-25",
       "title": "Death of Michael Jackson",
       "title_zh": "逝世於美國加州洛杉磯",
@@ -7794,6 +8596,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
     },
     {
+      "id": "ev-2009-07-07-3ad913467f76",
       "date": "2009-07-07",
       "title": "Michael Jackson memorial service, Staples Center",
       "title_zh": "追思會舉行，全球同步直播",
@@ -7807,9 +8610,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
     },
     {
+      "id": "ev-2009-10-26-34eb6e965f27",
       "date": "2009-10-26",
       "title": "Michael Jackson's This Is It soundtrack released",
-      "title_zh": "電影原聲帶《This Is It》發行",
+      "title_zh": "電影原聲帶《THIS IS IT》發行",
       "era": "",
       "tags": [
         "release"
@@ -7819,9 +8623,10 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
     },
     {
+      "id": "ev-2009-10-28-aec5b979ef83",
       "date": "2009-10-28",
       "title": "Michael Jackson's This Is It film released",
-      "title_zh": "演唱會紀錄片《This Is It》上映",
+      "title_zh": "演唱會紀錄片《THIS IS IT》上映",
       "era": "",
       "tags": [
         "video_film"
@@ -7830,6 +8635,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson%27s_This_Is_It"
     },
     {
+      "id": "ev-2010-11-02-032e27fb207b",
       "date": "2010-11-02",
       "title": "",
       "title_zh": "太陽劇團宣佈推出《the Immortal World Tour 》巡迴致敬秀",
@@ -7839,6 +8645,7 @@
       ]
     },
     {
+      "id": "ev-2010-11-15-a4c4ff711496",
       "date": "2010-11-15",
       "title": "",
       "title_zh": "先行單曲〈Hold My Hand〉發行",
@@ -7849,6 +8656,7 @@
       "image": "images/2010-HMJ.webp"
     },
     {
+      "id": "ev-2010-11-22-0690e2535d37",
       "date": "2010-11-22",
       "title": "",
       "title_zh": "短片全紀錄套裝《Michael Jackson's Vision》發行",
@@ -7859,6 +8667,7 @@
       "image": "images/2010-vision.webp"
     },
     {
+      "id": "ev-2010-12-11-2661e62ad302",
       "date": "2010-12-11",
       "title": "",
       "title_zh": "索尼音樂在誠品信義舉辦《MICHAEL》專輯搶聽會",
@@ -7868,6 +8677,7 @@
       ]
     },
     {
+      "id": "ev-2010-12-14-fecd3b61a46a",
       "date": "2010-12-14",
       "title": "The posthumous compilation album MICHAEL was released.",
       "title_zh": "專輯《MICHAEL》發行",
@@ -7881,6 +8691,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-2011-02-11-1676f4f97774",
       "date": "2011-02-11",
       "title": "",
       "title_zh": "單曲〈Hollywood Tonight〉發行",
@@ -7891,6 +8702,7 @@
       "image": "images/2010-HT.webp"
     },
     {
+      "id": "ev-2011-02-21-0ea401047759",
       "date": "2011-02-21",
       "title": "",
       "title_zh": "單曲〈Behind the Mask〉發行",
@@ -7901,6 +8713,7 @@
       "image": "images/2010-BTM.webp"
     },
     {
+      "id": "ev-2011-10-02-0fe7e7d1f0dc",
       "date": "2011-10-02",
       "title": "",
       "title_zh": "Immortal World Tour 於加拿大蒙特婁開幕",
@@ -7910,6 +8723,7 @@
       ]
     },
     {
+      "id": "ev-2011-10-08-ff27d48a6122",
       "date": "2011-10-08",
       "title": "Michael Forever tribute concert, Cardiff",
       "title_zh": "「Michael Forever」紀念演唱會（卡地夫）",
@@ -7921,6 +8735,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Forever:_The_Tribute_Concert"
     },
     {
+      "id": "ev-2011-11-01-7e8e6081931f",
       "date": "2011-11-01",
       "title": "",
       "title_zh": "先行單曲〈Immortal Megamix〉發行",
@@ -7930,6 +8745,7 @@
       ]
     },
     {
+      "id": "ev-2011-11-07-2d27e1bff510",
       "date": "2011-11-07",
       "title": "Conrad Murray found guilty of involuntary manslaughter",
       "title_zh": "醫師 Conrad Murray 過失致死罪名成立",
@@ -7941,6 +8757,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Death_of_Michael_Jackson"
     },
     {
+      "id": "ev-2011-11-18-c10cf7fbb47d",
       "date": "2011-11-18",
       "title": "",
       "title_zh": "太陽劇團致敬秀原聲帶《Immortal》發行",
@@ -7951,6 +8768,7 @@
       "image": "images/2011-immortal.webp"
     },
     {
+      "id": "ev-2012-06-01-a71dd1983f1a",
       "date": "2012-06-01",
       "title": "",
       "title_zh": "先行單曲〈I Just Can't Stop Loving You〉復刻發行",
@@ -7961,6 +8779,7 @@
       "image": "images/2012-Bad-I Just Can’t Stop Loving You.webp"
     },
     {
+      "id": "ev-2012-08-14-6a0e94a46dda",
       "date": "2012-08-14",
       "title": "",
       "title_zh": "先行混音單曲〈Bad (Afrojack Remix) [DJ Buddha Edit]〉發行",
@@ -7971,6 +8790,7 @@
       "image": "images/2012-bad.webp"
     },
     {
+      "id": "ev-2012-09-18-ce0e08d929a3",
       "date": "2012-09-18",
       "title": "Bad 25 released",
       "title_zh": "紀念專輯《Bad 25》發行",
@@ -7984,6 +8804,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Bad_25"
     },
     {
+      "id": "ev-2013-02-21-c7d5892c3faf",
       "date": "2013-02-21",
       "title": "",
       "title_zh": "太陽劇團宣佈推出《Michael Jackson: One》駐場致敬秀",
@@ -7993,6 +8814,7 @@
       ]
     },
     {
+      "id": "ev-2013-06-28-b76d1617f0c0",
       "date": "2013-06-28",
       "title": "",
       "title_zh": "Immortal World Tour 來臺灣舉辦五場演出",
@@ -8003,6 +8825,7 @@
       ]
     },
     {
+      "id": "ev-2013-06-29-d2e13ff1c2c6",
       "date": "2013-06-29",
       "title": "Cirque du Soleil's Michael Jackson ONE opens in Las Vegas",
       "title_zh": "《Michael Jackson: One》 於美國拉斯維加斯開幕",
@@ -8014,6 +8837,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson_One"
     },
     {
+      "id": "ev-2014-05-02-451a5ee9e174",
       "date": "2014-05-02",
       "title": "",
       "title_zh": "先行單曲〈Love Never Felt So Good〉發行",
@@ -8024,6 +8848,7 @@
       "image": "images/2014-LNFSG.webp"
     },
     {
+      "id": "ev-2014-05-09-9745b8e58ae9",
       "date": "2014-05-09",
       "title": "",
       "title_zh": "索尼音樂在臺北舉辦《Xscpae》粉絲搶聽會",
@@ -8033,6 +8858,7 @@
       ]
     },
     {
+      "id": "ev-2014-05-13-4a48a7fd3dae",
       "date": "2014-05-13",
       "title": "The posthumous compilation Xscape was released.",
       "title_zh": "專輯《Xscape》發行",
@@ -8046,6 +8872,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Xscape_(album)"
     },
     {
+      "id": "ev-2014-08-12-8a25106f110b",
       "date": "2014-08-12",
       "title": "",
       "title_zh": "單曲〈A Place with No Name〉發行",
@@ -8056,6 +8883,7 @@
       "image": "images/2014-APWNN.webp"
     },
     {
+      "id": "ev-2017-09-29-c8bdc932b130",
       "date": "2017-09-29",
       "title": "",
       "title_zh": "精選輯《Scream》發行",
@@ -8066,6 +8894,7 @@
       "youtube": "https://www.youtube.com/watch?v=hOioDMqoltY"
     },
     {
+      "id": "ev-2017-10-27-88cbd6faa5bb",
       "date": "2017-10-27",
       "title": "",
       "title_zh": "萬聖節動畫特輯《Michael Jackson's Halloween》於CBS播出",
@@ -8075,6 +8904,7 @@
       ]
     },
     {
+      "id": "ev-2022-02-01-a381a9687cb2",
       "date": "2022-02-01",
       "title": "MJ the Musical opens on Broadway",
       "title_zh": "音樂劇《MJ》在百老匯開演",
@@ -8086,6 +8916,7 @@
       "source_url": "https://en.wikipedia.org/wiki/MJ_the_Musical"
     },
     {
+      "id": "ev-2022-11-18-f8695f6033d7",
       "date": "2022-11-18",
       "title": "",
       "title_zh": "紀念專輯《Thriller 40》發行",
@@ -8096,6 +8927,7 @@
       "image": "images/2022-thriller40cover.webp"
     },
     {
+      "id": "ev-2022-11-18-4a823f8d01d3",
       "date": "2022-11-18",
       "title": "",
       "title_zh": "索尼音樂在誠品信義舉辦《Thriller 40》發行活動",
@@ -8106,6 +8938,7 @@
       ]
     },
     {
+      "id": "ev-2026-04-22-f9d5bdaecc9a",
       "date": "2026-04-22",
       "title": "Biopic Michael released in Taiwan (as 麥可傑克森)",
       "title_zh": "傳記電影《麥可傑克森》在臺灣上映",
@@ -8119,6 +8952,7 @@
       "source_url": "https://ent.ltn.com.tw/news/breakingnews/5400613"
     },
     {
+      "id": "ev-2026-04-24-1951ac475e19",
       "date": "2026-04-24",
       "title": "Biopic Michael released in theaters",
       "title_zh": "傳記電影《Michael》上映",
@@ -8211,11 +9045,25 @@
   ],
   "changelog": [
     {
+      "id": "ev-1978-08-d38d1a6f01d1",
+      "kind": "event",
+      "date": "1978-08",
+      "title": "拍攝音樂錄影帶〈Blame It On The Boogie〉",
+      "added_at": "2026-12-31T16:40:59.932Z"
+    },
+    {
       "id": "bulk-20261230-2052",
       "kind": "feature",
       "date": "2026-12-30",
       "title": "批次匯入 72 筆歷史事件",
-      "added_at": "2026-12-30T12:52:00.593Z"
+      "added_at": "2026-12-30T12:52:00.593Z",
+      "items": [
+        {
+          "id": "ev-1978-08-d38d1a6f01d1",
+          "date": "1978-08",
+          "title": "拍攝音樂錄影帶〈Blame It On The Boogie〉"
+        }
+      ]
     },
     {
       "id": "ev-2010-12-11-2661e62ad302",
