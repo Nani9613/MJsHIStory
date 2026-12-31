@@ -664,7 +664,14 @@ function setBarHeight() {
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
    只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸左邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
-const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0 };
+const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0, touch: false, to: null, jumpT: 0, jumped: 0 };
+const SCRUB_GAP = 32; // 觸控拖曳時，頁面最快每隔幾毫秒更新一次（32 約每秒 30 次）；調大較省資源，調小較順
+function scrubFollow() {
+  SC.jumpT = 0;
+  if (SC.to === null) return;
+  SC.jumped = performance.now();
+  window.scrollTo({ top: SC.to, behavior: "instant" });
+}
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
 // 量測：會觸發版面計算，所以只在版面改變時做一次（視窗大小、時間軸高度、篩選、展開收合）。
@@ -711,7 +718,11 @@ function scrubUpdate() {
       let to = SC.s0; // 以按下去的位置為基準，往上、往下各自換算，按下時頁面不會跳動
       if (y > SC.y0) to += (y - SC.y0) / Math.max(hi - SC.y0, track / 2) * (m.endY - SC.s0);
       else if (y < SC.y0) to -= (SC.y0 - y) / Math.max(SC.y0 - lo, track / 2) * (SC.s0 - top);
-      window.scrollTo(0, to);
+      // 觸控：限制頁面更新頻率（不是每一幀都捲），減輕 iPad／手機的繪製負擔
+      if (SC.touch) {
+        SC.to = to;
+        if (!SC.jumpT) SC.jumpT = setTimeout(scrubFollow, Math.max(0, SCRUB_GAP - (performance.now() - SC.jumped)));
+      } else window.scrollTo(0, to);
     }
   }
   const sy = window.scrollY;
@@ -723,7 +734,7 @@ function scrubUpdate() {
   SC.y = y;
   SC.thumb.style.transform = `translate3d(0,${y.toFixed(1)}px,0)`;
   if (SC.box.classList.contains("active")) { // 年份：滑塊中心對到的那一年
-    const ref = sy + m.boxTop + y + th / 2;
+    const ref = (SC.to !== null ? SC.to : sy) + m.boxTop + y + th / 2;
     let yr = null;
     for (const mk of m.marks) { if (mk.t < ref) yr = mk.y; else break; }
     if (yr === null && m.marks.length) yr = m.marks[0].y;
@@ -765,13 +776,15 @@ function setupScrubber() {
     scrubPoke();
   };
   thumb.addEventListener("pointerdown", (e) => { // 只有按住滑塊才會開始拖曳
-    if (e.button > 0) return;
+    if (e.button > 0 || SC.drag) return; // 拖曳中忽略第二根手指或手掌誤觸
     scrubMeasure(); // 按下去時重新量一次，確保快取是最新的
     const m0 = SC.m; if (!m0 || !m0.ok) return;
     scrubUpdate(); // 先把滑塊更新到目前位置
     // 記住按下去時手指、滑塊、頁面三者的位置
     SC.y0 = SC.y; SC.s0 = window.scrollY; SC.py = null;
+    SC.touch = e.pointerType !== "mouse"; SC.to = null;
     SC.grab = e.clientY - SC.y;
+    SC.cy0 = e.clientY; SC.scr0 = e.screenY;
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
@@ -779,7 +792,8 @@ function setupScrubber() {
   });
   thumb.addEventListener("pointermove", (e) => {
     if (!SC.drag || !SC.pend || e.pointerId !== SC.pend.id) return;
-    scrubMove(e.clientY);
+    // 觸控：用螢幕座標算手指移動量。iOS 邊捲動邊回報的 clientY 可能跟著頁面位移而亂跳
+    scrubMove(SC.touch ? SC.cy0 + (e.screenY - SC.scr0) : e.clientY);
   });
   const end = (e) => {
     if (!SC.pend || (e && e.pointerId !== SC.pend.id)) return;
@@ -787,6 +801,9 @@ function setupScrubber() {
     if (SC.drag) {
       if (SC.py !== null) scrubUpdate(); // 放開前最後一次移動也要套用
       SC.drag = false;
+      clearTimeout(SC.jumpT);
+      scrubFollow(); // 放開時一定停在最後的位置
+      SC.to = null;
       thumb.blur();
       box.classList.remove("drag");
       document.documentElement.classList.remove("scrubbing");
