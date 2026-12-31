@@ -525,9 +525,8 @@ function render() {
 function startReveal() {
   if (!tlReady) return; // 時間軸真的出現在畫面上之後才播放（資料晚到、進站畫面還蓋著時不能先播）
   const items = document.querySelectorAll(".reveal");
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (io) io.disconnect();
-  if (reduce || !("IntersectionObserver" in window)) {
+  if (io) io.disconnect(); // 進場動畫一律播放，不受系統「減少動態效果」影響
+  if (!("IntersectionObserver" in window)) {
     items.forEach((i) => i.classList.add("in"));
     return;
   }
