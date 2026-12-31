@@ -598,8 +598,3 @@ html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!importan
 .intro.loading .warp-canvas,.intro.loading .warp-shade{visibility:hidden}
 .intro::after{content:"載入中...";opacity:0;pointer-events:none;transition:opacity .7s ease;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
 .intro.loading::after{opacity:1;transition:none}
-
-/* 觸控拖曳進度條時的事件預覽框 */
-.scrub-peek{position:fixed;left:64px;right:16px;top:30%;z-index:16;max-width:560px;padding:10px 16px;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--gold-b);border-radius:14px;box-shadow:0 14px 32px rgba(0,0,0,.2)}
-.scrub-peek[hidden]{display:none}
-.scrub-peek p{margin:4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
