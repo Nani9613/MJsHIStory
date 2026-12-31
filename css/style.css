@@ -587,7 +587,8 @@ html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!importan
 .intro.loading .intro-inner,.intro.loading .pt-canvas{visibility:hidden;transition:none}
 .intro.loading .intro-inner *{animation:none!important}
 
-/* 載入中：全黑畫面，正中央顯示小字「載入中...」，不顯示飄過的粒子 */
+/* 載入中：全黑畫面，正中央顯示小字「載入中...」；載好後文字淡出，星空和照片從遠方出現 */
 .intro.loading{cursor:default}
 .intro.loading .warp-canvas,.intro.loading .warp-shade{visibility:hidden}
-.intro.loading::after{content:"載入中...";position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
+.intro::after{content:"載入中...";opacity:0;pointer-events:none;transition:opacity .7s ease;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
+.intro.loading::after{opacity:1;transition:none}
