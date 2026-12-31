@@ -356,7 +356,7 @@ footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center
   .theme-toggle{right:10px;bottom:52px;padding:6px 12px;font-size:.75rem}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:var(--bg)}html[data-theme=dark]{--glass:#181818}}
-@media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.links a{animation:none!important}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.links a{animation:none!important}}
 
 
 /* 今日語錄：像書上的引文。襯線字體（Noto Serif TC）、偏暖的深色字。
