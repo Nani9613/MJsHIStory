@@ -1044,19 +1044,43 @@ function buildRecent() {
   };
   const dotDate = (d) => { const p = dateParts(d || ""); return [p.y, p.m, p.d].filter(Boolean).join("."); };
 
-  const eventList = el("ul", "rc-list");
-  for (const c of events) {
+  // 一個事件列：時間軸上找得到就能點過去
+  const eventRow = (c, addedAt) => {
     const ev = (DATA.events || []).find((e) => c.id && e.id === c.id)
       || (DATA.events || []).find((e) => e.date === c.date && (e.title_zh || e.title) === c.title);
     const item = el(ev ? "button" : "div", "rc-item"); // 時間軸上找不到的項目只顯示、不能點
-    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
-    item.append(el("span", "rc-meta", dotDate(c.date) + (added ? `　｜　${+added[1]}/${+added[2]} 新增` : "")), el("span", "rc-title", c.title));
+    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(addedAt || "");
+    const meta = [c.date ? dotDate(c.date) : "", added ? `${+added[1]}/${+added[2]} 新增` : ""].filter(Boolean).join("　｜　");
+    item.append(el("span", "rc-meta", meta), el("span", "rc-title", c.title));
     if (ev) {
       item.type = "button";
       item.addEventListener("click", () => { shut(); jumpToEvent(ev._i); });
     }
-    const li = el("li"); li.append(item); eventList.append(li);
-  }
+    const li = el("li"); li.append(item);
+    return li;
+  };
+  // 彙總列（有 "items" 明細）：點一下展開／收起這次更新了哪些
+  const groupRow = (c) => {
+    const list = el("ul", "rc-list rc-sub");
+    list.append(...valid(c.items).map((x) => eventRow(x, "")));
+    list.hidden = true;
+    const head = el("button", "rc-item rc-group");
+    head.type = "button";
+    head.setAttribute("aria-expanded", "false");
+    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
+    const hint = el("span", "rc-more", "查看明細 ▾");
+    head.append(el("span", "rc-meta", added ? `${+added[1]}/${+added[2]} 更新` : ""), el("span", "rc-title", c.title), hint);
+    head.addEventListener("click", () => {
+      list.hidden = !list.hidden;
+      head.setAttribute("aria-expanded", String(!list.hidden));
+      hint.textContent = list.hidden ? "查看明細 ▾" : "收起明細 ▴";
+    });
+    const li = el("li"); li.append(head, list);
+    return li;
+  };
+
+  const eventList = el("ul", "rc-list");
+  for (const c of events) eventList.append(valid(c.items).length ? groupRow(c) : eventRow(c, c.added_at));
 
   const featureList = el("ul", "rc-list");
   for (const f of features) {
