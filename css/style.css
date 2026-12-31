@@ -592,12 +592,3 @@ html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!importan
 .intro.loading .warp-canvas,.intro.loading .warp-shade{visibility:hidden}
 .intro::after{content:"載入中...";opacity:0;pointer-events:none;transition:opacity .7s ease;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
 .intro.loading::after{opacity:1;transition:none}
-
-/* 手機版的快進動畫（光線與照片） */
-.warp-canvas{transition:opacity .4s ease}
-.warp-canvas.faded{opacity:0}
-.dom-warp{position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none}
-.dom-warp>*{position:absolute;left:50%;top:50%;will-change:transform,opacity}
-.dw-line{width:90px;height:2px;margin-top:-1px;transform-origin:0 50%;border-radius:2px;background:linear-gradient(90deg,rgba(243,239,230,0),#f3efe6)}
-.dw-line.gold{background:linear-gradient(90deg,rgba(232,196,72,0),#e8c448)}
-.dw-card{border:1px solid rgba(243,239,230,.5);box-sizing:border-box}
