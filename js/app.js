@@ -711,7 +711,7 @@ function scrubUpdate() {
       let to = SC.s0; // 以按下去的位置為基準，往上、往下各自換算，按下時頁面不會跳動
       if (y > SC.y0) to += (y - SC.y0) / Math.max(hi - SC.y0, track / 2) * (m.endY - SC.s0);
       else if (y < SC.y0) to -= (SC.y0 - y) / Math.max(SC.y0 - lo, track / 2) * (SC.s0 - top);
-      window.scrollTo(0, to);
+      window.scrollTo({ top: to, behavior: "instant" }); // 明確指定立即捲動，不受 CSS 平滑捲動影響
     }
   }
   const sy = window.scrollY;
