@@ -557,11 +557,13 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 @media(prefers-reduced-motion:reduce){.recent-dlg[open],.recent-dlg[open]::backdrop{animation:none}}
 
 /* 效能：畫面外的事件暫時不繪製（高度先用預估值，繪製過後瀏覽器會記住實際高度） */
-/* 只在滑鼠裝置啟用：觸控裝置（iPad／手機）拖曳進度條時，預估高度換成實際高度會讓頁面跳動 */
+/* 電腦版（滑鼠裝置）：畫面外事件延後繪製 */
 @media(hover:hover) and (pointer:fine){.ev{content-visibility:auto;contain-intrinsic-size:auto 56px}}
-/* 拖曳進度條時直接顯示內容，不播淡入／位移動畫，快速拖曳才不會一直閃 */
-body.scrubbing .reveal{opacity:1;transform:none;transition:none}
-body.scrubbing .reveal::before{transform:scale(1);transition:none}
+/* 手機、平板：取消時間軸的淡入淡出與位移動畫，內容直接顯示 */
+@media not all and (hover:hover) and (pointer:fine){
+  .reveal{opacity:1;transform:none;transition:none}
+  .reveal::before{transform:scale(1);transition:none}
+}
 
 /* 手機頂部兩個按鈕：統一外框樣式與高度；搜尋／篩選加放大鏡圖示 */
 @media(max-width:899px){
