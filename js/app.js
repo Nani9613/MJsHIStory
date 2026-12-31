@@ -237,19 +237,26 @@ function closeLightbox() {
   document.body.classList.remove("noscroll");
 }
 
-// 接受完整網址（watch?v= / youtu.be / embed / shorts）或 11 碼影片 ID
+// 接受完整網址（watch?v= / youtu.be / embed / shorts / live）或 11 碼影片 ID。
+// 沒寫 https://、前後夾了文字或括號、網址帶 ?si= 之類的參數也可以
 function parseYouTube(v) {
   if (!v) return null;
   v = String(v).trim();
   const ok = (s) => /^[\w-]{11}$/.test(s || "");
   if (ok(v)) return { id: v, start: 0 };
+  // 從字串裡抓出 YouTube 網址（只取網址可用的字元，後面黏著的中文或符號會自動排除）
+  const m = /(?:https?:\/\/)?(?:[\w-]+\.)*(?:youtu\.be|youtube\.com|youtube-nocookie\.com)\/[\w\-.~%\/?=&#+]*/i.exec(v);
+  if (!m) return null;
   try {
-    const u = new URL(v);
-    let id = null;
-    if (u.hostname.includes("youtu.be")) id = u.pathname.slice(1);
-    else if (/^\/(embed|shorts|live)\//.test(u.pathname)) id = u.pathname.split("/")[2];
+    const u = new URL(/^https?:/i.test(m[0]) ? m[0] : "https://" + m[0]);
+    const path = u.pathname.split("/").filter(Boolean);
+    let id;
+    if (/(^|\.)youtu\.be$/i.test(u.hostname)) id = path[0];
+    else if (/^(embed|shorts|live)$/.test(path[0])) id = path[1];
     else id = u.searchParams.get("v");
-    const start = parseInt(u.searchParams.get("t") || u.searchParams.get("start") || "0", 10) || 0;
+    // 起始時間：90、90s、1m30s、1h2m3s 都可以
+    const t = /^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/.exec(u.searchParams.get("t") || u.searchParams.get("start") || "");
+    const start = t ? (+t[1] || 0) * 3600 + (+t[2] || 0) * 60 + (+t[3] || 0) : 0;
     return ok(id) ? { id, start } : null;
   } catch (e) { return null; }
 }
