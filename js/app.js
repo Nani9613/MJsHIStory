@@ -664,14 +664,7 @@ function setBarHeight() {
    滑塊固定在畫面上、對齊時間軸線的位置，運作方式像捲軸：滑塊位置 = 目前捲動進度。
    只有抓住滑塊拖曳才會移動（軸線本身不會被觸發，避免誤觸）；拖曳時會在時間軸左邊顯示年份。
    平常快速滑動頁面時，年份也會短暫浮現。 */
-const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0, touch: false, to: null, jumpT: 0, jumped: 0 };
-const SCRUB_GAP = 32; // 觸控拖曳時，頁面最快每隔幾毫秒更新一次（32 約每秒 30 次）；調大較省資源，調小較順
-function scrubFollow() {
-  SC.jumpT = 0;
-  if (SC.to === null) return;
-  SC.jumped = performance.now();
-  window.scrollTo({ top: SC.to, behavior: "instant" });
-}
+const SC = { box: null, thumb: null, yEl: null, drag: false, pend: null, grab: 0, p: 0, lastY: 0, hideT: 0, raf: 0, m: null, dirty: true, py: null, year: "", y: 0, y0: 0, s0: 0, touch: false, to: null, peek: null, peekI: -1 };
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
 // 量測：會觸發版面計算，所以只在版面改變時做一次（視窗大小、時間軸高度、篩選、展開收合）。
@@ -690,9 +683,15 @@ function scrubMeasure() {
     if (mk.closest(".era-group.collapsed")) continue;
     marks.push({ y: mk.dataset.year, t: mk.getBoundingClientRect().top + sy }); // 年份標記在整頁的位置
   }
+  const evs = [];
+  for (const li of ul.querySelectorAll(".ev")) {
+    if (li.closest(".era-group.collapsed")) continue;
+    const ev = DATA.events[li.dataset.ev];
+    evs.push({ t: li.getBoundingClientRect().top + sy, text: `${dateLabel(ev.date)}　${ev.title_zh || ev.title}` });
+  }
   const startY = Math.max(0, r.top + sy - 8);
   const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-  SC.m = { ulTop: r.top + sy, ulBottom: r.bottom + sy, startY, endY, ok: endY - startY >= 160 && br.height > 0, marks, boxTop: br.top, railH: br.height, th };
+  SC.m = { ulTop: r.top + sy, ulBottom: r.bottom + sy, startY, endY, ok: endY - startY >= 160 && br.height > 0, marks, evs, boxTop: br.top, railH: br.height, th };
   SC.box.style.left = (r.left + axis - bw / 2) + "px";
 }
 
@@ -718,11 +717,9 @@ function scrubUpdate() {
       let to = SC.s0; // 以按下去的位置為基準，往上、往下各自換算，按下時頁面不會跳動
       if (y > SC.y0) to += (y - SC.y0) / Math.max(hi - SC.y0, track / 2) * (m.endY - SC.s0);
       else if (y < SC.y0) to -= (SC.y0 - y) / Math.max(SC.y0 - lo, track / 2) * (SC.s0 - top);
-      // 觸控：限制頁面更新頻率（不是每一幀都捲），減輕 iPad／手機的繪製負擔
-      if (SC.touch) {
-        SC.to = to;
-        if (!SC.jumpT) SC.jumpT = setTimeout(scrubFollow, Math.max(0, SCRUB_GAP - (performance.now() - SC.jumped)));
-      } else window.scrollTo(0, to);
+      // 觸控：拖曳中頁面完全不捲動（iOS 邊捲邊回報的座標會讓滑塊暴衝），只更新預覽框，放開才跳過去
+      if (SC.touch) { SC.to = to; scrubPeek(to); }
+      else window.scrollTo(0, to);
     }
   }
   const sy = window.scrollY;
@@ -754,15 +751,15 @@ function scrubPoke() { // 顯示年份，停止移動 0.9 秒後淡出（拖曳�
 
 function scrubMove(clientY) { SC.py = clientY; scrubSchedule(); }
 
-// 觸控時的手指移動量：只看「和上一次相比」動了多少。iOS 邊捲頁邊回報的座標可能混進頁面位移，
-// 所以突然的大跳動會嘗試扣掉頁面位移，並限制單次最大移動量，滑塊才不會瞬間衝到頭尾
-const MAX_STEP = 40;
-function touchDelta(clientY) {
-  const sy = window.scrollY, ds = sy - SC.ls;
-  let d = clientY - SC.ly;
-  SC.ly = clientY; SC.ls = sy;
-  if (Math.abs(d) > MAX_STEP) d = [d, d - ds, d + ds].reduce((x, y) => (Math.abs(y) < Math.abs(x) ? y : x));
-  return Math.min(MAX_STEP, Math.max(-MAX_STEP, d));
+// 觸控拖曳時的預覽框：列出「放開後會看到」的前幾筆事件
+function scrubPeek(to) {
+  const evs = SC.m.evs, at = to + window.innerHeight * 0.25;
+  let i = 0;
+  while (i < evs.length - 1 && evs[i].t < at) i++;
+  if (i === SC.peekI) return;
+  SC.peekI = i;
+  SC.peek.replaceChildren(...evs.slice(i, i + 6).map((x) => el("p", "", x.text)));
+  SC.peek.hidden = !evs.length;
 }
 
 function setupScrubber() {
@@ -778,11 +775,9 @@ function setupScrubber() {
   box.append(thumb);
   document.body.append(box);
   SC.box = box; SC.thumb = thumb;
-  if (new URLSearchParams(location.search).get("debug") === "scrub") { // 網址加 ?debug=scrub 才顯示除錯數字
-    SC.log = el("div", "");
-    SC.log.style.cssText = "position:fixed;left:8px;right:8px;bottom:8px;z-index:999;padding:8px;background:#000;color:#fff;font-size:14px;pointer-events:none";
-    document.body.append(SC.log);
-  }
+  SC.peek = el("div", "scrub-peek");
+  SC.peek.hidden = true;
+  document.body.append(SC.peek);
 
   const begin = () => {
     SC.drag = true;
@@ -800,7 +795,7 @@ function setupScrubber() {
     SC.y0 = SC.y; SC.s0 = window.scrollY; SC.py = null;
     SC.touch = e.pointerType !== "mouse"; SC.to = null;
     SC.grab = e.clientY - SC.y;
-    SC.fy = SC.ly = e.clientY; SC.ls = window.scrollY;
+    SC.peekI = -1;
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
@@ -808,11 +803,7 @@ function setupScrubber() {
   });
   thumb.addEventListener("pointermove", (e) => {
     if (!SC.drag || !SC.pend || e.pointerId !== SC.pend.id) return;
-    if (!SC.touch) { scrubMove(e.clientY); return; }
-    const d = touchDelta(e.clientY);
-    SC.fy += d;
-    scrubMove(SC.fy);
-    if (SC.log) SC.log.textContent = `clientY ${e.clientY.toFixed(0)}｜screenY ${e.screenY.toFixed(0)}｜scrollY ${window.scrollY.toFixed(0)}｜移動 ${d.toFixed(0)}`;
+    scrubMove(e.clientY);
   });
   const end = (e) => {
     if (!SC.pend || (e && e.pointerId !== SC.pend.id)) return;
@@ -820,9 +811,8 @@ function setupScrubber() {
     if (SC.drag) {
       if (SC.py !== null) scrubUpdate(); // 放開前最後一次移動也要套用
       SC.drag = false;
-      clearTimeout(SC.jumpT);
-      scrubFollow(); // 放開時一定停在最後的位置
-      SC.to = null;
+      SC.peek.hidden = true;
+      if (SC.to !== null) { window.scrollTo({ top: SC.to, behavior: "instant" }); SC.to = null; }
       thumb.blur();
       box.classList.remove("drag");
       document.documentElement.classList.remove("scrubbing");
