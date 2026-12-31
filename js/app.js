@@ -1426,6 +1426,7 @@ function warpLoad(url) {
       c.width = Math.max(1, Math.round(img.naturalWidth * sc)); c.height = Math.max(1, Math.round(img.naturalHeight * sc));
       c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
       c.ratio = c.width / c.height;
+      c.born = performance.now(); // 用來讓剛載好的照片淡入
       WP.thumbs.set(url, c);
     } catch (e) { WP.thumbs.set(url, null); }
   };
@@ -1466,7 +1467,6 @@ function warpPlace(c, z, wide, keep) {
 
 function warpSetPhotos(list) {
   WP.pool = list || [];
-  WP.listed = true;
   if (!WP.c) return;
   for (const c of WP.cards) if (!c.url) c.url = warpNextPhoto();
   for (const c of WP.xcards) if (!c.url) c.url = warpNextPhoto(); // 額外照片也先載入，進入時才不會是空白
@@ -1525,6 +1525,11 @@ function warpFrame(now) {
 
   ctx.clearRect(0, 0, W, H);
 
+  // 剛載入完成：整個星空從遠方慢慢靠近（far 由大變 0），同時淡入
+  const born = entering ? 1 : Math.min(1, (now - WP.readyAt) / 2800);
+  const appear = 1 - Math.pow(1 - born, 3), far = (1 - appear) * WZ * 1.3;
+  ctx.globalAlpha = appear;
+
   // ---- 星點：分 8 組（4 種遠近 × 白／金），每組一次畫完，比逐顆畫快 ----
   WP.cnt.fill(0);
   const seg = WP.seg;
@@ -1532,7 +1537,7 @@ function warpFrame(now) {
     if (s.ex && !entering) continue; // 額外的星點只在進入時出現
     s.z -= dz;
     if (s.z <= 40) { const a = Math.random() * 6.2832, r = s.ex ? 110 + Math.sqrt(Math.random()) * 900 : 40 + Math.sqrt(Math.random()) * 1500; s.x = Math.cos(a) * r; s.y = Math.sin(a) * r; s.z += WZ; }
-    const k1 = f / s.z, k2 = f / (s.z + L);
+    const k1 = f / (s.z + far), k2 = f / (s.z + far + L);
     const x1 = cx + (s.x - camX) * k1, y1 = cy + (s.y - camY) * k1;
     if (x1 < -50 || x1 > W + 50 || y1 < -50 || y1 > H + 50) continue;
     const d = s.z / WZ, b = (d < 0.25 ? 3 : d < 0.5 ? 2 : d < 0.75 ? 1 : 0) + (s.g ? 4 : 0);
@@ -1556,21 +1561,21 @@ function warpFrame(now) {
   for (const c of cl) { c.z -= dz; if (c.z < WZ_NEAR) warpPlace(c, WZ + Math.random() * 300, c.ex); }
   cl.sort((a, b) => b.z - a.z);
   const pa = entering ? 0.62 + 0.3 * Math.min(1, (now - WP.enterAt) / 600) : 0.62;
-  const appear = entering ? 1 : Math.min(1, (now - WP.readyAt) / 800); // 載入完成後照片淡入
   for (const c of cl) {
     if (!WP.ready && !entering) break; // 首頁還在載入：只畫星點，不畫照片
     const th = c.url ? WP.thumbs.get(c.url) : null;
     if (!th && !(entering && c.ex)) continue; // 沒有縮圖：只有進入動畫的額外物件會畫成相框
     const fade = Math.min(1, (WZ - c.z) / 650) * Math.min(1, (c.z - 150) / 320);
     if (fade <= 0) continue;
-    const k = f / c.z, sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
+    const k = f / (c.z + far), sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
     const ratio = th ? th.ratio : c.ph;
     const long = 360 * k, w = ratio >= 1 ? long : long * ratio, h = ratio >= 1 ? long / ratio : long;
     if (sx + w / 2 < 0 || sx - w / 2 > W || sy + h / 2 < 0 || sy - h / 2 > H) continue;
-    ctx.globalAlpha = fade * pa * appear;
+    const soft = appear * (th && !entering ? Math.min(1, (now - th.born) / 900) : 1);
+    ctx.globalAlpha = fade * pa * soft;
     if (th) ctx.drawImage(th, sx - w / 2, sy - h / 2, w, h);
     else { ctx.fillStyle = "rgba(243,239,230,.08)"; ctx.fillRect(sx - w / 2, sy - h / 2, w, h); ctx.strokeStyle = "rgba(232,196,72,.9)"; ctx.lineWidth = 1.5; ctx.strokeRect(sx - w / 2, sy - h / 2, w, h); }
-    ctx.globalAlpha = fade * 0.4 * appear;
+    ctx.globalAlpha = fade * 0.4 * soft;
     ctx.strokeStyle = "#f3efe6"; ctx.lineWidth = 1;
     ctx.strokeRect(sx - w / 2, sy - h / 2, w, h);
   }
@@ -1953,22 +1958,14 @@ function returnHome() {
   setTimeout(() => { intro.classList.remove("arriving", "returning"); homeBusy = false; }, 1500);
   intro.focus({ preventScroll: true });
 }
-// 首頁分兩段：先只有黑色星空，字型和照片都準備好（最多等 6 秒）才顯示標題與照片
+// 首頁載入中只等標題字型（最多 2 秒）；照片不用等，載好一張就從遠方淡入一張
 function introReady() {
-  const start = performance.now();
   const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
-  let fontsOk = false;
-  Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
-    lf("500 20px 'Noto Sans TC'", "繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Michael Jackson: the HIStory Timeline")])
-    .then(() => { fontsOk = true; });
-  return new Promise((resolve) => {
-    const check = () => {
-      const photosOk = WP.listed && (WP.cards || []).every((c) => !c.url || WP.thumbs.has(c.url));
-      if ((fontsOk && photosOk) || performance.now() - start > 6000) resolve();
-      else setTimeout(check, 100);
-    };
-    check();
-  });
+  return Promise.race([
+    Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
+      lf("500 20px 'Noto Sans TC'", "繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Michael Jackson: the HIStory Timeline")]),
+    new Promise((r) => setTimeout(r, 2000)),
+  ]);
 }
 function showIntroContent(fade) {
   $("intro").classList.remove("loading");
