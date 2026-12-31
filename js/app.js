@@ -237,19 +237,26 @@ function closeLightbox() {
   document.body.classList.remove("noscroll");
 }
 
-// 接受完整網址（watch?v= / youtu.be / embed / shorts）或 11 碼影片 ID
+// 接受完整網址（watch?v= / youtu.be / embed / shorts / live）或 11 碼影片 ID。
+// 沒寫 https://、前後夾了文字或括號、網址帶 ?si= 之類的參數也可以
 function parseYouTube(v) {
   if (!v) return null;
   v = String(v).trim();
   const ok = (s) => /^[\w-]{11}$/.test(s || "");
   if (ok(v)) return { id: v, start: 0 };
+  // 從字串裡抓出 YouTube 網址（只取網址可用的字元，後面黏著的中文或符號會自動排除）
+  const m = /(?:https?:\/\/)?(?:[\w-]+\.)*(?:youtu\.be|youtube\.com|youtube-nocookie\.com)\/[\w\-.~%\/?=&#+]*/i.exec(v);
+  if (!m) return null;
   try {
-    const u = new URL(v);
-    let id = null;
-    if (u.hostname.includes("youtu.be")) id = u.pathname.slice(1);
-    else if (/^\/(embed|shorts|live)\//.test(u.pathname)) id = u.pathname.split("/")[2];
+    const u = new URL(/^https?:/i.test(m[0]) ? m[0] : "https://" + m[0]);
+    const path = u.pathname.split("/").filter(Boolean);
+    let id;
+    if (/(^|\.)youtu\.be$/i.test(u.hostname)) id = path[0];
+    else if (/^(embed|shorts|live)$/.test(path[0])) id = path[1];
     else id = u.searchParams.get("v");
-    const start = parseInt(u.searchParams.get("t") || u.searchParams.get("start") || "0", 10) || 0;
+    // 起始時間：90、90s、1m30s、1h2m3s 都可以
+    const t = /^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/.exec(u.searchParams.get("t") || u.searchParams.get("start") || "");
+    const start = t ? (+t[1] || 0) * 3600 + (+t[2] || 0) * 60 + (+t[3] || 0) : 0;
     return ok(id) ? { id, start } : null;
   } catch (e) { return null; }
 }
@@ -1044,19 +1051,43 @@ function buildRecent() {
   };
   const dotDate = (d) => { const p = dateParts(d || ""); return [p.y, p.m, p.d].filter(Boolean).join("."); };
 
-  const eventList = el("ul", "rc-list");
-  for (const c of events) {
+  // 一個事件列：時間軸上找得到就能點過去
+  const eventRow = (c, addedAt) => {
     const ev = (DATA.events || []).find((e) => c.id && e.id === c.id)
       || (DATA.events || []).find((e) => e.date === c.date && (e.title_zh || e.title) === c.title);
     const item = el(ev ? "button" : "div", "rc-item"); // 時間軸上找不到的項目只顯示、不能點
-    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
-    item.append(el("span", "rc-meta", dotDate(c.date) + (added ? `　｜　${+added[1]}/${+added[2]} 新增` : "")), el("span", "rc-title", c.title));
+    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(addedAt || "");
+    const meta = [c.date ? dotDate(c.date) : "", added ? `${+added[1]}/${+added[2]} 新增` : ""].filter(Boolean).join("　｜　");
+    item.append(el("span", "rc-meta", meta), el("span", "rc-title", c.title));
     if (ev) {
       item.type = "button";
       item.addEventListener("click", () => { shut(); jumpToEvent(ev._i); });
     }
-    const li = el("li"); li.append(item); eventList.append(li);
-  }
+    const li = el("li"); li.append(item);
+    return li;
+  };
+  // 彙總列（有 "items" 明細）：點一下展開／收起這次更新了哪些
+  const groupRow = (c) => {
+    const list = el("ul", "rc-list rc-sub");
+    list.append(...valid(c.items).map((x) => eventRow(x, "")));
+    list.hidden = true;
+    const head = el("button", "rc-item rc-group");
+    head.type = "button";
+    head.setAttribute("aria-expanded", "false");
+    const added = /^\d{4}-(\d{2})-(\d{2})/.exec(c.added_at || "");
+    const hint = el("span", "rc-more", "查看明細 ▾");
+    head.append(el("span", "rc-meta", added ? `${+added[1]}/${+added[2]} 更新` : ""), el("span", "rc-title", c.title), hint);
+    head.addEventListener("click", () => {
+      list.hidden = !list.hidden;
+      head.setAttribute("aria-expanded", String(!list.hidden));
+      hint.textContent = list.hidden ? "查看明細 ▾" : "收起明細 ▴";
+    });
+    const li = el("li"); li.append(head, list);
+    return li;
+  };
+
+  const eventList = el("ul", "rc-list");
+  for (const c of events) eventList.append(valid(c.items).length ? groupRow(c) : eventRow(c, c.added_at));
 
   const featureList = el("ul", "rc-list");
   for (const f of features) {
