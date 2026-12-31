@@ -1490,6 +1490,7 @@ function warpFrame(now) {
   WP.raf = requestAnimationFrame(warpFrame);
   const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
   WP.last = now;
+  WP.frames = (WP.frames || 0) + 1; // 進入時用來確認動畫真的有畫出來
   if (!WP.ready && !WP.enterAt) return; // 載入中：畫布不畫任何東西
   if (!WP.lowQ && !WP.enterAt && now - WP.t0 > 600 && now - WP.t0 < 6000) { // 效能偵測：連續太多幀太慢，就自動降低畫質（解析度降為 1x、星點與照片減半）
     WP.slow = (WP.slow || 0) + (dt > 0.034 ? 1 : 0);
@@ -1882,13 +1883,16 @@ function playEnterSound() {
 const ENTER_HIT = 1.9; // 音效重音出現的秒數：畫面在這一刻切到時間軸（換音效時改這裡）
 // 依音檔實際播放到的位置等重音，手機出聲稍有延遲也對得上；沒有聲音時改用計時
 function waitEnterHit() {
-  const t0 = performance.now();
+  const t0 = performance.now(), f0 = WP.frames || 0;
   return new Promise((resolve) => {
     const tick = () => {
       const waited = (performance.now() - t0) / 1000;
       const playing = !enterSound.paused && enterSound.currentTime > 0;
       const hit = playing ? enterSound.currentTime >= ENTER_HIT : waited >= ENTER_HIT;
-      if (hit || waited >= ENTER_HIT + 0.7) resolve();
+      // 有些手機瀏覽器回報的音檔位置不準（會立刻切走）或一時卡住（畫面沒更新），
+      // 所以另外要求：至少飛滿實際時間、且畫出夠多幀；最久等 3.5 秒
+      const seen = waited >= ENTER_HIT - 0.3 && (WP.frames || 0) - f0 >= 45;
+      if ((seen && (hit || waited >= ENTER_HIT + 0.7)) || waited >= 3.5) resolve();
       else setTimeout(tick, 16);
     };
     tick();
