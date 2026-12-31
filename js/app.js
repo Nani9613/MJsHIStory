@@ -1439,6 +1439,10 @@ function warpLoad(url) {
 function warpNextPhoto() {
   const n = WP.pool.length;
   if (!n) return null;
+  if (WP.ready) { // 開始播放後只輪流用已經備妥的照片，不再邊飛邊下載、解碼（手機卡頓的主因）
+    const ok = [...WP.thumbs.keys()].filter((u) => WP.thumbs.get(u));
+    if (ok.length >= 8) return ok[WP.pi++ % ok.length];
+  }
   if (WP.thumbs.size > 40) { // 縮圖太多就丟掉最舊且沒在使用的，控制記憶體
     const used = new Set(WP.cards.concat(WP.xcards).map((c) => c.url));
     for (const k of WP.thumbs.keys()) { if (!used.has(k)) { WP.thumbs.delete(k); if (WP.thumbs.size <= 32) break; } }
@@ -1467,6 +1471,7 @@ function warpPlace(c, z, wide, keep) {
 
 function warpSetPhotos(list) {
   WP.pool = list || [];
+  WP.listed = true;
   if (!WP.c) return;
   for (const c of WP.cards) if (!c.url) c.url = warpNextPhoto();
   for (const c of WP.xcards) if (!c.url) c.url = warpNextPhoto(); // 額外照片也先載入，進入時才不會是空白
@@ -1476,7 +1481,7 @@ function warpResize() {
   const c = WP.c; if (!c) return;
   const r = c.getBoundingClientRect();
   WP.W = r.width; WP.H = r.height;
-  WP.dpr = Math.min(window.devicePixelRatio || 1, WP.lowQ ? 1 : 1.5);
+  WP.dpr = Math.min(window.devicePixelRatio || 1, WP.lowQ || WP.W < 640 ? 1 : 1.5); // 手機用 1 倍解析度
   c.width = Math.round(WP.W * WP.dpr); c.height = Math.round(WP.H * WP.dpr);
   WP.ctx.setTransform(WP.dpr, 0, 0, WP.dpr, 0, 0);
   WP.f = Math.max(WP.W, WP.H) * 0.62;
@@ -1727,7 +1732,7 @@ const PT_DEPTH = { ".ln-zh>span": 0.03, ".ln-en>span": 0.03, ".sub-t": 0.05, ".m
 function ptBuild() {
   const c = PT.canvas, cr = c.getBoundingClientRect();
   PT.W = cr.width; PT.H = cr.height;
-  PT.dpr = Math.min(window.devicePixelRatio || 1, 2);
+  PT.dpr = Math.min(window.devicePixelRatio || 1, PT_MOBILE.matches ? 1.5 : 2);
   PT.S = Math.min(3, Math.max(2, Math.ceil(window.devicePixelRatio || 1)));
   c.width = Math.round(PT.W * PT.dpr); c.height = Math.round(PT.H * PT.dpr);
   PT.ctx.setTransform(PT.dpr, 0, 0, PT.dpr, 0, 0);
@@ -1748,7 +1753,7 @@ function ptBuild() {
       for (let i = n0; i < targets.length; i++) targets[i].f = PT_DEPTH[sel]; // 這組粒子的景深（越大越近、越跟著鏡頭動）
     }
     boost++;
-  } while (targets.length > 9000 && boost < 5);
+  } while (targets.length > (PT_MOBILE.matches ? 3500 : 9000) && boost < 5); // 手機粒子少一點
   const parts = PT.parts;
   targets.forEach((t, i) => {
     let p = parts[i];
@@ -1958,14 +1963,23 @@ function returnHome() {
   setTimeout(() => { intro.classList.remove("arriving", "returning"); homeBusy = false; }, 1500);
   intro.focus({ preventScroll: true });
 }
-// 首頁載入中只等標題字型（最多 2 秒）；照片不用等，載好一張就從遠方淡入一張
+// 首頁全部備妥才顯示：時間軸資料、標題字型、首頁照片（下載、解碼、縮圖都做完）。最多等 12 秒
 function introReady() {
+  const start = performance.now();
   const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
-  return Promise.race([
-    Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
-      lf("500 20px 'Noto Sans TC'", "繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Michael Jackson: the HIStory Timeline")]),
-    new Promise((r) => setTimeout(r, 2000)),
-  ]);
+  let fontsOk = false;
+  Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
+    lf("500 20px 'Noto Sans TC'", "繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Michael Jackson: the HIStory Timeline")])
+    .then(() => { fontsOk = true; });
+  return new Promise((resolve) => {
+    const check = () => {
+      // listed：timeline.json 已讀完（時間軸也排好版）並拿到照片清單
+      const photosOk = WP.listed && (WP.cards || []).concat(WP.xcards || []).every((c) => !c.url || WP.thumbs.has(c.url));
+      if ((fontsOk && photosOk) || performance.now() - start > 12000) setTimeout(resolve, 150);
+      else setTimeout(check, 100);
+    };
+    check();
+  });
 }
 function showIntroContent(fade) {
   $("intro").classList.remove("loading");
