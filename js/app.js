@@ -1966,21 +1966,7 @@ function returnHome() {
   setTimeout(() => { intro.classList.remove("arriving", "returning"); homeBusy = false; }, 1500);
   intro.focus({ preventScroll: true });
 }
-// 進入動畫的音效先整個下載好（放在記憶體），點擊當下不用再等網路
-let soundReady = null;
-function preloadEnterSound() {
-  return soundReady || (soundReady = fetch("audio/enter.mp3")
-    .then((r) => (r.ok ? r.blob() : null))
-    .then((b) => { if (b && enterSound.paused) { enterSound.src = URL.createObjectURL(b); enterSound.load(); } })
-    .catch(() => {})); // 沒有音效檔也照常進入
-}
-// 進入動畫要用的照片先在畫布上畫一次，避免第一次飛行時才處理圖片而頓一下
-function warpWarm() {
-  if (!WP.ctx) return;
-  for (const th of WP.thumbs.values()) if (th) WP.ctx.drawImage(th, 0, 0, 2, 2);
-  WP.ctx.clearRect(0, 0, 4, 4);
-}
-// 首頁全部備妥才顯示：時間軸資料、標題字型、首頁照片（下載、解碼、縮圖都做完）、進入動畫的照片與音效。最多等 12 秒
+// 首頁全部備妥才顯示：時間軸資料、標題字型、首頁照片（下載、解碼、縮圖都做完）。最多等 12 秒
 function introReady() {
   const start = performance.now();
   const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
@@ -1988,13 +1974,11 @@ function introReady() {
   Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
     lf("500 20px 'Noto Sans TC'", "繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Michael Jackson: the HIStory Timeline")])
     .then(() => { fontsOk = true; });
-  let soundOk = false;
-  preloadEnterSound().then(() => { soundOk = true; });
   return new Promise((resolve) => {
     const check = () => {
       // listed：timeline.json 已讀完（時間軸也排好版）並拿到照片清單
       const photosOk = WP.listed && (WP.cards || []).concat(WP.xcards || []).every((c) => !c.url || WP.thumbs.has(c.url));
-      if ((fontsOk && soundOk && photosOk) || performance.now() - start > 12000) { warpWarm(); setTimeout(resolve, 150); }
+      if ((fontsOk && photosOk) || performance.now() - start > 12000) setTimeout(resolve, 150);
       else setTimeout(check, 100);
     };
     check();
