@@ -754,6 +754,17 @@ function scrubPoke() { // 顯示年份，停止移動 0.9 秒後淡出（拖曳�
 
 function scrubMove(clientY) { SC.py = clientY; scrubSchedule(); }
 
+// 觸控時的手指移動量：只看「和上一次相比」動了多少。iOS 邊捲頁邊回報的座標可能混進頁面位移，
+// 所以突然的大跳動會嘗試扣掉頁面位移，並限制單次最大移動量，滑塊才不會瞬間衝到頭尾
+const MAX_STEP = 40;
+function touchDelta(clientY) {
+  const sy = window.scrollY, ds = sy - SC.ls;
+  let d = clientY - SC.ly;
+  SC.ly = clientY; SC.ls = sy;
+  if (Math.abs(d) > MAX_STEP) d = [d, d - ds, d + ds].reduce((x, y) => (Math.abs(y) < Math.abs(x) ? y : x));
+  return Math.min(MAX_STEP, Math.max(-MAX_STEP, d));
+}
+
 function setupScrubber() {
   if (SC.box) return;
   const box = el("div", "scrub");
@@ -767,6 +778,11 @@ function setupScrubber() {
   box.append(thumb);
   document.body.append(box);
   SC.box = box; SC.thumb = thumb;
+  if (new URLSearchParams(location.search).get("debug") === "scrub") { // 網址加 ?debug=scrub 才顯示除錯數字
+    SC.log = el("div", "");
+    SC.log.style.cssText = "position:fixed;left:8px;right:8px;bottom:8px;z-index:999;padding:8px;background:#000;color:#fff;font-size:14px;pointer-events:none";
+    document.body.append(SC.log);
+  }
 
   const begin = () => {
     SC.drag = true;
@@ -784,7 +800,7 @@ function setupScrubber() {
     SC.y0 = SC.y; SC.s0 = window.scrollY; SC.py = null;
     SC.touch = e.pointerType !== "mouse"; SC.to = null;
     SC.grab = e.clientY - SC.y;
-    SC.cy0 = e.clientY; SC.scr0 = e.screenY;
+    SC.fy = SC.ly = e.clientY; SC.ls = window.scrollY;
     SC.pend = { id: e.pointerId };
     try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
     begin();
@@ -792,8 +808,11 @@ function setupScrubber() {
   });
   thumb.addEventListener("pointermove", (e) => {
     if (!SC.drag || !SC.pend || e.pointerId !== SC.pend.id) return;
-    // 觸控：用螢幕座標算手指移動量。iOS 邊捲動邊回報的 clientY 可能跟著頁面位移而亂跳
-    scrubMove(SC.touch ? SC.cy0 + (e.screenY - SC.scr0) : e.clientY);
+    if (!SC.touch) { scrubMove(e.clientY); return; }
+    const d = touchDelta(e.clientY);
+    SC.fy += d;
+    scrubMove(SC.fy);
+    if (SC.log) SC.log.textContent = `clientY ${e.clientY.toFixed(0)}｜screenY ${e.screenY.toFixed(0)}｜scrollY ${window.scrollY.toFixed(0)}｜移動 ${d.toFixed(0)}`;
   });
   const end = (e) => {
     if (!SC.pend || (e && e.pointerId !== SC.pend.id)) return;
