@@ -356,7 +356,7 @@ footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center
   .theme-toggle{right:10px;bottom:52px;padding:6px 12px;font-size:.75rem}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:var(--bg)}html[data-theme=dark]{--glass:#181818}}
-@media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.links a{animation:none!important}body.entering .layout,body.entering footer{animation:none}.reveal,.reveal::before{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.panel,.panel>*{transition:none!important}.era-list,.era-list a{transition:none!important}html{scroll-behavior:auto}.more,.gbody,.chev,.era-group,.era-chev{transition:none}.links a{animation:none!important}}
 
 
 /* 今日語錄：像書上的引文。襯線字體（Noto Serif TC）、偏暖的深色字。
@@ -577,3 +577,18 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 .fab-toggle:hover{border-color:var(--gold-b)}
 body.intro-open .fab{display:none}
 @media(max-width:639px){.fab{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));gap:8px}.fab-toggle{width:36px;height:36px}}
+
+/* App 內建瀏覽器：禁止自動放大文字；空間不夠時讓內容換行，不要撐破版面 */
+html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+.body,.ev h3,.today-item .tt,.rc-title,.rc-desc{min-width:0;overflow-wrap:anywhere}
+.foot-row,.foot-links,.rc-tabs{flex-wrap:wrap}
+
+/* 首頁載入中：只留黑色星空，標題和其他內容等資源備妥才出現（進場動畫那時才開始播） */
+.intro.loading .intro-inner,.intro.loading .pt-canvas{visibility:hidden;transition:none}
+.intro.loading .intro-inner *{animation:none!important}
+
+/* 載入中：全黑畫面，正中央顯示小字「載入中...」；載好後文字淡出，星空和照片從遠方出現 */
+.intro.loading{cursor:default}
+.intro.loading .warp-canvas,.intro.loading .warp-shade{visibility:hidden}
+.intro::after{content:"載入中...";opacity:0;pointer-events:none;transition:opacity .7s ease;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
+.intro.loading::after{opacity:1;transition:none}

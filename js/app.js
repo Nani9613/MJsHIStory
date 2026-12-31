@@ -1,3 +1,30 @@
+/* ---------- 抵銷 App 內建瀏覽器／WebView 的字體放大 ----------
+   部分瀏覽器會依系統或 App 的字級設定把網頁文字放大（CSS 擋不住），造成跑版。
+   做法：量一下 20px 實際變成多少，放大了就把根字級等比例調小（全站字級都用 rem，會一起還原）。 */
+function fixTextZoom() {
+  const root = document.documentElement;
+  root.style.fontSize = "";
+  const probe = document.createElement("div");
+  probe.style.cssText = "position:absolute;visibility:hidden;font-size:20px";
+  document.body.append(probe);
+  const size = () => parseFloat(getComputedStyle(probe).fontSize);
+  const ratio = size() / 20;
+  if (ratio > 1.01) {
+    const want = parseFloat(getComputedStyle(root).fontSize) / ratio; // 原本設計的根字級
+    let px = want / ratio;
+    root.style.fontSize = `${px}px`;
+    probe.style.fontSize = "1rem";
+    const got = size(); // 再量一次，不同瀏覽器的 rem 算法不同時做修正
+    if (got > 0 && Math.abs(got - want) > 0.3) root.style.fontSize = `${px * want / got}px`;
+  }
+  probe.remove();
+}
+fixTextZoom();
+let zoomWidth = window.innerWidth;
+window.addEventListener("resize", () => { // 只有寬度改變（轉向、分割畫面）才重算
+  if (window.innerWidth !== zoomWidth) { zoomWidth = window.innerWidth; fixTextZoom(); }
+});
+
 // 網站程式：讀取 data/timeline.json，產生時間軸、篩選與搜尋。一般情況不需要修改此檔。
 let DATA = null;
 const activeTags = new Set(); // 目前選取的標籤（空 = 全部；多選時符合任一個即顯示）
@@ -498,9 +525,8 @@ function render() {
 function startReveal() {
   if (!tlReady) return; // 時間軸真的出現在畫面上之後才播放（資料晚到、進站畫面還蓋著時不能先播）
   const items = document.querySelectorAll(".reveal");
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (io) io.disconnect();
-  if (reduce || !("IntersectionObserver" in window)) {
+  if (io) io.disconnect(); // 進場動畫一律播放，不受系統「減少動態效果」影響
+  if (!("IntersectionObserver" in window)) {
     items.forEach((i) => i.classList.add("in"));
     return;
   }
@@ -1399,6 +1425,7 @@ function warpLoad(url) {
       c.width = Math.max(1, Math.round(img.naturalWidth * sc)); c.height = Math.max(1, Math.round(img.naturalHeight * sc));
       c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
       c.ratio = c.width / c.height;
+      c.born = performance.now(); // 用來讓剛載好的照片淡入
       WP.thumbs.set(url, c);
     } catch (e) { WP.thumbs.set(url, null); }
   };
@@ -1411,6 +1438,10 @@ function warpLoad(url) {
 function warpNextPhoto() {
   const n = WP.pool.length;
   if (!n) return null;
+  if (WP.ready) { // 開始播放後只輪流用已經備妥的照片，不再邊飛邊下載、解碼（手機卡頓的主因）
+    const ok = [...WP.thumbs.keys()].filter((u) => WP.thumbs.get(u));
+    if (ok.length >= 8) return ok[WP.pi++ % ok.length];
+  }
   if (WP.thumbs.size > 40) { // 縮圖太多就丟掉最舊且沒在使用的，控制記憶體
     const used = new Set(WP.cards.concat(WP.xcards).map((c) => c.url));
     for (const k of WP.thumbs.keys()) { if (!used.has(k)) { WP.thumbs.delete(k); if (WP.thumbs.size <= 32) break; } }
@@ -1439,6 +1470,7 @@ function warpPlace(c, z, wide, keep) {
 
 function warpSetPhotos(list) {
   WP.pool = list || [];
+  WP.listed = true;
   if (!WP.c) return;
   for (const c of WP.cards) if (!c.url) c.url = warpNextPhoto();
   for (const c of WP.xcards) if (!c.url) c.url = warpNextPhoto(); // 額外照片也先載入，進入時才不會是空白
@@ -1448,7 +1480,7 @@ function warpResize() {
   const c = WP.c; if (!c) return;
   const r = c.getBoundingClientRect();
   WP.W = r.width; WP.H = r.height;
-  WP.dpr = Math.min(window.devicePixelRatio || 1, WP.lowQ ? 1 : 1.5);
+  WP.dpr = Math.min(window.devicePixelRatio || 1, WP.lowQ || WP.W < 640 ? 1 : 1.5); // 手機用 1 倍解析度
   c.width = Math.round(WP.W * WP.dpr); c.height = Math.round(WP.H * WP.dpr);
   WP.ctx.setTransform(WP.dpr, 0, 0, WP.dpr, 0, 0);
   WP.f = Math.max(WP.W, WP.H) * 0.62;
@@ -1458,6 +1490,8 @@ function warpFrame(now) {
   WP.raf = requestAnimationFrame(warpFrame);
   const dt = Math.min(0.05, (now - WP.last) / 1000 || 0.016);
   WP.last = now;
+  WP.frames = (WP.frames || 0) + 1; // 進入時用來確認動畫真的有畫出來
+  if (!WP.ready && !WP.enterAt) return; // 載入中：畫布不畫任何東西
   if (!WP.lowQ && !WP.enterAt && now - WP.t0 > 600 && now - WP.t0 < 6000) { // 效能偵測：連續太多幀太慢，就自動降低畫質（解析度降為 1x、星點與照片減半）
     WP.slow = (WP.slow || 0) + (dt > 0.034 ? 1 : 0);
     if (WP.slow > 25) {
@@ -1496,6 +1530,11 @@ function warpFrame(now) {
 
   ctx.clearRect(0, 0, W, H);
 
+  // 剛載入完成：整個星空從遠方慢慢靠近（far 由大變 0），同時淡入
+  const born = entering ? 1 : Math.min(1, (now - WP.readyAt) / 2800);
+  const appear = 1 - Math.pow(1 - born, 3), far = (1 - appear) * WZ * 1.3;
+  ctx.globalAlpha = appear;
+
   // ---- 星點：分 8 組（4 種遠近 × 白／金），每組一次畫完，比逐顆畫快 ----
   WP.cnt.fill(0);
   const seg = WP.seg;
@@ -1503,7 +1542,7 @@ function warpFrame(now) {
     if (s.ex && !entering) continue; // 額外的星點只在進入時出現
     s.z -= dz;
     if (s.z <= 40) { const a = Math.random() * 6.2832, r = s.ex ? 110 + Math.sqrt(Math.random()) * 900 : 40 + Math.sqrt(Math.random()) * 1500; s.x = Math.cos(a) * r; s.y = Math.sin(a) * r; s.z += WZ; }
-    const k1 = f / s.z, k2 = f / (s.z + L);
+    const k1 = f / (s.z + far), k2 = f / (s.z + far + L);
     const x1 = cx + (s.x - camX) * k1, y1 = cy + (s.y - camY) * k1;
     if (x1 < -50 || x1 > W + 50 || y1 < -50 || y1 > H + 50) continue;
     const d = s.z / WZ, b = (d < 0.25 ? 3 : d < 0.5 ? 2 : d < 0.75 ? 1 : 0) + (s.g ? 4 : 0);
@@ -1528,18 +1567,20 @@ function warpFrame(now) {
   cl.sort((a, b) => b.z - a.z);
   const pa = entering ? 0.62 + 0.3 * Math.min(1, (now - WP.enterAt) / 600) : 0.62;
   for (const c of cl) {
+    if (!WP.ready && !entering) break; // 首頁還在載入：只畫星點，不畫照片
     const th = c.url ? WP.thumbs.get(c.url) : null;
     if (!th && !(entering && c.ex)) continue; // 沒有縮圖：只有進入動畫的額外物件會畫成相框
     const fade = Math.min(1, (WZ - c.z) / 650) * Math.min(1, (c.z - 150) / 320);
     if (fade <= 0) continue;
-    const k = f / c.z, sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
+    const k = f / (c.z + far), sx = cx + (c.x - camX) * k, sy = cy + (c.y - camY) * k;
     const ratio = th ? th.ratio : c.ph;
     const long = 360 * k, w = ratio >= 1 ? long : long * ratio, h = ratio >= 1 ? long / ratio : long;
     if (sx + w / 2 < 0 || sx - w / 2 > W || sy + h / 2 < 0 || sy - h / 2 > H) continue;
-    ctx.globalAlpha = fade * pa;
+    const soft = appear * (th && !entering ? Math.min(1, (now - th.born) / 900) : 1);
+    ctx.globalAlpha = fade * pa * soft;
     if (th) ctx.drawImage(th, sx - w / 2, sy - h / 2, w, h);
     else { ctx.fillStyle = "rgba(243,239,230,.08)"; ctx.fillRect(sx - w / 2, sy - h / 2, w, h); ctx.strokeStyle = "rgba(232,196,72,.9)"; ctx.lineWidth = 1.5; ctx.strokeRect(sx - w / 2, sy - h / 2, w, h); }
-    ctx.globalAlpha = fade * 0.4;
+    ctx.globalAlpha = fade * 0.4 * soft;
     ctx.strokeStyle = "#f3efe6"; ctx.lineWidth = 1;
     ctx.strokeRect(sx - w / 2, sy - h / 2, w, h);
   }
@@ -1584,7 +1625,7 @@ function warpBoost() {
   for (const s of WP.stars) if (s.ex) s.z = 100 + Math.random() * WZ;
   WP.xcards.forEach((c, i) => { if (!(c.url && WP.thumbs.get(c.url))) c.url = warpNextLoaded() || c.url; warpPlace(c, 450 + (WZ - 450) * (i + Math.random()) / WP.xcards.length, true, true); });
 }
-function warpStop() { cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); window.removeEventListener("deviceorientation", gyroHandler); GY.on = GY.got = false; WP.cards = []; WP.xcards = []; WP.stars = []; WP.thumbs.clear(); }
+function warpStop() {  cancelAnimationFrame(WP.raf); WP.raf = 0; window.removeEventListener("resize", warpResize); window.removeEventListener("deviceorientation", gyroHandler); GY.on = GY.got = false; WP.cards = []; WP.xcards = []; WP.stars = []; WP.thumbs.clear(); }
 
 
 /* ---------- 手機陀螺儀：用傾斜手機取代電腦版的游標 ----------
@@ -1691,7 +1732,7 @@ const PT_DEPTH = { ".ln-zh>span": 0.03, ".ln-en>span": 0.03, ".sub-t": 0.05, ".m
 function ptBuild() {
   const c = PT.canvas, cr = c.getBoundingClientRect();
   PT.W = cr.width; PT.H = cr.height;
-  PT.dpr = Math.min(window.devicePixelRatio || 1, 2);
+  PT.dpr = Math.min(window.devicePixelRatio || 1, PT_MOBILE.matches ? 1.5 : 2);
   PT.S = Math.min(3, Math.max(2, Math.ceil(window.devicePixelRatio || 1)));
   c.width = Math.round(PT.W * PT.dpr); c.height = Math.round(PT.H * PT.dpr);
   PT.ctx.setTransform(PT.dpr, 0, 0, PT.dpr, 0, 0);
@@ -1712,7 +1753,7 @@ function ptBuild() {
       for (let i = n0; i < targets.length; i++) targets[i].f = PT_DEPTH[sel]; // 這組粒子的景深（越大越近、越跟著鏡頭動）
     }
     boost++;
-  } while (targets.length > 9000 && boost < 5);
+  } while (targets.length > (PT_MOBILE.matches ? 3500 : 9000) && boost < 5); // 手機粒子少一點
   const parts = PT.parts;
   targets.forEach((t, i) => {
     let p = parts[i];
@@ -1842,13 +1883,16 @@ function playEnterSound() {
 const ENTER_HIT = 1.9; // 音效重音出現的秒數：畫面在這一刻切到時間軸（換音效時改這裡）
 // 依音檔實際播放到的位置等重音，手機出聲稍有延遲也對得上；沒有聲音時改用計時
 function waitEnterHit() {
-  const t0 = performance.now();
+  const t0 = performance.now(), f0 = WP.frames || 0;
   return new Promise((resolve) => {
     const tick = () => {
       const waited = (performance.now() - t0) / 1000;
       const playing = !enterSound.paused && enterSound.currentTime > 0;
       const hit = playing ? enterSound.currentTime >= ENTER_HIT : waited >= ENTER_HIT;
-      if (hit || waited >= ENTER_HIT + 0.7) resolve();
+      // 有些手機瀏覽器回報的音檔位置不準（會立刻切走）或一時卡住（畫面沒更新），
+      // 所以另外要求：至少飛滿實際時間、且畫出夠多幀；最久等 3.5 秒
+      const seen = waited >= ENTER_HIT - 0.3 && (WP.frames || 0) - f0 >= 45;
+      if ((seen && (hit || waited >= ENTER_HIT + 0.7)) || waited >= 3.5) resolve();
       else setTimeout(tick, 16);
     };
     tick();
@@ -1857,6 +1901,7 @@ function waitEnterHit() {
 function enterSite() {
   if (!introOpen || homeBusy) return;
   const intro = $("intro");
+  if (intro.classList.contains("loading")) return; // 還在載入中，先不能進入
   introOpen = false;
   const reveal = () => {
     document.body.classList.remove("intro-open");
@@ -1911,6 +1956,7 @@ function returnHome() {
     window.scrollTo({ top: 0, behavior: "instant" });
   };
   intro.classList.remove("out", "leaving");
+  showIntroContent(false); // 返回首頁時資源都在快取裡，直接顯示
   intro.hidden = false;
   intro.classList.add("leaving", "arriving", "returning");
   warpStart(); WP.mult = 58;
@@ -1920,6 +1966,29 @@ function returnHome() {
   setTimeout(() => { intro.classList.remove("arriving", "returning"); homeBusy = false; }, 1500);
   intro.focus({ preventScroll: true });
 }
+// 首頁全部備妥才顯示：時間軸資料、標題字型、首頁照片（下載、解碼、縮圖都做完）。最多等 12 秒
+function introReady() {
+  const start = performance.now();
+  const lf = (spec, txt) => (document.fonts ? document.fonts.load(spec, txt).catch(() => {}) : Promise.resolve());
+  let fontsOk = false;
+  Promise.all([lf("700 40px 'Noto Serif TC'", "麥可傑克森"), lf("700 100px 'Bodoni Moda'", "HIStory"),
+    lf("500 20px 'Noto Sans TC'", "繁體中文生涯時間軸"), lf("italic 500 20px 'Bodoni Moda'", "Michael Jackson: the HIStory Timeline")])
+    .then(() => { fontsOk = true; });
+  return new Promise((resolve) => {
+    const check = () => {
+      // listed：timeline.json 已讀完（時間軸也排好版）並拿到照片清單
+      const photosOk = WP.listed && (WP.cards || []).concat(WP.xcards || []).every((c) => !c.url || WP.thumbs.has(c.url));
+      if ((fontsOk && photosOk) || performance.now() - start > 12000) setTimeout(resolve, 150);
+      else setTimeout(check, 100);
+    };
+    check();
+  });
+}
+function showIntroContent(fade) {
+  $("intro").classList.remove("loading");
+  if (!WP.ready) { WP.ready = true; WP.readyAt = fade ? performance.now() : 0; WP.t0 = performance.now(); } // t0：效能偵測從開始播放才算
+}
+
 function setupIntro() {
   const intro = $("intro");
   if (!intro) { introOpen = false; return; }
@@ -1937,7 +2006,11 @@ function setupIntro() {
     if (introOpen && e.key === "Enter" && !e.target.closest("a, button")) { e.preventDefault(); enterSite(); }
   });
   warpStart(); gyroSetup();
-  startParticleText();
+  introReady().then(() => {
+    if (!introOpen) return; // 載入中就已經點進去了
+    showIntroContent(true);
+    startParticleText();
+  });
 }
 
 async function init() {
