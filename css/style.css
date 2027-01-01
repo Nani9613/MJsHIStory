@@ -4,7 +4,7 @@
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   --disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --num:"Oswald","Bebas Neue","Arial Narrow",sans-serif;   /* 年份用的字體 */
-  --dcol:104px;--gap:32px;--ypw:260px;                                /* 日期欄寬、欄距 */
+  --dcol:80px;--gap:24px;--ypw:260px;                                /* 日期欄寬、欄距 */
   --axis:calc(var(--dcol) + var(--gap) / 2);              /* 軸線位置 */
 }
 /* 深色模式（網站右下角按鈕切換） */
@@ -120,7 +120,7 @@ html.theme-anim,html.theme-anim *{transition:background-color .7s ease,color .7s
 
 
 /* ---------- 時間軸捲軸（拖曳金色滑塊移動整條時間軸，並顯示年份） ---------- */
-.scrub{position:fixed;top:var(--scrub-top,0);bottom:0;width:24px;z-index:15;pointer-events:none} /* 軸線本身不接收觸碰，只有滑塊可以拖曳 */
+.scrub{position:fixed;top:var(--scrub-top,0px);height:calc(100vh - var(--scrub-top,0px));height:calc(100svh - var(--scrub-top,0px));width:24px;z-index:15;pointer-events:none} /* 軸線本身不接收觸碰，只有滑塊可以拖曳 */
 .scrub[hidden],body.intro-open .scrub{display:none}
 .scrub-thumb{position:absolute;left:0;right:0;top:0;height:64px;will-change:transform;pointer-events:auto;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 .scrub-bar{position:absolute;left:50%;top:12px;bottom:12px;width:6px;margin-left:-3px;border-radius:3px;background:var(--gold-b);opacity:.5;transition:width .2s,margin .2s,opacity .2s,box-shadow .2s}
@@ -136,7 +136,7 @@ html.scrubbing{scroll-behavior:auto}
 body.scrubbing{-webkit-user-select:none;user-select:none;cursor:grabbing}
 @media(pointer:coarse){.scrub{width:32px}.scrub-thumb{height:72px}}
 @media(max-width:899px){.scrub{--scrub-top:var(--bar-h,46px)}}
-@media(max-width:639px){.scrub-year{font-size:1.7rem}}
+@media(max-width:639px){.scrub-year{font-size:1.5rem}.scrub-tip{right:calc(50% + 11px)}} /* 手機版軸線靠左，年份往內移才不會超出畫面 */
 
 /* 版面：左側選單 + 時間軸（+ 右側年度照片） */
 .layout{max-width:1080px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
@@ -250,6 +250,11 @@ main{min-width:0;padding-top:28px}
 .title-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
 .title-btn .sign::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
 .title-btn .nw{white-space:nowrap}
+.tags{display:inline-block;max-width:100%}
+.eras-pick-i{display:flex;flex:none;font-size:1.5rem;color:var(--gold)}
+.eras-pick-i:empty{display:none}
+.eras-pick-i .ico.ico-blood{transform:scale(1.4)}
+.eras-pick .eras-pick-t{flex:1;min-width:0}
 .ev.open .title-btn .sign::after{content:"－"}
 .ev.open .title-btn,.ev.peek .title-btn{color:var(--gold)}
 .pill{display:inline-block;margin-left:.5em;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
@@ -336,7 +341,8 @@ footer{color:var(--mute);font-size:.74rem;padding:0 20px 112px;text-align:center
 /* 手機：字更小、更鬆，日期欄變窄 */
 @media(max-width:639px){
   html{font-size:14px}
-  :root{--dcol:62px;--gap:24px}
+  :root{--dcol:52px;--gap:18px}
+  #timeline{margin-left:-8px} /* 手機版時間軸再往左貼一點 */
   .hint{font-size:.75rem}
   .era-mark{padding-top:24px}
   .era-mark::before{top:calc(24px + (1.87rem - 17px) / 2)}
@@ -477,7 +483,7 @@ body.intro-open::before{display:none}
 .ys-item img{-webkit-touch-callout:none;-webkit-user-drag:none;pointer-events:none}
 
 /* 時期背景浮水印：濃淡改 opacity，大小改 .ico 的 width／height */
-.era-bg{position:fixed;inset:0;z-index:-1;display:flex;align-items:center;justify-content:center;pointer-events:none;color:var(--ink);opacity:0;will-change:opacity}
+.era-bg{position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;z-index:-1;display:flex;align-items:center;justify-content:center;pointer-events:none;color:var(--ink);opacity:0;will-change:opacity}
 .era-bg.on{opacity:.06}
 /* 電腦、手機都不超出螢幕：寬最多 94vw、高最多 90vh */
 .era-bg .ico{width:min(calc(80vmin * var(--s,1)),94vw);height:min(calc(80vmin * var(--s,1)),90vh);font-size:min(60vw,60vh)}
