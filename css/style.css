@@ -250,6 +250,11 @@ main{min-width:0;padding-top:28px}
 .title-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
 .title-btn .sign::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
 .title-btn .nw{white-space:nowrap}
+.tags{display:inline-block;max-width:100%}
+.eras-pick-i{display:flex;flex:none;font-size:1.5rem;color:var(--gold)}
+.eras-pick-i:empty{display:none}
+.eras-pick-i .ico.ico-blood{transform:scale(1.4)}
+.eras-pick .eras-pick-t{flex:1;min-width:0}
 .ev.open .title-btn .sign::after{content:"－"}
 .ev.open .title-btn,.ev.peek .title-btn{color:var(--gold)}
 .pill{display:inline-block;margin-left:.5em;padding:0 8px;font-size:.72rem;font-weight:500;line-height:1.6;color:var(--c);border:1px solid var(--c);border-radius:99px;vertical-align:middle}
