@@ -1637,10 +1637,10 @@
       ]
     },
     {
-      "id": "ev-1978-08-d38d1a6f01d1",
+      "id": "ev-1978-08-f3450008fe47",
       "date": "1978-08",
       "title": "",
-      "title_zh": "拍攝音樂錄影帶〈Blame It On The Boogie〉",
+      "title_zh": "拍攝〈Blame It On The Boogie〉音樂錄影帶",
       "era": "",
       "tags": [
         "video_film"
@@ -2347,10 +2347,10 @@
       ]
     },
     {
-      "id": "ev-1983-08-20-950e8760635d",
+      "id": "ev-1983-08-20-c7500f701434",
       "date": "1983-08-20",
       "title": "",
-      "title_zh": "與導演 John Landis 討論拍攝音樂短片〈Thriller〉",
+      "title_zh": "與導演 John Landis 討論拍攝〈Thriller〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
@@ -2723,10 +2723,10 @@
       ]
     },
     {
-      "id": "ev-1986-11-19-305ce5ef5ed2",
+      "id": "ev-1986-11-19-1f9ebde5fec4",
       "date": "1986-11-19",
       "title": "",
-      "title_zh": "音樂短片〈Bad〉在美國紐約開拍，為期六週",
+      "title_zh": "拍攝〈Bad〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
@@ -2763,15 +2763,29 @@
       ]
     },
     {
-      "id": "ev-1987-02-9c32dc91df5d",
+      "id": "ev-1987-02-6959567769ca",
       "date": "1987-02",
       "title": "",
-      "title_zh": "音樂短片〈Smooth Criminal〉在美國紐約開拍，為期七週",
+      "title_zh": "拍攝〈Smooth Criminal〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
       ],
       "youtube": "https://www.youtube.com/watch?v=_4swhCc8XAU&t=24s"
+    },
+    {
+      "id": "ev-1987-03-214c737acb89",
+      "date": "1987-03",
+      "title": "",
+      "title_zh": "拍攝〈Smooth Criminal〉音樂短片",
+      "era": ""
+    },
+    {
+      "id": "ev-1987-04-e7bc1e1d45e0",
+      "date": "1987-04",
+      "title": "",
+      "title_zh": "拍攝〈Smooth Criminal〉音樂短片",
+      "era": ""
     },
     {
       "id": "ev-1987-04-17-1d2b04f3c5d8",
@@ -3763,10 +3777,10 @@
       "youtube": "https://youtu.be/4aqeODJG-9Q?si=WTjAo-60VXlYCtVu"
     },
     {
-      "id": "ev-1988-07-16-59b9077116de",
+      "id": "ev-1988-07-16-ba88fcba8964",
       "date": "1988-07-16",
       "title": "",
-      "title_zh": "Bad World Tour 英國倫敦演唱會；英國皇室成員出席",
+      "title_zh": "Bad World Tour 英國倫敦演唱會；查爾斯王子與戴安娜王妃出席",
       "era": "",
       "tags": [
         "tour"
@@ -4185,7 +4199,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/kTUuj2qKC1A?si=JYzG6RLVZYUDpIJ2"
     },
     {
       "id": "ev-1988-11-08-8767cbdcff0f",
@@ -4195,7 +4210,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/3UbDFadBCK8?si=zmP3oTB6k23rG_Bx"
     },
     {
       "id": "ev-1988-11-09-8f04689d3c24",
@@ -4205,7 +4221,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/3UbDFadBCK8?si=zmP3oTB6k23rG_Bx"
     },
     {
       "id": "ev-1988-11-13-b7e9a842a1f0",
@@ -4215,7 +4232,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/6PSmUNyNCqU?si=9Vzik63sN0cOT9VA"
     },
     {
       "id": "ev-1988-11-14-2d7073f4e53f",
@@ -4236,7 +4254,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/wE7a2VFTZLk?si=xZy062mPkK4kkCV4"
     },
     {
       "id": "ev-1988-12-10-749fc01d8bde",
@@ -4266,7 +4285,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/dEeLVJTPfxw?si=Zr-UWT8RPrZjn1l8"
     },
     {
       "id": "ev-1988-12-18-10e32b0b16e1",
@@ -4286,7 +4306,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Z5tkohF1548?si=vFOZA4z-aLAzG0ga"
     },
     {
       "id": "ev-1988-12-24-8d7962284897",
@@ -4306,7 +4327,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/oDN3LVyThS8?si=fX08TPJuvY8v528r"
     },
     {
       "id": "ev-1988-12-26-16e2460406fc",
@@ -4357,7 +4379,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/2aaId9n3n2w?si=EsPEF26jE1S8QYBk"
     },
     {
       "id": "ev-1989-01-26-466cfd257c4e",
@@ -4367,7 +4390,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Vzn4ozqVPEI?si=NXHrt3F3IrhmhVje"
     },
     {
       "id": "ev-1989-01-27-566639c3c175",
@@ -4377,7 +4401,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/NAWkAoE_6Ws?si=JkeyLvDBOSb2HdQO"
     },
     {
       "id": "ev-1989-02-13-f44039065742",
@@ -4720,10 +4745,10 @@
       ]
     },
     {
-      "id": "ev-1991-09-02-8d807ce7dfe9",
+      "id": "ev-1991-09-02-d37818dfe76d",
       "date": "1991-09-02",
       "title": "",
-      "title_zh": "拍攝〈Black or White〉音樂短片，為期兩週",
+      "title_zh": "拍攝〈Black or White〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
@@ -4744,7 +4769,7 @@
       "id": "ev-1991-10-03-8ad3507ad02a",
       "date": "1991-10-03",
       "title": "",
-      "title_zh": "補拍〈Black or White〉音樂短片",
+      "title_zh": "拍攝〈Black or White〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
@@ -5001,6 +5026,27 @@
       "youtube": "https://www.youtube.com/watch?v=4qLY0vbrT8Q"
     },
     {
+      "id": "ev-1992-05-3fcd19d43bb0",
+      "date": "1992-05",
+      "title": "",
+      "title_zh": "汽車拋錨被拖至 Rent-a-Wreck 保養廠，老闆 David Schwartz 隨後聯絡妻子 June。June 帶著兒子 Jordan 前來，也由此開啟麥可與 Jordan 一家的故事。",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1992-05-12-9fb8bf47b48c",
+      "date": "1992-05-12",
+      "title": "",
+      "title_zh": "拍攝百事可樂廣告《Dreams》",
+      "era": "",
+      "tags": [
+        "video_film"
+      ]
+    },
+    {
       "id": "ev-1992-05-16-dd3e38f3a16f",
       "date": "1992-05-16",
       "title": "",
@@ -5008,7 +5054,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/0i-8F-FZnEc?si=SQpWYOF1o568lxcb"
     },
     {
       "id": "ev-1992-06-17-19d599778a91",
@@ -5094,7 +5141,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/wSqnJ69WvkE?si=nIgGTR2zCwhQY3uS"
     },
     {
       "id": "ev-1992-07-01-a4ab74a49f50",
@@ -5104,7 +5152,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/gglNk2zNKIg?si=TdcyRlWRYdibapcb"
     },
     {
       "id": "ev-1992-07-04-4126ae8da864",
@@ -5124,7 +5173,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ejBhATpGVEo?si=Faqq9n7FUXllbxAH"
     },
     {
       "id": "ev-1992-07-07-50d3533cb08e",
@@ -5134,7 +5184,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/mKxnP4NzmyY?si=xvDKlPV8xt7tnzk7"
     },
     {
       "id": "ev-1992-07-11-8fba67a9f736",
@@ -5165,7 +5216,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/zw-cRwWQTCw?si=8gBROEXMCWxc1x9M"
     },
     {
       "id": "ev-1992-07-17-16468443f55f",
@@ -5175,7 +5227,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Z57YChX7Mvo?si=7EbmFdXgCfdCX4-X"
     },
     {
       "id": "ev-1992-07-18-f3118b91260c",
@@ -5185,7 +5238,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/G1Fyin5HEEw?si=coqSGMF7fH7Y_Jho"
     },
     {
       "id": "ev-1992-07-20-f98cd21b5b66",
@@ -5195,7 +5249,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ZuUKPeZoTYM?si=o8zakItMNjKvykBk"
     },
     {
       "id": "ev-1992-07-22-f1b3af3dcc76",
@@ -5205,7 +5260,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/dn0e8RQ4W74?si=3ZcQGP3YMUof0Sf1"
     },
     {
       "id": "ev-1992-07-25-e0246c07758b",
@@ -5215,7 +5271,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/WG_-dpvgkzU?si=Se8UGQdlk42ijZU0"
     },
     {
       "id": "ev-1992-07-30-c4fa04797c43",
@@ -5225,17 +5282,19 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/VXPfjgdzXlY?si=kXRRT8Lv9Hp5P0MG"
     },
     {
-      "id": "ev-1992-07-31-9a08068e1c59",
+      "id": "ev-1992-07-31-b0d9cfeadabb",
       "date": "1992-07-31",
       "title": "",
-      "title_zh": "Dangerous World Tour 英國倫敦演唱會",
+      "title_zh": "Dangerous World Tour 英國倫敦演唱會；查爾斯王子出席",
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/_CiqWzeVuB8?si=aDY3KVyds7_s-Jjz"
     },
     {
       "id": "ev-1992-08-05-f40b6d014033",
@@ -5245,7 +5304,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/HG82mGbq650?si=e9otBhv4_cWu0DpD"
     },
     {
       "id": "ev-1992-08-08-f669536bf69f",
@@ -5255,7 +5315,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ROdPGJDKClI?si=Tp8qaLopV_goAPYA"
     },
     {
       "id": "ev-1992-08-10-1fe532e6f904",
@@ -5265,7 +5326,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/M-6Fgp8gQ5Q?si=5P4sHyC3iSfHr2K-"
     },
     {
       "id": "ev-1992-08-13-b74e59bb9c18",
@@ -5275,7 +5337,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/x8AdRjIM4-8?si=PNSJM9s-uAxFg-Q2"
     },
     {
       "id": "ev-1992-08-16-c0234f720c9e",
@@ -5295,7 +5358,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Ec9dRAiqy4g?si=TA1f_Hp-iUGbLWGO"
     },
     {
       "id": "ev-1992-08-20-d6a5472b62db",
@@ -5305,7 +5369,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/KdLi1bkv7fk?si=8lStKFIjiVs_6uN4"
     },
     {
       "id": "ev-1992-08-22-ee722d8899ee",
@@ -5315,7 +5380,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/TDU7cfPAOfM?si=cv51cjqKm81O6T8X"
     },
     {
       "id": "ev-1992-08-23-c48c20301b0e",
@@ -5325,7 +5391,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/xiAC_KGym2I?si=_BC2iAVRNQzV-H54"
     },
     {
       "id": "ev-1992-08-25-4e827c3272e0",
@@ -5345,7 +5412,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/KbgNBT2hejE?si=AFXkLMxhs43uhbvk"
     },
     {
       "id": "ev-1992-08-28-3da3e5219db8",
@@ -5355,7 +5423,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/vLYJdaZJ9Xw?si=tfCKuull7_eVahsp"
     },
     {
       "id": "ev-1992-08-30-b66ac90e2450",
@@ -5365,7 +5434,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/lTj4Qho_Zzk?si=SkLTETDwDmjbj4NO"
     },
     {
       "id": "ev-1992-09-02-d4f42a27bd94",
@@ -5375,7 +5445,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/bvuDEvBeu3M?si=J_eGXyKZ-eAVx2vt"
     },
     {
       "id": "ev-1992-09-04-1954d188e0eb",
@@ -5385,7 +5456,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/8A-yff-arYw?si=Dk41zhlGHk8fVu1Y"
     },
     {
       "id": "ev-1992-09-08-d8404859d376",
@@ -5395,7 +5467,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/5ydhnPIFi7Y?si=O6tpLiTHdjMpN4bZ"
     },
     {
       "id": "ev-1992-09-13-4e954c88f14c",
@@ -5405,7 +5478,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Di4yc03xkoo?si=OO88tjtn_tCZ7DEQ"
     },
     {
       "id": "ev-1992-09-16-e2c68e568cf7",
@@ -5415,7 +5489,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/W8Pu9ojlrjY?si=EbVTl6qK7N-vD7Si"
     },
     {
       "id": "ev-1992-09-18-3c56a3f69726",
@@ -5425,7 +5500,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/rLn7LIudQtI?si=My6-LrZKZlZNCH7K"
     },
     {
       "id": "ev-1992-09-21-3a7a588a7255",
@@ -5435,17 +5511,19 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/PYxENIcDsUw?si=dyQdGRbReNuYw3V8"
     },
     {
-      "id": "ev-1992-09-22-1ae20d8c1971",
-      "date": "1992-09-22",
+      "id": "ev-1992-09-23-0c8756f4f3ec",
+      "date": "1992-09-23",
       "title": "",
       "title_zh": "Dangerous World Tour 西班牙馬德里演唱會",
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/YEg9DlmYSyU?si=O9jQpXj6vLa4n-j_"
     },
     {
       "id": "ev-1992-09-26-08270ab28279",
@@ -5455,7 +5533,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/HPDnz_-LTY8?si=3yI1N5y-S-yQFqlh"
     },
     {
       "id": "ev-1992-10-01-356fccfe5a05",
@@ -5465,7 +5544,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/CVzHnlSdGVU?si=hLTGbNDfZWm13chh"
     },
     {
       "id": "ev-1992-10-10-cdb74ff40ef4",
@@ -5475,6 +5555,17 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/Hxgo-Qu-ZZE?si=uiedJosZOAwZrWqs"
+    },
+    {
+      "id": "ev-1992-11-3f539aedfd6a",
+      "date": "1992-11",
+      "title": "",
+      "title_zh": "Chandler 一家成為 Neverland 常客",
+      "era": "",
+      "tags": [
+        "lawsuit"
       ]
     },
     {
@@ -5496,7 +5587,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ODDm9y6OzAg?si=qiKN4iiQZoXOTWE0"
     },
     {
       "id": "ev-1992-12-14-9e3cf954fa08",
@@ -5506,7 +5598,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/OUsnHmvN1bw?si=2JIsRdCbs-Bj9GKl"
     },
     {
       "id": "ev-1992-12-17-e3d28d138e85",
@@ -5526,7 +5619,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/F47wWzxMz6Y?si=lESiLtlZE4mPcvA2"
     },
     {
       "id": "ev-1992-12-22-bc124a39e414",
@@ -5556,7 +5650,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/mBe-wA3APvA?si=_Ka2oCGXnMFrcurb"
     },
     {
       "id": "ev-1992-12-31-946788d4f757",
@@ -5566,6 +5661,17 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/MlhCcmAncqM?si=phND4Kk2cWJBXZ6s"
+    },
+    {
+      "id": "ev-1993-01-db9f7546a2c4",
+      "date": "1993-01",
+      "title": "",
+      "title_zh": "Cascio 一家成為 Neverland 常客",
+      "era": "",
+      "tags": [
+        "lawsuit"
       ]
     },
     {
@@ -5577,6 +5683,16 @@
       "tags": [
         "photoshoot",
         "history"
+      ]
+    },
+    {
+      "id": "ev-1993-01-26-274f412a15cc",
+      "date": "1993-01-26",
+      "title": "",
+      "title_zh": "與 Frank Cascio 、Eddie Cascio、Jordan Chandler 與母親 June 前往迪士尼樂園",
+      "era": "",
+      "tags": [
+        "lawsuit"
       ]
     },
     {
@@ -5642,6 +5758,36 @@
       "source_url": "https://en.wikipedia.org/wiki/35th_Annual_Grammy_Awards"
     },
     {
+      "id": "ev-1993-02-f8afe52846be",
+      "date": "1993-02",
+      "title": "",
+      "title_zh": "邀請 JordanChandler、他的妹妹 Lily 和母親 June 前往 Neverland",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-03-16-e9bad8d7dbd1",
+      "date": "1993-03-16",
+      "title": "",
+      "title_zh": "進行頭皮手術以減少疤痕和禿頭",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-03-cc3e9945c97f",
+      "date": "1993-03",
+      "title": "",
+      "title_zh": "與 Jordan、妹妹 Lily 和母親 June Chandler 前往美國拉斯維加斯",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
       "id": "ev-1993-03-30-eec28b67d411",
       "date": "1993-03-30",
       "title": "",
@@ -5652,6 +5798,16 @@
       ]
     },
     {
+      "id": "ev-1993-04-02-60bdde19f1fe",
+      "date": "1993-04-02",
+      "title": "",
+      "title_zh": "Jordan、妹妹 Lily 和母親 June Chandler 前往 Neverland 拜訪麥可直至 1993/04/07",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
       "id": "ev-1993-04-15-f33d01a32768",
       "date": "1993-04-15",
       "title": "",
@@ -5659,6 +5815,117 @@
       "era": "",
       "tags": [
         "video_film"
+      ],
+      "youtube": "https://youtu.be/kMQ3jwqH_lU?si=1XCvfxEWEyVtb2mc"
+    },
+    {
+      "id": "ev-1993-04-18-c3f715ccb257",
+      "date": "1993-04-18",
+      "title": "",
+      "title_zh": "Jordan、妹妹 Lily 和母親 June Chandler 前往 Neverland 拜訪麥可直至 1993/04/22",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-04-22-2c8f94159160",
+      "date": "1993-04-22",
+      "title": "",
+      "title_zh": "與 Jordan、妹妹 Lily 和母親 June Chandler 前往美國奧蘭多迪士尼樂園",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-09-1ec6ae7153dd",
+      "date": "1993-05-09",
+      "title": "",
+      "title_zh": "與 Jordan、妹妹 Lily 和母親 June 前往摩納哥",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-12-a0f1c18a225c",
+      "date": "1993-05-12",
+      "title": "",
+      "title_zh": "與 Jordan 、妹妹 Lily 和母親 June 一同出席在摩納哥舉辦的世界音樂獎；麥可獲頒三項獎項",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-13-bd1971015d9c",
+      "date": "1993-05-13",
+      "title": "",
+      "title_zh": "與 Jordan 、妹妹 Lily 和母親 June 前往法國巴黎迪士尼樂園",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-16-1f2e7ea47ba6",
+      "date": "1993-05-16",
+      "title": "",
+      "title_zh": "與 Jordan 、妹妹 Lily 和母親 June 返回美國洛杉磯",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-20-53da25d9dade",
+      "date": "1993-05-20",
+      "title": "",
+      "title_zh": "與 Evan Chandler 首次見面，他邀請麥可前往他家，與兒子 Jordan共處",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-21-e7ea86ca0129",
+      "date": "1993-05-21",
+      "title": "",
+      "title_zh": "邀請 Evan Chandler 與他的孩子們前往他的公寓",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-05-22-cde477630787",
+      "date": "1993-05-22",
+      "title": "",
+      "title_zh": "前往 Evan Chandler 家中，參與 Jordan弟弟 Nikki 生日派對；Evan 建議麥可為他家新建一處空間",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-06-13-07c385070e1f",
+      "date": "1993-06-13",
+      "title": "",
+      "title_zh": "Evan 向律師 Barry Rothman 表達擔憂；Barry Rothman 是 Evan 牙醫診所的病人",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-06-20-8ceadbece36a",
+      "date": "1993-06-20",
+      "title": "",
+      "title_zh": "父親節 Jordan 不想打電話給父親 Evan；Evan 威脅前妻 June 和兒子 Jordan 立刻回電",
+      "era": "",
+      "tags": [
+        "lawsuit"
       ]
     },
     {
@@ -5693,6 +5960,96 @@
       ]
     },
     {
+      "id": "ev-1993-07-07-081a0781a9db",
+      "date": "1993-07-07",
+      "title": "",
+      "title_zh": "Evan 向法院提交修改監護權，並請求法院禁止 Jordan 靠近麥可；Evan 要求 Jordan 接受精神治療",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-08-60b234ba6c3c",
+      "date": "1993-07-08",
+      "title": "",
+      "title_zh": "Evan 與 Jordan 繼父 Dave Schwartz 通話，表示：「若沒有從麥可得到他想要的，他就要摧毀他。」",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-08-ef551448d147",
+      "date": "1993-07-08",
+      "title": "",
+      "title_zh": "麥可的律師 Bert Fields 聘請私家偵探 Anthony Pellicano 來調查 Chandler 一家",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-09-77df0e2596a2",
+      "date": "1993-07-09",
+      "title": "",
+      "title_zh": "Jordan 繼父 Dave Schwartz 偷偷錄下與 Evan 通話記錄，Evan 表示他已做好萬全準備要毀了麥可",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-09-724645f14f2c",
+      "date": "1993-07-09",
+      "title": "",
+      "title_zh": "針對所有的指控，麥可是否與 Jordan 有過不當接觸，Jordan 皆給出否定答覆",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-10-2445691e2f2b",
+      "date": "1993-07-10",
+      "title": "",
+      "title_zh": "與 Jordan、妹妹 Lily 和母親 June Chandler 前往朋友 Michael Milken 的別墅",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-11-e3b6abba527c",
+      "date": "1993-07-11",
+      "title": "",
+      "title_zh": "Evan 獲得 Jorden 一週探視權",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-12-15cc06d3eca1",
+      "date": "1993-07-12",
+      "title": "",
+      "title_zh": "律師 Barry Rothman 讓 Jorden 簽署一份文件，他將無法陪同麥可進行 Dangerous 演唱會",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-07-13-14eeace9272c",
+      "date": "1993-07-13",
+      "title": "",
+      "title_zh": "與姪子 Taj、Taryll 和 T.J. 簽約，成為麥可旗下藝人",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
       "id": "ev-1993-07-20-645dcb06d551",
       "date": "1993-07-20",
       "title": "",
@@ -5703,10 +6060,40 @@
       ]
     },
     {
-      "id": "ev-1993-08-10-3584e0dabb3f",
+      "id": "ev-1993-07-27-2d0c94ea1af6",
+      "date": "1993-07-27",
+      "title": "",
+      "title_zh": "律師 Barry Rothman 向 Jorden 提供建議，讓他在不使父母承擔法律責任的情況下，指控麥可對他實施性侵。",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-08-02-caa70d4eb0b0",
+      "date": "1993-08-02",
+      "title": "",
+      "title_zh": "Evan 給 Jorden 拔牙並注射 Amytal，在藥物的影響下，Jorden回答有關麥可的問題",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-08-04-1053e44f47b1",
+      "date": "1993-08-04",
+      "title": "",
+      "title_zh": "Evan 與 Jorden 和麥可見面；Evan 指著麥可並說道：「我要毀了你。」同時要求 2000 萬美元",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-08-10-e4234361afde",
       "date": "1993-08-10",
       "title": "",
-      "title_zh": "拍攝《Is This Scary?》音樂短片",
+      "title_zh": "拍攝《Is This Scary?》短片",
       "era": "",
       "tags": [
         "video_film"
@@ -5714,14 +6101,23 @@
       "youtube": "https://www.youtube.com/watch?v=4AHwmBGg3kQ"
     },
     {
-      "id": "ev-1993-08-10-1ae00024318a",
-      "date": "1993-08-10",
+      "id": "ev-1993-08-13-51a0af64b71a",
+      "date": "1993-08-13",
       "title": "",
-      "title_zh": "提出取消或延期舉辦 Dangerous World Tour 被製作人 Marcel Avram 拒絕",
+      "title_zh": "向《Is This Scary?》短片劇組請假",
       "era": "",
       "tags": [
-        "tour",
-        "history"
+        "video_film"
+      ]
+    },
+    {
+      "id": "ev-1993-08-14-6eba05ef56ae",
+      "date": "1993-08-14",
+      "title": "",
+      "title_zh": "恢復拍攝《Is This Scary?》短片",
+      "era": "",
+      "tags": [
+        "video_film"
       ]
     },
     {
@@ -5742,6 +6138,68 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/Z8n_xfyh3SQ?si=L8TpAzsRjbYccq0v"
+    },
+    {
+      "id": "ev-1993-08-16-bfa3339137ef",
+      "date": "1993-08-16",
+      "title": "",
+      "title_zh": "Jordan 聲稱自己與麥可發生過性關係，被回報給社工人員；警方將對麥可展開全面調查",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-08-17-e7cef760e599",
+      "date": "1993-08-17",
+      "title": "",
+      "title_zh": "美國洛杉磯警方對麥可正式展開刑事調查",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-08-18-8cef81ec823e",
+      "date": "1993-08-18",
+      "title": "",
+      "title_zh": "麥可得知洛杉磯警方已對他展開調查",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-08-18-44853c5cb727",
+      "date": "1993-08-18",
+      "title": "",
+      "title_zh": "麥可發高燒向《Is This Scary?》短片劇組請假",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-08-19-1129869dcea6",
+      "date": "1993-08-19",
+      "title": "",
+      "title_zh": "提出取消或延期舉辦 Dangerous World Tour 被製作人 Marcel Avram 拒絕",
+      "era": "",
+      "tags": [
+        "tour",
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-08-20-dc7fd72ff175",
+      "date": "1993-08-20",
+      "title": "",
+      "title_zh": "取消拍攝《Is This Scary?》短片",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
@@ -5776,6 +6234,16 @@
       ]
     },
     {
+      "id": "ev-1993-08-23-26cddb4f038f",
+      "date": "1993-08-23",
+      "title": "",
+      "title_zh": "出席泰國百事可樂舉辦的記者會",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
       "id": "ev-1993-08-24-4093f03aac89",
       "date": "1993-08-24",
       "title": "",
@@ -5783,6 +6251,17 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/qh4FxGWAE74?si=phQoXI9P9NlqIqjl"
+    },
+    {
+      "id": "ev-1993-08-24-45d10e8c235c",
+      "date": "1993-08-24",
+      "title": "",
+      "title_zh": "演出結束後醫師給麥可注射 Demerol",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
@@ -5813,17 +6292,29 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/u-cR6CsudKM?si=JZu0wOAZTtCOkLqz"
+    },
+    {
+      "id": "ev-1993-08-28-1080f8d30f23",
+      "date": "1993-08-28",
+      "title": "",
+      "title_zh": "Elizabeth Taylor 和她的丈夫 Larry 飛往新加坡陪同麥可",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
-      "id": "ev-1993-08-29-511f1fdcaa10",
+      "id": "ev-1993-08-29-d3804aee2ad4",
       "date": "1993-08-29",
       "title": "",
-      "title_zh": "Dangerous World Tour 新加坡演唱會",
+      "title_zh": "Dangerous World Tour 新加坡演唱會；麥可度過 35 歲生日",
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/bu68NsDE_rg?si=lpHGLTR1nXB-dqn-"
     },
     {
       "id": "ev-1993-08-30-80d2ff3a095b",
@@ -5856,6 +6347,16 @@
       ]
     },
     {
+      "id": "ev-1993-08-31-7596600d01c8",
+      "date": "1993-08-31",
+      "title": "",
+      "title_zh": "在醫院接受腦部掃描",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
       "id": "ev-1993-09-01-220c58a3af17",
       "date": "1993-09-01",
       "title": "",
@@ -5863,6 +6364,18 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/Dta49p_G_Ko?si=-4LpAQP8-yJelIjd"
+    },
+    {
+      "id": "ev-1993-09-02-3950647e37b8",
+      "date": "1993-09-02",
+      "title": "",
+      "title_zh": "姊姊 LaToya 接受 Katie Couric 採訪時，向麥可表達支持",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
       ]
     },
     {
@@ -5956,7 +6469,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/QgeOsYWoT0U?si=wfpXf-XOPszZKDA4"
     },
     {
       "id": "ev-1993-09-11-7312b9a225ce",
@@ -5966,6 +6480,17 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/4V8Wv5mkWbo?si=DOptyhKFDHoSeo_r"
+    },
+    {
+      "id": "ev-1993-09-13-92c0b2592bc1",
+      "date": "1993-09-13",
+      "title": "",
+      "title_zh": "律師 Larry Feldman 代表 Chandler 一家對麥可提出 3000 萬美元的賠償",
+      "era": "",
+      "tags": [
+        "lawsuit"
       ]
     },
     {
@@ -5979,6 +6504,17 @@
       ]
     },
     {
+      "id": "ev-1993-09-14-d769e5a3d7e9",
+      "date": "1993-09-14",
+      "title": "",
+      "title_zh": "姊姊 LaToya 接受 Howard Stern 採訪時，向麥可表達支持",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
       "id": "ev-1993-09-15-db4b0f23c237",
       "date": "1993-09-15",
       "title": "",
@@ -5986,6 +6522,18 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/777m6nsM_Mw?si=O-9BomZd0ZfJhpbi"
+    },
+    {
+      "id": "ev-1993-09-17-c6764f86df67",
+      "date": "1993-09-17",
+      "title": "",
+      "title_zh": "姊姊 LaToya 接受 Larry King 採訪時，向麥可表達支持",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
       ]
     },
     {
@@ -5996,7 +6544,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/cHkxgq8qYh0?si=JTymLPaafdjcn8s-"
     },
     {
       "id": "ev-1993-09-21-2a4512e6f932",
@@ -6006,6 +6555,17 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/wvpLHfMcwD4?si=w8flTb72Tz1B0FGf"
+    },
+    {
+      "id": "ev-1993-09-22-a5a77287e251",
+      "date": "1993-09-22",
+      "title": "",
+      "title_zh": "Ryan White 母親 Jeanne White 向媒體表示，見過 Jordan 也不相信任何指控",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
@@ -6016,7 +6576,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/qBPOktoAZaA?si=K1eFJJjc6EswhWoK"
     },
     {
       "id": "ev-1993-09-26-1295eb535282",
@@ -6026,7 +6587,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/1ym9CZLq4YA?si=w4uYRUzrSXZII12k"
     },
     {
       "id": "ev-1993-10-08-4f87d7f345c2",
@@ -6036,7 +6598,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/2QuxF5RJNQ4?si=xTHuPZIpUxZw8NwX"
     },
     {
       "id": "ev-1993-10-10-ad684f21a0da",
@@ -6046,7 +6609,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/oQwnkFN3Ttc?si=F4RqWpHY-7T-HSux"
     },
     {
       "id": "ev-1993-10-12-cc41faee56a4",
@@ -6056,7 +6620,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/53WJhf1rRbA?si=9TYSaV9h3NzeZbhy"
     },
     {
       "id": "ev-1993-10-15-5f80d7000dca",
@@ -6066,7 +6631,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/O1RanXHQ7fI?si=H2NHVBjd7UvKSE27"
     },
     {
       "id": "ev-1993-10-17-aaef239cf363",
@@ -6076,6 +6642,27 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/oPZVqxrfHDA?si=A5WHMdEzCsCuitwP"
+    },
+    {
+      "id": "ev-1993-10-18-1e5fb10c87de",
+      "date": "1993-10-18",
+      "title": "",
+      "title_zh": "醫師 Arnold Klein 和護理師 Debbie Rowe拜訪麥可，並治療他的頭部狀況",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-10-22-651986850781",
+      "date": "1993-10-22",
+      "title": "",
+      "title_zh": "前往智利 Luis Calvo Mackenna 醫院，向孩子們發放禮物",
+      "era": "",
+      "tags": [
+        "charity"
       ]
     },
     {
@@ -6086,7 +6673,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Zldo2oABQro?si=bBAi2MTlrb2VOlKT"
     },
     {
       "id": "ev-1993-10-29-580a4bfa91f4",
@@ -6096,7 +6684,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Zldo2oABQro?si=bBAi2MTlrb2VOlKT"
     },
     {
       "id": "ev-1993-10-31-f5d0d73f41b0",
@@ -6116,13 +6705,24 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/WP0VqrQrzf8?si=t0NHjGYTJkn2Tmkc"
     },
     {
       "id": "ev-1993-11-08-020e76563fd6",
       "date": "1993-11-08",
       "title": "",
       "title_zh": "警方突襲搜查 Hayvenhurst",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1993-11-08-f0a1fcbf5624",
+      "date": "1993-11-08",
+      "title": "",
+      "title_zh": "律師 Howard Manning 向麥可提取證詞，以應對一宗〈The Girl Is Mine〉、〈Thriller〉、〈We Are The World〉版權侵權訴訟",
       "era": "",
       "tags": [
         "lawsuit"
@@ -6136,7 +6736,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/z59OTYtLgwI?si=3Mnrop5mX2kXNFQ6"
     },
     {
       "id": "ev-1993-11-11-8767c711c2d1",
@@ -6162,6 +6763,16 @@
       ]
     },
     {
+      "id": "ev-1993-11-16-2d5fef34ad09",
+      "date": "1993-11-16",
+      "title": "",
+      "title_zh": "洛杉磯警方獲得搜查令，將對麥可進行裸身搜查",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
       "id": "ev-1993-11-19-8e0e347ec683",
       "date": "1993-11-19",
       "title": "",
@@ -6169,6 +6780,16 @@
       "era": "",
       "tags": [
         "history"
+      ]
+    },
+    {
+      "id": "ev-1993-11-23-c692a8bdb0d4",
+      "date": "1993-11-23",
+      "title": "",
+      "title_zh": "《Dangerous: The Short Films》以錄影帶形式發行",
+      "era": "",
+      "tags": [
+        "release"
       ]
     },
     {
@@ -6183,6 +6804,38 @@
       "image": "images/1993-Dangerous-Gone Too Soon.webp"
     },
     {
+      "id": "ev-1993-12-08-2dbf4b544309",
+      "date": "1993-12-08",
+      "title": "",
+      "title_zh": "姊姊 LaToya 與丈夫 Jack Gordon 召開記者會，公開聲援指控者",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-12-08-60a5565d271f",
+      "date": "1993-12-08",
+      "title": "",
+      "title_zh": "傑克森家族召開記者會，反駁 LaToya 的說法",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-12-09-8d0d142cbdbc",
+      "date": "1993-12-09",
+      "title": "",
+      "title_zh": "姊姊 LaToya 再次接受 Katie Couric 採訪並改口，直指麥可是兒童猥褻犯",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
       "id": "ev-1993-12-10-f6d14349454b",
       "date": "1993-12-10",
       "title": "",
@@ -6190,16 +6843,6 @@
       "era": "",
       "tags": [
         "history"
-      ]
-    },
-    {
-      "id": "ev-1993-12-13-faa5be8eb0d5",
-      "date": "1993-12-13",
-      "title": "",
-      "title_zh": "搜索令核發，警方將對麥可的身體特徵及私密部位拍攝照片",
-      "era": "",
-      "tags": [
-        "lawsuit"
       ]
     },
     {
@@ -6213,6 +6856,28 @@
       ]
     },
     {
+      "id": "ev-1993-12-22-793ccfda3922",
+      "date": "1993-12-22",
+      "title": "",
+      "title_zh": "麥可在 Neverland 直播發表 4 分鐘的聲明，強調自己是無辜的，並且接受了警方羞辱性的拍攝",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1993-12-22-8d1b5a6d7202",
+      "date": "1993-12-22",
+      "title": "",
+      "title_zh": "姊姊 LaToya 參加西班牙節目 ¡Hola Raffaella 錄影，再次指控麥可",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
       "id": "ev-1993-12-28-88f515267785",
       "date": "1993-12-28",
       "title": "",
@@ -6223,6 +6888,56 @@
       ]
     },
     {
+      "id": "ev-1994-01-12-602e5d19f443",
+      "date": "1994-01-12",
+      "title": "",
+      "title_zh": "贏得 〈The Girl Is Mine〉、〈Thriller〉、〈We Are The World〉版權侵權審判",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1994-01-24-d2808fef7edc",
+      "date": "1994-01-24",
+      "title": "",
+      "title_zh": "美國洛杉磯檢察官宣佈，他們沒有足夠證據顯示 Evan 敲詐勒索",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1994-01-25-bc3fd826dcb6",
+      "date": "1994-01-25",
+      "title": "",
+      "title_zh": "與 Chandler 的律師達成和解",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1994-02-01-c24fc4ac0c5b",
+      "date": "1994-02-01",
+      "title": "",
+      "title_zh": "與 Lisa Marie Presley 通話，並邀請她到拉斯維加斯",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1994-02-02-756226ad1eda",
+      "date": "1994-02-02",
+      "title": "",
+      "title_zh": "與 Lisa Marie Presley 在美國拉斯維加斯約會",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
       "id": "ev-1994-02-05-a691bca7e903",
       "date": "1994-02-05",
       "title": "",
@@ -6230,6 +6945,47 @@
       "era": "",
       "tags": [
         "writing/recording"
+      ]
+    },
+    {
+      "id": "ev-1994-02-14-1107489ec819",
+      "date": "1994-02-14",
+      "title": "",
+      "title_zh": "前往丹佛法院作證，針對 Crystal Cartier 指控麥可的〈Dangerous〉涉嫌抄襲一案",
+      "era": "",
+      "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-1994-02-18-d1c14d8de449",
+      "date": "1994-02-18",
+      "title": "",
+      "title_zh": "姊姊 LaToya 接受節目採訪，表示和解是想讓 Jordan 沈默；傑克森家族好友 Florence Anthony 同台為麥可辯護",
+      "era": "",
+      "tags": [
+        "lawsuit",
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1994-02-19-39302f2508b1",
+      "date": "1994-02-19",
+      "title": "",
+      "title_zh": "整個傑克森家族（除了 LaToya）為重聚特別節目彩排",
+      "era": "",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1994-02-21-a6caf5845340",
+      "date": "1994-02-21",
+      "title": "",
+      "title_zh": "邀請 Lisa Marie Presley 與她的孩子們前往 Neverland",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
@@ -6402,10 +7158,10 @@
       ]
     },
     {
-      "id": "ev-1996-01-09-dc36e735b6f9",
+      "id": "ev-1996-01-09-de24d3381d33",
       "date": "1996-01-09",
       "title": "",
-      "title_zh": "在美國紐約拍攝〈They Don't Care About Us〉音樂短片",
+      "title_zh": "拍攝〈They Don't Care About Us〉音樂短片；監獄版本",
       "era": "",
       "tags": [
         "video_film"
@@ -6432,20 +7188,20 @@
       ]
     },
     {
-      "id": "ev-1996-02-10-2bd8672c4ae8",
+      "id": "ev-1996-02-10-2a7e58f30588",
       "date": "1996-02-10",
       "title": "",
-      "title_zh": "在巴西里約熱內盧拍攝〈They Don't Care About Us〉音樂短片",
+      "title_zh": "拍攝〈They Don't Care About Us〉音樂短片；巴西里約熱內盧版本",
       "era": "",
       "tags": [
         "video_film"
       ]
     },
     {
-      "id": "ev-1996-02-11-3f4605ef8cd4",
+      "id": "ev-1996-02-11-53deebd6d170",
       "date": "1996-02-11",
       "title": "",
-      "title_zh": "在巴西里約熱內盧拍攝〈They Don't Care About Us〉音樂短片",
+      "title_zh": "拍攝〈They Don't Care About Us〉音樂短片；巴西里約熱內盧版本",
       "era": "",
       "tags": [
         "video_film"
@@ -6503,7 +7259,8 @@
       "era": "",
       "tags": [
         "video_film"
-      ]
+      ],
+      "youtube": "https://youtu.be/Rx0n0j-oH5s?si=QLL9pXVxKZj_wJT0"
     },
     {
       "id": "ev-1996-03-01-8715f62f3b43",
@@ -6634,7 +7391,8 @@
       "era": "",
       "tags": [
         "video_film"
-      ]
+      ],
+      "youtube": "https://youtu.be/Rx0n0j-oH5s?si=QLL9pXVxKZj_wJT0"
     },
     {
       "id": "ev-1996-05-29-0fe5d932c508",
@@ -6656,7 +7414,8 @@
       "era": "",
       "tags": [
         "performance"
-      ]
+      ],
+      "youtube": "https://youtu.be/zscVulFf5UI?si=R0_CzI6k17iq8gIa"
     },
     {
       "id": "ev-1996-09-09-3f97e04f7955",
@@ -6678,6 +7437,7 @@
       "tags": [
         "tour"
       ],
+      "youtube": "https://youtu.be/lBs8YuvkYvQ?si=vCJgycmbZ0p6gbot",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
     },
@@ -6689,7 +7449,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/6IKAaGXSH9s?si=Tjh3rxKcTHWz5H0K"
     },
     {
       "id": "ev-1996-09-14-951ad0472a10",
@@ -6699,7 +7460,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/N02iT9hJ8ms?si=KSuGXHV9WQY7LocY"
     },
     {
       "id": "ev-1996-09-17-c8af5cbb398c",
@@ -6709,7 +7471,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/8rUxiAwdfgk?si=oKT8g_vzoNpIwVr6"
     },
     {
       "id": "ev-1996-09-20-7445faadfda5",
@@ -6719,7 +7482,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/zjB-Uz-vra8?si=hlDPulpNXKxJPpau"
     },
     {
       "id": "ev-1996-09-24-423789f79511",
@@ -6729,7 +7493,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Uss-8F1BGQI?si=h6h2B9wqYiRBu0F3"
     },
     {
       "id": "ev-1996-09-28-967ac6350964",
@@ -6739,7 +7504,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/uFm9jo31OMI?si=6aOLytRmwfPMhvxe"
     },
     {
       "id": "ev-1996-09-30-ec074ca260e9",
@@ -6749,7 +7515,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/pwTEfErRbDw?si=yFXobm0Xs9Hz1dgV"
     },
     {
       "id": "ev-1996-10-02-2405555c3864",
@@ -6759,7 +7526,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/8ckd2cNxdmw?si=LDmJIHbaU8H5b6tr"
     },
     {
       "id": "ev-1996-10-07-c045ddfeb789",
@@ -6769,7 +7537,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/vjrxHPTlqk0?si=8Q74-DFBqx3UhUIx"
     },
     {
       "id": "ev-1996-10-11-59839e67c267",
@@ -6779,7 +7548,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/9qX0pq2u7HA?si=JndZiXKW59KZlswO"
     },
     {
       "id": "ev-1996-10-13-7d16eeb6e3ba",
@@ -6789,7 +7559,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/WP4MdgyMUA8?si=2kJRnMYjVvKvGmwE"
     },
     {
       "id": "ev-1996-10-14-efd12f1cde02",
@@ -6913,7 +7684,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/i1C9ZO0c5O0?si=RMCcjUCb8uC7Y-97"
     },
     {
       "id": "ev-1996-10-27-2079633750ee",
@@ -6923,7 +7695,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/BF1eBL4StA0?si=qrKyZ-BL3UtS2CzH"
     },
     {
       "id": "ev-1996-10-29-66f814bf9105",
@@ -6933,7 +7706,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/AD1c3hYbZuw?si=6ceRLedZcaQr0QzH"
     },
     {
       "id": "ev-1996-11-01-80825850fd63",
@@ -6953,7 +7727,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Fd_cFesUbfY?si=9e7vJ5cQ8UChNnBz"
     },
     {
       "id": "ev-1996-11-09-55a20b6b1cba",
@@ -6963,7 +7738,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/T888XpC_kIA?si=wgH5qT1IQUrHvVZE"
     },
     {
       "id": "ev-1996-11-11-4ff9c8eaaea6",
@@ -6973,7 +7749,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/sd8XiK5GZVM?si=WRFTrjEapSVCmBVM"
     },
     {
       "id": "ev-1996-11-14-fbf19c7328e4",
@@ -6983,7 +7760,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/GUU3NEiNzjI?si=s5IKMqO5ye33EpVq"
     },
     {
       "id": "ev-1996-11-15-3bd98e0f5933",
@@ -7003,7 +7781,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ieZaa6QJSFw?si=qxf87NIJSF9nyXfs"
     },
     {
       "id": "ev-1996-11-19-837af63e97f0",
@@ -7013,7 +7792,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/hf8Ch1-XFaM?si=JajfKRQ9HqzAMolF"
     },
     {
       "id": "ev-1996-11-22-38eed169cb60",
@@ -7023,7 +7803,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/922tCRcK8fg?si=wAu9dNTZSSgI6Rw8"
     },
     {
       "id": "ev-1996-11-24-56159e6ed822",
@@ -7043,7 +7824,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/fnLe4eE96DE?si=nIhBLUTq2wEt-elZ"
     },
     {
       "id": "ev-1996-11-30-1d577354ecda",
@@ -7053,7 +7835,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/xnZyexQaIDM?si=gUpnaC7xYWKmU_Bb"
     },
     {
       "id": "ev-1996-12-04-2ea9835ec42d",
@@ -7073,7 +7856,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/zFLRgyNXJ7M?si=UzeyNzahDzeie9Pj"
     },
     {
       "id": "ev-1996-12-10-a1eaa198f63c",
@@ -7083,17 +7867,19 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/veae350cJwY?si=UhWW3WrmMOzbuXHS"
     },
     {
-      "id": "ev-1996-12-12-4f5e1373e72d",
-      "date": "1996-12-12",
+      "id": "ev-1996-12-13-cd8fea6fa0cb",
+      "date": "1996-12-13",
       "title": "",
       "title_zh": "HIStory World Tour 日本東京演唱會",
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Jz89hn2GxG4?si=sD4FT3XWuYhA4J7f"
     },
     {
       "id": "ev-1996-12-15-99b1a6ed6202",
@@ -7113,7 +7899,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/vElu-o75UhE?si=WiJXQ66uNImwWUv7"
     },
     {
       "id": "ev-1996-12-20-bb3d3379e4f1",
@@ -7123,7 +7910,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/uCzdZoa7bz0?si=tCSNHoTk1T7Vf7iN"
     },
     {
       "id": "ev-1996-12-26-105d3a3bc810",
@@ -7133,7 +7921,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/2oY_6qBsyww?si=71GISITsH2SAkdDG"
     },
     {
       "id": "ev-1996-12-28-5cf9aca42c20",
@@ -7143,7 +7932,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/yJSGErO-DgU?si=FIxYqhX97VO3IBef"
     },
     {
       "id": "ev-1996-12-31-aec1bfc6d38e",
@@ -7153,6 +7943,17 @@
       "era": "",
       "tags": [
         "tour"
+      ],
+      "youtube": "https://youtu.be/mX6700TzXJM?si=PY2eZPYgmldHeZ4e"
+    },
+    {
+      "id": "ev-1996-01-02-505c5e034442",
+      "date": "1996-01-02",
+      "title": "",
+      "title_zh": "抵達夏威夷",
+      "era": "",
+      "tags": [
+        "history"
       ]
     },
     {
@@ -7163,7 +7964,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/eFVMd9eTZWQ?si=6haCjy4ZSVUy1J6T"
     },
     {
       "id": "ev-1997-01-04-051258f0612e",
@@ -7173,13 +7975,14 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/jJmNWXBrA74?si=Z7H8fK0n4S8_lU2W"
     },
     {
-      "id": "ev-1997-01-24-556ed6e0eed1",
+      "id": "ev-1997-01-24-7a05b4fffaee",
       "date": "1997-01-24",
       "title": "",
-      "title_zh": "在法國巴黎迪士尼樂園渡假，為期八天",
+      "title_zh": "與 Frank Cascio 和 Omer Bhatti 在法國巴黎迪士尼樂園渡假，為期八天",
       "era": "",
       "tags": [
         "history"
@@ -7196,20 +7999,40 @@
       ]
     },
     {
-      "id": "ev-1997-02-07-874884e8cbcd",
+      "id": "ev-1997-02-07-8893b8925bbd",
       "date": "1997-02-07",
       "title": "",
-      "title_zh": "彩排〈Blood on the Dance Floor〉音樂短片，為期兩天",
+      "title_zh": "彩排〈Blood on the Dance Floor〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
       ]
     },
     {
-      "id": "ev-1997-02-10-9cf3d89f2559",
+      "id": "ev-1997-02-08-74a701ad3522",
+      "date": "1997-02-08",
+      "title": "",
+      "title_zh": "彩排〈Blood on the Dance Floor〉音樂短片",
+      "era": "",
+      "tags": [
+        "video_film"
+      ]
+    },
+    {
+      "id": "ev-1997-02-10-026f3ddf475f",
       "date": "1997-02-10",
       "title": "",
-      "title_zh": "拍攝〈Blood on the Dance Floor〉音樂短片，為期兩天",
+      "title_zh": "拍攝〈Blood on the Dance Floor〉音樂短片",
+      "era": "",
+      "tags": [
+        "video_film"
+      ]
+    },
+    {
+      "id": "ev-1997-02-11-94cc6a1d94fd",
+      "date": "1997-02-11",
+      "title": "",
+      "title_zh": "拍攝〈Blood on the Dance Floor〉音樂短片",
       "era": "",
       "tags": [
         "video_film"
@@ -7243,7 +8066,8 @@
       "era": "",
       "tags": [
         "performance"
-      ]
+      ],
+      "youtube": "https://youtu.be/wehgPj1JV60?si=dASW_5n0cDCv8Ilc"
     },
     {
       "id": "ev-1997-03-21-c2e5de513c8a",
@@ -7264,7 +8088,8 @@
       "era": "",
       "tags": [
         "video_film"
-      ]
+      ],
+      "youtube": "https://youtu.be/c3_NntYhzV4?si=_O_QI-mW1ti70vb9"
     },
     {
       "id": "ev-1997-05-05-6bf16a27f035",
@@ -7274,7 +8099,8 @@
       "era": "",
       "tags": [
         "appearance"
-      ]
+      ],
+      "youtube": "https://youtu.be/maCc7UwzAyc?si=Cjd4QD_LT_rDTcfO"
     },
     {
       "id": "ev-1997-05-06-7657eac68539",
@@ -7311,7 +8137,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/KrUsEdfaqBE?si=XgIZt7cJpKegyaER"
     },
     {
       "id": "ev-1997-06-01-60ae2bfe2095",
@@ -7342,7 +8169,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/VV8c_N_8AYo?si=CHUqJnyILv-b3LDw"
     },
     {
       "id": "ev-1997-06-06-b427223fe390",
@@ -7352,7 +8180,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/5vryXNrGzjY?si=oSva69nogB4lq3Sh"
     },
     {
       "id": "ev-1997-06-08-4c88a3704cba",
@@ -7362,7 +8191,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ZQ_vmcBeZ8o?si=5FnKVMhHAO1CbTYE"
     },
     {
       "id": "ev-1997-06-10-ce16080cf31f",
@@ -7372,7 +8202,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/L35ERo1b0cs?si=EsJisz-wNXqsL_NG"
     },
     {
       "id": "ev-1997-06-13-875eabd3ae50",
@@ -7382,7 +8213,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/d1-y3dkDBgU?si=zNdmIBq295XSeIKP"
     },
     {
       "id": "ev-1997-06-15-66ce4cfe596a",
@@ -7392,7 +8224,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/gTlA4UMJkYQ?si=lWY6ifGV8G_VrZPj"
     },
     {
       "id": "ev-1997-06-18-8e82b872def7",
@@ -7402,7 +8235,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/z7-0s_l5-80?si=d6-W_UwX_qztaara"
     },
     {
       "id": "ev-1997-06-20-a0e9ae6e1e17",
@@ -7412,7 +8246,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Rfp0pM7M7QI?si=oH6qdZo8DJSfJ2Zu"
     },
     {
       "id": "ev-1997-06-22-6a6d199e2bee",
@@ -7422,7 +8257,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/J-_Gw4W2P0Q?si=mBh-SpMoyEqXruvH"
     },
     {
       "id": "ev-1997-06-25-cc5019e28170",
@@ -7432,7 +8268,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/iYOKAEQUnTs?si=4q1pSK0Nue-DQx3B"
     },
     {
       "id": "ev-1997-06-27-e7512d11b564",
@@ -7442,7 +8279,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/LssgBpgwex8?si=lztvtP_OKOQpdNgw"
     },
     {
       "id": "ev-1997-06-29-7999bb8af143",
@@ -7452,7 +8290,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/zn8RbtsVTOY?si=Yuk5x8ykStfNCYgU"
     },
     {
       "id": "ev-1997-07-02-402670110c0e",
@@ -7462,7 +8301,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ORoYnNVUmdE?si=_hcy2yiQp5Xqv6pi"
     },
     {
       "id": "ev-1997-07-04-19a899c60214",
@@ -7472,7 +8312,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/KOkZNsrMTaU?si=TAwVCWG4JGjWs8HS"
     },
     {
       "id": "ev-1997-07-06-0344078cc17b",
@@ -7483,7 +8324,7 @@
       "tags": [
         "tour"
       ],
-      "youtube": "https://www.youtube.com/watch?v=pmLHu8TrM7Y"
+      "youtube": "https://youtu.be/q-mdYfu7_pg?si=FH1maRyETl88K3oG"
     },
     {
       "id": "ev-1997-07-09-7024a07305e0",
@@ -7493,7 +8334,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/ztF1fm6ZcxI?si=GBM9Ps0Nzf2QzsgL"
     },
     {
       "id": "ev-1997-07-12-9c7383e3acff",
@@ -7503,7 +8345,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/YHe8XpV6P3Y?si=5tsVEURCUDiBMzjj"
     },
     {
       "id": "ev-1997-07-15-1e8686b6bb68",
@@ -7513,7 +8356,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/OHWqne0jBKs?si=WisOaP6paFrWn2b5"
     },
     {
       "id": "ev-1997-07-17-bdf641081ee5",
@@ -7523,7 +8367,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/aAYRzXuqc2Y?si=Dd5dnWGWoTE33r6g"
     },
     {
       "id": "ev-1997-07-19-336a647eb5dc",
@@ -7533,7 +8378,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/inUmooNdViw?si=hGAY9tXjVGCaoPb4"
     },
     {
       "id": "ev-1997-07-25-3c28c771002a",
@@ -7543,7 +8389,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/_Q11nqOVA8s?si=GJ9UYMoXV44gs6gN"
     },
     {
       "id": "ev-1997-07-27-f67d8c54ef0e",
@@ -7553,7 +8400,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/y1d8fGUbFmw?si=Tvqb2FX8EnWiB7SH"
     },
     {
       "id": "ev-1997-07-30-0f228cef4a1b",
@@ -7574,7 +8422,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/8Jdr9NUWChE?si=Qx9DcQDw8ndoNIyN"
     },
     {
       "id": "ev-1997-08-03-47c29331d791",
@@ -7584,7 +8433,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/O66mCHrXwH4?si=eAbyBdkUaSUneKEE"
     },
     {
       "id": "ev-1997-08-10-680767036087",
@@ -7594,7 +8444,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/9lokeldRM08?si=nvPD9FnN5ZhEu0kq"
     },
     {
       "id": "ev-1997-08-14-b4b64eafd508",
@@ -7604,7 +8455,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/BCqNkntjy2g?si=nh8sYo32fyrHJ45N"
     },
     {
       "id": "ev-1997-08-16-c48f643ed4a6",
@@ -7614,7 +8466,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/Syw7u3wWmeU?si=QjU3Kbwv-gYbwCJP"
     },
     {
       "id": "ev-1997-08-19-91d24cc9cc35",
@@ -7624,7 +8477,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/phqLEeaFnhU?si=3acTSiWaUUbuduEo"
     },
     {
       "id": "ev-1997-08-22-8da8a08ca3bf",
@@ -7634,7 +8488,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/5NS1Me5sp1M?si=Zo0gF7a2ukV3vg3c"
     },
     {
       "id": "ev-1997-08-24-bbef8291021b",
@@ -7644,7 +8499,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/6FhQNZSvmo0?si=8Zjn8sPwwFvH1EYd"
     },
     {
       "id": "ev-1997-08-26-860f6dbb5648",
@@ -7654,7 +8510,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/8RRF0tXBSAg?si=00c5azk4wl18-tcV"
     },
     {
       "id": "ev-1997-08-29-7a0d869f49ca",
@@ -7664,7 +8521,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/nAVcSpho_sE?si=ZC67iJ-9ah5-dK_v"
     },
     {
       "id": "ev-1997-09-03-979ce172fe2b",
@@ -7674,7 +8532,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/5xcCTZTpeRU?si=uxXEFqBOqfObTBRf"
     },
     {
       "id": "ev-1997-09-06-9c17984c80aa",
@@ -7684,7 +8543,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/oCvY_Tu4ID0?si=8KyYByZqszblVyuQ"
     },
     {
       "id": "ev-1997-10-04-7c172b19ccd8",
@@ -7694,7 +8554,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/MI7-ZHyY-ZU?si=hiKaZVR5MYbl-P19"
     },
     {
       "id": "ev-1997-10-06-c121e29f6599",
@@ -7704,7 +8565,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/3HMYd0xheB8?si=DPZW79_rcSmGEzdx"
     },
     {
       "id": "ev-1997-10-10-7185d24a8cc3",
@@ -7714,7 +8576,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/PTcbty9dQBs?si=I6CDw9IYOYnlUzyL"
     },
     {
       "id": "ev-1997-10-12-3b1c154a12b2",
@@ -7724,7 +8587,8 @@
       "era": "",
       "tags": [
         "tour"
-      ]
+      ],
+      "youtube": "https://youtu.be/tsqGu51RiZI?si=UVY97PhgH0HOZZ_y"
     },
     {
       "id": "ev-1997-10-15-d76c10e1f778",
@@ -7742,14 +8606,25 @@
       "id": "ev-1997-10-15-4df1083cb032",
       "date": "1997-10-15",
       "title": "HIStory World Tour ends in Durban, South Africa",
-      "title_zh": "HIStory World Tour 南非德班演唱會；閉幕首場",
+      "title_zh": "HIStory World Tour 南非德班演唱會；閉幕終場",
       "era": "",
       "tags": [
         "tour"
       ],
-      "youtube": "https://www.youtube.com/watch?v=VKdZqoFcjU0",
+      "youtube": "https://youtu.be/VKdZqoFcjU0?si=q9kv06Ak_z_gh3Rb",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "id": "ev-1997-10-26-be7ac28cf248",
+      "date": "1997-10-26",
+      "title": "",
+      "title_zh": "為臺灣電子公司億碩（Esonic）產品拍攝代言廣告",
+      "era": "",
+      "tags": [
+        "history",
+        "Taiwan"
+      ]
     },
     {
       "id": "ev-1998-04-03-503451a282c9",
@@ -7815,7 +8690,8 @@
       "era": "",
       "tags": [
         "award"
-      ]
+      ],
+      "youtube": "https://youtu.be/7regD2-xYmg?si=BUccNbiHQxGS_US_"
     },
     {
       "id": "ev-2001-03-06-4be9f74ec265",
@@ -7826,7 +8702,8 @@
       "tags": [
         "charity",
         "appearance"
-      ]
+      ],
+      "youtube": "https://youtu.be/XzIQlVSH8GU?si=A_h39uImoUbNBCoh"
     },
     {
       "id": "ev-2001-03-19-5017f347c082",
@@ -7940,16 +8817,62 @@
       ]
     },
     {
-      "id": "ev-2003-02-03-62b20b88e2d8",
-      "date": "2003-02-03",
-      "title": "Documentary Living with Michael Jackson airs in the UK",
-      "title_zh": "紀錄片《Living with Michael Jackson》在英國播出",
+      "id": "ev-2002-05-8eb834a7e341",
+      "date": "2002-05",
+      "title": "",
+      "title_zh": "由英國記者 Martin Bashir 主持的紀錄片《Living with Michael Jackson》開始拍攝，為期 9 個月",
       "era": "",
       "tags": [
+        "lawsuit"
+      ]
+    },
+    {
+      "id": "ev-2003-02-03-a99f90d02b19",
+      "date": "2003-02-03",
+      "title": "Documentary Living with Michael Jackson airs in the UK",
+      "title_zh": "紀錄片《Living with Michael Jackson》在英國 ITV 電視台播出，吸引約 1,500 萬名觀眾收看",
+      "era": "",
+      "tags": [
+        "lawsuit",
         "tv"
       ],
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
+    },
+    {
+      "id": "ev-2003-02-06-4638668bfb4b",
+      "date": "2003-02-06",
+      "title": "",
+      "title_zh": "紀錄片《Living with Michael Jackson》在美國 ABC 電視台播出，創下約 3,800 萬人的收視紀錄",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-02-06-bdbaf15668e3",
+      "date": "2003-02-06",
+      "title": "",
+      "title_zh": "透過公關發表聲明，表示紀錄片經刻意剪輯扭曲事實",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-02-23-835f548851e3",
+      "date": "2003-02-23",
+      "title": "",
+      "title_zh": "透過美國 Fox 電視台播出由私人攝影師側拍的反擊節目《The Michael Jackson Interview: The Footage You Were Never Meant to See》",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-02-27-533be9bafbac",
+      "date": "2003-02-27",
+      "title": "",
+      "title_zh": "加州兒童與家庭服務部介入調查，並未發現麥可有任何虐待或不當行為的證據",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-05-17-986ea9afde0f",
+      "date": "2003-05-17",
+      "title": "",
+      "title_zh": "參加 70 年代主題派對",
+      "era": ""
     },
     {
       "id": "ev-2003-08-30-18e01c2b376f",
@@ -7960,6 +8883,15 @@
       "tags": [
         "appearance"
       ]
+    },
+    {
+      "id": "ev-2003-11-18-12d9b327f9b0",
+      "date": "2003-11-18",
+      "title": "",
+      "title_zh": "警方大規模突襲搜查 Neverland",
+      "era": "",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2003/nov/19/usa.michaeljacksontrial"
     },
     {
       "id": "ev-2003-11-18-8a8897c74191",
@@ -7975,6 +8907,20 @@
       "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
     },
     {
+      "id": "ev-2003-11-20-b31537f62958",
+      "date": "2003-11-20",
+      "title": "",
+      "title_zh": "拍攝〈One More Chance〉音樂短片",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-11-20-06b8947dceeb",
+      "date": "2003-11-20",
+      "title": "",
+      "title_zh": "在律師陪同下主動投案，被逮捕後送往聖巴巴拉縣監獄登記，當日即交付 300 萬美元保證金獲釋",
+      "era": ""
+    },
+    {
       "id": "ev-2003-11-22-ef6ef0ac2894",
       "date": "2003-11-22",
       "title": "",
@@ -7985,6 +8931,76 @@
       ],
       "youtube": "https://www.youtube.com/watch?v=-owpIWQMd80",
       "image": "images/2003-one more chance.webp"
+    },
+    {
+      "id": "ev-2003-12-18-04aea67e6886",
+      "date": "2003-12-18",
+      "title": "",
+      "title_zh": "檢方正式對麥可提出 9 項刑事指控",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-12-28-a08cdfd1145c",
+      "date": "2003-12-28",
+      "title": "",
+      "title_zh": "接受 CBS《60 Minutes》的專訪",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-01-16-68c6e3021fed",
+      "date": "2004-01-16",
+      "title": "",
+      "title_zh": "於加州聖塔芭芭拉法院首次出庭，進行提訊環節",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-03-01-dea9da7b7748",
+      "date": "2004-03-01",
+      "title": "",
+      "title_zh": "官方網站 MJJSource.com 上線",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-04-21-6f056dd27b9c",
+      "date": "2004-04-21",
+      "title": "",
+      "title_zh": "大陪審團通過 10 項罪名起訴書",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-04-25-063ecdfaa73d",
+      "date": "2004-04-25",
+      "title": "",
+      "title_zh": "聘請 Thomas Mesereau 擔任首席辯護律師",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-04-30-feb4a6af7e59",
+      "date": "2004-04-30",
+      "title": "",
+      "title_zh": "針對新通過的 10 項罪名再次出庭過堂，全數拒絕認罪",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-07-26-2d07d0429174",
+      "date": "2004-07-26",
+      "title": "",
+      "title_zh": "將原本預定於 2004 年 9 月 13 日開庭的審判，延後至 2005 年 1 月 31 日開始，讓新任律師團隊有充足時間審閱龐大卷證",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-08-15-6dd0a5bc9502",
+      "date": "2004-08-15",
+      "title": "",
+      "title_zh": "在 Stevie Harvey、弟弟 Randy 及律師 Thomas Mesereau 的陪同下前往教堂禮拜",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-08-16-9a40afcb6e18",
+      "date": "2004-08-16",
+      "title": "",
+      "title_zh": "在家人陪同下身穿全白西裝出席審前聽證會",
+      "era": ""
     },
     {
       "id": "ev-2004-09-14-3ebc38483c3a",
@@ -8006,6 +9022,62 @@
         "release"
       ],
       "image": "images/2004-UCcover.webp"
+    },
+    {
+      "id": "ev-2004-12-03-790e0a0fe80e",
+      "date": "2004-12-03",
+      "title": "",
+      "title_zh": "警方第二次搜查 Neverland，重點在於尋找先前遺漏的指紋、DNA 或與指控相符的細節",
+      "era": ""
+    },
+    {
+      "id": "ev-2004-12-04-ff46634ca742",
+      "date": "2004-12-04",
+      "title": "",
+      "title_zh": "法庭命令下採集麥可的 DNA 樣本，但檢方最終在該次搜索中未能取得具決定性的新物證",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-01-30-4940cd8b7d8d",
+      "date": "2005-01-30",
+      "title": "",
+      "title_zh": "發布影片呼籲大眾不要相信媒體上「令人作嘔且虛假」的報導與外流指控，並表示自己即將獲得清白",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-01-31-934399035d5e",
+      "date": "2005-01-31",
+      "title": "",
+      "title_zh": "身穿全白西裝出庭法院，審判正式進入陪審團遴選程序",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-02-15-91222b18fe4c",
+      "date": "2005-02-15",
+      "title": "",
+      "title_zh": "在前往法院途中感到身體不適，改送至聖瑪麗亞的 Marian Medical Center 急診並住院，導致遴選程序延後一週",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-02-16-1b23f8b11ac3",
+      "date": "2005-02-16",
+      "title": "",
+      "title_zh": "出院並在家康復",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-02-23-84ea066d20d1",
+      "date": "2005-02-23",
+      "title": "",
+      "title_zh": "法院宣布12 人主陪審團已選出。共 4 男 8 女，年齡介於 20 歲至 79 歲之間，主陪審團中沒有非裔美國人",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-02-28-7caecbeef057",
+      "date": "2005-02-28",
+      "title": "",
+      "title_zh": "審判正式進入開庭陳述第一天",
+      "era": ""
     },
     {
       "id": "ev-2005-06-13-5387bd9ca27d",
@@ -9113,6 +10185,620 @@
     }
   ],
   "changelog": [
+    {
+      "id": "bulk-20270101-1801",
+      "kind": "feature",
+      "date": "2027-01-01",
+      "title": "批次匯入 121 筆歷史事件",
+      "added_at": "2027-01-01T10:01:16.757Z",
+      "items": [
+        {
+          "id": "ev-1978-08-f3450008fe47",
+          "date": "1978-08",
+          "title": "拍攝〈Blame It On The Boogie〉音樂錄影帶"
+        },
+        {
+          "id": "ev-1983-08-20-c7500f701434",
+          "date": "1983-08-20",
+          "title": "與導演 John Landis 討論拍攝〈Thriller〉音樂短片"
+        },
+        {
+          "id": "ev-1986-11-19-1f9ebde5fec4",
+          "date": "1986-11-19",
+          "title": "拍攝〈Bad〉音樂短片"
+        },
+        {
+          "id": "ev-1987-02-6959567769ca",
+          "date": "1987-02",
+          "title": "拍攝〈Smooth Criminal〉音樂短片"
+        },
+        {
+          "id": "ev-1987-03-214c737acb89",
+          "date": "1987-03",
+          "title": "拍攝〈Smooth Criminal〉音樂短片"
+        },
+        {
+          "id": "ev-1987-04-e7bc1e1d45e0",
+          "date": "1987-04",
+          "title": "拍攝〈Smooth Criminal〉音樂短片"
+        },
+        {
+          "id": "ev-1988-07-16-ba88fcba8964",
+          "date": "1988-07-16",
+          "title": "Bad World Tour 英國倫敦演唱會；查爾斯王子與戴安娜王妃出席"
+        },
+        {
+          "id": "ev-1991-09-02-d37818dfe76d",
+          "date": "1991-09-02",
+          "title": "拍攝〈Black or White〉音樂短片"
+        },
+        {
+          "id": "ev-1991-10-03-8ad3507ad02a",
+          "date": "1991-10-03",
+          "title": "拍攝〈Black or White〉音樂短片"
+        },
+        {
+          "id": "ev-1992-05-3fcd19d43bb0",
+          "date": "1992-05",
+          "title": "汽車拋錨被拖至 Rent-a-Wreck 保養廠，老闆 David Schwartz 隨後聯絡妻子 June。June 帶著兒子 Jordan 前來，也由此開啟麥可與 Jordan 一家的故事。"
+        },
+        {
+          "id": "ev-1992-05-12-9fb8bf47b48c",
+          "date": "1992-05-12",
+          "title": "拍攝百事可樂廣告《Dreams》"
+        },
+        {
+          "id": "ev-1992-07-31-b0d9cfeadabb",
+          "date": "1992-07-31",
+          "title": "Dangerous World Tour 英國倫敦演唱會；查爾斯王子出席"
+        },
+        {
+          "id": "ev-1992-09-23-0c8756f4f3ec",
+          "date": "1992-09-23",
+          "title": "Dangerous World Tour 西班牙馬德里演唱會"
+        },
+        {
+          "id": "ev-1992-11-3f539aedfd6a",
+          "date": "1992-11",
+          "title": "Chandler 一家成為 Neverland 常客"
+        },
+        {
+          "id": "ev-1993-01-db9f7546a2c4",
+          "date": "1993-01",
+          "title": "Cascio 一家成為 Neverland 常客"
+        },
+        {
+          "id": "ev-1993-01-26-274f412a15cc",
+          "date": "1993-01-26",
+          "title": "與 Frank Cascio 、Eddie Cascio、Jordan Chandler 與母親 June 前往迪士尼樂園"
+        },
+        {
+          "id": "ev-1993-02-f8afe52846be",
+          "date": "1993-02",
+          "title": "邀請 JordanChandler、他的妹妹 Lily 和母親 June 前往 Neverland"
+        },
+        {
+          "id": "ev-1993-03-16-e9bad8d7dbd1",
+          "date": "1993-03-16",
+          "title": "進行頭皮手術以減少疤痕和禿頭"
+        },
+        {
+          "id": "ev-1993-03-cc3e9945c97f",
+          "date": "1993-03",
+          "title": "與 Jordan、妹妹 Lily 和母親 June Chandler 前往美國拉斯維加斯"
+        },
+        {
+          "id": "ev-1993-04-02-60bdde19f1fe",
+          "date": "1993-04-02",
+          "title": "Jordan、妹妹 Lily 和母親 June Chandler 前往 Neverland 拜訪麥可直至 1993/04/07"
+        },
+        {
+          "id": "ev-1993-04-18-c3f715ccb257",
+          "date": "1993-04-18",
+          "title": "Jordan、妹妹 Lily 和母親 June Chandler 前往 Neverland 拜訪麥可直至 1993/04/22"
+        },
+        {
+          "id": "ev-1993-04-22-2c8f94159160",
+          "date": "1993-04-22",
+          "title": "與 Jordan、妹妹 Lily 和母親 June Chandler 前往美國奧蘭多迪士尼樂園"
+        },
+        {
+          "id": "ev-1993-05-09-1ec6ae7153dd",
+          "date": "1993-05-09",
+          "title": "與 Jordan、妹妹 Lily 和母親 June 前往摩納哥"
+        },
+        {
+          "id": "ev-1993-05-12-a0f1c18a225c",
+          "date": "1993-05-12",
+          "title": "與 Jordan 、妹妹 Lily 和母親 June 一同出席在摩納哥舉辦的世界音樂獎；麥可獲頒三項獎項"
+        },
+        {
+          "id": "ev-1993-05-13-bd1971015d9c",
+          "date": "1993-05-13",
+          "title": "與 Jordan 、妹妹 Lily 和母親 June 前往法國巴黎迪士尼樂園"
+        },
+        {
+          "id": "ev-1993-05-16-1f2e7ea47ba6",
+          "date": "1993-05-16",
+          "title": "與 Jordan 、妹妹 Lily 和母親 June 返回美國洛杉磯"
+        },
+        {
+          "id": "ev-1993-05-20-53da25d9dade",
+          "date": "1993-05-20",
+          "title": "與 Evan Chandler 首次見面，他邀請麥可前往他家，與兒子 Jordan共處"
+        },
+        {
+          "id": "ev-1993-05-21-e7ea86ca0129",
+          "date": "1993-05-21",
+          "title": "邀請 Evan Chandler 與他的孩子們前往他的公寓"
+        },
+        {
+          "id": "ev-1993-05-22-cde477630787",
+          "date": "1993-05-22",
+          "title": "前往 Evan Chandler 家中，參與 Jordan弟弟 Nikki 生日派對；Evan 建議麥可為他家新建一處空間"
+        },
+        {
+          "id": "ev-1993-06-13-07c385070e1f",
+          "date": "1993-06-13",
+          "title": "Evan 向律師 Barry Rothman 表達擔憂；Barry Rothman 是 Evan 牙醫診所的病人"
+        },
+        {
+          "id": "ev-1993-06-20-8ceadbece36a",
+          "date": "1993-06-20",
+          "title": "父親節 Jordan 不想打電話給父親 Evan；Evan 威脅前妻 June 和兒子 Jordan 立刻回電"
+        },
+        {
+          "id": "ev-1993-07-07-081a0781a9db",
+          "date": "1993-07-07",
+          "title": "Evan 向法院提交修改監護權，並請求法院禁止 Jordan 靠近麥可；Evan 要求 Jordan 接受精神治療"
+        },
+        {
+          "id": "ev-1993-07-08-60b234ba6c3c",
+          "date": "1993-07-08",
+          "title": "Evan 與 Jordan 繼父 Dave Schwartz 通話，表示：「若沒有從麥可得到他想要的，他就要摧毀他。」"
+        },
+        {
+          "id": "ev-1993-07-08-ef551448d147",
+          "date": "1993-07-08",
+          "title": "麥可的律師 Bert Fields 聘請私家偵探 Anthony Pellicano 來調查 Chandler 一家"
+        },
+        {
+          "id": "ev-1993-07-09-77df0e2596a2",
+          "date": "1993-07-09",
+          "title": "Jordan 繼父 Dave Schwartz 偷偷錄下與 Evan 通話記錄，Evan 表示他已做好萬全準備要毀了麥可"
+        },
+        {
+          "id": "ev-1993-07-09-724645f14f2c",
+          "date": "1993-07-09",
+          "title": "針對所有的指控，麥可是否與 Jordan 有過不當接觸，Jordan 皆給出否定答覆"
+        },
+        {
+          "id": "ev-1993-07-10-2445691e2f2b",
+          "date": "1993-07-10",
+          "title": "與 Jordan、妹妹 Lily 和母親 June Chandler 前往朋友 Michael Milken 的別墅"
+        },
+        {
+          "id": "ev-1993-07-11-e3b6abba527c",
+          "date": "1993-07-11",
+          "title": "Evan 獲得 Jorden 一週探視權"
+        },
+        {
+          "id": "ev-1993-07-12-15cc06d3eca1",
+          "date": "1993-07-12",
+          "title": "律師 Barry Rothman 讓 Jorden 簽署一份文件，他將無法陪同麥可進行 Dangerous 演唱會"
+        },
+        {
+          "id": "ev-1993-07-13-14eeace9272c",
+          "date": "1993-07-13",
+          "title": "與姪子 Taj、Taryll 和 T.J. 簽約，成為麥可旗下藝人"
+        },
+        {
+          "id": "ev-1993-07-27-2d0c94ea1af6",
+          "date": "1993-07-27",
+          "title": "律師 Barry Rothman 向 Jorden 提供建議，讓他在不使父母承擔法律責任的情況下，指控麥可對他實施性侵。"
+        },
+        {
+          "id": "ev-1993-08-02-caa70d4eb0b0",
+          "date": "1993-08-02",
+          "title": "Evan 給 Jorden 拔牙並注射 Amytal，在藥物的影響下，Jorden回答有關麥可的問題"
+        },
+        {
+          "id": "ev-1993-08-04-1053e44f47b1",
+          "date": "1993-08-04",
+          "title": "Evan 與 Jorden 和麥可見面；Evan 指著麥可並說道：「我要毀了你。」同時要求 2000 萬美元"
+        },
+        {
+          "id": "ev-1993-08-10-e4234361afde",
+          "date": "1993-08-10",
+          "title": "拍攝《Is This Scary?》短片"
+        },
+        {
+          "id": "ev-1993-08-13-51a0af64b71a",
+          "date": "1993-08-13",
+          "title": "向《Is This Scary?》短片劇組請假"
+        },
+        {
+          "id": "ev-1993-08-14-6eba05ef56ae",
+          "date": "1993-08-14",
+          "title": "恢復拍攝《Is This Scary?》短片"
+        },
+        {
+          "id": "ev-1993-08-16-bfa3339137ef",
+          "date": "1993-08-16",
+          "title": "Jordan 聲稱自己與麥可發生過性關係，被回報給社工人員；警方將對麥可展開全面調查"
+        },
+        {
+          "id": "ev-1993-08-17-e7cef760e599",
+          "date": "1993-08-17",
+          "title": "美國洛杉磯警方對麥可正式展開刑事調查"
+        },
+        {
+          "id": "ev-1993-08-18-8cef81ec823e",
+          "date": "1993-08-18",
+          "title": "麥可得知洛杉磯警方已對他展開調查"
+        },
+        {
+          "id": "ev-1993-08-18-44853c5cb727",
+          "date": "1993-08-18",
+          "title": "麥可發高燒向《Is This Scary?》短片劇組請假"
+        },
+        {
+          "id": "ev-1993-08-19-1129869dcea6",
+          "date": "1993-08-19",
+          "title": "提出取消或延期舉辦 Dangerous World Tour 被製作人 Marcel Avram 拒絕"
+        },
+        {
+          "id": "ev-1993-08-20-dc7fd72ff175",
+          "date": "1993-08-20",
+          "title": "取消拍攝《Is This Scary?》短片"
+        },
+        {
+          "id": "ev-1993-08-23-26cddb4f038f",
+          "date": "1993-08-23",
+          "title": "出席泰國百事可樂舉辦的記者會"
+        },
+        {
+          "id": "ev-1993-08-24-45d10e8c235c",
+          "date": "1993-08-24",
+          "title": "演出結束後醫師給麥可注射 Demerol"
+        },
+        {
+          "id": "ev-1993-08-28-1080f8d30f23",
+          "date": "1993-08-28",
+          "title": "Elizabeth Taylor 和她的丈夫 Larry 飛往新加坡陪同麥可"
+        },
+        {
+          "id": "ev-1993-08-29-d3804aee2ad4",
+          "date": "1993-08-29",
+          "title": "Dangerous World Tour 新加坡演唱會；麥可度過 35 歲生日"
+        },
+        {
+          "id": "ev-1993-08-31-7596600d01c8",
+          "date": "1993-08-31",
+          "title": "在醫院接受腦部掃描"
+        },
+        {
+          "id": "ev-1993-09-02-3950647e37b8",
+          "date": "1993-09-02",
+          "title": "姊姊 LaToya 接受 Katie Couric 採訪時，向麥可表達支持"
+        },
+        {
+          "id": "ev-1993-09-13-92c0b2592bc1",
+          "date": "1993-09-13",
+          "title": "律師 Larry Feldman 代表 Chandler 一家對麥可提出 3000 萬美元的賠償"
+        },
+        {
+          "id": "ev-1993-09-14-d769e5a3d7e9",
+          "date": "1993-09-14",
+          "title": "姊姊 LaToya 接受 Howard Stern 採訪時，向麥可表達支持"
+        },
+        {
+          "id": "ev-1993-09-17-c6764f86df67",
+          "date": "1993-09-17",
+          "title": "姊姊 LaToya 接受 Larry King 採訪時，向麥可表達支持"
+        },
+        {
+          "id": "ev-1993-09-22-a5a77287e251",
+          "date": "1993-09-22",
+          "title": "Ryan White 母親 Jeanne White 向媒體表示，見過 Jordan 也不相信任何指控"
+        },
+        {
+          "id": "ev-1993-10-18-1e5fb10c87de",
+          "date": "1993-10-18",
+          "title": "醫師 Arnold Klein 和護理師 Debbie Rowe拜訪麥可，並治療他的頭部狀況"
+        },
+        {
+          "id": "ev-1993-10-22-651986850781",
+          "date": "1993-10-22",
+          "title": "前往智利 Luis Calvo Mackenna 醫院，向孩子們發放禮物"
+        },
+        {
+          "id": "ev-1993-11-08-f0a1fcbf5624",
+          "date": "1993-11-08",
+          "title": "律師 Howard Manning 向麥可提取證詞，以應對一宗〈The Girl Is Mine〉、〈Thriller〉、〈We Are The World〉版權侵權訴訟"
+        },
+        {
+          "id": "ev-1993-11-16-2d5fef34ad09",
+          "date": "1993-11-16",
+          "title": "洛杉磯警方獲得搜查令，將對麥可進行裸身搜查"
+        },
+        {
+          "id": "ev-1993-11-23-c692a8bdb0d4",
+          "date": "1993-11-23",
+          "title": "《Dangerous: The Short Films》以錄影帶形式發行"
+        },
+        {
+          "id": "ev-1993-12-08-2dbf4b544309",
+          "date": "1993-12-08",
+          "title": "姊姊 LaToya 與丈夫 Jack Gordon 召開記者會，公開聲援指控者"
+        },
+        {
+          "id": "ev-1993-12-08-60a5565d271f",
+          "date": "1993-12-08",
+          "title": "傑克森家族召開記者會，反駁 LaToya 的說法"
+        },
+        {
+          "id": "ev-1993-12-09-8d0d142cbdbc",
+          "date": "1993-12-09",
+          "title": "姊姊 LaToya 再次接受 Katie Couric 採訪並改口，直指麥可是兒童猥褻犯"
+        },
+        {
+          "id": "ev-1993-12-22-793ccfda3922",
+          "date": "1993-12-22",
+          "title": "麥可在 Neverland 直播發表 4 分鐘的聲明，強調自己是無辜的，並且接受了警方羞辱性的拍攝"
+        },
+        {
+          "id": "ev-1993-12-22-8d1b5a6d7202",
+          "date": "1993-12-22",
+          "title": "姊姊 LaToya 參加西班牙節目 ¡Hola Raffaella 錄影，再次指控麥可"
+        },
+        {
+          "id": "ev-1994-01-12-602e5d19f443",
+          "date": "1994-01-12",
+          "title": "贏得 〈The Girl Is Mine〉、〈Thriller〉、〈We Are The World〉版權侵權審判"
+        },
+        {
+          "id": "ev-1994-01-24-d2808fef7edc",
+          "date": "1994-01-24",
+          "title": "美國洛杉磯檢察官宣佈，他們沒有足夠證據顯示 Evan 敲詐勒索"
+        },
+        {
+          "id": "ev-1994-01-25-bc3fd826dcb6",
+          "date": "1994-01-25",
+          "title": "與 Chandler 的律師達成和解"
+        },
+        {
+          "id": "ev-1994-02-01-c24fc4ac0c5b",
+          "date": "1994-02-01",
+          "title": "與 Lisa Marie Presley 通話，並邀請她到拉斯維加斯"
+        },
+        {
+          "id": "ev-1994-02-02-756226ad1eda",
+          "date": "1994-02-02",
+          "title": "與 Lisa Marie Presley 在美國拉斯維加斯約會"
+        },
+        {
+          "id": "ev-1994-02-14-1107489ec819",
+          "date": "1994-02-14",
+          "title": "前往丹佛法院作證，針對 Crystal Cartier 指控麥可的〈Dangerous〉涉嫌抄襲一案"
+        },
+        {
+          "id": "ev-1994-02-18-d1c14d8de449",
+          "date": "1994-02-18",
+          "title": "姊姊 LaToya 接受節目採訪，表示和解是想讓 Jordan 沈默；傑克森家族好友 Florence Anthony 同台為麥可辯護"
+        },
+        {
+          "id": "ev-1994-02-19-39302f2508b1",
+          "date": "1994-02-19",
+          "title": "整個傑克森家族（除了 LaToya）為重聚特別節目彩排"
+        },
+        {
+          "id": "ev-1994-02-21-a6caf5845340",
+          "date": "1994-02-21",
+          "title": "邀請 Lisa Marie Presley 與她的孩子們前往 Neverland"
+        },
+        {
+          "id": "ev-1996-01-09-de24d3381d33",
+          "date": "1996-01-09",
+          "title": "拍攝〈They Don't Care About Us〉音樂短片；監獄版本"
+        },
+        {
+          "id": "ev-1996-02-10-2a7e58f30588",
+          "date": "1996-02-10",
+          "title": "拍攝〈They Don't Care About Us〉音樂短片；巴西里約熱內盧版本"
+        },
+        {
+          "id": "ev-1996-02-11-53deebd6d170",
+          "date": "1996-02-11",
+          "title": "拍攝〈They Don't Care About Us〉音樂短片；巴西里約熱內盧版本"
+        },
+        {
+          "id": "ev-1996-12-13-cd8fea6fa0cb",
+          "date": "1996-12-13",
+          "title": "HIStory World Tour 日本東京演唱會"
+        },
+        {
+          "id": "ev-1996-01-02-505c5e034442",
+          "date": "1996-01-02",
+          "title": "抵達夏威夷"
+        },
+        {
+          "id": "ev-1997-01-24-7a05b4fffaee",
+          "date": "1997-01-24",
+          "title": "與 Frank Cascio 和 Omer Bhatti 在法國巴黎迪士尼樂園渡假，為期八天"
+        },
+        {
+          "id": "ev-1997-02-07-8893b8925bbd",
+          "date": "1997-02-07",
+          "title": "彩排〈Blood on the Dance Floor〉音樂短片"
+        },
+        {
+          "id": "ev-1997-02-08-74a701ad3522",
+          "date": "1997-02-08",
+          "title": "彩排〈Blood on the Dance Floor〉音樂短片"
+        },
+        {
+          "id": "ev-1997-02-10-026f3ddf475f",
+          "date": "1997-02-10",
+          "title": "拍攝〈Blood on the Dance Floor〉音樂短片"
+        },
+        {
+          "id": "ev-1997-02-11-94cc6a1d94fd",
+          "date": "1997-02-11",
+          "title": "拍攝〈Blood on the Dance Floor〉音樂短片"
+        },
+        {
+          "id": "ev-1997-10-15-4df1083cb032",
+          "date": "1997-10-15",
+          "title": "HIStory World Tour 南非德班演唱會；閉幕終場"
+        },
+        {
+          "id": "ev-1997-10-26-be7ac28cf248",
+          "date": "1997-10-26",
+          "title": "為臺灣電子公司億碩（Esonic）產品拍攝代言廣告"
+        },
+        {
+          "id": "ev-2002-05-8eb834a7e341",
+          "date": "2002-05",
+          "title": "由英國記者 Martin Bashir 主持的紀錄片《Living with Michael Jackson》開始拍攝，為期 9 個月"
+        },
+        {
+          "id": "ev-2003-02-03-a99f90d02b19",
+          "date": "2003-02-03",
+          "title": "紀錄片《Living with Michael Jackson》在英國 ITV 電視台播出，吸引約 1,500 萬名觀眾收看"
+        },
+        {
+          "id": "ev-2003-02-06-4638668bfb4b",
+          "date": "2003-02-06",
+          "title": "紀錄片《Living with Michael Jackson》在美國 ABC 電視台播出，創下約 3,800 萬人的收視紀錄"
+        },
+        {
+          "id": "ev-2003-02-06-bdbaf15668e3",
+          "date": "2003-02-06",
+          "title": "透過公關發表聲明，表示紀錄片經刻意剪輯扭曲事實"
+        },
+        {
+          "id": "ev-2003-02-23-835f548851e3",
+          "date": "2003-02-23",
+          "title": "透過美國 Fox 電視台播出由私人攝影師側拍的反擊節目《The Michael Jackson Interview: The Footage You Were Never Meant to See》"
+        },
+        {
+          "id": "ev-2003-02-27-533be9bafbac",
+          "date": "2003-02-27",
+          "title": "加州兒童與家庭服務部介入調查，並未發現麥可有任何虐待或不當行為的證據"
+        },
+        {
+          "id": "ev-2003-05-17-986ea9afde0f",
+          "date": "2003-05-17",
+          "title": "參加 70 年代主題派對"
+        },
+        {
+          "id": "ev-2003-11-18-12d9b327f9b0",
+          "date": "2003-11-18",
+          "title": "警方大規模突襲搜查 Neverland"
+        },
+        {
+          "id": "ev-2003-11-20-b31537f62958",
+          "date": "2003-11-20",
+          "title": "拍攝〈One More Chance〉音樂短片"
+        },
+        {
+          "id": "ev-2003-11-20-06b8947dceeb",
+          "date": "2003-11-20",
+          "title": "在律師陪同下主動投案，被逮捕後送往聖巴巴拉縣監獄登記，當日即交付 300 萬美元保證金獲釋"
+        },
+        {
+          "id": "ev-2003-12-18-04aea67e6886",
+          "date": "2003-12-18",
+          "title": "檢方正式對麥可提出 9 項刑事指控"
+        },
+        {
+          "id": "ev-2003-12-28-a08cdfd1145c",
+          "date": "2003-12-28",
+          "title": "接受 CBS《60 Minutes》的專訪"
+        },
+        {
+          "id": "ev-2004-01-16-68c6e3021fed",
+          "date": "2004-01-16",
+          "title": "於加州聖塔芭芭拉法院首次出庭，進行提訊環節"
+        },
+        {
+          "id": "ev-2004-03-01-dea9da7b7748",
+          "date": "2004-03-01",
+          "title": "官方網站 MJJSource.com 上線"
+        },
+        {
+          "id": "ev-2004-04-21-6f056dd27b9c",
+          "date": "2004-04-21",
+          "title": "大陪審團通過 10 項罪名起訴書"
+        },
+        {
+          "id": "ev-2004-04-25-063ecdfaa73d",
+          "date": "2004-04-25",
+          "title": "聘請 Thomas Mesereau 擔任首席辯護律師"
+        },
+        {
+          "id": "ev-2004-04-30-feb4a6af7e59",
+          "date": "2004-04-30",
+          "title": "針對新通過的 10 項罪名再次出庭過堂，全數拒絕認罪"
+        },
+        {
+          "id": "ev-2004-07-26-2d07d0429174",
+          "date": "2004-07-26",
+          "title": "將原本預定於 2004 年 9 月 13 日開庭的審判，延後至 2005 年 1 月 31 日開始，讓新任律師團隊有充足時間審閱龐大卷證"
+        },
+        {
+          "id": "ev-2004-08-15-6dd0a5bc9502",
+          "date": "2004-08-15",
+          "title": "在 Stevie Harvey、弟弟 Randy 及律師 Thomas Mesereau 的陪同下前往教堂禮拜"
+        },
+        {
+          "id": "ev-2004-08-16-9a40afcb6e18",
+          "date": "2004-08-16",
+          "title": "在家人陪同下身穿全白西裝出席審前聽證會"
+        },
+        {
+          "id": "ev-2004-12-03-790e0a0fe80e",
+          "date": "2004-12-03",
+          "title": "警方第二次搜查 Neverland，重點在於尋找先前遺漏的指紋、DNA 或與指控相符的細節"
+        },
+        {
+          "id": "ev-2004-12-04-ff46634ca742",
+          "date": "2004-12-04",
+          "title": "法庭命令下採集麥可的 DNA 樣本，但檢方最終在該次搜索中未能取得具決定性的新物證"
+        },
+        {
+          "id": "ev-2005-01-30-4940cd8b7d8d",
+          "date": "2005-01-30",
+          "title": "發布影片呼籲大眾不要相信媒體上「令人作嘔且虛假」的報導與外流指控，並表示自己即將獲得清白"
+        },
+        {
+          "id": "ev-2005-01-31-934399035d5e",
+          "date": "2005-01-31",
+          "title": "身穿全白西裝出庭法院，審判正式進入陪審團遴選程序"
+        },
+        {
+          "id": "ev-2005-02-15-91222b18fe4c",
+          "date": "2005-02-15",
+          "title": "在前往法院途中感到身體不適，改送至聖瑪麗亞的 Marian Medical Center 急診並住院，導致遴選程序延後一週"
+        },
+        {
+          "id": "ev-2005-02-16-1b23f8b11ac3",
+          "date": "2005-02-16",
+          "title": "出院並在家康復"
+        },
+        {
+          "id": "ev-2005-02-23-84ea066d20d1",
+          "date": "2005-02-23",
+          "title": "法院宣布12 人主陪審團已選出。共 4 男 8 女，年齡介於 20 歲至 79 歲之間，主陪審團中沒有非裔美國人"
+        },
+        {
+          "id": "ev-2005-02-28-7caecbeef057",
+          "date": "2005-02-28",
+          "title": "審判正式進入開庭陳述第一天"
+        }
+      ]
+    },
     {
       "id": "ev-1988-08-14-41d82c8be57f",
       "kind": "event",
