@@ -438,7 +438,6 @@ END：游標（已停用） ▲▲▲ */
 .ys-year{display:block;margin-top:10px;font:600 1.3rem/1 var(--num);letter-spacing:.06em}
 .ys-item:focus-visible{outline:2px solid var(--gold-b);outline-offset:-2px}
 @media(hover:hover){.ys-item:hover img{border-color:var(--gold-b)}.ys-item:hover .ys-year{color:var(--gold-b)}}
-.year-mark{scroll-margin-top:calc(var(--bar-h,46px) + 12px)}
 @media(max-width:899px){
   .year-mark .ym-shot{display:none}
 }
@@ -561,7 +560,6 @@ button.rc-item:hover{background:rgba(212,175,55,.12);border-color:var(--gold-b)}
 
 /* 效能：畫面外的事件暫時不繪製（高度先用預估值，繪製過後瀏覽器會記住實際高度） */
 /* 電腦版（滑鼠裝置）：畫面外事件延後繪製 */
-@media(hover:hover) and (pointer:fine){.ev{content-visibility:auto;contain-intrinsic-size:auto 56px}}
 /* 手機、平板：取消時間軸的淡入淡出與位移動畫，內容直接顯示 */
 @media not all and (hover:hover) and (pointer:fine){
   .reveal{opacity:1;transform:none;transition:none}
