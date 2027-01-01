@@ -9052,17 +9052,17 @@
       "era": ""
     },
     {
-      "id": "ev-2005-02-15-91222b18fe4c",
+      "id": "ev-2005-02-15-2cb08c0e8948",
       "date": "2005-02-15",
       "title": "",
-      "title_zh": "在前往法院途中感到身體不適，改送至聖瑪麗亞的 Marian Medical Center 急診並住院，導致遴選程序延後一週",
+      "title_zh": "在前往法院途中感到身體不適，改送至 Marian hospital 急診並住院，導致遴選程序延後一週",
       "era": ""
     },
     {
-      "id": "ev-2005-02-16-1b23f8b11ac3",
+      "id": "ev-2005-02-16-05920a0d1a02",
       "date": "2005-02-16",
       "title": "",
-      "title_zh": "出院並在家康復",
+      "title_zh": "從 Marian Medical Center 出院並返回家中康復",
       "era": ""
     },
     {
@@ -9073,10 +9073,52 @@
       "era": ""
     },
     {
-      "id": "ev-2005-02-28-7caecbeef057",
+      "id": "ev-2005-02-25-cf190229f7e1",
+      "date": "2005-02-25",
+      "title": "",
+      "title_zh": "前往法院出席審判開始前的最後一次預審聽證會",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-02-28-afb41f3d97c3",
       "date": "2005-02-28",
       "title": "",
-      "title_zh": "審判正式進入開庭陳述第一天",
+      "title_zh": "庭審第一天，檢察官 Thomas Sneddon 作開庭陳述，隨後由麥可的律師 Thomas Mesereau 進行開庭陳述",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-03-01-de60e725d50c",
+      "date": "2005-03-01",
+      "title": "",
+      "title_zh": "庭審第二天，庭上播放紀錄片《Living with Michael Jackson》片段，傳喚第一位證人 Martin Bashir 出庭作證後 Ann Gabriel 作證",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-03-02-779e936211de",
+      "date": "2005-03-02",
+      "title": "",
+      "title_zh": "庭審第三天，辯方對 Ann Gabriel 進行交叉詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-03-03-f186ba2edd08",
+      "date": "2005-03-03",
+      "title": "",
+      "title_zh": "庭審第四天，檢方向陪審團播放搜查 Neverland 的影片。Albert Lafferty 作證，隨後由 Davellin Arvizo 作證",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-03-04-af33799e6746",
+      "date": "2005-03-04",
+      "title": "",
+      "title_zh": "庭審第五天，檢方播放麥可團隊為 Arvizo 一家拍攝的反駁訪談影片。Mesereau 對 Davellin Arvizo 進行交互詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-03-05-bf59d294b335",
+      "date": "2003-03-05",
+      "title": "",
+      "title_zh": "庭審第六天，Mesereau 完成對 Davellin Arvizo 的交互詰問。檢方向陪審團呈現 Arvizo 一家的音訊訪談，隨後傳喚下一位證人 Star Arvizo",
       "era": ""
     },
     {
@@ -10185,6 +10227,69 @@
     }
   ],
   "changelog": [
+    {
+      "id": "ev-2005-02-15-2cb08c0e8948",
+      "kind": "event",
+      "date": "2005-02-15",
+      "title": "在前往法院途中感到身體不適，改送至 Marian hospital 急診並住院，導致遴選程序延後一週",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-02-16-05920a0d1a02",
+      "kind": "event",
+      "date": "2005-02-16",
+      "title": "從 Marian Medical Center 出院並返回家中康復",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-02-25-cf190229f7e1",
+      "kind": "event",
+      "date": "2005-02-25",
+      "title": "前往法院出席審判開始前的最後一次預審聽證會",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-02-28-afb41f3d97c3",
+      "kind": "event",
+      "date": "2005-02-28",
+      "title": "庭審第一天，檢察官 Thomas Sneddon 作開庭陳述，隨後由麥可的律師 Thomas Mesereau 進行開庭陳述",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-03-01-de60e725d50c",
+      "kind": "event",
+      "date": "2005-03-01",
+      "title": "庭審第二天，庭上播放紀錄片《Living with Michael Jackson》片段，傳喚第一位證人 Martin Bashir 出庭作證後 Ann Gabriel 作證",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-03-02-779e936211de",
+      "kind": "event",
+      "date": "2005-03-02",
+      "title": "庭審第三天，辯方對 Ann Gabriel 進行交叉詰問",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-03-03-f186ba2edd08",
+      "kind": "event",
+      "date": "2005-03-03",
+      "title": "庭審第四天，檢方向陪審團播放搜查 Neverland 的影片。Albert Lafferty 作證，隨後由 Davellin Arvizo 作證",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2005-03-04-af33799e6746",
+      "kind": "event",
+      "date": "2005-03-04",
+      "title": "庭審第五天，檢方播放麥可團隊為 Arvizo 一家拍攝的反駁訪談影片。Mesereau 對 Davellin Arvizo 進行交互詰問",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
+    {
+      "id": "ev-2003-03-05-bf59d294b335",
+      "kind": "event",
+      "date": "2003-03-05",
+      "title": "庭審第六天，Mesereau 完成對 Davellin Arvizo 的交互詰問。檢方向陪審團呈現 Arvizo 一家的音訊訪談，隨後傳喚下一位證人 Star Arvizo",
+      "added_at": "2027-01-01T10:30:40.168Z"
+    },
     {
       "id": "bulk-20270101-1801",
       "kind": "feature",
