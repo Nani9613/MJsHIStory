@@ -8827,10 +8827,10 @@
       ]
     },
     {
-      "id": "ev-2003-02-03-a99f90d02b19",
+      "id": "ev-2003-02-03-187b733a327f",
       "date": "2003-02-03",
       "title": "Documentary Living with Michael Jackson airs in the UK",
-      "title_zh": "紀錄片《Living with Michael Jackson》在英國 ITV 電視台播出，吸引約 1,500 萬名觀眾收看",
+      "title_zh": "紀錄片《Living with Michael Jackson》在英國 ITV 電視台播出，約有 1,500 萬名觀眾收看",
       "era": "",
       "tags": [
         "lawsuit",
@@ -8847,10 +8847,10 @@
       "era": ""
     },
     {
-      "id": "ev-2003-02-06-bdbaf15668e3",
+      "id": "ev-2003-02-06-9749fe5ca055",
       "date": "2003-02-06",
       "title": "",
-      "title_zh": "透過公關發表聲明，表示紀錄片經刻意剪輯扭曲事實",
+      "title_zh": "麥可透過公關發表聲明，表示紀錄片經刻意剪輯扭曲事實",
       "era": ""
     },
     {
@@ -8875,17 +8875,24 @@
       "era": ""
     },
     {
-      "id": "ev-2003-05-f2999f89dd08",
-      "date": "2003-05",
+      "id": "ev-2003-04-24-12a19cd3b852",
+      "date": "2003-04-24",
       "title": "",
-      "title_zh": "在 Larry Feldman 的安排下，心理學家對 Arvizo 家的孩子進行評估會談，Gavin Arvizo 於會談中提出性侵指控",
+      "title_zh": "特別節目《Michael Jackson's Private Home Movies》首播",
       "era": ""
     },
     {
-      "id": "ev-2003-05-17-986ea9afde0f",
+      "id": "ev-2003-05-17-87f55cbb00bc",
       "date": "2003-05-17",
       "title": "",
-      "title_zh": "參加 70 年代主題派對",
+      "title_zh": "在邁阿密參加 70 年代主題派對，慶祝 Al Malnik 的 70 歲生日",
+      "era": ""
+    },
+    {
+      "id": "ev-2003-06-6c515c24b35a",
+      "date": "2003-06",
+      "title": "",
+      "title_zh": "在 Larry Feldman 的安排下，心理學家對 Arvizo 家的孩子進行評估會談，Gavin Arvizo 於會談中提出性侵指控並向當局通報",
       "era": ""
     },
     {
@@ -8906,13 +8913,11 @@
       ]
     },
     {
-      "id": "ev-2003-11-18-12d9b327f9b0",
-      "date": "2003-11-18",
+      "id": "ev-2003-11-17-096f7e1f9105",
+      "date": "2003-11-17",
       "title": "",
-      "title_zh": "警方大規模突襲搜查 Neverland",
-      "era": "",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2003/nov/19/usa.michaeljacksontrial"
+      "title_zh": "拍攝〈One More Chance〉音樂短片",
+      "era": ""
     },
     {
       "id": "ev-2003-11-18-8a8897c74191",
@@ -8928,11 +8933,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Number_Ones_(Michael_Jackson_album)"
     },
     {
-      "id": "ev-2003-11-20-b31537f62958",
-      "date": "2003-11-20",
+      "id": "ev-2003-11-18-ae33acb6d813",
+      "date": "2003-11-18",
       "title": "",
-      "title_zh": "拍攝〈One More Chance〉音樂短片",
-      "era": ""
+      "title_zh": "警方大規模突襲搜查 Neverland，〈One More Chance〉音樂短片的拍攝緊急喊停",
+      "era": "",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2003/nov/19/usa.michaeljacksontrial"
     },
     {
       "id": "ev-2003-11-20-06b8947dceeb",
@@ -9234,10 +9241,346 @@
       "era": ""
     },
     {
-      "id": "ev-2005-06-13-5387bd9ca27d",
+      "id": "ev-2005-03-28-ecccdb290355",
+      "date": "2005-03-28",
+      "title": "",
+      "title_zh": "庭審第 19 天，針對第 1108 條動議做出裁決。傳喚證人 George Lopez、Ann Serrano Lopez、Robert Spinner（再次傳喚）",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-03-29-5e8373e6cfb4",
+      "date": "2005-03-29",
+      "title": "",
+      "title_zh": "庭審第 20 天，證人 Robert Spinner 繼續作證，並傳喚 Jamie Masada、Cynthia Ann Bell",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-03-30-d73ee1574b5b",
+      "date": "2005-03-30",
+      "title": "",
+      "title_zh": "庭審第 21 天，證人 Cynthia Ann Bell 繼續接受詰問，並傳喚 Stan J Katz、William Dickerman、Jeff Klapakis（再次傳喚）",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-01-270870951d8a",
+      "date": "2005-04-01",
+      "title": "",
+      "title_zh": "庭審第 22 天，證人 Jeff Klapakis 繼續作證，並傳喚 Jack Green、Larry Feldman、Jesus Salas",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-04-a3a1423935c9",
+      "date": "2005-04-04",
+      "title": "",
+      "title_zh": "庭審第 23 天，證人 Jesus Salas 繼續接受詰問，並傳喚 Jason Francia",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-04-b0c29ee17262",
+      "date": "2005-04-04",
+      "title": "",
+      "title_zh": "回到 Neverland 後，麥可受到由化妝師 Karen Faye 帶領、用玫瑰花瓣裝飾大門的粉絲歡迎；他邀請粉絲進家裡與 Prince、Paris 和 Blanket 見面，並贈送每人一套親筆簽名的《Ultimate Collection》盒裝專輯",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-05-a952948aa771",
+      "date": "2005-04-05",
+      "title": "",
+      "title_zh": "庭審第 24 天，對 Jason Francia 進行交互詰問，並傳喚 Chriss Kallman（Jason 的律師）、Blanca Francia（Jason 的母親）",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-07-1ccc80579614",
+      "date": "2005-04-07",
+      "title": "",
+      "title_zh": "庭審第 25 天，傳喚證人 Ralph Chacon、Adrian Marie McManus",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-08-a5dfa64be52d",
+      "date": "2005-04-08",
+      "title": "",
+      "title_zh": "庭審第 26 天，證人 Adrian Marie McManus 繼續作證，並傳喚 Phillip LeMarque",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-11-34c34251f22e",
+      "date": "2005-04-11",
+      "title": "",
+      "title_zh": "庭審第 27 天，傳喚證人 Bob Jones、Stacy Brown、June Chandler、Dwayne Swingler",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-12-1bb59ae5f05e",
+      "date": "2005-04-12",
+      "title": "",
+      "title_zh": "庭審第 28 天，傳喚證人 Jay Jackson（Gavin 的繼父）、Janet Arvizo Jackson（Gavin 的母親）；Janet 援引美國憲法第五修正案迴避詐領社會福利金的提問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-13-9b41c44d5106",
+      "date": "2005-04-13",
+      "title": "",
+      "title_zh": "庭審第 29 天，證人 Jay D Jackson 繼續接受詰問，並由 Janet Arvizo Jackson 接受直接詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-14-74bceb70f679",
+      "date": "2005-04-14",
+      "title": "",
+      "title_zh": "庭審第 30 天，證人 Janet Arvizo Jackson 繼續接受直接詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-15-cbfe8c22df90",
+      "date": "2005-04-15",
+      "title": "",
+      "title_zh": "庭審第 31 天，檢方向陪審團播放 Brad Miller 拍攝的 Arvizo 一家監視影片。Janet Arvizo Jackson 繼續接受直接詰問與交互詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-18-c3543e1c887d",
+      "date": "2005-04-18",
+      "title": "",
+      "title_zh": "庭審第 32 天，Janet Arvizo Jackson 繼續接受交互詰問與覆主詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-19-8417054b2fb5",
+      "date": "2005-04-19",
+      "title": "",
+      "title_zh": "庭審第 33 天，傳喚證人 Janet Arvizo Jackson、Victor M Alvarez、Mario A Ventura、William F Caldwell、Rod Forney、Michael Davey、Janet Williams",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-20-944e62ea5c44",
+      "date": "2005-04-20",
+      "title": "",
+      "title_zh": "庭審第 34 天，傳喚證人 Brian Barron",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-21-ceb3a97465b6",
+      "date": "2005-04-21",
+      "title": "",
+      "title_zh": "庭審第 35 天，Brian Barron 繼續作證，並傳喚 Stephen Cleaves、Timothy Sutcliffe（再次傳喚）、Timothy Rooney、Steven Moeller、Jeff Klapakis（再次傳喚）、Cynthia Montgomery",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-25-bbbfec659605",
+      "date": "2005-04-25",
+      "title": "",
+      "title_zh": "庭審第 36 天，傳喚證人 Kassim Abdool、Jeff Klapakis（再次傳喚）、Craig Bonner（再次傳喚）、Victor Alvarez。Brian Oxman 被 Mesereau 解僱",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-26-5298ee893078",
+      "date": "2005-04-26",
+      "title": "",
+      "title_zh": "庭審第 37 天，傳喚證人 Cynthia Montgomery、Jeff Klapakis、Hamid Moleshi",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-27-2763856a46ed",
+      "date": "2005-04-27",
+      "title": "",
+      "title_zh": "庭審第 38 天，Hamid Moleshi 繼續作證，並傳喚 Terry Paulsen、Gabriel Dominguez、Anne Morie Sims、Joseph Shebroe、Jeanne Mulcahy、Debbie Rowe Jackson",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-28-b23176874989",
+      "date": "2005-04-28",
+      "title": "",
+      "title_zh": "庭審第 39 天，Deborah Rowe Jackson 繼續作證，並傳喚 Iris Joan Finsilver、Andrew R Dietz、Jeffrey Schwartz、Crystalee Danko、Jennifer Simmons、Joe J Corral Jr",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-04-29-cf6688422e02",
+      "date": "2005-04-29",
+      "title": "",
+      "title_zh": "庭審第 40 天，檢方向陪審團展示 1993 年在 Neverland 發現的一本關於兒童的書籍。傳喚證人 Rosibel Ferrufino Smith、Craig Bonner、Harry Koons、Rosibel Smith、Ian Drew",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-02-63753e7bb421",
+      "date": "2005-05-02",
+      "title": "",
+      "title_zh": "庭審第 41 天，傳喚證人 Beverly Wagner、Craig Bonner（再次傳喚）、Paul Zelis（再次傳喚）",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-03-16dd7b3797a1",
+      "date": "2005-05-03",
+      "title": "",
+      "title_zh": "庭審第 42 天，傳喚證人 David Saunders、Jeff Klapakis（再次傳喚）、Craig Bonner（再次傳喚）、Paul Zelis（再次傳喚）、Steve Robel、John Duross O’Bryan",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-04-c6c571289d6c",
+      "date": "2005-05-04",
+      "title": "",
+      "title_zh": "庭審第 43 天，證人 Rudy Provencio 繼續接受詰問",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-05-fb88782a9e8e",
+      "date": "2005-05-05",
+      "title": "",
+      "title_zh": "庭審第 44 天，辯方開始舉證，傳喚曾與家人一同待在 Neverland 的 Wade Robson 與 Brett Barnes 作證",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-06-5cde16227905",
+      "date": "2005-05-06",
+      "title": "",
+      "title_zh": "庭審第 45 天，傳喚證人 Joy Robson、Chantal Robson、Marie Lisbeth Barnes、Karlee Barnes",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-09-30411dc133cd",
+      "date": "2005-05-09",
+      "title": "",
+      "title_zh": "庭審第 46 天，傳喚證人 Francin Contreras、Gayle Goforth、Violet Silva、Ramon Velasco、Joseph Marcus",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-10-97fd6535cb2e",
+      "date": "2005-05-10",
+      "title": "",
+      "title_zh": "庭審第 47 天，證人 Joseph Marcus 繼續作證",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-11-e32b53fe50a2",
+      "date": "2005-05-11",
+      "title": "",
+      "title_zh": "庭審第 48 天，Joseph Marcus 繼續接受詰問，並傳喚 Macaulay Culkin、James F Van Norman。隨後辯方向陪審團播放 Bashir 訪談的未播出片段",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-12-e59bdee1ea07",
+      "date": "2005-05-12",
+      "title": "",
+      "title_zh": "庭審第 49 天，傳喚證人 Carlos Velasco、David G. Legrand",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-13-5d97cd4fe12a",
+      "date": "2005-05-13",
+      "title": "",
+      "title_zh": "庭審第 50 天，David G. Legrand 繼續接受詰問，並傳喚 Mark Geragos",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-16-824becffe516",
+      "date": "2005-05-16",
+      "title": "",
+      "title_zh": "庭審第 51 天，傳喚證人 Jean Lorraine Seamont、Tiffany Haynes、Carole McCoy、Kathryn Bernerd、Maria Gomez、Shane Meridith、Brian Salce、Russell Robert Birchim、Angel Vivanco",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-17-775f121d769c",
+      "date": "2005-05-17",
+      "title": "",
+      "title_zh": "庭審第 52 天，證人 Angel Vivanco 繼續作證，並傳喚 Irene Lavern Peters、Karen Walker、Simone Pech Jackson",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-18-29f80e195d00",
+      "date": "2005-05-18",
+      "title": "",
+      "title_zh": "庭審第 53 天，Simone Pech Jackson 繼續作證，並傳喚 Rijo Jackson、Michelle Henriette Jackson、Christian Robinson、Vernee Watson Johnson",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-19-b2dcd585826b",
+      "date": "2005-05-19",
+      "title": "",
+      "title_zh": "庭審第 54 天，法官以傳聞證據（hearsay）為由拒絕讓 Larry King 與 Michael Viner 作證。傳喚證人 Azja Pryor、Laurence Nimmer。隨後辯方向陪審團播放 Neverland 的介紹影片",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-20-cfaed8c3f142",
+      "date": "2005-05-20",
+      "title": "",
+      "title_zh": "庭審第 55 天，Laurence Nimmer 繼續作證，並再次傳喚 Mark Geragos",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-23-6fb27b4251cb",
+      "date": "2005-05-23",
+      "title": "",
+      "title_zh": "庭審第 56 天，傳喚證人 Maria Gomez（再次傳喚）、Mike Radakovich、Mercy Dee Manrriquez、Marian Arvizo、Connie Keenan",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-24-2e897cf39047",
+      "date": "2005-05-24",
+      "title": "",
+      "title_zh": "庭審第 57 天，傳喚證人 Jay Leno、Sulli McCullugh、Monica De La Santos Wakefield、Elizabeth Mary Holzer、Anthony Ranieri、Karen Faye",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-25-f356f18f75e8",
+      "date": "2005-05-25",
+      "title": "",
+      "title_zh": "庭審第 58 天，傳喚證人 Chris Tucker、Timothy Patrick Rooney、Shane Meridith、Jesus Salas、Victor Alvarez",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-26-9fa1f2a8f8d7",
+      "date": "2005-05-26",
+      "title": "",
+      "title_zh": "庭審第 59 天，傳喚證人 Gina Villegas、Donna Aggers、George Erwin、Theresa Marquez、William Dickerman、Christine Causer、Maria Ventura、Craig Bonner",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-27-67ea9d72f233",
+      "date": "2005-05-27",
+      "title": "",
+      "title_zh": "庭審第 60 天，再次傳喚證人 Craig Bonner、Steve Robel。檢方向陪審團播放 2003 年 7 月 Gavin 的警方訊問影片後結束反駁舉證；辯方放棄反駁，法官宣布證人詰問結束並向陪審團進行指示。法官在最終版本的罪名中允許陪審團考慮較輕的包含罪名（共4 項），但最後仍全數遭陪審團駁回",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-05-31-750737fd644c",
+      "date": "2005-05-31",
+      "title": "",
+      "title_zh": "特別聽證會，由法官與雙方律師決定陪審團評議規則；Michael 與陪審團均未出席",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-06-01-7e142c34c62f",
+      "date": "2005-06-01",
+      "title": "",
+      "title_zh": "法官向陪審團宣讀評議規則，當天未傳喚任何證人",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-06-02-627db8673e2a",
+      "date": "2005-06-02",
+      "title": "",
+      "title_zh": "庭審第 61 天，Ron Zonen 發表結辯陳述，隨後由 Tom Mesereau 開始結辯（因時間不足未完成）",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-06-03-d6df54d2709f",
+      "date": "2005-06-03",
+      "title": "",
+      "title_zh": "庭審第 62 天，Tom Mesereau 完成結辯陳述",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-06-03-84d4296d0053",
+      "date": "2005-06-03",
+      "title": "",
+      "title_zh": "陪審團評議期間（6 月 3 日至 13 日），傑克森全家人在 Neverland 等待判決結果",
+      "era": ""
+    },
+    {
+      "id": "ev-2005-06-13-a7426e1da0e4",
       "date": "2005-06-13",
       "title": "Verdict in the 2005 trial: not guilty on all counts",
-      "title_zh": "2005 年審判宣判：所有罪名不成立",
+      "title_zh": "庭審第63天（宣判日），陪審團達成裁決，麥可在所有指控上均獲判無罪",
       "era": "",
       "tags": [
         "lawsuit",
@@ -9246,6 +9589,13 @@
       "youtube": "https://www.youtube.com/watch?v=JFBEDgontj0&t=799s",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "id": "ev-2005-06-13-def14c32d6e7",
+      "date": "2005-06-13",
+      "title": "",
+      "title_zh": "審判結束後，麥可的團隊們回到 Neverland，親友齊聚慶祝，但麥可因太疲憊而早早就寢",
+      "era": ""
     },
     {
       "id": "ev-2005-06-17-b86481a9d9c7",
@@ -10339,6 +10689,300 @@
     }
   ],
   "changelog": [
+    {
+      "id": "bulk-20270101-2336",
+      "kind": "feature",
+      "date": "2027-01-01",
+      "title": "批次匯入 57 筆歷史事件",
+      "added_at": "2027-01-01T15:36:38.832Z",
+      "items": [
+        {
+          "id": "ev-2003-02-03-187b733a327f",
+          "date": "2003-02-03",
+          "title": "紀錄片《Living with Michael Jackson》在英國 ITV 電視台播出，約有 1,500 萬名觀眾收看"
+        },
+        {
+          "id": "ev-2003-02-06-9749fe5ca055",
+          "date": "2003-02-06",
+          "title": "麥可透過公關發表聲明，表示紀錄片經刻意剪輯扭曲事實"
+        },
+        {
+          "id": "ev-2003-04-24-12a19cd3b852",
+          "date": "2003-04-24",
+          "title": "特別節目《Michael Jackson's Private Home Movies》首播"
+        },
+        {
+          "id": "ev-2003-05-17-87f55cbb00bc",
+          "date": "2003-05-17",
+          "title": "在邁阿密參加 70 年代主題派對，慶祝 Al Malnik 的 70 歲生日"
+        },
+        {
+          "id": "ev-2003-06-6c515c24b35a",
+          "date": "2003-06",
+          "title": "在 Larry Feldman 的安排下，心理學家對 Arvizo 家的孩子進行評估會談，Gavin Arvizo 於會談中提出性侵指控並向當局通報"
+        },
+        {
+          "id": "ev-2003-11-17-096f7e1f9105",
+          "date": "2003-11-17",
+          "title": "拍攝〈One More Chance〉音樂短片"
+        },
+        {
+          "id": "ev-2003-11-18-ae33acb6d813",
+          "date": "2003-11-18",
+          "title": "警方大規模突襲搜查 Neverland，〈One More Chance〉音樂短片的拍攝緊急喊停"
+        },
+        {
+          "id": "ev-2005-03-28-ecccdb290355",
+          "date": "2005-03-28",
+          "title": "庭審第 19 天，針對第 1108 條動議做出裁決。傳喚證人 George Lopez、Ann Serrano Lopez、Robert Spinner（再次傳喚）"
+        },
+        {
+          "id": "ev-2005-03-29-5e8373e6cfb4",
+          "date": "2005-03-29",
+          "title": "庭審第 20 天，證人 Robert Spinner 繼續作證，並傳喚 Jamie Masada、Cynthia Ann Bell"
+        },
+        {
+          "id": "ev-2005-03-30-d73ee1574b5b",
+          "date": "2005-03-30",
+          "title": "庭審第 21 天，證人 Cynthia Ann Bell 繼續接受詰問，並傳喚 Stan J Katz、William Dickerman、Jeff Klapakis（再次傳喚）"
+        },
+        {
+          "id": "ev-2005-04-01-270870951d8a",
+          "date": "2005-04-01",
+          "title": "庭審第 22 天，證人 Jeff Klapakis 繼續作證，並傳喚 Jack Green、Larry Feldman、Jesus Salas"
+        },
+        {
+          "id": "ev-2005-04-04-a3a1423935c9",
+          "date": "2005-04-04",
+          "title": "庭審第 23 天，證人 Jesus Salas 繼續接受詰問，並傳喚 Jason Francia"
+        },
+        {
+          "id": "ev-2005-04-04-b0c29ee17262",
+          "date": "2005-04-04",
+          "title": "回到 Neverland 後，麥可受到由化妝師 Karen Faye 帶領、用玫瑰花瓣裝飾大門的粉絲歡迎；他邀請粉絲進家裡與 Prince、Paris 和 Blanket 見面，並贈送每人一套親筆簽名的《Ultimate Collection》盒裝專輯"
+        },
+        {
+          "id": "ev-2005-04-05-a952948aa771",
+          "date": "2005-04-05",
+          "title": "庭審第 24 天，對 Jason Francia 進行交互詰問，並傳喚 Chriss Kallman（Jason 的律師）、Blanca Francia（Jason 的母親）"
+        },
+        {
+          "id": "ev-2005-04-07-1ccc80579614",
+          "date": "2005-04-07",
+          "title": "庭審第 25 天，傳喚證人 Ralph Chacon、Adrian Marie McManus"
+        },
+        {
+          "id": "ev-2005-04-08-a5dfa64be52d",
+          "date": "2005-04-08",
+          "title": "庭審第 26 天，證人 Adrian Marie McManus 繼續作證，並傳喚 Phillip LeMarque"
+        },
+        {
+          "id": "ev-2005-04-11-34c34251f22e",
+          "date": "2005-04-11",
+          "title": "庭審第 27 天，傳喚證人 Bob Jones、Stacy Brown、June Chandler、Dwayne Swingler"
+        },
+        {
+          "id": "ev-2005-04-12-1bb59ae5f05e",
+          "date": "2005-04-12",
+          "title": "庭審第 28 天，傳喚證人 Jay Jackson（Gavin 的繼父）、Janet Arvizo Jackson（Gavin 的母親）；Janet 援引美國憲法第五修正案迴避詐領社會福利金的提問"
+        },
+        {
+          "id": "ev-2005-04-13-9b41c44d5106",
+          "date": "2005-04-13",
+          "title": "庭審第 29 天，證人 Jay D Jackson 繼續接受詰問，並由 Janet Arvizo Jackson 接受直接詰問"
+        },
+        {
+          "id": "ev-2005-04-14-74bceb70f679",
+          "date": "2005-04-14",
+          "title": "庭審第 30 天，證人 Janet Arvizo Jackson 繼續接受直接詰問"
+        },
+        {
+          "id": "ev-2005-04-15-cbfe8c22df90",
+          "date": "2005-04-15",
+          "title": "庭審第 31 天，檢方向陪審團播放 Brad Miller 拍攝的 Arvizo 一家監視影片。Janet Arvizo Jackson 繼續接受直接詰問與交互詰問"
+        },
+        {
+          "id": "ev-2005-04-18-c3543e1c887d",
+          "date": "2005-04-18",
+          "title": "庭審第 32 天，Janet Arvizo Jackson 繼續接受交互詰問與覆主詰問"
+        },
+        {
+          "id": "ev-2005-04-19-8417054b2fb5",
+          "date": "2005-04-19",
+          "title": "庭審第 33 天，傳喚證人 Janet Arvizo Jackson、Victor M Alvarez、Mario A Ventura、William F Caldwell、Rod Forney、Michael Davey、Janet Williams"
+        },
+        {
+          "id": "ev-2005-04-20-944e62ea5c44",
+          "date": "2005-04-20",
+          "title": "庭審第 34 天，傳喚證人 Brian Barron"
+        },
+        {
+          "id": "ev-2005-04-21-ceb3a97465b6",
+          "date": "2005-04-21",
+          "title": "庭審第 35 天，Brian Barron 繼續作證，並傳喚 Stephen Cleaves、Timothy Sutcliffe（再次傳喚）、Timothy Rooney、Steven Moeller、Jeff Klapakis（再次傳喚）、Cynthia Montgomery"
+        },
+        {
+          "id": "ev-2005-04-25-bbbfec659605",
+          "date": "2005-04-25",
+          "title": "庭審第 36 天，傳喚證人 Kassim Abdool、Jeff Klapakis（再次傳喚）、Craig Bonner（再次傳喚）、Victor Alvarez。Brian Oxman 被 Mesereau 解僱"
+        },
+        {
+          "id": "ev-2005-04-26-5298ee893078",
+          "date": "2005-04-26",
+          "title": "庭審第 37 天，傳喚證人 Cynthia Montgomery、Jeff Klapakis、Hamid Moleshi"
+        },
+        {
+          "id": "ev-2005-04-27-2763856a46ed",
+          "date": "2005-04-27",
+          "title": "庭審第 38 天，Hamid Moleshi 繼續作證，並傳喚 Terry Paulsen、Gabriel Dominguez、Anne Morie Sims、Joseph Shebroe、Jeanne Mulcahy、Debbie Rowe Jackson"
+        },
+        {
+          "id": "ev-2005-04-28-b23176874989",
+          "date": "2005-04-28",
+          "title": "庭審第 39 天，Deborah Rowe Jackson 繼續作證，並傳喚 Iris Joan Finsilver、Andrew R Dietz、Jeffrey Schwartz、Crystalee Danko、Jennifer Simmons、Joe J Corral Jr"
+        },
+        {
+          "id": "ev-2005-04-29-cf6688422e02",
+          "date": "2005-04-29",
+          "title": "庭審第 40 天，檢方向陪審團展示 1993 年在 Neverland 發現的一本關於兒童的書籍。傳喚證人 Rosibel Ferrufino Smith、Craig Bonner、Harry Koons、Rosibel Smith、Ian Drew"
+        },
+        {
+          "id": "ev-2005-05-02-63753e7bb421",
+          "date": "2005-05-02",
+          "title": "庭審第 41 天，傳喚證人 Beverly Wagner、Craig Bonner（再次傳喚）、Paul Zelis（再次傳喚）"
+        },
+        {
+          "id": "ev-2005-05-03-16dd7b3797a1",
+          "date": "2005-05-03",
+          "title": "庭審第 42 天，傳喚證人 David Saunders、Jeff Klapakis（再次傳喚）、Craig Bonner（再次傳喚）、Paul Zelis（再次傳喚）、Steve Robel、John Duross O’Bryan"
+        },
+        {
+          "id": "ev-2005-05-04-c6c571289d6c",
+          "date": "2005-05-04",
+          "title": "庭審第 43 天，證人 Rudy Provencio 繼續接受詰問"
+        },
+        {
+          "id": "ev-2005-05-05-fb88782a9e8e",
+          "date": "2005-05-05",
+          "title": "庭審第 44 天，辯方開始舉證，傳喚曾與家人一同待在 Neverland 的 Wade Robson 與 Brett Barnes 作證"
+        },
+        {
+          "id": "ev-2005-05-06-5cde16227905",
+          "date": "2005-05-06",
+          "title": "庭審第 45 天，傳喚證人 Joy Robson、Chantal Robson、Marie Lisbeth Barnes、Karlee Barnes"
+        },
+        {
+          "id": "ev-2005-05-09-30411dc133cd",
+          "date": "2005-05-09",
+          "title": "庭審第 46 天，傳喚證人 Francin Contreras、Gayle Goforth、Violet Silva、Ramon Velasco、Joseph Marcus"
+        },
+        {
+          "id": "ev-2005-05-10-97fd6535cb2e",
+          "date": "2005-05-10",
+          "title": "庭審第 47 天，證人 Joseph Marcus 繼續作證"
+        },
+        {
+          "id": "ev-2005-05-11-e32b53fe50a2",
+          "date": "2005-05-11",
+          "title": "庭審第 48 天，Joseph Marcus 繼續接受詰問，並傳喚 Macaulay Culkin、James F Van Norman。隨後辯方向陪審團播放 Bashir 訪談的未播出片段"
+        },
+        {
+          "id": "ev-2005-05-12-e59bdee1ea07",
+          "date": "2005-05-12",
+          "title": "庭審第 49 天，傳喚證人 Carlos Velasco、David G. Legrand"
+        },
+        {
+          "id": "ev-2005-05-13-5d97cd4fe12a",
+          "date": "2005-05-13",
+          "title": "庭審第 50 天，David G. Legrand 繼續接受詰問，並傳喚 Mark Geragos"
+        },
+        {
+          "id": "ev-2005-05-16-824becffe516",
+          "date": "2005-05-16",
+          "title": "庭審第 51 天，傳喚證人 Jean Lorraine Seamont、Tiffany Haynes、Carole McCoy、Kathryn Bernerd、Maria Gomez、Shane Meridith、Brian Salce、Russell Robert Birchim、Angel Vivanco"
+        },
+        {
+          "id": "ev-2005-05-17-775f121d769c",
+          "date": "2005-05-17",
+          "title": "庭審第 52 天，證人 Angel Vivanco 繼續作證，並傳喚 Irene Lavern Peters、Karen Walker、Simone Pech Jackson"
+        },
+        {
+          "id": "ev-2005-05-18-29f80e195d00",
+          "date": "2005-05-18",
+          "title": "庭審第 53 天，Simone Pech Jackson 繼續作證，並傳喚 Rijo Jackson、Michelle Henriette Jackson、Christian Robinson、Vernee Watson Johnson"
+        },
+        {
+          "id": "ev-2005-05-19-b2dcd585826b",
+          "date": "2005-05-19",
+          "title": "庭審第 54 天，法官以傳聞證據（hearsay）為由拒絕讓 Larry King 與 Michael Viner 作證。傳喚證人 Azja Pryor、Laurence Nimmer。隨後辯方向陪審團播放 Neverland 的介紹影片"
+        },
+        {
+          "id": "ev-2005-05-20-cfaed8c3f142",
+          "date": "2005-05-20",
+          "title": "庭審第 55 天，Laurence Nimmer 繼續作證，並再次傳喚 Mark Geragos"
+        },
+        {
+          "id": "ev-2005-05-23-6fb27b4251cb",
+          "date": "2005-05-23",
+          "title": "庭審第 56 天，傳喚證人 Maria Gomez（再次傳喚）、Mike Radakovich、Mercy Dee Manrriquez、Marian Arvizo、Connie Keenan"
+        },
+        {
+          "id": "ev-2005-05-24-2e897cf39047",
+          "date": "2005-05-24",
+          "title": "庭審第 57 天，傳喚證人 Jay Leno、Sulli McCullugh、Monica De La Santos Wakefield、Elizabeth Mary Holzer、Anthony Ranieri、Karen Faye"
+        },
+        {
+          "id": "ev-2005-05-25-f356f18f75e8",
+          "date": "2005-05-25",
+          "title": "庭審第 58 天，傳喚證人 Chris Tucker、Timothy Patrick Rooney、Shane Meridith、Jesus Salas、Victor Alvarez"
+        },
+        {
+          "id": "ev-2005-05-26-9fa1f2a8f8d7",
+          "date": "2005-05-26",
+          "title": "庭審第 59 天，傳喚證人 Gina Villegas、Donna Aggers、George Erwin、Theresa Marquez、William Dickerman、Christine Causer、Maria Ventura、Craig Bonner"
+        },
+        {
+          "id": "ev-2005-05-27-67ea9d72f233",
+          "date": "2005-05-27",
+          "title": "庭審第 60 天，再次傳喚證人 Craig Bonner、Steve Robel。檢方向陪審團播放 2003 年 7 月 Gavin 的警方訊問影片後結束反駁舉證；辯方放棄反駁，法官宣布證人詰問結束並向陪審團進行指示。法官在最終版本的罪名中允許陪審團考慮較輕的包含罪名（共4 項），但最後仍全數遭陪審團駁回"
+        },
+        {
+          "id": "ev-2005-05-31-750737fd644c",
+          "date": "2005-05-31",
+          "title": "特別聽證會，由法官與雙方律師決定陪審團評議規則；Michael 與陪審團均未出席"
+        },
+        {
+          "id": "ev-2005-06-01-7e142c34c62f",
+          "date": "2005-06-01",
+          "title": "法官向陪審團宣讀評議規則，當天未傳喚任何證人"
+        },
+        {
+          "id": "ev-2005-06-02-627db8673e2a",
+          "date": "2005-06-02",
+          "title": "庭審第 61 天，Ron Zonen 發表結辯陳述，隨後由 Tom Mesereau 開始結辯（因時間不足未完成）"
+        },
+        {
+          "id": "ev-2005-06-03-d6df54d2709f",
+          "date": "2005-06-03",
+          "title": "庭審第 62 天，Tom Mesereau 完成結辯陳述"
+        },
+        {
+          "id": "ev-2005-06-03-84d4296d0053",
+          "date": "2005-06-03",
+          "title": "陪審團評議期間（6 月 3 日至 13 日），傑克森全家人在 Neverland 等待判決結果"
+        },
+        {
+          "id": "ev-2005-06-13-a7426e1da0e4",
+          "date": "2005-06-13",
+          "title": "庭審第63天（宣判日），陪審團達成裁決，麥可在所有指控上均獲判無罪"
+        },
+        {
+          "id": "ev-2005-06-13-def14c32d6e7",
+          "date": "2005-06-13",
+          "title": "審判結束後，麥可的團隊們回到 Neverland，親友齊聚慶祝，但麥可因太疲憊而早早就寢"
+        }
+      ]
+    },
     {
       "id": "bulk-20270101-2215",
       "kind": "feature",
