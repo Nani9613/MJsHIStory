@@ -691,7 +691,8 @@ function scrubMeasure() {
     marks.push({ y: mk.dataset.year, t: mk.getBoundingClientRect().top + sy }); // 年份標記在整頁的位置
   }
   const startY = Math.max(0, r.top + sy - 8);
-  const endY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  // 用軸線自己的底部（固定為 100svh）計算，手機網址列收合、展開時滑塊才不會跳一格
+  const endY = Math.max(0, document.documentElement.scrollHeight - (br.bottom || window.innerHeight));
   SC.m = { ulTop: r.top + sy, ulBottom: r.bottom + sy, startY, endY, ok: endY - startY >= 160 && br.height > 0, marks, boxTop: br.top, railH: br.height, th };
   SC.box.style.left = (r.left + axis - bw / 2) + "px";
 }
