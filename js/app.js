@@ -34,7 +34,7 @@ let query = "";
 let ticking = false;
 let io = null;                // 捲動進場動畫的觀察器
 let filterBtn = null;         // 手機版「搜尋／篩選」按鈕
-let eraBtn = null, eraLabel = null; // 手機版「時期」下拉選單按鈕與其文字
+let eraBtn = null, eraLabel = null, eraBtnIcon = null, eraBtnId = null; // 手機版「時期」下拉選單按鈕與其文字
 const eraName = {};           // era id -> 名稱
 const collapsedEras = new Set(); // 已收合的時期（會記住）
 try { JSON.parse(localStorage.getItem("mj-era-collapsed") || "[]").forEach((x) => collapsedEras.add(x)); } catch (e) {}
@@ -420,7 +420,12 @@ function buildEvent(ev) {
   const keep = el("span", "nw", tail);
   keep.append(el("span", "sign"));
   const tags = (ev.tags || []).map((k) => pill(k, "pill"));
-  btn.append(label.slice(0, label.length - tail.length), keep, ...tags.flatMap((t) => [el("wbr"), t]));
+  btn.append(label.slice(0, label.length - tail.length), keep);
+  if (tags.length) { // 標籤包成一組：放不下時整組一起換到下一行
+    const group = el("span", "tags");
+    group.append(...tags.flatMap((t) => [el("wbr"), t]));
+    btn.append(el("wbr"), group);
+  }
   h3.append(btn);
 
   // 展開區順序：英文名稱 → 圖片 → 簡介 → YouTube 影片 → 來源
@@ -610,6 +615,13 @@ function updateCurrent() {
   for (const [id, a] of Object.entries(navLinks)) a.classList.toggle("cur", id === curEra);
   setEraBg(curEra);
   if (eraLabel) eraLabel.textContent = curEra && eraName[curEra] ? "時期：" + eraName[curEra] : "選擇時期";
+  if (eraBtnIcon && curEra !== eraBtnId) { // 手機版時期按鈕的 icon：換時期時才更換
+    eraBtnId = curEra;
+    const era = (DATA.eras || []).find((e) => e.id === curEra);
+    const ic = era && iconEl(era.icon);
+    if (ic && /blood|botdf/i.test(`${era.id} ${era.name} ${era.name_zh || ""}`)) ic.classList.add("ico-blood");
+    eraBtnIcon.replaceChildren(...(ic ? [ic] : []));
+  }
 }
 window.addEventListener("scroll", () => {
   if (ticking || SC.drag) return;
@@ -866,7 +878,8 @@ function buildControls() {
   eraBtn.setAttribute("aria-haspopup", "true");
   eraBtn.setAttribute("aria-expanded", "false");
   eraLabel = el("span", "eras-pick-t", "選擇時期");
-  eraBtn.append(eraLabel, el("span", "car", "▾"));
+  eraBtnIcon = el("span", "eras-pick-i");
+  eraBtn.append(eraBtnIcon, eraLabel, el("span", "car", "▾"));
   eraBtn.onclick = () => toggleEraList();
   nav.append(eraBtn);
   filterBtn = el("button", "eras-filter", "搜尋／篩選");
@@ -1002,7 +1015,11 @@ function buildToday() {
     b.type = "button";
     const y = dateParts(ev.date).y, ago = cy - y;
     const tt = el("span", "tt", ev.title_zh || ev.title);
-    for (const k of ev.tags || []) tt.append(el("wbr"), pill(k, "pill")); // 標籤接在名稱後面，放不下就自己換行
+    if ((ev.tags || []).length) { // 標籤接在名稱後面，放不下時整組一起換行
+      const group = el("span", "tags");
+      group.append(...ev.tags.flatMap((k) => [el("wbr"), pill(k, "pill")]));
+      tt.append(el("wbr"), group);
+    }
     b.append(el("span", "ty", String(y)), tt);
     b.addEventListener("click", () => {
       b.blur(); // 點完就取消焦點，區塊顏色立刻恢復（手機也不會卡在按下的顏色）
