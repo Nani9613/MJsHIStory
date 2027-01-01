@@ -397,7 +397,7 @@ function pill(key, cls) {
 
 const PEEK_DELAY = 500; // 滑鼠停留多久（毫秒）才展開預覽
 function buildEvent(ev) {
-  const li = el("li", "ev reveal");
+  const li = el("li", "ev");
   li.dataset.ev = ev._i;
   setColor(li, tagInfo((ev.tags || [])[0]));
   const label = ev.title_zh || ev.title;
@@ -884,7 +884,7 @@ function buildControls() {
     t.append(el("small", "", era.years));
     a.append(t);
     a.href = "#" + era.id;
-    a.addEventListener("click", () => { togglePanel(false); toggleEraList(false); if (collapsedEras.has(era.id)) setEraCollapsed(era.id, false); });
+    a.addEventListener("click", (e) => { e.preventDefault(); togglePanel(false); toggleEraList(false); jumpToEra(era.id); });
     eraList.append(a);
     navLinks[era.id] = a;
   }
@@ -1132,7 +1132,7 @@ function buildRecent() {
 
 // 畫面外的事件高度是預估值，捲到定點後再校正一次，跳轉才會準。使用者自己動了畫面就不校正
 function settleScroll(node, block) {
-  let prev = null, same = 0, tries = 0, touched = false;
+  let prev = null, same = 0, tries = 0, fixes = 0, touched = false;
   const types = ["wheel", "touchstart", "pointerdown", "keydown"];
   const mark = () => { touched = true; };
   types.forEach((t) => window.addEventListener(t, mark, { passive: true, capture: true }));
@@ -1140,10 +1140,28 @@ function settleScroll(node, block) {
     same = window.scrollY === prev ? same + 1 : 0;
     prev = window.scrollY;
     if (!touched && same < 2 && ++tries < 40) return; // 還在捲動中
+    if (!touched) {
+      node.scrollIntoView({ block, behavior: "instant" });
+      if (++fixes < 6 && tries < 40) { same = 0; prev = null; return; } // 圖片陸續載入會把版面推開，多校正幾次
+    }
     clearInterval(timer);
     types.forEach((t) => window.removeEventListener(t, mark, { capture: true }));
-    if (!touched) node.scrollIntoView({ block, behavior: "instant" });
   }, 120);
+}
+
+// 左側時期：自己捲動（收合的先展開），到定點後再校正，位置才準
+function jumpToEra(id) {
+  const mark = document.getElementById(id);
+  if (!mark) return; // 這個時期被篩選掉了
+  const collapsed = collapsedEras.has(id);
+  if (collapsed) setEraCollapsed(id, false);
+  history.replaceState(null, "", "#" + id);
+  const go = () => {
+    mark.scrollIntoView({ block: "start", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    settleScroll(mark, "start");
+    setTimeout(updateCurrent, 600);
+  };
+  collapsed ? setTimeout(go, 380) : go();
 }
 
 function jumpToEvent(i) {
