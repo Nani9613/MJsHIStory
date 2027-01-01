@@ -9253,10 +9253,10 @@
       ]
     },
     {
-      "id": "ev-2005-03-03-034e56d31aee",
+      "id": "ev-2005-03-03-b92db29c7c18",
       "date": "2005-03-03",
       "title": "",
-      "title_zh": "庭審第 4 天，庭審第 4 天，檢方向陪審團播放搜查 Neverland 的影片，並傳喚證人 Albert Lafferty、Davellin Arvizo",
+      "title_zh": "庭審第 4 天，檢方向陪審團播放搜查 Neverland 的影片，並傳喚證人 Albert Lafferty、Davellin Arvizo",
       "era": "",
       "tags": [
         "lawsuit"
@@ -9634,10 +9634,10 @@
       ]
     },
     {
-      "id": "ev-2005-04-28-b23176874989",
+      "id": "ev-2005-04-28-da2ec4a29f84",
       "date": "2005-04-28",
       "title": "",
-      "title_zh": "庭審第 39 天，Deborah Rowe Jackson 繼續作證，並傳喚 Iris Joan Finsilver、Andrew R Dietz、Jeffrey Schwartz、Crystalee Danko、Jennifer Simmons、Joe J Corral Jr",
+      "title_zh": "庭審第 39 天，Debbie Rowe Jackson 繼續作證，並傳喚 Iris Joan Finsilver、Andrew R Dietz、Jeffrey Schwartz、Crystalee Danko、Jennifer Simmons、Joe J Corral Jr",
       "era": "",
       "tags": [
         "lawsuit"
@@ -11020,6 +11020,20 @@
   ],
   "changelog": [
     {
+      "id": "ev-2005-03-03-b92db29c7c18",
+      "kind": "event",
+      "date": "2005-03-03",
+      "title": "庭審第 4 天，檢方向陪審團播放搜查 Neverland 的影片，並傳喚證人 Albert Lafferty、Davellin Arvizo",
+      "added_at": "2027-01-01T17:08:06.224Z"
+    },
+    {
+      "id": "ev-2005-04-28-da2ec4a29f84",
+      "kind": "event",
+      "date": "2005-04-28",
+      "title": "庭審第 39 天，Debbie Rowe Jackson 繼續作證，並傳喚 Iris Joan Finsilver、Andrew R Dietz、Jeffrey Schwartz、Crystalee Danko、Jennifer Simmons、Joe J Corral Jr",
+      "added_at": "2027-01-01T17:08:06.224Z"
+    },
+    {
       "id": "bulk-20270102-0048",
       "kind": "feature",
       "date": "2027-01-02",
@@ -11685,20 +11699,6 @@
           "title": "庭審第 18 天，關於在同一本色情雜誌上發現 Michael 與 Gavin DNA 的證詞。傳喚證人 Timothy Sutcliffe、Alicia Romero、Nancy Diana Torres、Michelle Shelley、James Wittenbrock、Robert Spinner"
         }
       ]
-    },
-    {
-      "id": "ev-2005-02-15-2cb08c0e8948",
-      "kind": "event",
-      "date": "2005-02-15",
-      "title": "在前往法院途中感到身體不適，改送至 Marian hospital 急診並住院，導致遴選程序延後一週",
-      "added_at": "2027-01-01T10:30:40.168Z"
-    },
-    {
-      "id": "ev-2005-02-16-05920a0d1a02",
-      "kind": "event",
-      "date": "2005-02-16",
-      "title": "從 Marian Medical Center 出院並返回家中康復",
-      "added_at": "2027-01-01T10:30:40.168Z"
     }
   ],
   "feature_updates": [
