@@ -120,7 +120,7 @@ html.theme-anim,html.theme-anim *{transition:background-color .7s ease,color .7s
 
 
 /* ---------- 時間軸捲軸（拖曳金色滑塊移動整條時間軸，並顯示年份） ---------- */
-.scrub{position:fixed;top:var(--scrub-top,0);bottom:0;width:24px;z-index:15;pointer-events:none} /* 軸線本身不接收觸碰，只有滑塊可以拖曳 */
+.scrub{position:fixed;top:var(--scrub-top,0px);height:calc(100vh - var(--scrub-top,0px));height:calc(100svh - var(--scrub-top,0px));width:24px;z-index:15;pointer-events:none} /* 軸線本身不接收觸碰，只有滑塊可以拖曳 */
 .scrub[hidden],body.intro-open .scrub{display:none}
 .scrub-thumb{position:absolute;left:0;right:0;top:0;height:64px;will-change:transform;pointer-events:auto;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 .scrub-bar{position:absolute;left:50%;top:12px;bottom:12px;width:6px;margin-left:-3px;border-radius:3px;background:var(--gold-b);opacity:.5;transition:width .2s,margin .2s,opacity .2s,box-shadow .2s}
@@ -136,7 +136,7 @@ html.scrubbing{scroll-behavior:auto}
 body.scrubbing{-webkit-user-select:none;user-select:none;cursor:grabbing}
 @media(pointer:coarse){.scrub{width:32px}.scrub-thumb{height:72px}}
 @media(max-width:899px){.scrub{--scrub-top:var(--bar-h,46px)}}
-@media(max-width:639px){.scrub-year{font-size:1.7rem}}
+@media(max-width:639px){.scrub-year{font-size:1.5rem}.scrub-tip{right:calc(50% + 11px)}} /* 手機版軸線靠左，年份往內移才不會超出畫面 */
 
 /* 版面：左側選單 + 時間軸（+ 右側年度照片） */
 .layout{max-width:1080px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
