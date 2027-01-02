@@ -250,6 +250,7 @@ main{min-width:0;padding-top:28px}
 .title-btn:focus-visible{outline:2px solid var(--gold-b);outline-offset:2px}
 .title-btn .sign::after{content:"＋";color:var(--gold);font-size:.75em;margin-left:.5em}
 .title-btn .nw{white-space:nowrap}
+#timeline.cv .ev{content-visibility:auto} /* 高度由 app.js 先量好 */
 .tags{display:inline-block;max-width:100%}
 .eras-pick-i{display:flex;flex:none;font-size:1.5rem;color:var(--gold)}
 .eras-pick-i:empty{display:none}
