@@ -5758,10 +5758,10 @@
       "source_url": "https://en.wikipedia.org/wiki/35th_Annual_Grammy_Awards"
     },
     {
-      "id": "ev-1993-02-f8afe52846be",
+      "id": "ev-1993-02-bad51cc59653",
       "date": "1993-02",
       "title": "",
-      "title_zh": "邀請 JordanChandler、他的妹妹 Lily 和母親 June 前往 Neverland",
+      "title_zh": "邀請 Jordan Chandler、他的妹妹 Lily 和母親 June 前往 Neverland",
       "era": "",
       "tags": [
         "lawsuit"
@@ -5880,30 +5880,30 @@
       ]
     },
     {
-      "id": "ev-1993-05-20-53da25d9dade",
+      "id": "ev-1993-05-20-16c872db15f1",
       "date": "1993-05-20",
       "title": "",
-      "title_zh": "與 Evan Chandler 首次見面，他邀請麥可前往他家，與兒子 Jordan共處",
+      "title_zh": "與 Evan Chandler 首次見面，他邀請麥可前往他家，與兒子 Jordan 共處",
       "era": "",
       "tags": [
         "lawsuit"
       ]
     },
     {
-      "id": "ev-1993-05-21-e7ea86ca0129",
+      "id": "ev-1993-05-21-8070eedd7dcb",
       "date": "1993-05-21",
       "title": "",
-      "title_zh": "邀請 Evan Chandler 與他的孩子們前往他的公寓",
+      "title_zh": "邀請 Evan Chandler 與他的孩子們到他的私人公寓",
       "era": "",
       "tags": [
         "lawsuit"
       ]
     },
     {
-      "id": "ev-1993-05-22-cde477630787",
+      "id": "ev-1993-05-22-f8fd785c2f0c",
       "date": "1993-05-22",
       "title": "",
-      "title_zh": "前往 Evan Chandler 家中，參與 Jordan弟弟 Nikki 生日派對；Evan 建議麥可為他家新建一處空間",
+      "title_zh": "前往 Evan Chandler 家中，參加 Jordan 弟弟 Nikki 生日派對；Evan 建議麥可為他家新建一處空間",
       "era": "",
       "tags": [
         "lawsuit"
@@ -6047,7 +6047,7 @@
       "title_zh": "與姪子 Taj、Taryll 和 T.J. 簽約，成為麥可旗下藝人",
       "era": "",
       "tags": [
-        "lawsuit"
+        "history"
       ]
     },
     {
@@ -6231,7 +6231,7 @@
       "title_zh": "警方搜查 Neverland",
       "era": "",
       "tags": [
-        "history"
+        "lawsuit"
       ]
     },
     {
@@ -11020,6 +11020,34 @@
   ],
   "changelog": [
     {
+      "id": "ev-1993-02-bad51cc59653",
+      "kind": "event",
+      "date": "1993-02",
+      "title": "邀請 Jordan Chandler、他的妹妹 Lily 和母親 June 前往 Neverland",
+      "added_at": "2027-01-02T05:57:39.906Z"
+    },
+    {
+      "id": "ev-1993-05-20-16c872db15f1",
+      "kind": "event",
+      "date": "1993-05-20",
+      "title": "與 Evan Chandler 首次見面，他邀請麥可前往他家，與兒子 Jordan 共處",
+      "added_at": "2027-01-02T05:57:39.906Z"
+    },
+    {
+      "id": "ev-1993-05-21-8070eedd7dcb",
+      "kind": "event",
+      "date": "1993-05-21",
+      "title": "邀請 Evan Chandler 與他的孩子們到他的私人公寓",
+      "added_at": "2027-01-02T05:57:39.906Z"
+    },
+    {
+      "id": "ev-1993-05-22-f8fd785c2f0c",
+      "kind": "event",
+      "date": "1993-05-22",
+      "title": "前往 Evan Chandler 家中，參加 Jordan 弟弟 Nikki 生日派對；Evan 建議麥可為他家新建一處空間",
+      "added_at": "2027-01-02T05:57:39.906Z"
+    },
+    {
       "id": "ev-1987-11-27-dea85f016809",
       "kind": "event",
       "date": "1987-11-27",
@@ -11261,34 +11289,6 @@
       "kind": "event",
       "date": "2005-03-30",
       "title": "庭審第 21 天，證人 Cynthia Ann Bell 繼續接受詰問，並傳喚 Stan J Katz、William Dickerman、Jeff Klapakis",
-      "added_at": "2027-01-01T15:41:54.788Z"
-    },
-    {
-      "id": "ev-2005-04-21-00fdc1b33e9c",
-      "kind": "event",
-      "date": "2005-04-21",
-      "title": "庭審第 35 天，Brian Barron 繼續作證，並傳喚 Stephen Cleaves、Timothy Sutcliffe、Timothy Rooney、Steven Moeller、Jeff Klapakis、Cynthia Montgomery",
-      "added_at": "2027-01-01T15:41:54.788Z"
-    },
-    {
-      "id": "ev-2005-04-25-7c261f4162fe",
-      "kind": "event",
-      "date": "2005-04-25",
-      "title": "庭審第 36 天，傳喚證人 Kassim Abdool、Jeff Klapakis、Craig Bonner、Victor Alvarez。Brian Oxman 被 Mesereau 解僱",
-      "added_at": "2027-01-01T15:41:54.788Z"
-    },
-    {
-      "id": "ev-2005-05-02-00244d8d4052",
-      "kind": "event",
-      "date": "2005-05-02",
-      "title": "庭審第 41 天，傳喚證人 Beverly Wagner、Craig Bonner、Paul Zelis",
-      "added_at": "2027-01-01T15:41:54.788Z"
-    },
-    {
-      "id": "ev-2005-05-03-3305c131cc66",
-      "kind": "event",
-      "date": "2005-05-03",
-      "title": "庭審第 42 天，傳喚證人 David Saunders、Jeff Klapakis、Craig Bonner、Paul Zelis、Steve Robel、John Duross O’Bryan",
       "added_at": "2027-01-01T15:41:54.788Z"
     }
   ],
