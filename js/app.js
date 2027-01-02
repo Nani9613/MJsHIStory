@@ -468,11 +468,34 @@ function buildEvent(ev) {
   return li;
 }
 
+// 事件很多時，讓瀏覽器略過畫面外的事件（展開、收合才不會卡）。
+// 先量好每一則的實際高度當佔位，捲動位置、滑塊與跳轉才不會因為估計值而偏掉
+let sizeTimer = 0, sizedWidth = 0;
+function queueSizeEvents() { clearTimeout(sizeTimer); sizeTimer = setTimeout(sizeEvents, 200); }
+function sizeEvents() {
+  const root = $("timeline");
+  root.classList.remove("cv");
+  const list = [...root.querySelectorAll(".ev:not(.open)")];
+  if (!list.length) return;
+  const cs = getComputedStyle(list[0]);
+  const pad = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+  const heights = list.map((li) => li.offsetHeight); // 先全部量完再寫入，只需要排版一次
+  list.forEach((li, i) => { if (heights[i]) li.style.containIntrinsicSize = `auto ${heights[i] - pad}px`; });
+  sizedWidth = root.clientWidth;
+  root.classList.add("cv");
+}
+// 時間軸寬度或字型改變，高度會跟著變，重新量（手機網址列收合只改高度，不用重量）
+if (window.ResizeObserver) new ResizeObserver(() => { if ($("timeline").clientWidth !== sizedWidth) queueSizeEvents(); }).observe($("timeline"));
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(queueSizeEvents);
+if (document.fonts) document.fonts.addEventListener("loadingdone", queueSizeEvents); // 中文字型是分批下載的
+
 function render() {
   document.body.classList.toggle("tag-filtering", activeTags.size > 0); // 篩選標籤時收起頂部區塊
   if (SC.box) scrubInvalidate(); // 內容換了，進度條要重新量
   const root = $("timeline");
+  root.classList.remove("cv");
   root.replaceChildren();
+  queueSizeEvents();
   const ul = el("ul", "events"); // 所有時期共用同一條時間軸
   let shown = 0;
   let prevYear = null;
@@ -1203,7 +1226,7 @@ function jumpToEvent(i) {
 
 /* ---------- 年度照片集：語錄下方橫向排列、可拖動，依年份排序，點一下跳到時間軸的那一年 ----------
    照片來自 timeline.json 的 "year_images"。自動播放；也能用橫軸、滾輪、拖動或手指瀏覽。 */
-const STRIP_SPEED = 35; // 自動播放速度（每秒幾像素），想快一點就調大
+const STRIP_SPEED = 50; // 自動播放速度（每秒幾像素），想快一點就調大
 function jumpToYear(y) {
   // 找這一年的年份標記；那一年沒有事件時，跳到下一個有事件的年份
   const find = () => {
