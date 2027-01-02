@@ -6435,6 +6435,17 @@
       "source_url": "https://www.taipeitimes.com/News/feat/archives/2021/08/29/2003763403"
     },
     {
+      "id": "ev-1993-09-06-b41e58b457a1",
+      "date": "1993-09-06",
+      "title": "",
+      "title_zh": "余光與保全主管 Bill Bray 主持記者會，記者與保鑣握手言和；馬琪甄以孩子的名義向 Bill Bray 表達想贈與禮物給麥可",
+      "era": "",
+      "tags": [
+        "taiwan",
+        "history"
+      ]
+    },
+    {
       "id": "ev-1993-09-06-f4cacfe402e5",
       "date": "1993-09-06",
       "title": "Dangerous World Tour: second Taipei show, Taipei Municipal Stadium",
@@ -6447,6 +6458,17 @@
       "youtube": "https://www.youtube.com/watch?v=mzbnBb1QWeg",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Dangerous_World_Tour"
+    },
+    {
+      "id": "ev-1993-09-06-6fb5f85037c0",
+      "date": "1993-09-06",
+      "title": "",
+      "title_zh": "馬琪甄一家前往晶華酒店向麥可贈送禮物，開啟一家與麥可的友誼",
+      "era": "",
+      "tags": [
+        "taiwan",
+        "history"
+      ]
     },
     {
       "id": "ev-1993-09-07-8ff3262c06c1",
@@ -8131,6 +8153,17 @@
       "source_url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix"
     },
     {
+      "id": "ev-1997-05-24-30771b6acbc6",
+      "date": "1997-05-24",
+      "title": "",
+      "title_zh": "臺灣主辦單位宣稱麥可即將三度來臺演出，地點在臺中",
+      "era": "",
+      "tags": [
+        "taiwan",
+        "history"
+      ]
+    },
+    {
       "id": "ev-1997-05-31-6d49e857848f",
       "date": "1997-05-31",
       "title": "",
@@ -8548,6 +8581,17 @@
       "youtube": "https://youtu.be/oCvY_Tu4ID0?si=8KyYByZqszblVyuQ"
     },
     {
+      "id": "ev-1997-09-26-d7dfe4287a79",
+      "date": "1997-09-26",
+      "title": "",
+      "title_zh": "三度來臺演出消息確認，11 月將在桃園、臺中、高雄舉辦三場演出",
+      "era": "",
+      "tags": [
+        "taiwan",
+        "history"
+      ]
+    },
+    {
       "id": "ev-1997-10-04-7c172b19ccd8",
       "date": "1997-10-04",
       "title": "",
@@ -8615,6 +8659,28 @@
       "youtube": "https://youtu.be/VKdZqoFcjU0?si=q9kv06Ak_z_gh3Rb",
       "source": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/HIStory_World_Tour"
+    },
+    {
+      "id": "ev-1997-10-17-d69113f163c2",
+      "date": "1997-10-17",
+      "title": "",
+      "title_zh": "三度來臺演出一事，主辦單位宣佈取消",
+      "era": "",
+      "tags": [
+        "taiwan",
+        "history"
+      ]
+    },
+    {
+      "id": "ev-1997-10-23-1f3f7437ab6e",
+      "date": "1997-10-23",
+      "title": "",
+      "title_zh": "馬琪甄代表麥可登報澄清，不知道自己還要再來臺演出",
+      "era": "",
+      "tags": [
+        "taiwan",
+        "history"
+      ]
     },
     {
       "id": "ev-1997-10-26-be7ac28cf248",
@@ -11020,6 +11086,48 @@
   ],
   "changelog": [
     {
+      "id": "ev-1993-09-06-b41e58b457a1",
+      "kind": "event",
+      "date": "1993-09-06",
+      "title": "余光與保全主管 Bill Bray 主持記者會，記者與保鑣握手言和；馬琪甄以孩子的名義向 Bill Bray 表達想贈與禮物給麥可",
+      "added_at": "2027-01-02T06:24:13.973Z"
+    },
+    {
+      "id": "ev-1993-09-06-6fb5f85037c0",
+      "kind": "event",
+      "date": "1993-09-06",
+      "title": "馬琪甄一家前往晶華酒店向麥可贈送禮物，開啟一家與麥可的友誼",
+      "added_at": "2027-01-02T06:24:13.973Z"
+    },
+    {
+      "id": "ev-1997-05-24-30771b6acbc6",
+      "kind": "event",
+      "date": "1997-05-24",
+      "title": "臺灣主辦單位宣稱麥可即將三度來臺演出，地點在臺中",
+      "added_at": "2027-01-02T06:24:13.973Z"
+    },
+    {
+      "id": "ev-1997-09-26-d7dfe4287a79",
+      "kind": "event",
+      "date": "1997-09-26",
+      "title": "三度來臺演出消息確認，11 月將在桃園、臺中、高雄舉辦三場演出",
+      "added_at": "2027-01-02T06:24:13.973Z"
+    },
+    {
+      "id": "ev-1997-10-17-d69113f163c2",
+      "kind": "event",
+      "date": "1997-10-17",
+      "title": "三度來臺演出一事，主辦單位宣佈取消",
+      "added_at": "2027-01-02T06:24:13.973Z"
+    },
+    {
+      "id": "ev-1997-10-23-1f3f7437ab6e",
+      "kind": "event",
+      "date": "1997-10-23",
+      "title": "馬琪甄代表麥可登報澄清，不知道自己還要再來臺演出",
+      "added_at": "2027-01-02T06:24:13.973Z"
+    },
+    {
       "id": "ev-1993-02-bad51cc59653",
       "kind": "event",
       "date": "1993-02",
@@ -11248,48 +11356,6 @@
       "date": "2005-01-30",
       "title": "麥可發布影片聲明，呼籲大眾不要相信媒體令人作嘔且虛假的報導與外流指控，並表示自己即將獲得清白",
       "added_at": "2027-01-01T16:04:14.489Z"
-    },
-    {
-      "id": "ev-2005-05-19-2b629cd4c2f5",
-      "kind": "event",
-      "date": "2005-05-19",
-      "title": "庭審第 54 天，法官以傳聞證據為由拒絕讓 Larry King 與 Michael Viner 作證。傳喚證人 Azja Pryor、Laurence Nimmer。隨後辯方向陪審團播放 Neverland 的介紹影片",
-      "added_at": "2027-01-01T16:04:14.489Z"
-    },
-    {
-      "id": "ev-2005-06-03-8185adb24535",
-      "kind": "event",
-      "date": "2005-06-03",
-      "title": "陪審團評議期間（至 6 月 13 日），傑克森全家人在 Neverland 等待判決結果",
-      "added_at": "2027-01-01T16:04:14.489Z"
-    },
-    {
-      "id": "ev-2005-06-13-700ee6337acf",
-      "kind": "event",
-      "date": "2005-06-13",
-      "title": "庭審第 63 天（宣判日），陪審團達成裁決，麥可在所有指控上均獲判無罪",
-      "added_at": "2027-01-01T16:04:14.489Z"
-    },
-    {
-      "id": "ev-2003-11-20-8a53cab08d82",
-      "kind": "event",
-      "date": "2003-11-20",
-      "title": "在律師陪同下主動投案，被逮捕後送往聖巴巴拉縣監獄進行登記，當日即交付 300 萬美元保證金獲釋",
-      "added_at": "2027-01-01T15:41:54.788Z"
-    },
-    {
-      "id": "ev-2005-03-28-ec89233363a6",
-      "kind": "event",
-      "date": "2005-03-28",
-      "title": "庭審第 19 天，針對第 1108 條動議做出裁決。傳喚證人 George Lopez、Ann Serrano Lopez、Robert Spinner",
-      "added_at": "2027-01-01T15:41:54.788Z"
-    },
-    {
-      "id": "ev-2005-03-30-df02fb813035",
-      "kind": "event",
-      "date": "2005-03-30",
-      "title": "庭審第 21 天，證人 Cynthia Ann Bell 繼續接受詰問，並傳喚 Stan J Katz、William Dickerman、Jeff Klapakis",
-      "added_at": "2027-01-01T15:41:54.788Z"
     }
   ],
   "feature_updates": [
