@@ -1230,6 +1230,7 @@ function jumpToEvent(i) {
    照片來自 timeline.json 的 "year_images"。自動播放；也能用橫軸、滾輪、拖動或手指瀏覽。 */
 const STRIP_SPEED = 50; // 自動播放速度（每秒幾像素），想快一點就調大
 function jumpToYear(y) {
+  if (!$("timeline")) { location.href = "/timeline?year=" + y; return; }
   // 找這一年的年份標記；那一年沒有事件時，跳到下一個有事件的年份
   const find = () => {
     const marks = [...document.querySelectorAll(".year-mark")].sort((a, b) => a.dataset.year - b.dataset.year);
@@ -1272,7 +1273,7 @@ function buildYearStrip() {
   bar.setAttribute("aria-label", "移動年度照片");
   const wrap = el("div", "ystrip-wrap");
   wrap.append(box, bar);
-  $("timeline").before(wrap);
+  $("yearSlot").append(wrap);
   runStrip(wrap, box, bar);
 }
 
@@ -2133,17 +2134,51 @@ const HOME_RELEASES = 6;          // 主頁最多顯示幾張
 function seen() { try { return sessionStorage.getItem("mj-intro") === "1"; } catch (e) { return false; } }
 function markSeen() { try { sessionStorage.setItem("mj-intro", "1"); } catch (e) {} }
 
-// 共用導覽列（所有分頁只改這裡）
-(function buildNav() {
-  const nav = el("nav", "site-nav");
-  nav.setAttribute("aria-label", "主要導覽");
+// 共用頁首：左搜尋、中 logo、右三條線選單（所有分頁只改這裡）
+const LOGO_SRC = "images/site/logo.png";   // 換成你的 logo 路徑
+const ERA_COVERS = {};                     // 指定時期封面，例如 { "時期id": "images/eras/a.jpg" }
+(function buildHeader() {
+  const head = el("header", "site-head");
+  const search = el("input", "head-search");
+  search.type = "search"; search.placeholder = "搜尋事件…"; search.setAttribute("aria-label", "搜尋事件");
+  search.addEventListener("input", () => {
+    const side = $("search");
+    if (!side || !DATA) return;
+    side.value = search.value;
+    side.dispatchEvent(new Event("input"));
+  });
+  search.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || e.isComposing) return;
+    e.stopPropagation();
+    if (!$("timeline") && search.value.trim()) location.href = "/timeline?q=" + encodeURIComponent(search.value.trim());
+    else search.blur();
+  });
+  if ($("search")) {
+    $("search").addEventListener("input", (e) => { if (e.isTrusted) search.value = e.target.value; });
+    $("clear").addEventListener("click", () => { search.value = ""; });
+  }
+  const logo = el("a", "head-logo");
+  logo.href = "/"; logo.setAttribute("aria-label", "回首頁");
+  const img = el("img");
+  img.alt = "麥可傑克森HIStory"; img.src = LOGO_SRC;
+  img.onerror = () => { img.onerror = null; img.src = "/apple-touch-icon.png"; };
+  logo.append(img);
+  const btn = el("button", "menu-btn", "☰");
+  btn.type = "button"; btn.setAttribute("aria-label", "分頁選單");
+  const nav = el("nav", "site-menu");
   for (const [href, text] of [["/", "首頁"], ["/timeline", "時間軸"], ["/releases", "官方發行"]]) {
     const a = el("a", "", text);
     a.href = href;
-    if (location.pathname.replace(/(index)?\.html$/, "") === href) a.setAttribute("aria-current", "page");
+    if ((location.pathname.replace(/(index)?\.html$/, "") || "/") === href) a.setAttribute("aria-current", "page");
     nav.append(a);
   }
-  document.body.prepend(nav);
+  const toggle = (on) => { nav.hidden = !on; btn.setAttribute("aria-expanded", String(on)); };
+  toggle(false);
+  btn.onclick = () => toggle(nav.hidden);
+  document.addEventListener("click", (e) => { if (!btn.contains(e.target) && !nav.contains(e.target)) toggle(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") toggle(false); });
+  head.append(search, logo, btn, nav);
+  document.body.prepend(head);
 })();
 
 function openFromUrl() {
@@ -2151,7 +2186,13 @@ function openFromUrl() {
   let hash = "";
   try { hash = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
   const era = q.get("era") || hash;
-  if (q.has("ev")) jumpToEvent(Number(q.get("ev")));
+  if (q.get("q")) {
+    const s = document.querySelector(".head-search");
+    s.value = q.get("q");
+    s.dispatchEvent(new Event("input"));
+  }
+  if (q.has("year")) jumpToYear(Number(q.get("year")));
+  else if (q.has("ev")) jumpToEvent(Number(q.get("ev")));
   else if (era) jumpToEra(era);
 }
 
@@ -2163,8 +2204,19 @@ function buildEraCards() {
     const a = el("a", "era-card");
     a.href = "/timeline?era=" + encodeURIComponent(era.id);
     a.draggable = false;
+    const from = dateParts(era.start).y, to = era._hi === Infinity ? 9999 : Math.floor(era._hi / 10000);
+    const photos = DATA.year_images || {};
+    const year = Object.keys(photos).sort().find((y) => photos[y] && y >= from && y <= to);
+    const src = ERA_COVERS[era.id] || photos[year];
     const ic = iconEl(era.icon);
     if (ic) a.append(ic);
+    if (src) {
+      const img = el("img", "era-cover");
+      img.alt = ""; img.loading = "lazy"; img.draggable = false; img.src = src;
+      img.onload = () => a.classList.add("has-cover");
+      img.onerror = () => img.remove();
+      a.prepend(img);
+    }
     a.append(el("b", "", era.name_zh || era.name || era.id), el("small", "", era.years || ""));
     box.append(a);
   }
@@ -2257,10 +2309,10 @@ async function init() {
   setupToTop();
   setupFeedback();
   setupSmoothWheel();
+  if ($("yearSlot")) buildYearStrip();
   buildEraCards();
   buildReleases();
   if ($("timeline")) {
-    buildYearStrip();
     buildControls();
     render();
     setBarHeight();
