@@ -606,3 +606,24 @@ html,body{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!importan
 .intro.loading .warp-canvas,.intro.loading .warp-shade{visibility:hidden}
 .intro::after{content:"載入中...";opacity:0;pointer-events:none;transition:opacity .7s ease;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:.85rem;letter-spacing:.2em;white-space:nowrap;color:rgba(243,239,230,.7)}
 .intro.loading::after{opacity:1;transition:none}
+
+/* ---------- 多頁 ---------- */
+@view-transition{navigation:auto}
+.seen #intro{display:none}
+.site-nav{display:flex;justify-content:center;gap:28px;padding:14px;font-size:.9rem}
+.site-nav a{color:var(--mute);text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+.site-nav a[aria-current]{color:var(--ink);border-color:var(--gold-b)}
+.skip-btn{position:fixed;top:14px;right:14px;z-index:5;background:none;border:1px solid rgba(243,239,230,.5);border-radius:99px;color:#f3efe6;padding:5px 14px;font:inherit;font-size:.8rem;cursor:pointer}
+.page{max-width:820px;margin:0 auto;padding:12px 20px 80px}
+.page h1,.page h2{font:700 1.2rem "Noto Serif TC",serif;color:var(--gold)}
+.era-cards{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 14px;cursor:grab;scrollbar-width:thin}
+.era-card{flex:0 0 170px;min-height:130px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);text-decoration:none;user-select:none}
+.era-card:hover{border-color:var(--gold-b)}
+.era-card .ico{width:32px;height:32px;margin-bottom:auto;color:var(--gold)}
+.era-card .ico>*{width:100%;height:100%}
+.era-card small,.rel-card small{color:var(--mute)}
+.rel-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.rel-tabs [aria-pressed=true]{border-color:var(--gold-b);color:var(--gold)}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.rel-card{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;line-height:1.5}
+.rel-card img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--paper);border-radius:8px;margin-bottom:8px}
