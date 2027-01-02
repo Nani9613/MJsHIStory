@@ -150,7 +150,7 @@ function matches(ev) {
 // 網站設定：頁首照片、最後更新日期（來自 timeline.json 的 "site"）
 function applySite() {
   const s = DATA.site || {};
-  if (typeof warpSetPhotos === "function") collectPhotos().then(warpSetPhotos);
+  if ($("intro")) collectPhotos().then(warpSetPhotos);
   if (s.updated) {
     let text = "最後更新：" + dateLabel(s.updated);
     if (s.update_note) text += "（" + s.update_note + "）";
@@ -485,7 +485,7 @@ function sizeEvents() {
   root.classList.add("cv");
 }
 // 時間軸寬度或字型改變，高度會跟著變，重新量（手機網址列收合只改高度，不用重量）
-if (window.ResizeObserver) new ResizeObserver(() => { if ($("timeline").clientWidth !== sizedWidth) queueSizeEvents(); }).observe($("timeline"));
+if (window.ResizeObserver && $("timeline")) new ResizeObserver(() => { if ($("timeline").clientWidth !== sizedWidth) queueSizeEvents(); }).observe($("timeline"));
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(queueSizeEvents);
 if (document.fonts) document.fonts.addEventListener("loadingdone", queueSizeEvents); // 中文字型是分批下載的
 
@@ -734,6 +734,7 @@ function scrubMeasure() {
 
 function scrubUpdate() {
   SC.raf = 0;
+  if (!SC.box) return;
   const body = document.body;
   if (body.classList.contains("intro-open")) { SC.box.hidden = true; return; }
   if (body.classList.contains("entering")) { SC.box.hidden = true; SC.dirty = true; setTimeout(scrubSchedule, 250); return; } // 進場動畫期間先不顯示
@@ -1206,6 +1207,7 @@ function jumpToEra(id) {
 }
 
 function jumpToEvent(i) {
+  if (!$("timeline")) { location.href = "/timeline?ev=" + i; return; }
   let li = document.querySelector(`.ev[data-ev="${i}"]`);
   if (!li) { $("clear").click(); li = document.querySelector(`.ev[data-ev="${i}"]`); } // 被篩選掉了：清除篩選後再找
   if (!li) return;
@@ -1270,7 +1272,7 @@ function buildYearStrip() {
   bar.setAttribute("aria-label", "移動年度照片");
   const wrap = el("div", "ystrip-wrap");
   wrap.append(box, bar);
-  $("quote").after(wrap);
+  $("timeline").before(wrap);
   runStrip(wrap, box, bar);
 }
 
@@ -2005,6 +2007,7 @@ function enterSite() {
   const intro = $("intro");
   if (intro.classList.contains("loading")) return; // 還在載入中，先不能進入
   introOpen = false;
+  markSeen();
   const reveal = () => {
     document.body.classList.remove("intro-open");
     document.documentElement.classList.remove("intro-open");
@@ -2028,6 +2031,7 @@ function enterSite() {
   let done = false;
   const finish = () => { // 不再依賴 requestAnimationFrame（部分安卓瀏覽器會暫停它，造成卡在畫面上）；先淡出，再切換，出錯也不會卡住
     if (done) return; done = true;
+    if (INTRO_TARGET !== "/") { location.replace(INTRO_TARGET); return; }
     intro.classList.add("out");
     try { reveal(); } catch (err) { console.error(err); }
     hideTimer = setTimeout(() => { intro.hidden = true; ptStop(); warpStop(); }, 1100);
@@ -2093,7 +2097,12 @@ function showIntroContent(fade) {
 
 function setupIntro() {
   const intro = $("intro");
-  if (!intro) { introOpen = false; return; }
+  if (!intro || seen()) { if (intro) intro.remove(); closeIntroNow(); return; }
+  $("skipBtn").onclick = () => {
+    markSeen();
+    if (INTRO_TARGET !== "/") { location.replace(INTRO_TARGET); return; }
+    closeIntroNow(); ptStop(); warpStop(); intro.remove();
+  };
   if ("scrollRestoration" in history) history.scrollRestoration = "manual"; // 重新整理時不要自動捲回上次位置
   if (location.hash) { // 網址帶 # 也先播首頁；把 # 記下來並從網址移除
     try { pendingHash = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
@@ -2112,7 +2121,106 @@ function setupIntro() {
     if (!introOpen) return; // 載入中就已經點進去了
     showIntroContent(true);
     startParticleText();
+    setTimeout(enterSite, INTRO_AUTO_MS);
   });
+}
+
+/* ---------- 多頁設定 ---------- */
+const INTRO_TARGET = "/timeline"; // 動畫播完去哪裡；改成 "/" 就留在主頁
+const INTRO_AUTO_MS = 4000;       // 載入完成後幾毫秒自動進入
+const RELEASES_URL = "data/releases.json";
+const HOME_RELEASES = 6;          // 主頁最多顯示幾張
+function seen() { try { return sessionStorage.getItem("mj-intro") === "1"; } catch (e) { return false; } }
+function markSeen() { try { sessionStorage.setItem("mj-intro", "1"); } catch (e) {} }
+
+// 共用導覽列（所有分頁只改這裡）
+(function buildNav() {
+  const nav = el("nav", "site-nav");
+  nav.setAttribute("aria-label", "主要導覽");
+  for (const [href, text] of [["/", "首頁"], ["/timeline", "時間軸"], ["/releases", "官方發行"]]) {
+    const a = el("a", "", text);
+    a.href = href;
+    if (location.pathname.replace(/(index)?\.html$/, "") === href) a.setAttribute("aria-current", "page");
+    nav.append(a);
+  }
+  document.body.prepend(nav);
+})();
+
+function openFromUrl() {
+  const q = new URLSearchParams(location.search);
+  let hash = "";
+  try { hash = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+  const era = q.get("era") || hash;
+  if (q.has("ev")) jumpToEvent(Number(q.get("ev")));
+  else if (era) jumpToEra(era);
+}
+
+// 主頁：時期橫向大按鈕
+function buildEraCards() {
+  const box = $("eraCards");
+  if (!box) return;
+  for (const era of DATA.eras || []) {
+    const a = el("a", "era-card");
+    a.href = "/timeline?era=" + encodeURIComponent(era.id);
+    a.draggable = false;
+    const ic = iconEl(era.icon);
+    if (ic) a.append(ic);
+    a.append(el("b", "", era.name_zh || era.name || era.id), el("small", "", era.years || ""));
+    box.append(a);
+  }
+  let x = null, left = 0, moved = false;
+  box.addEventListener("pointerdown", (e) => { moved = false; if (e.pointerType === "mouse" && e.button === 0) { x = e.clientX; left = box.scrollLeft; } });
+  window.addEventListener("pointermove", (e) => {
+    if (x === null) return;
+    if (Math.abs(e.clientX - x) > 6) moved = true;
+    box.scrollLeft = left - (e.clientX - x);
+  });
+  window.addEventListener("pointerup", () => { x = null; });
+  box.addEventListener("click", (e) => { if (moved) e.preventDefault(); });
+  box.addEventListener("wheel", (e) => {
+    const d = e.deltaY, max = box.scrollWidth - box.clientWidth;
+    if (Math.abs(e.deltaX) > Math.abs(d) || (d < 0 && box.scrollLeft <= 0) || (d > 0 && box.scrollLeft >= max - 1)) return;
+    e.preventDefault();
+    box.scrollLeft += d;
+  }, { passive: false });
+}
+
+// 官方發行（主頁與 /releases 共用）
+async function buildReleases() {
+  const box = $("releases");
+  if (!box) return;
+  let list = [];
+  try { const r = await fetch(RELEASES_URL); if (r.ok) list = await r.json(); } catch (e) {}
+  list = (Array.isArray(list) ? list : []).filter((x) => x && x.title)
+    .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+  const tabs = el("div", "rel-tabs"), grid = el("div", "rel-grid");
+  const show = (type, tab) => {
+    for (const t of tabs.children) t.setAttribute("aria-pressed", String(t === tab));
+    let items = list.filter((x) => !type || x.type === type);
+    if (box.dataset.home !== undefined) items = items.slice(0, HOME_RELEASES);
+    grid.replaceChildren(...items.map((x) => {
+      const card = el(x.url ? "a" : "div", "rel-card");
+      if (x.url) { card.href = x.url; card.target = "_blank"; card.rel = "noopener"; }
+      if (x.image) {
+        const img = el("img");
+        img.loading = "lazy"; img.alt = ""; img.src = x.image;
+        img.onerror = () => img.remove();
+        card.append(img);
+      }
+      card.append(el("b", "", x.title));
+      if (x.date) card.append(el("small", "", dateLabel(x.date)));
+      return card;
+    }));
+    if (!items.length) grid.append(el("p", "empty", "目前還沒有資料。"));
+  };
+  for (const [type, name] of [["", "全部"], ["merch", "周邊"], ["album", "專輯"], ["video", "影片"]]) {
+    const t = el("button", "chip", name);
+    t.type = "button";
+    t.onclick = () => show(type, t);
+    tabs.append(t);
+  }
+  box.append(tabs, grid);
+  show("", tabs.firstChild);
 }
 
 async function init() {
@@ -2120,7 +2228,7 @@ async function init() {
   setupIntro();
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   $("themeToggle").onclick = toggleTheme;
-  $("homeBtn").onclick = returnHome;
+  $("homeBtn").onclick = () => { location.href = "/"; };
   $("fabToggle").onclick = () => { // 收合／展開右下角按鈕；每次打開網頁預設展開
     const closed = $("fab").classList.toggle("closed"), t = $("fabToggle");
     t.textContent = closed ? "☰" : "×";
@@ -2136,7 +2244,7 @@ async function init() {
     const box = el("div", "err");
     box.append(el("p", "", "無法讀取 data/timeline.json。"),
       el("p", "", "可能原因：1) 直接雙擊開啟 index.html（請改用本機伺服器）；2) JSON 格式有誤（常見是漏掉逗號或引號）。錯誤訊息：" + err.message));
-    $("timeline").append(box);
+    document.querySelector("main").append(box);
     dataDone();
     return;
   }
@@ -2146,14 +2254,19 @@ async function init() {
   buildQuote();
   buildRecent();
   buildToday();
-  buildYearStrip();
   setupToTop();
   setupFeedback();
   setupSmoothWheel();
-  buildControls();
-  render();
-  setBarHeight();
-  setupScrubber();
+  buildEraCards();
+  buildReleases();
+  if ($("timeline")) {
+    buildYearStrip();
+    buildControls();
+    render();
+    setBarHeight();
+    setupScrubber();
+    openFromUrl();
+  }
   dataDone();
 }
 init();
