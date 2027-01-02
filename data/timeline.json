@@ -42,7 +42,7 @@
       "color_dark": "#674ea7"
     },
     "writing/recording": {
-      "name_zh": "歌曲錄製",
+      "name_zh": "創作／錄製",
       "color": "#3cb371",
       "color_dark": "#79ff79"
     },
@@ -70,6 +70,10 @@
       "name_zh": "歷史事件",
       "color": "#8a8a8a",
       "color_dark": "#8a8a8a"
+    },
+    "Medical": {
+      "name_zh": "Medical",
+      "color": "#999999"
     }
   },
   "year_images": {
@@ -1741,6 +1745,16 @@
       ]
     },
     {
+      "id": "ev-1978-12-04-740c0f8331b7",
+      "date": "1978-12-04",
+      "title": "",
+      "title_zh": "錄製〈I Can't Help It〉",
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
+    },
+    {
       "id": "ev-1978-12-04-14f25fc53fe0",
       "date": "1978-12-04",
       "title": "",
@@ -2482,7 +2496,8 @@
       "title_zh": "拍攝第二支百事可樂廣告期間，因煙火特效發生意外，導致頭部著火",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ],
       "youtube": "https://www.youtube.com/watch?v=2t_-exuK8Dw",
       "source": "Wikipedia",
@@ -5009,6 +5024,16 @@
       ]
     },
     {
+      "id": "ev-1988-09-20-cbc387840aa3",
+      "date": "1988-09-20",
+      "title": "",
+      "title_zh": "創作〈Earth Song〉",
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
+    },
+    {
       "id": "ev-1988-09-26-f0942018d48d",
       "date": "1988-09-26",
       "title": "",
@@ -5458,133 +5483,190 @@
       "date": "1989-07-20",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-07-21-1a0437dcaa55",
       "date": "1989-07-21",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-07-25-022d9e8ab205",
       "date": "1989-07-25",
       "title": "",
       "title_zh": "錄製〈Make or Break〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-07-26-d4fd0b7e3c1e",
       "date": "1989-07-26",
       "title": "",
       "title_zh": "錄製〈Make or Break〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-07-27-d92e3d8bc625",
       "date": "1989-07-27",
       "title": "",
       "title_zh": "錄製〈Make or Break〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-07-31-17a99b8c650c",
       "date": "1989-07-31",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-01-e20b57dafae5",
       "date": "1989-08-01",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-02-2f412f28e7ef",
       "date": "1989-08-02",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-03-e6b6d71f2e16",
       "date": "1989-08-03",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-04-37b7530879df",
       "date": "1989-08-04",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-14-731ded641536",
       "date": "1989-08-14",
       "title": "",
       "title_zh": "錄製〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-15-dba9b0bed002",
       "date": "1989-08-15",
       "title": "",
       "title_zh": "錄製〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-16-a9fe20e54915",
       "date": "1989-08-16",
       "title": "",
       "title_zh": "錄製〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-17-1659f0e0043b",
       "date": "1989-08-17",
       "title": "",
       "title_zh": "錄製〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-18-569ee4e71bf5",
       "date": "1989-08-18",
       "title": "",
       "title_zh": "錄製〈Make or Break〉、〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-21-b5a0baba5eca",
       "date": "1989-08-21",
       "title": "",
       "title_zh": "錄製〈Make or Break〉、〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-22-ce5dae6b6500",
       "date": "1989-08-22",
       "title": "",
       "title_zh": "錄製〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-23-b62a579d0eea",
       "date": "1989-08-23",
       "title": "",
       "title_zh": "錄製〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-08-25-fa8db6f7760a",
       "date": "1989-08-25",
       "title": "",
       "title_zh": "錄製〈Make or Break〉、〈They Don't Care About Us〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1989-09-17-eb3d762b56d4",
@@ -5601,7 +5683,10 @@
       "date": "1989-11-06",
       "title": "",
       "title_zh": "錄製〈Turnin' Me Off〉",
-      "era": ""
+      "era": "",
+      "tags": [
+        "writing/recording"
+      ]
     },
     {
       "id": "ev-1990-01-06-d46fcad13fb3",
@@ -5674,6 +5759,16 @@
       "era": "",
       "tags": [
         "history"
+      ]
+    },
+    {
+      "id": "ev-1990-07-03-cba9e09544f7",
+      "date": "1990-07-03",
+      "title": "",
+      "title_zh": "錄製〈Deep in Night〉",
+      "era": "",
+      "tags": [
+        "writing/recording"
       ]
     },
     {
@@ -6910,7 +7005,8 @@
       "title_zh": "進行頭皮手術以減少疤痕和禿頭",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7193,7 +7289,8 @@
       "title_zh": "彩排 Dangerous World Tour 期間，頭皮發生劇烈疼痛，再次提出服用 Percocet 止痛藥",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7264,7 +7361,8 @@
       "title_zh": "護理師 Debbie Rowe 陪同會面醫師 Gordon Sasaki ，並給麥可改注射 Demerol，以緩解他疤痕上的極度疼痛",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7315,7 +7413,8 @@
       "title_zh": "麥可發高燒向《Is This Scary?》短片劇組請假",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7346,7 +7445,8 @@
       "title_zh": "改服用 Toradol 以緩解疼痛，晚間被帶離舊金山前往泰國進行巡演",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7398,7 +7498,8 @@
       "title_zh": "演出結束後醫師給麥可注射 Demerol",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7470,7 +7571,8 @@
       "title_zh": "頭部劇烈疼痛以至於在演唱會後臺倒下",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7490,7 +7592,8 @@
       "title_zh": "在醫院接受腦部掃描",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -7537,7 +7640,8 @@
       "era": "",
       "tags": [
         "taiwan",
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -8145,6 +8249,16 @@
       "era": "",
       "tags": [
         "history"
+      ]
+    },
+    {
+      "id": "ev-1994-05-10-4f9e020580ec",
+      "date": "1994-05-10",
+      "title": "",
+      "title_zh": "錄製〈The Verdict〉",
+      "era": "",
+      "tags": [
+        "writing/recording"
       ]
     },
     {
@@ -11757,7 +11871,8 @@
       "title_zh": "醫師 Conrad Murray 首次為麥可訂購 Propofol",
       "era": "",
       "tags": [
-        "history"
+        "history",
+        "Medical"
       ]
     },
     {
@@ -12221,6 +12336,34 @@
     }
   ],
   "changelog": [
+    {
+      "id": "ev-1978-12-04-740c0f8331b7",
+      "kind": "event",
+      "date": "1978-12-04",
+      "title": "錄製〈I Can't Help It〉",
+      "added_at": "2027-01-02T12:35:10.095Z"
+    },
+    {
+      "id": "ev-1988-09-20-cbc387840aa3",
+      "kind": "event",
+      "date": "1988-09-20",
+      "title": "創作〈Earth Song〉",
+      "added_at": "2027-01-02T12:35:10.095Z"
+    },
+    {
+      "id": "ev-1990-07-03-cba9e09544f7",
+      "kind": "event",
+      "date": "1990-07-03",
+      "title": "錄製〈Deep in Night〉",
+      "added_at": "2027-01-02T12:35:10.095Z"
+    },
+    {
+      "id": "ev-1994-05-10-4f9e020580ec",
+      "kind": "event",
+      "date": "1994-05-10",
+      "title": "錄製〈The Verdict〉",
+      "added_at": "2027-01-02T12:35:10.095Z"
+    },
     {
       "id": "bulk-20270102-1640",
       "kind": "feature",
@@ -13086,34 +13229,6 @@
       "date": "2005-03-21",
       "title": "庭審第 14 天，麥可因背痛再次送醫，隨後由醫師向法官說明其健康狀況並獲准回家。傳喚證人 Conn Abel、Anthony Joseph Urquizo、Lauren Wallace、Louise Palanker",
       "added_at": "2027-01-01T16:27:01.596Z"
-    },
-    {
-      "id": "ev-2005-03-25-1620e51c9416",
-      "kind": "event",
-      "date": "2005-03-25",
-      "title": "庭審第 18 天，關於在同一本色情雜誌上發現麥可與 Gavin DNA 的證詞。傳喚證人 Timothy Sutcliffe、Alicia Romero、Nancy Diana Torres、Michelle Shelley、James Wittenbrock、Robert Spinner",
-      "added_at": "2027-01-01T16:27:01.596Z"
-    },
-    {
-      "id": "ev-2005-05-31-b2a456126c5a",
-      "kind": "event",
-      "date": "2005-05-31",
-      "title": "特別聽證會，由法官與雙方律師決定陪審團評議規則；麥可與陪審團均未出席",
-      "added_at": "2027-01-01T16:27:01.596Z"
-    },
-    {
-      "id": "ev-2003-12-28-7cf21676d3e6",
-      "kind": "event",
-      "date": "2003-12-28",
-      "title": "接受 CBS《60 Minutes》的專訪，麥可首度在刑事調查風暴中公開否認指控並為自己辯護",
-      "added_at": "2027-01-01T16:04:14.489Z"
-    },
-    {
-      "id": "ev-2004-12-03-4b23dbb20005",
-      "kind": "event",
-      "date": "2004-12-03",
-      "title": "警方第二次搜查 Neverland，著重於尋找先前遺漏的指紋、DNA 或與指控相符的細節",
-      "added_at": "2027-01-01T16:04:14.489Z"
     }
   ],
   "feature_updates": [
