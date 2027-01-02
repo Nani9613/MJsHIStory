@@ -11,6 +11,10 @@
       "color": "#1b1b1b",
       "color_dark": "#e8e2cc"
     },
+    "Medical": {
+      "name_zh": "Medical",
+      "color": "#999999"
+    },
     "performance": {
       "name_zh": "特別表演",
       "color": "#c2185b",
@@ -70,10 +74,6 @@
       "name_zh": "歷史事件",
       "color": "#8a8a8a",
       "color_dark": "#8a8a8a"
-    },
-    "Medical": {
-      "name_zh": "Medical",
-      "color": "#999999"
     }
   },
   "year_images": {
